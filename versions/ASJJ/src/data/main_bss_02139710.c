@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_02139710[3];
-u32 data_0213971c[26];
+u32 gPaletteAnims[26];

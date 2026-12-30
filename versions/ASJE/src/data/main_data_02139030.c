@@ -1,7 +1,7 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02112658[];
-extern u8 func_0211267c[];
+extern u8 StdTypeInfo_DeletingDtor[];
+extern u8 StdTypeInfo_Dtor[];
 
-u32 data_02139030[2] = {(u32) &func_0211267c, (u32) &func_02112658};
+u32 StdTypeInfo_vtable[2] = {(u32) &StdTypeInfo_Dtor, (u32) &StdTypeInfo_DeletingDtor};

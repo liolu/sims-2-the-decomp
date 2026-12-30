@@ -76,74 +76,74 @@ src/data/ov005_rodata_0214ab24.c:
     complete
     .rodata     start:0x0214ab24 end:0x0214ab64
 
-src/auto/func_ov005_0214a8a4.c:
+src/menu-ui/CPushButton_Dtor.c:
     complete
     .text       start:0x0214a8a4 end:0x0214a8c8
 
-src/auto/func_ov005_0214a8c8.c:
+src/menu-ui/CPushButton_DeletingDtor.c:
     complete
     .text       start:0x0214a8c8 end:0x0214a8f4
 
-src/auto/func_ov005_0214a8f4.c:
+src/menu-ui/CSongButton_Dtor.c:
     complete
     .text       start:0x0214a8f4 end:0x0214a918
 
-src/auto/func_ov005_0214a918.c:
+src/menu-ui/CSongButton_DeletingDtor.c:
     complete
     .text       start:0x0214a918 end:0x0214a944
 
-src/auto/func_ov005_0214a944.c:
+src/menu-ui/CPushButton_OnTouchStart.c:
     complete
     .text       start:0x0214a944 end:0x0214a968
 
-src/auto/func_ov005_0214a968.c:
+src/menu-ui/CPushButton_OnClick.c:
     complete
     .text       start:0x0214a968 end:0x0214a98c
 
-src/auto/func_ov005_0214aa30.c:
+src/menu-ui/CSongButton_OnTouchStart.c:
     complete
     .text       start:0x0214aa30 end:0x0214aa54
 
-src/auto/func_ov005_0214aa54.c:
+src/menu-ui/CSongButton_OnClick.c:
     complete
     .text       start:0x0214aa54 end:0x0214aa60
 
-src/auto/func_ov005_0214a98c.cpp:
+src/menu-ui/CPushButton_OnTouchMove.cpp:
     complete
     .text       start:0x0214a98c end:0x0214a9d4
 
-src/auto/func_ov005_0214aa60.cpp:
+src/menu-ui/CSongButton_OnTouchMove.cpp:
     complete
     .text       start:0x0214aa60 end:0x0214aab8
 
-src/auto/func_ov005_02149b8c.cpp:
+src/menu-ui/CHotelMusicMenu_Stop.cpp:
     complete
     .text       start:0x02149b8c end:0x02149c50
 
-src/auto/func_ov005_02149b40.c:
+src/menu-ui/CHotelMusicMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov005_0214a180.c:
+src/menu-ui/CSongButton_SetPressed.c:
     complete
     .text       start:0x0214a180 end:0x0214a1cc
 
-src/auto/func_ov005_0214a84c.c:
+src/menu-ui/CHotelMusicMenu_Ctor.c:
     complete
     .text       start:0x0214a84c end:0x0214a8a4
 
-src/auto/func_ov005_0214a9d4.c:
+src/menu-ui/CPushButton_SetPressed.c:
     complete
     .text       start:0x0214a9d4 end:0x0214aa30
 
-src/auto/func_ov005_02149b5c.c:
+src/menu-ui/CHotelMusicMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov005_02149c50.cpp:
+src/menu-ui/CHotelMusicMenu_Update.cpp:
     complete
     .text       start:0x02149c50 end:0x0214a180
 
-src/auto/func_ov005_0214a1cc.c:
+src/menu-ui/CHotelMusicMenu_Start.c:
     complete
     .text       start:0x0214a1cc end:0x0214a84c

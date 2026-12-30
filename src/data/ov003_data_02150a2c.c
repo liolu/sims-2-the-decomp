@@ -1,7 +1,7 @@
 #include "m2c.h"
-extern u8 func_ov003_0214be58[];
-extern u8 func_ov003_0214b440[];
-extern u8 func_ov003_0214be1c[];
-extern u8 func_ov003_0214bb34[];
-u32 data_ov003_02150a2c[4] = {(u32) &func_ov003_0214be58, (u32) &func_ov003_0214be1c, (u32) &func_ov003_0214b440,
-                              (u32) &func_ov003_0214bb34};
+extern u8 CCreateASim_Confirm_Dtor[];
+extern u8 CCreateASimMenu_Close[];
+extern u8 CCreateASim_Confirm_DeletingDtor[];
+extern u8 CCreateASim_Confirm_Update[];
+u32 CCreateASim_Confirm_vtable[4] = {(u32) &CCreateASim_Confirm_Dtor, (u32) &CCreateASim_Confirm_DeletingDtor,
+                                     (u32) &CCreateASimMenu_Close, (u32) &CCreateASim_Confirm_Update};

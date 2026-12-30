@@ -2,7 +2,7 @@
 #include "m2c.h"
 
 extern u8 data_0212f428[];
-extern u8 data_02138c7c[];
+extern u8 SiClassTypeInfo_vtable[];
 extern u8 data_ov006_0214a68c[];
 
-u32 data_ov006_0214a680[3] = {(u32) &data_02138c7c, (u32) &data_ov006_0214a68c, (u32) &data_0212f428};
+u32 data_ov006_0214a680[3] = {(u32) &SiClassTypeInfo_vtable, (u32) &data_ov006_0214a68c, (u32) &data_0212f428};

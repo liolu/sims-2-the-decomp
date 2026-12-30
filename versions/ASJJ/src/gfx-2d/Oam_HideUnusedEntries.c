@@ -1,0 +1,30 @@
+/* compiler: 1.2/sp2p3 */
+#include "m2c.h"
+extern u8 gOam;
+extern u8 data_0213bd19;
+extern s32 gScreen;
+extern s32 gPendingDisplay;
+
+/* Hides all OAM entries not used during this frame on the current screen (128 in total). */
+void Oam_HideUnusedEntries(void) {
+    u8 *temp_r1;
+    s32 temp_r3;
+    u32 var_ip;
+    u32 *var_r2;
+    u32 *var_r1;
+    temp_r3 = gScreen * 0x132C;
+    var_ip  = *(&data_0213bd19 + temp_r3);
+    temp_r1 = *(u8 **) (&gOam + temp_r3);
+    var_r2  = (u32 *) (temp_r1 + (var_ip * 8));
+    var_r1  = (u32 *) (temp_r1 + 0x400 + (var_ip * 8));
+    if (var_ip < 0x80U) {
+        do {
+            var_ip += 1;
+            *var_r2 = (*var_r2 & ~0x300) | 0x200;
+            *var_r1 = (*var_r1 & ~0x300) | 0x200;
+            var_r2 += 2;
+            var_r1 += 2;
+        } while (var_ip < 0x80U);
+    }
+    *(s8 *) (gPendingDisplay + gScreen + 0x2D) = 1;
+}

@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_02028a48[];
-extern u8 func_02028a78[];
-extern u8 func_02028ab0[];
-extern u8 func_02028ab8[];
-extern u8 func_02028b40[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CWeatherController_Dtor[];
+extern u8 CWeatherController_DeletingDtor[];
+extern u8 CWeatherController_GetParams[];
+extern u8 CWeatherController_Update[];
+extern u8 CWeatherController_SetParams[];
 
-u32 data_02130aa0[8] = {(u32) &func_02028a48, (u32) &func_02028a78, (u32) &func_02028ab8, (u32) &func_02028b40,
-                        (u32) &func_02028ab0, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+u32 CWeatherController_vtable[8] = {(u32) &CWeatherController_Dtor,      (u32) &CWeatherController_DeletingDtor,
+                                    (u32) &CWeatherController_Update,    (u32) &CWeatherController_SetParams,
+                                    (u32) &CWeatherController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CController_OnMessage};

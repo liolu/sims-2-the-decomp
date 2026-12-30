@@ -84,50 +84,50 @@ src/data/ov017_rodata_0214c3ac.c:
     complete
     .rodata     start:0x0214c3ac end:0x0214c4bc
 
-src/auto/func_ov017_02149a00.c:
+src/minigames/CVacuumMGMenu_Dtor.c:
     complete
     .text       start:0x02149a00 end:0x02149a1c
 
-src/auto/func_ov017_02149a1c.c:
+src/minigames/CVacuumMGMenu_DeletingDtor.c:
     complete
     .text       start:0x02149a1c end:0x02149a4c
 
-src/auto/func_ov017_02149bd0.c:
+src/minigames/CVacuumMGMenu_CollectObject.c:
     complete
     .text       start:0x02149bd0 end:0x02149e3c
 
-src/auto/func_ov017_0214a6b0.c:
+src/minigames/CVacuumMGMenu_AddDust.c:
     complete
     .text       start:0x0214a6b0 end:0x0214a7f4
 
-src/auto/func_ov017_0214b22c.c:
+src/minigames/CVacuumMGMenu_UpdateMicBlow.c:
     complete
     .text       start:0x0214b22c end:0x0214b69c
 
-src/auto/func_ov017_02149a4c.c:
+src/minigames/CVacuumMGMenu_Stop.c:
     complete
     .text       start:0x02149a4c end:0x02149bd0
 
-src/auto/func_ov017_0214a7f4.cpp:
+src/minigames/CVacuumMGMenu_ReleaseObject.cpp:
     complete
     .text       start:0x0214a7f4 end:0x0214ab60
 
-src/auto/func_ov017_0214ab60.cpp:
+src/minigames/CVacuumMGMenu_Update.cpp:
     complete
     .text       start:0x0214ab60 end:0x0214b22c
 
-src/auto/func_ov017_02149e3c.cpp:
+src/minigames/CVacuumMGMenu_UpdateCollect.cpp:
     complete
     .text       start:0x02149e3c end:0x0214a214
 
-src/auto/func_ov017_0214bd68.cpp:
+src/minigames/CVacuumMGMenu_Start.cpp:
     complete
     .text       start:0x0214bd68 end:0x0214c358
 
-src/auto/func_ov017_0214a214.cpp:
+src/minigames/CVacuumMGMenu_UpdateObjects.cpp:
     complete
     .text       start:0x0214a214 end:0x0214a6b0
 
-src/auto/func_ov017_0214b69c.cpp:
+src/minigames/CVacuumMGMenu_SpawnObject.cpp:
     complete
     .text       start:0x0214b69c end:0x0214bd68

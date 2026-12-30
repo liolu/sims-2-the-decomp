@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_020ab514[];
-extern u8 func_020ab4e4[];
-extern u8 func_020a4824[];
-extern u8 func_020a461c[];
-extern u8 func_020a4528[];
-u32 data_02134f10[5] = {(u32) &func_020ab514, (u32) &func_020ab4e4, (u32) &func_020a4824, (u32) &func_020a461c,
-                        (u32) &func_020a4528};
+extern u8 CMusicGame_Dtor[];
+extern u8 CMusicGame_DeletingDtor[];
+extern u8 CMusicGame_Start[];
+extern u8 CMusicGame_Update[];
+extern u8 CMusicGame_Stop[];
+u32 CMusicGame_vtable[5] = {(u32) &CMusicGame_Dtor, (u32) &CMusicGame_DeletingDtor, (u32) &CMusicGame_Start,
+                            (u32) &CMusicGame_Update, (u32) &CMusicGame_Stop};

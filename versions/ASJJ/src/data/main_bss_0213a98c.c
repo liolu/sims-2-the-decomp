@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_0213a98c[3];
-u32 data_0213a998[22];
+u32 gVideoScreenMenuObject[22];

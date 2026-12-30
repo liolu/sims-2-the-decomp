@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02034b34[];
-extern u8 func_02034b3c[];
-extern u8 func_02034b84[];
-extern u8 func_02034c70[];
-extern u8 func_02034e3c[];
-extern u8 func_02034e70[];
-extern u8 func_02034ebc[];
+extern u8 CController_OnDeactivate[];
+extern u8 CClothingController_GetParams[];
+extern u8 CClothingController_OnActivate[];
+extern u8 CClothingController_OnMessage[];
+extern u8 CClothingController_Update[];
+extern u8 CClothingController_SetParams[];
+extern u8 CClothingController_DeletingDtor[];
+extern u8 CClothingController_Dtor[];
 
-u32 data_02130fd8[8] = {(u32) &func_02034ebc, (u32) &func_02034e70, (u32) &func_02034c70, (u32) &func_02034e3c,
-                        (u32) &func_02034b34, (u32) &func_0201865c, (u32) &func_02034b3c, (u32) &func_02034b84};
+u32 CClothingController_vtable[8] = {(u32) &CClothingController_Dtor,       (u32) &CClothingController_DeletingDtor,
+                                     (u32) &CClothingController_Update,     (u32) &CClothingController_SetParams,
+                                     (u32) &CClothingController_GetParams,  (u32) &CController_OnDeactivate,
+                                     (u32) &CClothingController_OnActivate, (u32) &CClothingController_OnMessage};

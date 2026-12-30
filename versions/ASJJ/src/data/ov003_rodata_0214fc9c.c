@@ -3,4 +3,4 @@
 
 extern u8 data_ov003_021500d4[];
 
-const u32 data_ov003_0214fc9c[2] = {(u32) &data_ov003_021500d4, 0x0000001C};
+const u32 gWardrobe[2] = {(u32) &data_ov003_021500d4, 0x0000001C};

@@ -3,6 +3,6 @@
 
 extern u8 data_02132244[];
 extern u8 data_02132250[];
-extern u8 data_02138c8c[];
+extern u8 ClassTypeInfo_vtable[];
 
-u32 data_0213220c[4] = {(u32) &data_02138c8c, (u32) &data_02132250, 0x00000000, (u32) &data_02132244};
+u32 data_0213220c[4] = {(u32) &ClassTypeInfo_vtable, (u32) &data_02132250, 0x00000000, (u32) &data_02132244};

@@ -2,16 +2,24 @@
 #include "m2c.h"
 
 extern u8 data_0212fca8[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b3ec[];
-extern u8 func_0208b448[];
-extern u8 func_0208b480[];
-extern u8 func_0208b484[];
-extern u8 func_0208b690[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractableMonthly_Dtor[];
+extern u8 IInteractableMonthly_DeletingDtor[];
+extern u8 IInteractablePlaceable_OnPlaced[];
+extern u8 IInteractableMonthly_DoAction[];
+extern u8 IInteractableMonthly_GetActionText[];
 
-u32 data_02133494[11] = {(u32) &func_0208b3ec, (u32) &func_0208b448, (u32) &func_02014e28, (u32) &func_0208b690,
-                         (u32) &func_0208b210, (u32) &func_0208b484, (u32) &func_02014e34, (u32) &func_0208b1b8,
-                         (u32) &func_0208b480, 0x00000000,           (u32) &data_0212fca8};
+u32 IInteractableMonthly_vtable[11] = {(u32) &IInteractableMonthly_Dtor,
+                                       (u32) &IInteractableMonthly_DeletingDtor,
+                                       (u32) &IInteractable_GetIcon,
+                                       (u32) &IInteractableMonthly_GetActionText,
+                                       (u32) &IInteractable_IsActionEnabled,
+                                       (u32) &IInteractableMonthly_DoAction,
+                                       (u32) &IInteractable_OnStylusTap,
+                                       (u32) &IInteractable_GetDefinition,
+                                       (u32) &IInteractablePlaceable_OnPlaced,
+                                       0x00000000,
+                                       (u32) &data_0212fca8};

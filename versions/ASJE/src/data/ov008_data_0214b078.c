@@ -2,18 +2,24 @@
 #include "m2c.h"
 
 extern u8 data_ov008_0214af78[];
-extern u8 func_ov008_02149bd0[];
-extern u8 func_ov008_02149c40[];
-extern u8 func_ov008_0214a0f0[];
-extern u8 func_ov008_0214a16c[];
-extern u8 func_ov008_0214a2e8[];
-extern u8 func_ov008_0214a6e0[];
-extern u8 func_ov008_0214a6e4[];
-extern u8 func_ov008_0214a6f0[];
-extern u8 func_ov008_0214ae68[];
+extern u8 CSaveMenu_Dtor[];
+extern u8 CSaveMenu_DeletingDtor[];
+extern u8 CSaveMenu_OnSlotSelected[];
+extern u8 CSaveMenu_Start[];
+extern u8 ILoadSaveMenu_StartCardAccess[];
+extern u8 ILoadSaveMenu_OnDone[];
+extern u8 ILoadSaveMenu_Stop[];
+extern u8 ILoadSaveMenu_Update[];
+extern u8 ILoadSaveMenu_StartCardAccess_Thunk[];
 
-u32 data_ov008_0214b078[3]  = {(u32) &func_ov008_0214ae68, 0x00000000, (u32) &data_ov008_0214af78};
-u32 data_ov008_0214b084[10] = {(u32) &func_ov008_02149bd0, (u32) &func_ov008_02149c40, (u32) &func_ov008_0214a16c,
-                               (u32) &func_ov008_0214a6f0, (u32) &func_ov008_0214a6e4, (u32) &func_ov008_0214a0f0,
-                               (u32) &func_ov008_0214a6e0, (u32) &func_ov008_0214a2e8, 0xFFFFFFDC,
-                               (u32) &data_ov008_0214af78};
+u32 data_ov008_0214b078[3] = {(u32) &ILoadSaveMenu_StartCardAccess_Thunk, 0x00000000, (u32) &data_ov008_0214af78};
+u32 CSaveMenu_vtable[10]   = {(u32) &CSaveMenu_Dtor,
+                              (u32) &CSaveMenu_DeletingDtor,
+                              (u32) &CSaveMenu_Start,
+                              (u32) &ILoadSaveMenu_Update,
+                              (u32) &ILoadSaveMenu_Stop,
+                              (u32) &CSaveMenu_OnSlotSelected,
+                              (u32) &ILoadSaveMenu_OnDone,
+                              (u32) &ILoadSaveMenu_StartCardAccess,
+                              0xFFFFFFDC,
+                              (u32) &data_ov008_0214af78};

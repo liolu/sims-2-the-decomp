@@ -1,8 +1,9 @@
 #include "m2c.h"
-extern u8 func_02058d14[];
-extern u8 func_02058d30[];
-extern u8 func_02058d70[];
-extern u8 func_02058d6c[];
-extern u8 func_02058d60[];
-u32 data_02131de4[5] = {(u32) &func_02058d14, (u32) &func_02058d30, (u32) &func_02058d70, (u32) &func_02058d6c,
-                        (u32) &func_02058d60};
+extern u8 CUnderConstructionMenu_Dtor[];
+extern u8 CUnderConstructionMenu_DeletingDtor[];
+extern u8 CUnderConstructionMenu_Start[];
+extern u8 CUnderConstructionMenu_Update[];
+extern u8 CUnderConstructionMenu_Stop[];
+u32 CUnderConstructionMenu_vtable[5] = {(u32) &CUnderConstructionMenu_Dtor, (u32) &CUnderConstructionMenu_DeletingDtor,
+                                        (u32) &CUnderConstructionMenu_Start, (u32) &CUnderConstructionMenu_Update,
+                                        (u32) &CUnderConstructionMenu_Stop};

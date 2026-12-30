@@ -2,15 +2,17 @@
 #include "m2c.h"
 
 extern u8 data_021305d4[];
-extern u8 func_02018654[];
-extern u8 func_0201865c[];
-extern u8 func_02018660[];
-extern u8 func_020284d8[];
-extern u8 func_02028508[];
-extern u8 func_02028540[];
-extern u8 func_02028548[];
-extern u8 func_02028650[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CSFXController_Dtor[];
+extern u8 CSFXController_DeletingDtor[];
+extern u8 CSFXController_GetParams[];
+extern u8 CSFXController_Update[];
+extern u8 CSFXController_SetParams[];
 
-u32 data_021305e0[7] = {0x53433431, 0x6F435846, 0x6F72746E, 0x72656C6C, 0x00000000, 0x00000000, (u32) &data_021305d4};
-u32 data_021305fc[8] = {(u32) &func_020284d8, (u32) &func_02028508, (u32) &func_02028548, (u32) &func_02028650,
-                        (u32) &func_02028540, (u32) &func_0201865c, (u32) &func_02018660, (u32) &func_02018654};
+u32 data_021305e0[7]         = {0x53433431, 0x6F435846, 0x6F72746E, 0x72656C6C, 0x00000000, 0x00000000, (u32) &data_021305d4};
+u32 CSFXController_vtable[8] = {(u32) &CSFXController_Dtor,      (u32) &CSFXController_DeletingDtor,
+                                (u32) &CSFXController_Update,    (u32) &CSFXController_SetParams,
+                                (u32) &CSFXController_GetParams, (u32) &CController_OnDeactivate,
+                                (u32) &CController_OnActivate,   (u32) &CController_OnMessage};

@@ -2,22 +2,34 @@
 #include "m2c.h"
 
 extern u8 data_02133dc8[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b230[];
-extern u8 func_0208b288[];
-extern u8 func_0208b338[];
-extern u8 func_0208b4f8[];
-extern u8 func_0208b754[];
-extern u8 func_0208c14c[];
-extern u8 func_0208c348[];
-extern u8 func_02090df4[];
-extern u8 func_02090e04[];
-extern u8 func_02090ef8[];
-extern u8 func_02090f48[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 IInteractablePlaceable_OnPlaced[];
+extern u8 IInteractablePlaceable_DoAction[];
+extern u8 IPocketable_UseFromPocket[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CInteractableDanceMachine_DeletingDtor_Thunk[];
+extern u8 CInteractableDanceMachine_Dtor_Thunk[];
+extern u8 CInteractableDanishDresser_DeletingDtor[];
+extern u8 CInteractableDanishDresser_Dtor[];
 
-u32 data_02133d54[6]  = {(u32) &func_02090e04, (u32) &func_02090df4, (u32) &func_0208c348,
-                         (u32) &func_0208c14c, 0x00000000,           (u32) &data_02133dc8};
-u32 data_02133d6c[11] = {(u32) &func_02090f48, (u32) &func_02090ef8, (u32) &func_02014e28, (u32) &func_0208b338,
-                         (u32) &func_0208b288, (u32) &func_0208b754, (u32) &func_02014e34, (u32) &func_0208b230,
-                         (u32) &func_0208b4f8, 0xFFFFFFB4,           (u32) &data_02133dc8};
+u32 data_02133d54[6]                      = {(u32) &CInteractableDanceMachine_Dtor_Thunk,
+                                             (u32) &CInteractableDanceMachine_DeletingDtor_Thunk,
+                                             (u32) &IPocketable_CanUseFromPocket,
+                                             (u32) &IPocketable_UseFromPocket,
+                                             0x00000000,
+                                             (u32) &data_02133dc8};
+u32 CInteractableDanishDresser_vtable[11] = {(u32) &CInteractableDanishDresser_Dtor,
+                                             (u32) &CInteractableDanishDresser_DeletingDtor,
+                                             (u32) &IInteractable_GetIcon,
+                                             (u32) &IInteractable_GetActionText,
+                                             (u32) &IInteractable_IsActionEnabled,
+                                             (u32) &IInteractablePlaceable_DoAction,
+                                             (u32) &IInteractable_OnStylusTap,
+                                             (u32) &IInteractable_GetDefinition,
+                                             (u32) &IInteractablePlaceable_OnPlaced,
+                                             0xFFFFFFB4,
+                                             (u32) &data_02133dc8};

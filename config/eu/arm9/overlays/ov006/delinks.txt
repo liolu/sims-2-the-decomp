@@ -69,11 +69,11 @@ src/data/ov006_rodata_0214aacc.c:
     complete
     .rodata     start:0x0214aacc end:0x0214aadc
 
-src/auto/func_ov006_02149f9c.c:
+src/npc-social/CActorGiftPocket_DeletingDtor.c:
     complete
     .text       start:0x02149f9c end:0x02149fc8
 
-src/auto/func_ov006_0214aa5c.c:
+src/npc-social/CActorGiftPocket_Dtor.c:
     complete
     .text       start:0x0214aa5c end:0x0214aa80
 
@@ -81,38 +81,38 @@ src/data/ov006_ctor_0214ab64.c:
     complete
     .ctor       start:0x0214ab64 end:0x0214ab68
 
-src/auto/func_ov006_02149e4c.cpp:
+src/npc-social/CGiveGiftMenu_Stop.cpp:
     complete
     .text       start:0x02149e4c end:0x02149f9c
 
-src/auto/func_ov006_02149b40.c:
+src/npc-social/CGiveGiftMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov006_0214aa80.c:
+src/npc-social/CActorGiftPocket_OnTouchStart.c:
     complete
     .text       start:0x0214aa80 end:0x0214aaa8
 
-src/auto/func_ov006_02149b5c.c:
+src/npc-social/CGiveGiftMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov006_0214a9f0.c:
+src/npc-social/CGiveGiftMenu_Ctor.c:
     complete
     .text       start:0x0214a9f0 end:0x0214aa5c
 
-src/auto/func_ov006_02149b8c.c:
+src/npc-social/CGiveGiftMenu_SelectPocket.c:
     complete
     .text       start:0x02149b8c end:0x02149e4c
 
-src/auto/func_ov006_0214a370.cpp:
+src/npc-social/CGiveGiftMenu_Start.cpp:
     complete
     .text       start:0x0214a370 end:0x0214a9f0
 
-src/auto/func_ov006_02149fc8.c:
+src/npc-social/CGiveGiftMenu_Update.c:
     complete
     .text       start:0x02149fc8 end:0x0214a370
 
-src/auto/__sinit_ov006_0214aadc.c:
+src/static-init/__sinit_ov006_0214aadc.c:
     complete
     .init       start:0x0214aadc end:0x0214ab64

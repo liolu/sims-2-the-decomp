@@ -1,14 +1,20 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018660[];
-extern u8 func_02036520[];
-extern u8 func_02036550[];
-extern u8 func_02036588[];
-extern u8 func_02036590[];
-extern u8 func_02036664[];
-extern u8 func_02036b94[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CDestroySatDishController_Dtor[];
+extern u8 CDestroySatDishController_DeletingDtor[];
+extern u8 CDestroySatDishController_GetParams[];
+extern u8 CDestroySatDishController_OnMessage[];
+extern u8 CDestroySatDishController_Update[];
+extern u8 CDestroySatDishController_SetParams[];
 
-u32 data_02131070[8] = {(u32) &func_02036520, (u32) &func_02036550, (u32) &func_02036664, (u32) &func_02036b94,
-                        (u32) &func_02036588, (u32) &func_0201865c, (u32) &func_02018660, (u32) &func_02036590};
+u32 CDestroySatDishController_vtable[8] = {(u32) &CDestroySatDishController_Dtor,
+                                           (u32) &CDestroySatDishController_DeletingDtor,
+                                           (u32) &CDestroySatDishController_Update,
+                                           (u32) &CDestroySatDishController_SetParams,
+                                           (u32) &CDestroySatDishController_GetParams,
+                                           (u32) &CController_OnDeactivate,
+                                           (u32) &CController_OnActivate,
+                                           (u32) &CDestroySatDishController_OnMessage};

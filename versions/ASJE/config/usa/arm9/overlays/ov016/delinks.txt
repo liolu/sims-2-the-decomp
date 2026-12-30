@@ -60,42 +60,42 @@ src/data/ov016_rodata_0214a9dc.c:
     complete
     .rodata     start:0x0214a9dc end:0x0214a9f0
 
-src/auto/func_ov016_0214a3b0.c:
+src/menu-ui/CTitleSceenMenu_WaitForTouch.c:
     complete
     .text       start:0x0214a3b0 end:0x0214a464
 
-src/auto/func_ov016_0214a464.c:
+src/menu-ui/CTitleSceenMenu_Stop.c:
     complete
     .text       start:0x0214a464 end:0x0214a4f0
 
-src/auto/func_ov016_0214a4f0.c:
+src/menu-ui/CTitleSceenMenu_Update.c:
     complete
     .text       start:0x0214a4f0 end:0x0214a518
 
-src/auto/func_ov016_0214a518.c:
+src/menu-ui/CTitleSceenMenu_Start.c:
     complete
     .text       start:0x0214a518 end:0x0214a9dc
 
-src/auto/func_ov016_02149a00.c:
+src/menu-ui/CTitleSceenMenu_Dtor.c:
     complete
     .text       start:0x02149a00 end:0x02149a1c
 
-src/auto/func_ov016_02149a1c.c:
+src/menu-ui/CTitleSceenMenu_DeletingDtor.c:
     complete
     .text       start:0x02149a1c end:0x02149a4c
 
-src/auto/func_ov016_02149a4c.c:
+src/menu-ui/CTitleSceenMenu_ClearSelection.c:
     complete
     .text       start:0x02149a4c end:0x02149a58
 
-src/auto/func_ov016_02149a58.c:
+src/menu-ui/CTitleSceenMenu_UpdateButtons.c:
     complete
     .text       start:0x02149a58 end:0x02149d94
 
-src/auto/func_ov016_02149d94.c:
+src/menu-ui/CTitleSceenMenu_FadeInButtons.c:
     complete
     .text       start:0x02149d94 end:0x0214a01c
 
-src/auto/func_ov016_0214a01c.c:
+src/menu-ui/CTitleSceenMenu_CreateButtons.c:
     complete
     .text       start:0x0214a01c end:0x0214a3b0

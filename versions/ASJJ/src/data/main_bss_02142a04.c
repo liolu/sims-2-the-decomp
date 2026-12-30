@@ -3,4 +3,4 @@
 
 u32 data_02142a04[1];
 u32 data_02142a08[8];
-u32 data_02142a28[64];
+u32 gBinkError[64];

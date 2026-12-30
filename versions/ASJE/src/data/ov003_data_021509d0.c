@@ -1,10 +1,10 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_ov003_0214cbec[];
-extern u8 func_ov003_0214cebc[];
-extern u8 func_ov003_0214cef4[];
-extern u8 func_ov003_0214cf68[];
+extern u8 CCreateASim_Hair_Update[];
+extern u8 CCreateASim_Hair_Close[];
+extern u8 CCreateASim_Hair_DeletingDtor[];
+extern u8 CCreateASim_Hair_Dtor[];
 
-u32 data_ov003_021509d0[4] = {(u32) &func_ov003_0214cf68, (u32) &func_ov003_0214cef4, (u32) &func_ov003_0214cebc,
-                              (u32) &func_ov003_0214cbec};
+u32 CCreateASim_Hair_vtable[4] = {(u32) &CCreateASim_Hair_Dtor, (u32) &CCreateASim_Hair_DeletingDtor,
+                                  (u32) &CCreateASim_Hair_Close, (u32) &CCreateASim_Hair_Update};

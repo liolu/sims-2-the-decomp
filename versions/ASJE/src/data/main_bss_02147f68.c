@@ -4,4 +4,4 @@
 u32 data_02147f68[6];
 u32 data_02147f80[16];
 u32 data_02147fc0[88];
-u32 data_02148120[376];
+u32 gCardCommon[376];

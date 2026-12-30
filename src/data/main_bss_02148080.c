@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_02148080[1];
-u32 data_02148084[9];
+u32 gRtcWork[9];

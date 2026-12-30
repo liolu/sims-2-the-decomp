@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202ffa0[];
-extern u8 func_0202fd28[];
-extern u8 func_0202fcc0[];
-extern u8 data_02035e78[];
-extern u8 func_0203002c[];
-extern u8 func_02030028[];
-extern u8 func_0202fcf0[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02131260[8] = {(u32) &func_0202fcc0, (u32) &func_0202fcf0, (u32) &func_02030028, (u32) &func_0203002c,
-                        (u32) &func_0202fd28, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202ffa0};
+extern u8 CStatPanelController_OnMessage[];
+extern u8 CStatPanelController_GetParams[];
+extern u8 CStatPanelController_Dtor[];
+extern u8 CStatPanelController_SetParams[];
+extern u8 CStatPanelController_Update[];
+extern u8 CStatPanelController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CStatPanelController_vtable[8] = {(u32) &CStatPanelController_Dtor,      (u32) &CStatPanelController_DeletingDtor,
+                                      (u32) &CStatPanelController_Update,    (u32) &CStatPanelController_SetParams,
+                                      (u32) &CStatPanelController_GetParams, (u32) &CController_OnDeactivate,
+                                      (u32) &CController_OnActivate,         (u32) &CStatPanelController_OnMessage};

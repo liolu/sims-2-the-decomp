@@ -1,14 +1,17 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b2c0[];
-extern u8 func_02094b70[];
-extern u8 func_02094b94[];
-extern u8 func_02094bc0[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableMoogooMonkey_Dtor[];
+extern u8 CInteractableMoogooMonkey_DeletingDtor[];
+extern u8 CInteractableMoogooMonkey_DoAction[];
 
-u32 data_02134254[8] = {(u32) &func_02094b70, (u32) &func_02094b94, (u32) &func_02014e28, (u32) &func_0208b2c0,
-                        (u32) &func_0208b210, (u32) &func_02094bc0, (u32) &func_02014e34, (u32) &func_0208b1b8};
+u32 CInteractableMoogooMonkey_vtable[8] = {
+    (u32) &CInteractableMoogooMonkey_Dtor, (u32) &CInteractableMoogooMonkey_DeletingDtor,
+    (u32) &IInteractable_GetIcon,          (u32) &IInteractable_GetActionText,
+    (u32) &IInteractable_IsActionEnabled,  (u32) &CInteractableMoogooMonkey_DoAction,
+    (u32) &IInteractable_OnStylusTap,      (u32) &IInteractable_GetDefinition};

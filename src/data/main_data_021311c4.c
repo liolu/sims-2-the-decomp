@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202f45c[];
-extern u8 func_0202f0ac[];
-extern u8 func_0202f044[];
-extern u8 data_02035e78[];
-extern u8 func_0202f5a8[];
-extern u8 func_0202f4b0[];
-extern u8 func_0202f074[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021311c4[8] = {(u32) &func_0202f044, (u32) &func_0202f074, (u32) &func_0202f4b0, (u32) &func_0202f5a8,
-                        (u32) &func_0202f0ac, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202f45c};
+extern u8 CSkyDiveController_OnMessage[];
+extern u8 CSkyDiveController_GetParams[];
+extern u8 CSkyDiveController_Dtor[];
+extern u8 CSkyDiveController_SetParams[];
+extern u8 CSkyDiveController_Update[];
+extern u8 CSkyDiveController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CSkyDiveController_vtable[8] = {(u32) &CSkyDiveController_Dtor,      (u32) &CSkyDiveController_DeletingDtor,
+                                    (u32) &CSkyDiveController_Update,    (u32) &CSkyDiveController_SetParams,
+                                    (u32) &CSkyDiveController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CSkyDiveController_OnMessage};

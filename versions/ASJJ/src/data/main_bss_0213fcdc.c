@@ -3,7 +3,7 @@
 
 u32 data_0213fcdc[1];
 u32 data_0213fce0[3];
-u32 data_0213fcec[5];
+u32 gHostList[5];
 u32 data_0213fd00[8];
 u32 data_0213fd20[16];
 u32 data_0213fd60[40];

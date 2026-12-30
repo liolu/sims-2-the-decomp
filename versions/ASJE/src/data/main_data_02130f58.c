@@ -1,14 +1,20 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_0202d98c[];
-extern u8 func_0202d9bc[];
-extern u8 func_0202d9f4[];
-extern u8 func_0202d9fc[];
-extern u8 func_0202def4[];
-extern u8 func_0202dfac[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CMoneyMachineController_Dtor[];
+extern u8 CMoneyMachineController_DeletingDtor[];
+extern u8 CMoneyMachineController_GetParams[];
+extern u8 CMoneyMachineController_OnMessage[];
+extern u8 CMoneyMachineController_Update[];
+extern u8 CMoneyMachineController_SetParams[];
 
-u32 data_02130f58[8] = {(u32) &func_0202d98c, (u32) &func_0202d9bc, (u32) &func_0202def4, (u32) &func_0202dfac,
-                        (u32) &func_0202d9f4, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202d9fc};
+u32 CMoneyMachineController_vtable[8] = {(u32) &CMoneyMachineController_Dtor,
+                                         (u32) &CMoneyMachineController_DeletingDtor,
+                                         (u32) &CMoneyMachineController_Update,
+                                         (u32) &CMoneyMachineController_SetParams,
+                                         (u32) &CMoneyMachineController_GetParams,
+                                         (u32) &CController_OnDeactivate,
+                                         (u32) &CController_OnActivate,
+                                         (u32) &CMoneyMachineController_OnMessage};

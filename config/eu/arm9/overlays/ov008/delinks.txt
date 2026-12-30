@@ -5,7 +5,7 @@
     .data       start:0x0214b0a0 end:0x0214b200 kind:data align:32
     .bss        start:0x0214b200 end:0x0214b240 kind:bss align:32
 
-src/auto/func_ov008_0214a824.c:
+src/save/ILoadSaveMenu_Stop.c:
     complete
     .text       start:0x0214a824 end:0x0214a830
 
@@ -117,98 +117,98 @@ src/data/ov008_ctor_0214b098.c:
     complete
     .ctor       start:0x0214b098 end:0x0214b09c
 
-src/auto/func_ov008_0214a820.c:
+src/save/ILoadSaveMenu_OnDone.c:
     complete
     .text       start:0x0214a820 end:0x0214a824
 
-src/auto/func_ov008_02149df8.c:
+src/save/ILoadSaveMenu_Dtor.c:
     complete
     .text       start:0x02149df8 end:0x02149e50
 
-src/auto/func_ov008_02149e50.c:
+src/save/ILoadSaveMenu_DeletingDtor.c:
     complete
     .text       start:0x02149e50 end:0x02149eb0
 
-src/auto/func_ov008_0214a2e4.c:
+src/save/CWirelessLoadMenu_OnSlotSelected.c:
     complete
     .text       start:0x0214a2e4 end:0x0214a34c
 
-src/auto/func_ov008_0214a34c.c:
+src/save/CLoadMenu_StartCardAccess.c:
     complete
     .text       start:0x0214a34c end:0x0214a398
 
-src/auto/func_ov008_0214a428.c:
+src/save/ILoadSaveMenu_StartCardAccess.c:
     complete
     .text       start:0x0214a428 end:0x0214a478
 
-src/auto/func_ov008_02149b40.c:
+src/save/CWirelessLoadMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149bb0
 
-src/auto/func_ov008_02149bb0.c:
+src/save/CWirelessLoadMenu_DeletingDtor.c:
     complete
     .text       start:0x02149bb0 end:0x02149c28
 
-src/auto/func_ov008_02149c28.c:
+src/save/CLoadMenu_Dtor.c:
     complete
     .text       start:0x02149c28 end:0x02149c98
 
-src/auto/func_ov008_02149c98.c:
+src/save/CLoadMenu_DeletingDtor.c:
     complete
     .text       start:0x02149c98 end:0x02149d10
 
-src/auto/func_ov008_02149d10.c:
+src/save/CSaveMenu_Dtor.c:
     complete
     .text       start:0x02149d10 end:0x02149d80
 
-src/auto/func_ov008_02149d80.c:
+src/save/CSaveMenu_DeletingDtor.c:
     complete
     .text       start:0x02149d80 end:0x02149df8
 
-src/auto/func_ov008_0214a230.c:
+src/save/CSaveMenu_OnSlotSelected.c:
     complete
     .text       start:0x0214a230 end:0x0214a2ac
 
-src/auto/func_ov008_0214a398.c:
+src/save/CLoadMenu_OnSlotSelected.c:
     complete
     .text       start:0x0214a398 end:0x0214a428
 
-src/auto/func_ov008_0214a2ac.c:
+src/save/CSaveMenu_Start.c:
     complete
     .text       start:0x0214a2ac end:0x0214a2e4
 
-src/auto/func_ov008_0214a634.c:
+src/save/ILoadSaveMenu_DrawSlot.c:
     complete
     .text       start:0x0214a634 end:0x0214a820
 
-src/auto/func_ov008_02149eb0.c:
+src/save/ILoadSaveMenu_WriteNextPage.c:
     complete
     .text       start:0x02149eb0 end:0x0214a0d4
 
-src/auto/func_ov008_0214a478.c:
+src/save/ILoadSaveMenu_BeginSave.c:
     complete
     .text       start:0x0214a478 end:0x0214a634
 
-src/auto/func_ov008_0214af98.cpp:
+src/cpp-runtime/CLoadMenu_StartCardAccess_Thunk.cpp:
     complete
     .text       start:0x0214af98 end:0x0214afa8
 
-src/auto/func_ov008_0214afa8.cpp:
+src/cpp-runtime/ILoadSaveMenu_StartCardAccess_Thunk.cpp:
     complete
     .text       start:0x0214afa8 end:0x0214afb8
 
-src/auto/func_ov008_0214a0d4.c:
+src/save/CLoadMenu_ReadNextPage.c:
     complete
     .text       start:0x0214a0d4 end:0x0214a230
 
-src/auto/func_ov008_0214a830.cpp:
+src/save/ILoadSaveMenu_Update.cpp:
     complete
     .text       start:0x0214a830 end:0x0214ab6c
 
-src/auto/func_ov008_0214ab6c.cpp:
+src/save/ILoadSaveMenu_Start.cpp:
     complete
     .text       start:0x0214ab6c end:0x0214af98
 
-src/auto/__sinit_ov008_0214b010.c:
+src/static-init/__sinit_ov008_0214b010.c:
     complete
     .init       start:0x0214b010 end:0x0214b098

@@ -1,11 +1,11 @@
-func_ov002_02149b40 kind:function(arm,size=0x1c) addr:0x02149b40
-func_ov002_02149b5c kind:function(arm,size=0x30) addr:0x02149b5c
-func_ov002_02149b8c kind:function(arm,size=0x54) addr:0x02149b8c
-func_ov002_02149be0 kind:function(arm,size=0xcc8) addr:0x02149be0
-func_ov002_0214a8a8 kind:function(arm,size=0x554) addr:0x0214a8a8
-func_ov002_0214adfc kind:function(arm,size=0x540) addr:0x0214adfc
-func_ov002_0214b33c kind:function(arm,size=0x3bc) addr:0x0214b33c
-func_ov002_0214b6f8 kind:function(arm,size=0x9d8) addr:0x0214b6f8
+CBuyMenu_Dtor kind:function(arm,size=0x1c) addr:0x02149b40
+CBuyMenu_DeletingDtor kind:function(arm,size=0x30) addr:0x02149b5c
+CBuyMenu_Stop kind:function(arm,size=0x54) addr:0x02149b8c
+CBuyMenu_Update kind:function(arm,size=0xcc8) addr:0x02149be0
+CBuyMenu_DrawText kind:function(arm,size=0x554) addr:0x0214a8a8
+CBuyMenu_FillGeneralStore kind:function(arm,size=0x540) addr:0x0214adfc
+CBuyMenu_FillFoodShop kind:function(arm,size=0x3bc) addr:0x0214b33c
+CBuyMenu_Start kind:function(arm,size=0x9d8) addr:0x0214b6f8
 data_ov002_0214c0d0 kind:data(any) addr:0x0214c0d0
 data_ov002_0214c0d4 kind:data(any) addr:0x0214c0d4
 data_ov002_0214c0d8 kind:data(any) addr:0x0214c0d8
@@ -35,6 +35,6 @@ data_ov002_0214c164 kind:data(any) addr:0x0214c164
 data_ov002_0214c16c kind:data(any) addr:0x0214c16c
 data_ov002_0214c174 kind:data(any) addr:0x0214c174
 data_ov002_0214c180 kind:data(any) addr:0x0214c180
-data_ov002_0214c194 kind:data(any) addr:0x0214c194
+CBuyMenu_vtable kind:data(any) addr:0x0214c194
 data_ov002_0214c1a8 kind:data(any) addr:0x0214c1a8
 data_ov002_0214c220 kind:data(any) addr:0x0214c220 ambiguous

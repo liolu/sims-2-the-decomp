@@ -1,5 +1,5 @@
 #include "m2c.h"
-extern u8 func_020178d4[];
-extern u8 func_02017804[];
-extern u8 func_020177e8[];
-u32 data_0212ff3c[3] = {(u32) &func_020177e8, (u32) &func_02017804, (u32) &func_020178d4};
+extern u8 CRegionCircle_Contains[];
+extern u8 CRegionCircle_DeletingDtor[];
+extern u8 CRegionCircle_Dtor[];
+u32 CRegionCircle_vtable[3] = {(u32) &CRegionCircle_Dtor, (u32) &CRegionCircle_DeletingDtor, (u32) &CRegionCircle_Contains};

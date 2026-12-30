@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_02026d40[];
-extern u8 func_02026c84[];
-extern u8 func_02026c1c[];
-extern u8 data_02035e78[];
-extern u8 func_02026dd8[];
-extern u8 func_02026dd4[];
-extern u8 func_02026c4c[];
-extern u8 func_02018664[];
-extern u8 func_02026c8c[];
-extern u8 func_020211e8[];
-u32 data_0213085c[8] = {(u32) &func_02026c1c, (u32) &func_02026c4c, (u32) &func_02026dd4, (u32) &func_02026dd8,
-                        (u32) &func_02026c84, (u32) &func_02018664, (u32) &func_02026c8c, (u32) &func_02026d40};
+extern u8 CHighFiveController_OnMessage[];
+extern u8 CHighFiveController_GetParams[];
+extern u8 CHighFiveController_Dtor[];
+extern u8 CHighFiveController_SetParams[];
+extern u8 CHighFiveController_Update[];
+extern u8 CHighFiveController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CHighFiveController_OnActivate[];
+u32 CHighFiveController_vtable[8] = {(u32) &CHighFiveController_Dtor,       (u32) &CHighFiveController_DeletingDtor,
+                                     (u32) &CHighFiveController_Update,     (u32) &CHighFiveController_SetParams,
+                                     (u32) &CHighFiveController_GetParams,  (u32) &CController_OnDeactivate,
+                                     (u32) &CHighFiveController_OnActivate, (u32) &CHighFiveController_OnMessage};

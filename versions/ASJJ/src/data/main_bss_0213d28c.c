@@ -2,6 +2,6 @@
 #include "m2c.h"
 
 u32 data_0213d28c[1];
-u32 data_0213d290[2];
-u32 data_0213d298[7];
+u32 gLoadSave[2];
+u32 gSaveSlots[7];
 u32 data_0213d2b4[29];

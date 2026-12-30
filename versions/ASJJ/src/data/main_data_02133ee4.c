@@ -2,15 +2,22 @@
 #include "m2c.h"
 
 extern u8 data_02133ebc[];
-extern u8 func_02014e20[];
-extern u8 func_02014e2c[];
-extern u8 func_0208b11c[];
-extern u8 func_0208b174[];
-extern u8 func_0208b224[];
-extern u8 func_02094b64[];
-extern u8 func_02094ba8[];
-extern u8 func_02094be4[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableMoneyMachine_DeletingDtor[];
+extern u8 CInteractableMoneyMachine_Dtor[];
+extern u8 CInteractableMoneyMachine_DoAction[];
 
-u32 data_02133ee4[10] = {(u32) &func_02094ba8, (u32) &func_02094b64, (u32) &func_02014e20, (u32) &func_0208b224,
-                         (u32) &func_0208b174, (u32) &func_02094be4, (u32) &func_02014e2c, (u32) &func_0208b11c,
-                         0xFFFFFFE0,           (u32) &data_02133ebc};
+u32 CInteractableMoneyMachine_vtable[10] = {(u32) &CInteractableMoneyMachine_Dtor,
+                                            (u32) &CInteractableMoneyMachine_DeletingDtor,
+                                            (u32) &IInteractable_GetIcon,
+                                            (u32) &IInteractable_GetActionText,
+                                            (u32) &IInteractable_IsActionEnabled,
+                                            (u32) &CInteractableMoneyMachine_DoAction,
+                                            (u32) &IInteractable_OnStylusTap,
+                                            (u32) &IInteractable_GetDefinition,
+                                            0xFFFFFFE0,
+                                            (u32) &data_02133ebc};

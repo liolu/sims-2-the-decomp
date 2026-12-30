@@ -2,20 +2,22 @@
 #include "m2c.h"
 
 extern u8 data_021348c4[];
-extern u8 func_02015978[];
-extern u8 func_020168b4[];
-extern u8 func_0201744c[];
-extern u8 func_0209e334[];
-extern u8 func_0209e358[];
-extern u8 func_0209e410[];
-extern u8 func_0209e420[];
-extern u8 func_0209e460[];
-extern u8 func_0209e470[];
-extern u8 func_0209e4f4[];
-extern u8 func_0209e504[];
-extern u8 func_0209e514[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_Update[];
+extern u8 CArrowButton_Dtor[];
+extern u8 CArrowButton_DeletingDtor[];
+extern u8 CArrowButton_OnTouchStart[];
+extern u8 CArrowButton_OnTouchMove[];
+extern u8 CArrowButton_OnTouchEnd[];
+extern u8 CArrowButton_OnClick[];
+extern u8 CArtGallery_DeletingDtor_Thunk[];
+extern u8 CArtGallery_OnVBlank_Thunk[];
+extern u8 CArtGallery_Dtor_Thunk[];
 
-u32 data_0213487c[5] = {(u32) &func_0209e514, (u32) &func_0209e4f4, (u32) &func_0209e504, 0x00000000, (u32) &data_021348c4};
-u32 data_02134890[9] = {(u32) &func_0209e334, (u32) &func_0209e358, (u32) &func_0201744c,
-                        (u32) &func_020168b4, (u32) &func_02015978, (u32) &func_0209e410,
-                        (u32) &func_0209e420, (u32) &func_0209e460, (u32) &func_0209e470};
+u32 data_0213487c[5]       = {(u32) &CArtGallery_Dtor_Thunk, (u32) &CArtGallery_DeletingDtor_Thunk,
+                              (u32) &CArtGallery_OnVBlank_Thunk, 0x00000000, (u32) &data_021348c4};
+u32 CArrowButton_vtable[9] = {
+    (u32) &CArrowButton_Dtor,        (u32) &CArrowButton_DeletingDtor, (u32) &IActorStylus_Update,
+    (u32) &CActorSprite_Draw,        (u32) &CActorSprite_DrawOam,      (u32) &CArrowButton_OnTouchStart,
+    (u32) &CArrowButton_OnTouchMove, (u32) &CArrowButton_OnTouchEnd,   (u32) &CArrowButton_OnClick};

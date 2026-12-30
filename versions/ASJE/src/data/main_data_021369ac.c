@@ -1,12 +1,13 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020c90e4[];
-extern u8 func_020c9100[];
-extern u8 func_020cb768[];
-extern u8 func_020cb770[];
-extern u8 func_020cb798[];
-extern u8 func_020cb8c4[];
+extern u8 CWirelessLobby_Dtor[];
+extern u8 CWirelessLobby_DeletingDtor[];
+extern u8 CWirelessLobby_VirtualSlot5[];
+extern u8 CWirelessLobby_Stop[];
+extern u8 CWirelessLobby_Update[];
+extern u8 CWirelessLobby_Start[];
 
-u32 data_021369ac[6] = {(u32) &func_020c90e4, (u32) &func_020c9100, (u32) &func_020cb8c4,
-                        (u32) &func_020cb798, (u32) &func_020cb770, (u32) &func_020cb768};
+u32 CWirelessLobby_vtable[6] = {(u32) &CWirelessLobby_Dtor,  (u32) &CWirelessLobby_DeletingDtor,
+                                (u32) &CWirelessLobby_Start, (u32) &CWirelessLobby_Update,
+                                (u32) &CWirelessLobby_Stop,  (u32) &CWirelessLobby_VirtualSlot5};

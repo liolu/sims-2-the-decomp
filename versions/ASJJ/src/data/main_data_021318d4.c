@@ -1,11 +1,12 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02058f24[];
-extern u8 func_02058f40[];
-extern u8 func_02058f70[];
-extern u8 func_02058f7c[];
-extern u8 func_02058f80[];
+extern u8 CUnderConstructionMenu_Dtor[];
+extern u8 CUnderConstructionMenu_DeletingDtor[];
+extern u8 CUnderConstructionMenu_Stop[];
+extern u8 CUnderConstructionMenu_Update[];
+extern u8 CUnderConstructionMenu_Start[];
 
-u32 data_021318d4[5] = {(u32) &func_02058f24, (u32) &func_02058f40, (u32) &func_02058f80, (u32) &func_02058f7c,
-                        (u32) &func_02058f70};
+u32 CUnderConstructionMenu_vtable[5] = {(u32) &CUnderConstructionMenu_Dtor, (u32) &CUnderConstructionMenu_DeletingDtor,
+                                        (u32) &CUnderConstructionMenu_Start, (u32) &CUnderConstructionMenu_Update,
+                                        (u32) &CUnderConstructionMenu_Stop};

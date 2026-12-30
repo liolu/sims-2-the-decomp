@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018660[];
-extern u8 func_0202ae4c[];
-extern u8 func_0202ae7c[];
-extern u8 func_0202aeb4[];
-extern u8 func_0202aebc[];
-extern u8 func_0202b428[];
-extern u8 func_0202b42c[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CBubblerController_Dtor[];
+extern u8 CBubblerController_DeletingDtor[];
+extern u8 CBubblerController_GetParams[];
+extern u8 CBubblerController_OnMessage[];
+extern u8 CBubblerController_Update[];
+extern u8 CBubblerController_SetParams[];
 
-u32 data_02130858[8] = {(u32) &func_0202ae4c, (u32) &func_0202ae7c, (u32) &func_0202b428, (u32) &func_0202b42c,
-                        (u32) &func_0202aeb4, (u32) &func_0201865c, (u32) &func_02018660, (u32) &func_0202aebc};
+u32 CBubblerController_vtable[8] = {(u32) &CBubblerController_Dtor,      (u32) &CBubblerController_DeletingDtor,
+                                    (u32) &CBubblerController_Update,    (u32) &CBubblerController_SetParams,
+                                    (u32) &CBubblerController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CBubblerController_OnMessage};

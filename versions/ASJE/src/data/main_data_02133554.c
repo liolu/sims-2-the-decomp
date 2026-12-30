@@ -1,9 +1,10 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0208c0d8[];
-extern u8 func_0208c2d4[];
-extern u8 func_0208d180[];
-extern u8 func_0208d19c[];
+extern u8 IPocketable_UseFromPocket[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CPocketableDoNothing_Dtor[];
+extern u8 CPocketableDoNothing_DeletingDtor[];
 
-u32 data_02133554[4] = {(u32) &func_0208d180, (u32) &func_0208d19c, (u32) &func_0208c2d4, (u32) &func_0208c0d8};
+u32 CPocketableDoNothing_vtable[4] = {(u32) &CPocketableDoNothing_Dtor, (u32) &CPocketableDoNothing_DeletingDtor,
+                                      (u32) &IPocketable_CanUseFromPocket, (u32) &IPocketable_UseFromPocket};

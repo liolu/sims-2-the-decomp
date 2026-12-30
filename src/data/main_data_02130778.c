@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_020262ac[];
-extern u8 func_02026244[];
-extern u8 data_02035e78[];
-extern u8 func_020262d4[];
-extern u8 func_020262b4[];
-extern u8 func_02026274[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130778[8] = {(u32) &func_02026244, (u32) &func_02026274, (u32) &func_020262b4, (u32) &func_020262d4,
-                        (u32) &func_020262ac, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CRebootAIController_GetParams[];
+extern u8 CRebootAIController_Dtor[];
+extern u8 CRebootAIController_SetParams[];
+extern u8 CRebootAIController_Update[];
+extern u8 CRebootAIController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CRebootAIController_vtable[8] = {(u32) &CRebootAIController_Dtor,      (u32) &CRebootAIController_DeletingDtor,
+                                     (u32) &CRebootAIController_Update,    (u32) &CRebootAIController_SetParams,
+                                     (u32) &CRebootAIController_GetParams, (u32) &CController_OnDeactivate,
+                                     (u32) &CController_OnActivate,        (u32) &CController_OnMessage};

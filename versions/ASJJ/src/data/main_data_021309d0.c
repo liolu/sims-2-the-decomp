@@ -1,14 +1,20 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018660[];
-extern u8 func_0202c1c0[];
-extern u8 func_0202c1c8[];
-extern u8 func_0202c228[];
-extern u8 func_0202c278[];
-extern u8 func_0202c2c8[];
-extern u8 func_0202c318[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CPocketableObjectController_GetParams[];
+extern u8 CPocketableObjectController_OnMessage[];
+extern u8 CPocketableObjectController_Update[];
+extern u8 CPocketableObjectController_SetParams[];
+extern u8 CPocketableObjectController_DeletingDtor[];
+extern u8 CPocketableObjectController_Dtor[];
 
-u32 data_021309d0[8] = {(u32) &func_0202c318, (u32) &func_0202c2c8, (u32) &func_0202c228, (u32) &func_0202c278,
-                        (u32) &func_0202c1c0, (u32) &func_0201865c, (u32) &func_02018660, (u32) &func_0202c1c8};
+u32 CPocketableObjectController_vtable[8] = {(u32) &CPocketableObjectController_Dtor,
+                                             (u32) &CPocketableObjectController_DeletingDtor,
+                                             (u32) &CPocketableObjectController_Update,
+                                             (u32) &CPocketableObjectController_SetParams,
+                                             (u32) &CPocketableObjectController_GetParams,
+                                             (u32) &CController_OnDeactivate,
+                                             (u32) &CController_OnActivate,
+                                             (u32) &CPocketableObjectController_OnMessage};

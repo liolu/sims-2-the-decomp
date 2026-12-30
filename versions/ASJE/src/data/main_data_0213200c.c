@@ -4,10 +4,11 @@
 extern u8 data_0212fdac[];
 extern u8 data_02131ffc[];
 extern u8 data_02132050[];
-extern u8 data_02139050[];
-extern u8 func_02067c38[];
-extern u8 func_02068e8c[];
+extern u8 SiClassTypeInfo_vtable[];
+extern u8 GPMenu_IGPTab_DeletingDtor[];
+extern u8 GPMenu_IGPTab_Dtor[];
 
-u32 data_0213200c[5] = {(u32) &data_02139050, (u32) &data_02131ffc, (u32) &data_0212fdac, 0x00000000, (u32) &data_02132050};
-u32 data_02132020[7] = {(u32) &func_02068e8c, (u32) &func_02067c38, 0x00000000, 0x00000000,
-                        0x00000000,           0x00000000,           0x00000000};
+u32 data_0213200c[5]        = {(u32) &SiClassTypeInfo_vtable, (u32) &data_02131ffc, (u32) &data_0212fdac, 0x00000000,
+                               (u32) &data_02132050};
+u32 GPMenu_IGPTab_vtable[7] = {
+    (u32) &GPMenu_IGPTab_Dtor, (u32) &GPMenu_IGPTab_DeletingDtor, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000};

@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_02024c9c[];
-extern u8 func_020249f8[];
-extern u8 func_02024990[];
-extern u8 data_02035e78[];
-extern u8 func_020250a8[];
-extern u8 func_02024ff8[];
-extern u8 func_020249c0[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130690[8] = {(u32) &func_02024990, (u32) &func_020249c0, (u32) &func_02024ff8, (u32) &func_020250a8,
-                        (u32) &func_020249f8, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_02024c9c};
+extern u8 CCowController_OnMessage[];
+extern u8 CCowController_GetParams[];
+extern u8 CCowController_Dtor[];
+extern u8 CCowController_SetParams[];
+extern u8 CCowController_Update[];
+extern u8 CCowController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CCowController_vtable[8] = {(u32) &CCowController_Dtor,      (u32) &CCowController_DeletingDtor,
+                                (u32) &CCowController_Update,    (u32) &CCowController_SetParams,
+                                (u32) &CCowController_GetParams, (u32) &CController_OnDeactivate,
+                                (u32) &CController_OnActivate,   (u32) &CCowController_OnMessage};

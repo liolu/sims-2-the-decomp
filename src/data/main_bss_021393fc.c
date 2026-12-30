@@ -4,4 +4,4 @@
 u32 data_021393fc[1];
 u32 data_02139400[2];
 u32 data_02139408[3];
-u32 data_02139414[9];
+u32 gCardAccess[9];

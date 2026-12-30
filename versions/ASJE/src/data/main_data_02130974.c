@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_0202824c[];
-extern u8 func_0202827c[];
-extern u8 func_020282b4[];
-extern u8 func_020282bc[];
-extern u8 func_02028338[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CSetDirtyController_Dtor[];
+extern u8 CSetDirtyController_DeletingDtor[];
+extern u8 CSetDirtyController_GetParams[];
+extern u8 CSetDirtyController_Update[];
+extern u8 CSetDirtyController_SetParams[];
 
-u32 data_02130974[8] = {(u32) &func_0202824c, (u32) &func_0202827c, (u32) &func_020282bc, (u32) &func_02028338,
-                        (u32) &func_020282b4, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+u32 CSetDirtyController_vtable[8] = {(u32) &CSetDirtyController_Dtor,      (u32) &CSetDirtyController_DeletingDtor,
+                                     (u32) &CSetDirtyController_Update,    (u32) &CSetDirtyController_SetParams,
+                                     (u32) &CSetDirtyController_GetParams, (u32) &CController_OnDeactivate,
+                                     (u32) &CController_OnActivate,        (u32) &CController_OnMessage};

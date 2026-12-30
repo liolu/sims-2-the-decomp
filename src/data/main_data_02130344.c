@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201ae8c[];
-extern u8 func_0201a5ac[];
-extern u8 func_0201a544[];
-extern u8 data_02035e78[];
-extern u8 func_0201af10[];
-extern u8 func_0201a5b4[];
-extern u8 func_0201a574[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130344[8] = {(u32) &func_0201a544, (u32) &func_0201a574, (u32) &func_0201a5b4, (u32) &func_0201af10,
-                        (u32) &func_0201a5ac, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201ae8c};
+extern u8 CRandomWalkController_OnMessage[];
+extern u8 CRandomWalkController_GetParams[];
+extern u8 CRandomWalkController_Dtor[];
+extern u8 CRandomWalkController_SetParams[];
+extern u8 CRandomWalkController_Update[];
+extern u8 CRandomWalkController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CRandomWalkController_vtable[8] = {(u32) &CRandomWalkController_Dtor,      (u32) &CRandomWalkController_DeletingDtor,
+                                       (u32) &CRandomWalkController_Update,    (u32) &CRandomWalkController_SetParams,
+                                       (u32) &CRandomWalkController_GetParams, (u32) &CController_OnDeactivate,
+                                       (u32) &CController_OnActivate,          (u32) &CRandomWalkController_OnMessage};

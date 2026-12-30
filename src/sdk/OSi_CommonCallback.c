@@ -1,0 +1,14 @@
+/* compiler: 1.2/sp2p3  */
+#include "globals.h"
+#include "m2c.h"
+
+M2C_UNK OS_Terminate();
+
+/* Library function: PXI callback of the system. */
+void OSi_CommonCallback(s32 tag, s32 data) {
+    if (((u32) ((data & 0x7F00) << 8) >> 0x10) == 0x10) {
+        data_02146328 = 1;
+        return;
+    }
+    OS_Terminate();
+}

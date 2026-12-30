@@ -1,310 +1,310 @@
     .text       start:0x01ff8000 end:0x01ffe460 kind:code align:32
     .bss        start:0x01ffe460 end:0x01ffe460 kind:bss align:32
 
-src/auto/func_01ff90e8.c:
+src/controllers/CControllerManager_CountNodes.c:
     complete
     .text       start:0x01ff90e8 end:0x01ff90f4
 
-src/auto/func_01ff90f4.cpp:
+src/controllers/CControllerManager_UpdateController.cpp:
     complete
     .text       start:0x01ff90f4 end:0x01ff921c
 
-src/auto/func_01ffae48.c:
+src/controllers/CControllerManager_Update.c:
     complete
     .text       start:0x01ffae48 end:0x01ffae94
 
-src/auto/func_01ffae94.c:
+src/controllers/CControllerManager_FindByType.c:
     complete
     .text       start:0x01ffae94 end:0x01ffaf28
 
-src/auto/func_01ffaf28.c:
+src/controllers/CControllerManager_HasController.c:
     complete
     .text       start:0x01ffaf28 end:0x01ffaf60
 
-src/auto/func_01ffaf60.c:
+src/controllers/CControllerManager_IsControllerActive.c:
     complete
     .text       start:0x01ffaf60 end:0x01ffaf98
 
-src/auto/func_01ff9860.c:
+src/controllers/CControllerManager_FindNode.c:
     complete
     .text       start:0x01ff9860 end:0x01ff98c0
 
-src/auto/func_01ff98c0.cpp:
+src/controllers/CControllerManager_PurgeFrom.cpp:
     complete
     .text       start:0x01ff98c0 end:0x01ff9aa0
 
-src/auto/func_01ff9aa0.c:
+src/controllers/CControllerManager_PurgeKilled.c:
     complete
     .text       start:0x01ff9aa0 end:0x01ff9ad0
 
-src/auto/func_01ffab70.c:
+src/controllers/CControllerManager_SetOwner.c:
     complete
     .text       start:0x01ffab70 end:0x01ffab78
 
-src/auto/func_01ffc22c.c:
+src/math/Vec3_LengthSq.c:
     complete
     .text       start:0x01ffc22c end:0x01ffc270
 
-src/auto/func_01ffc2ec.c:
+src/math/Vec3_GetNormalized.c:
     complete
     .text       start:0x01ffc2ec end:0x01ffc328
 
-src/auto/func_01ffc4fc.c:
+src/math/Vec3_Dot.c:
     complete
     .text       start:0x01ffc4fc end:0x01ffc54c
 
-src/auto/func_01ffc54c.c:
+src/collision/Collision_SweepBox.c:
     complete
     .text       start:0x01ffc54c end:0x01ffc558
 
-src/auto/func_01ffab78.c:
+src/controllers/CControllerManager_GetPrev.c:
     complete
     .text       start:0x01ffab78 end:0x01ffab80
 
-src/auto/func_01ffab80.c:
+src/controllers/CControllerManager_GetNext.c:
     complete
     .text       start:0x01ffab80 end:0x01ffabc8
 
-src/auto/func_01ffabc8.cpp:
+src/controllers/CControllerManager_KillByType.cpp:
     complete
     .text       start:0x01ffabc8 end:0x01ffac40
 
-src/auto/func_01ffaddc.c:
+src/controllers/CControllerManager_Clear.c:
     complete
     .text       start:0x01ffaddc end:0x01ffae48
 
-src/auto/func_01ffaf98.c:
+src/controllers/CControllerManager_GetControllerStatus.c:
     complete
     .text       start:0x01ffaf98 end:0x01ffafdc
 
-src/auto/func_01ffafdc.c:
+src/collision/CollisionAnim_LoadTrack.c:
     complete
     .text       start:0x01ffafdc end:0x01ffb024
 
-src/auto/func_01ffb024.c:
+src/collision/CollisionAnim_Unload.c:
     complete
     .text       start:0x01ffb024 end:0x01ffb068
 
-src/auto/func_01ffb068.c:
+src/collision/CollisionAnim_SetTable.c:
     complete
     .text       start:0x01ffb068 end:0x01ffb0d8
 
-src/auto/func_01ffb0d8.cpp:
+src/collision/CollisionAnim_CreateShapes.cpp:
     complete
     .text       start:0x01ffb0d8 end:0x01ffb104
 
-src/auto/func_01ffb1f0.c:
+src/fade-palette/Fade_QueueBrightness.c:
     complete
     .text       start:0x01ffb1f0 end:0x01ffb234
 
-src/auto/func_01ffb700.c:
+src/gfx-2d/Bg_PerspectiveUpdateTarget.c:
     complete
     .text       start:0x01ffb700 end:0x01ffb8d0
 
-src/auto/func_01ffc1ac.c:
+src/math/Vec3_LengthSqShifted.c:
     complete
     .text       start:0x01ffc1ac end:0x01ffc22c
 
-src/auto/func_01ffcecc.c:
+src/gfx-3d/NNSi_G3dFuncSbc_POSSCALE.c:
     complete
     .text       start:0x01ffcecc end:0x01ffcf38
 
-src/auto/func_01ffd380.c:
+src/gfx-3d/NNSi_G3dFuncSbc_SHP.c:
     complete
     .text       start:0x01ffd380 end:0x01ffd3f8
 
-src/auto/func_01ffd3f8.c:
+src/gfx-3d/NNSi_G3dFuncSbc_SHP_InternalDefault.c:
     complete
     .text       start:0x01ffd3f8 end:0x01ffd4d4
 
-src/auto/func_01ffd4d4.c:
+src/gfx-3d/NNSi_G3dFuncSbc_MAT.c:
     complete
     .text       start:0x01ffd4d4 end:0x01ffd558
 
-src/auto/func_01ffe084.c:
+src/cpu-dma/MIi_DmaSetParams_wait_noInt.c:
     complete
     .text       start:0x01ffe084 end:0x01ffe0e4
 
-src/auto/func_01ffe0e4.c:
+src/cpu-dma/MIi_DmaSetParams_noInt.c:
     complete
     .text       start:0x01ffe0e4 end:0x01ffe11c
 
-src/auto/func_01ffe11c.c:
+src/cpu-dma/MIi_DmaSetParams_wait.c:
     complete
     .text       start:0x01ffe11c end:0x01ffe190
 
-src/auto/func_01ffd558.c:
+src/gfx-3d/NNSi_G3dFuncSbc_MAT_InternalDefault.c:
     complete
     .text       start:0x01ffd558 end:0x01ffd9c0
 
-src/auto/func_01ffd9c0.c:
+src/gfx-3d/NNSi_G3dFuncSbc_MTX.c:
     complete
     .text       start:0x01ffd9c0 end:0x01ffda98
 
-src/auto/func_01ffda98.c:
+src/gfx-3d/NNSi_G3dFuncSbc_NODE.c:
     complete
     .text       start:0x01ffda98 end:0x01ffdc24
 
-src/auto/func_01ffdc24.c:
+src/gfx-3d/NNSi_G3dFuncSbc_RET.c:
     complete
     .text       start:0x01ffdc24 end:0x01ffdc50
 
-src/auto/func_01ffdc50.c:
+src/gfx-3d/NNSi_G3dFuncSbc_NOP.c:
     complete
     .text       start:0x01ffdc50 end:0x01ffdc7c
 
-src/auto/func_01ffdc7c.c:
+src/sdk/G3d_UpdateHintVecItcm.c:
     complete
     .text       start:0x01ffdc7c end:0x01ffdcf4
 
-src/auto/func_01ffdcf4.c:
+src/sdk/G3dDrawInternal_.c:
     complete
     .text       start:0x01ffdcf4 end:0x01ffde88
 
-src/auto/func_01ffde88.c:
+src/cpp-runtime/G3dDrawInternal_Loop_.c:
     complete
     .text       start:0x01ffde88 end:0x01ffded8
 
-src/auto/func_01ffe190.c:
+src/cpu-dma/MIi_DmaSetParams.c:
     complete
     .text       start:0x01ffe190 end:0x01ffe1e0
 
-src/auto/func_01ffe1e0.c:
+src/cpu-dma/MI_SendGXCommand.c:
     complete
     .text       start:0x01ffe1e0 end:0x01ffe28c
 
-src/auto/func_01ff921c.c:
+src/controllers/CControllerManager_FindSibling.c:
     complete
     .text       start:0x01ff921c end:0x01ff92a8
 
-src/auto/func_01ff92a8.c:
+src/controllers/CControllerManager_UpdateBranch.c:
     complete
     .text       start:0x01ff92a8 end:0x01ff9394
 
-src/auto/func_01ff9620.c:
+src/controllers/CControllerManager_NextNode.c:
     complete
     .text       start:0x01ff9620 end:0x01ff96c8
 
-src/auto/func_01ff8e0c.c:
+src/controllers/CControllerManager_CountSubtree.c:
     complete
     .text       start:0x01ff8e0c end:0x01ff90e8
 
-src/auto/func_01ff9394.c:
+src/controllers/CControllerManager_ClimbToNext.c:
     complete
     .text       start:0x01ff9394 end:0x01ff9620
 
-src/auto/func_01ffcf38.c:
+src/sdk/NNSi_G3dFuncSbc_NODEDESC.c:
     complete
     .text       start:0x01ffcf38 end:0x01ffd380
 
-src/auto/func_01ffe28c.c:
+src/minigames/Bg_DetectorHBlank.c:
     complete
     .text       start:0x01ffe28c end:0x01ffe460
 
-src/auto/func_01ffbf5c.cpp:
+src/math/Vec3_RotateY.cpp:
     complete
     .text       start:0x01ffbf5c end:0x01ffc084
 
-src/auto/func_01ffc084.cpp:
+src/math/Vec3_RotateX.cpp:
     complete
     .text       start:0x01ffc084 end:0x01ffc1ac
 
-src/auto/func_01ffc270.c:
+src/math/Vec3_Length.c:
     complete
     .text       start:0x01ffc270 end:0x01ffc2ec
 
-src/auto/func_01ffc328.cpp:
+src/math/Vec3_Normalize.cpp:
     complete
     .text       start:0x01ffc328 end:0x01ffc4fc
 
-src/auto/func_01ffb598.cpp:
+src/gfx-2d/Bg_PerspectiveUpdateEye.cpp:
     complete
     .text       start:0x01ffb598 end:0x01ffb700
 
-src/auto/func_01ffb8d0.c:
+src/gfx-2d/Bg_PerspectiveHBlank.c:
     complete
     .text       start:0x01ffb8d0 end:0x01ffb98c
 
-src/auto/func_01ffba84.cpp:
+src/math/Mtx_SetRotation.cpp:
     complete
     .text       start:0x01ffba84 end:0x01ffbe34
 
-src/auto/func_01ffbe34.cpp:
+src/math/Vec2_Rotate.cpp:
     complete
     .text       start:0x01ffbe34 end:0x01ffbf5c
 
-src/auto/func_01ff9ad0.c:
+src/controllers/CControllerManager_CreateController.c:
     complete
     .text       start:0x01ff9ad0 end:0x01ffab70
 
-src/auto/func_01ffac40.c:
+src/controllers/CControllerManager_KillChildren.c:
     complete
     .text       start:0x01ffac40 end:0x01ffaddc
 
-src/auto/func_01ffb104.c:
+src/collision/CollisionAnim_ApplyFrame.c:
     complete
     .text       start:0x01ffb104 end:0x01ffb1f0
 
-src/auto/func_01ff96c8.c:
+src/controllers/CControllerManager_IsDescendant.c:
     complete
     .text       start:0x01ff96c8 end:0x01ff9860
 
-src/auto/func_01ffb234.c:
+src/main-loop/Game_OnVBlank.c:
     complete
     .text       start:0x01ffb234 end:0x01ffb598
 
-src/auto/func_01ffb98c.cpp:
+src/math/Mtx_TransformPoint44.cpp:
     complete
     .text       start:0x01ffb98c end:0x01ffba84
 
-src/auto/func_01ffded8.c:
+src/sdk/OS_IrqHandler.c:
     complete
     .text       start:0x01ffded8 end:0x01ffdf30
 
-src/auto/func_01ff87d8.c:
+src/sound/Sound_Resample8Slow.c:
     complete
     .text       start:0x01ff87d8 end:0x01ff8880
 
-src/auto/func_01ff8330.c:
+src/sound/Sound_MixVoices.c:
     complete
     .text       start:0x01ff8330 end:0x01ff8704
 
-src/auto/func_01ff870c.c:
+src/sound/Sound_Resample8Fast.c:
     complete
     .text       start:0x01ff870c end:0x01ff87d8
 
-src/auto/func_01ff8994.c:
+src/sound/Sound_Resample8OneShot.c:
     complete
     .text       start:0x01ff8994 end:0x01ff8a80
 
-src/auto/func_01ff8880.c:
+src/sound/Sound_Resample8Loop.c:
     complete
     .text       start:0x01ff8880 end:0x01ff8990
 
-src/auto/func_01ff8000.c:
+src/memory/Mem_UncompressEscapeLz.c:
     complete
     .text       start:0x01ff8000 end:0x01ff8330
 
-src/auto/func_01ffdf30.c:
+src/sdk/OS_IrqHandler_ThreadSwitch.c:
     complete
     .text       start:0x01ffdf30 end:0x01ffe084
 
-src/auto/func_01ff8b58.c:
+src/sound/Sound_Resample16Slow.c:
     complete
     .text       start:0x01ff8b58 end:0x01ff8c00
 
-src/auto/func_01ff8d14.c:
+src/sound/Sound_Resample16OneShot.c:
     complete
     .text       start:0x01ff8d14 end:0x01ff8e0c
 
-src/auto/func_01ff8a80.c:
+src/sound/Sound_Resample16Fast.c:
     complete
     .text       start:0x01ff8a80 end:0x01ff8b58
 
-src/auto/func_01ff8c00.c:
+src/sound/Sound_Resample16Loop.c:
     complete
     .text       start:0x01ff8c00 end:0x01ff8d10
 
-src/auto/func_01ffc558.cpp:
+src/collision/Collision_SweepBoxTree.cpp:
     complete
     .text       start:0x01ffc558 end:0x01ffcecc

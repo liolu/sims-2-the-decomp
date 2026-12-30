@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020262f0[];
-extern u8 func_02026320[];
-extern u8 func_02026358[];
-extern u8 func_02026360[];
-extern u8 func_020263f8[];
-extern u8 func_02026818[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CWaitForController_Dtor[];
+extern u8 CWaitForController_DeletingDtor[];
+extern u8 CWaitForController_GetParams[];
+extern u8 CWaitForController_OnMessage[];
+extern u8 CWaitForController_Update[];
+extern u8 CWaitForController_SetParams[];
 
-u32 data_02130684[8] = {(u32) &func_020262f0, (u32) &func_02026320, (u32) &func_020263f8, (u32) &func_02026818,
-                        (u32) &func_02026358, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_02026360};
+u32 CWaitForController_vtable[8] = {(u32) &CWaitForController_Dtor,      (u32) &CWaitForController_DeletingDtor,
+                                    (u32) &CWaitForController_Update,    (u32) &CWaitForController_SetParams,
+                                    (u32) &CWaitForController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CWaitForController_OnMessage};

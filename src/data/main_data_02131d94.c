@@ -1,5 +1,5 @@
 #include "m2c.h"
-extern u8 func_02058388[];
-extern u8 func_0205729c[];
-extern u8 func_0204827c[];
-u32 data_02131d94[3] = {(u32) &func_0204827c, (u32) &func_0205729c, (u32) &func_02058388};
+extern u8 CPopupManager_OnVBlank[];
+extern u8 CPopupManager_DeletingDtor[];
+extern u8 CPopupManager_Dtor[];
+u32 CPopupManager_vtable[3] = {(u32) &CPopupManager_Dtor, (u32) &CPopupManager_DeletingDtor, (u32) &CPopupManager_OnVBlank};

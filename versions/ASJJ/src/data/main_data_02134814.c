@@ -1,9 +1,10 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0208c014[];
-extern u8 func_0208c1fc[];
-extern u8 func_0209aedc[];
-extern u8 func_0209aeec[];
+extern u8 IPocketable_UseFromPocket[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CInteractableZoltron_DeletingDtor_Thunk[];
+extern u8 CInteractableZoltron_Dtor_Thunk[];
 
-u32 data_02134814[4] = {(u32) &func_0209aeec, (u32) &func_0209aedc, (u32) &func_0208c1fc, (u32) &func_0208c014};
+u32 data_02134814[4] = {(u32) &CInteractableZoltron_Dtor_Thunk, (u32) &CInteractableZoltron_DeletingDtor_Thunk,
+                        (u32) &IPocketable_CanUseFromPocket, (u32) &IPocketable_UseFromPocket};

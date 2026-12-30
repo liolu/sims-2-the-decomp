@@ -1,7 +1,7 @@
 #include "m2c.h"
-extern u8 func_ov000_0214e8e8[];
-extern u8 func_ov000_0214e944[];
-extern u8 func_ov000_0214bf9c[];
-extern u8 func_02071980[];
-u32 data_ov000_0214ec80[4] = {(u32) &func_ov000_0214e8e8, (u32) &func_ov000_0214bf9c, (u32) &func_ov000_0214e944,
-                              (u32) &func_02071980};
+extern u8 CVBlankMembraneMask_Dtor[];
+extern u8 CVBlankMembraneMask_OnVBlank[];
+extern u8 CVBlankMembraneMask_DeletingDtor[];
+extern u8 IHBlankEffect_UpdateTable[];
+u32 CVBlankMembraneMask_vtable[4] = {(u32) &CVBlankMembraneMask_Dtor, (u32) &CVBlankMembraneMask_DeletingDtor,
+                                     (u32) &CVBlankMembraneMask_OnVBlank, (u32) &IHBlankEffect_UpdateTable};

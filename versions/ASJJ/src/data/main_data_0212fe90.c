@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02018654[];
-extern u8 func_0201865c[];
-extern u8 func_02018660[];
-extern u8 func_0201b0bc[];
-extern u8 func_0201be00[];
-extern u8 func_0201c6cc[];
-extern u8 func_0201c8c8[];
-extern u8 func_0201c960[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CWaypointController_GetParams[];
+extern u8 CWaypointController_Update[];
+extern u8 CWaypointController_SetParams[];
+extern u8 CWaypointController_DeletingDtor[];
+extern u8 CWaypointController_Dtor[];
 
-u32 data_0212fe90[8] = {(u32) &func_0201c960, (u32) &func_0201c8c8, (u32) &func_0201be00, (u32) &func_0201c6cc,
-                        (u32) &func_0201b0bc, (u32) &func_0201865c, (u32) &func_02018660, (u32) &func_02018654};
+u32 CWaypointController_vtable[8] = {(u32) &CWaypointController_Dtor,      (u32) &CWaypointController_DeletingDtor,
+                                     (u32) &CWaypointController_Update,    (u32) &CWaypointController_SetParams,
+                                     (u32) &CWaypointController_GetParams, (u32) &CController_OnDeactivate,
+                                     (u32) &CController_OnActivate,        (u32) &CController_OnMessage};

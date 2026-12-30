@@ -1,8 +1,9 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02004324[];
-extern u8 func_02004328[];
-extern u8 func_02004344[];
+extern u8 CPirateCards_PlayWireless[];
+extern u8 CPirateCards_PlayHotSeat[];
+extern u8 CPirateCards_PlayAi[];
 
-const u32 data_021171a8[3] = {(u32) &func_02004344, (u32) &func_02004328, (u32) &func_02004324};
+const u32 gPiratePlayFuncs[3] = {(u32) &CPirateCards_PlayAi, (u32) &CPirateCards_PlayHotSeat,
+                                 (u32) &CPirateCards_PlayWireless};

@@ -1,8 +1,8 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_01ffd3f8[];
+extern u8 NNSi_G3dFuncSbc_SHP_InternalDefault[];
 
-u32 data_02138b64[4]  = {(u32) &func_01ffd3f8, 0x00000000, 0x00000000, 0x00000000};
+u32 data_02138b64[4]  = {(u32) &NNSi_G3dFuncSbc_SHP_InternalDefault, 0x00000000, 0x00000000, 0x00000000};
 u32 data_02138b74[16] = {0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000,
                          0x00000000, 0x00000000, 0x00010000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00010000};

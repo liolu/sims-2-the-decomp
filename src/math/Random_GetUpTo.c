@@ -1,0 +1,29 @@
+/* compiler: 1.2/sp2p3 -pragma "opt_propagation off" */
+#include "m2c.h"
+extern s8 gRandomLast;
+extern s32 data_0213d798;
+extern u32 *data_0213d79c;
+s8 Random_Reload(void);
+
+/* Returns a random number between 0 and maxValue inclusive (Mersenne Twister). */
+u16 Random_GetUpTo(u16 maxValue) {
+    u32 draw;
+    u32 *stateWord;
+    u32 temper;
+    u32 scaled;
+    data_0213d798 = data_0213d798 - 1;
+    if (data_0213d798 < 0) {
+        draw = Random_Reload();
+    } else {
+        stateWord     = data_0213d79c;
+        data_0213d79c = stateWord + 1;
+        temper        = *stateWord;
+        temper        = temper ^ (temper >> 11);
+        temper        = temper ^ (0x9D2C5680 & (temper << 7));
+        temper        = temper ^ (0xEFC60000 & (temper << 15));
+        draw          = temper ^ (temper >> 18);
+        gRandomLast   = draw;
+    }
+    scaled = draw & 0x7FFF;
+    return (scaled * (maxValue + 1)) >> 15;
+}

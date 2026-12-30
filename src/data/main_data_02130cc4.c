@@ -1,14 +1,17 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202a438[];
-extern u8 func_02029d20[];
-extern u8 func_0202a758[];
-extern u8 data_02035e78[];
-extern u8 func_0202a6e4[];
-extern u8 func_0202a4f8[];
-extern u8 func_0202a710[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130cc4[8] = {(u32) &func_0202a758, (u32) &func_0202a710, (u32) &func_0202a4f8, (u32) &func_0202a6e4,
-                        (u32) &func_02029d20, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202a438};
+extern u8 CArtGalleryPaintingController_OnMessage[];
+extern u8 CArtGalleryPaintingController_GetParams[];
+extern u8 CArtGalleryPaintingController_Dtor[];
+extern u8 CArtGalleryPaintingController_SetParams[];
+extern u8 CArtGalleryPaintingController_Update[];
+extern u8 CArtGalleryPaintingController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CArtGalleryPaintingController_vtable[8] = {(u32) &CArtGalleryPaintingController_Dtor,
+                                               (u32) &CArtGalleryPaintingController_DeletingDtor,
+                                               (u32) &CArtGalleryPaintingController_Update,
+                                               (u32) &CArtGalleryPaintingController_SetParams,
+                                               (u32) &CArtGalleryPaintingController_GetParams,
+                                               (u32) &CController_OnDeactivate,
+                                               (u32) &CController_OnActivate,
+                                               (u32) &CArtGalleryPaintingController_OnMessage};

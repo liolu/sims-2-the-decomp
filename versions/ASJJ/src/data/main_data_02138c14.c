@@ -3,11 +3,11 @@
 
 extern u8 data_02138c38[];
 extern u8 data_02138c44[];
-extern u8 data_02138c7c[];
-extern u8 data_02138c8c[];
+extern u8 SiClassTypeInfo_vtable[];
+extern u8 ClassTypeInfo_vtable[];
 extern u8 data_02138cd0[];
-extern u8 func_021119b8[];
+extern u8 dthandler[];
 
-u32 data_02138c14[1] = {(u32) &func_021119b8};
-u32 data_02138c18[2] = {(u32) &data_02138c8c, (u32) &data_02138c44};
-u32 data_02138c20[3] = {(u32) &data_02138c7c, (u32) &data_02138cd0, (u32) &data_02138c38};
+u32 data_02138c14[1] = {(u32) &dthandler};
+u32 data_02138c18[2] = {(u32) &ClassTypeInfo_vtable, (u32) &data_02138c44};
+u32 data_02138c20[3] = {(u32) &SiClassTypeInfo_vtable, (u32) &data_02138cd0, (u32) &data_02138c38};

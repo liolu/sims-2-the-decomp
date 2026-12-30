@@ -1,7 +1,7 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-const u32 data_ov003_0214f884[9]  = {0x0C0E0C0D, 0x0C100C0F, 0x0C120C11, 0x0C140C13, 0x12950C15,
+const u32 gFaceTextures[9]        = {0x0C0E0C0D, 0x0C100C0F, 0x0C120C11, 0x0C140C13, 0x12950C15,
                                      0x12971296, 0x12991298, 0x129B129A, 0x129D129C};
 const u32 data_ov003_0214f8a8[35] = {0x04410440, 0x00000434, 0x0022003F, 0x049C0000, 0x049E049D, 0x00440000, 0x01000026,
                                      0x04A0049F, 0x0000FFFF, 0x0026007E, 0x04A20200, 0xFFFF04A3, 0x00B70000, 0x03000026,

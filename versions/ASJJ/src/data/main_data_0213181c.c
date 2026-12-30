@@ -4,18 +4,20 @@
 extern u8 data_0213161c[];
 extern u8 data_02131808[];
 extern u8 data_02131864[];
-extern u8 data_02138c7c[];
-extern u8 func_02015978[];
-extern u8 func_020168b4[];
-extern u8 func_0201721c[];
-extern u8 func_02017f64[];
-extern u8 func_020570f4[];
-extern u8 func_020572d0[];
-extern u8 func_020572f4[];
-extern u8 func_02057318[];
-extern u8 func_0205739c[];
+extern u8 SiClassTypeInfo_vtable[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylusSlider_Update[];
+extern u8 CVolumeSlider_DeletingDtor[];
+extern u8 CVolumeSlider_Dtor[];
+extern u8 CVolumeSlider_OnTouchStart[];
+extern u8 CVolumeSlider_OnTouchMove[];
+extern u8 CVolumeSlider_OnTouchEnd[];
 
-u32 data_0213181c[5] = {(u32) &data_02138c7c, (u32) &data_02131808, (u32) &data_0213161c, 0x00000000, (u32) &data_02131864};
-u32 data_02131830[9] = {(u32) &func_020572d0, (u32) &func_020570f4, (u32) &func_02017f64,
-                        (u32) &func_020168b4, (u32) &func_02015978, (u32) &func_020572f4,
-                        (u32) &func_02057318, (u32) &func_0205739c, (u32) &func_0201721c};
+u32 data_0213181c[5]        = {(u32) &SiClassTypeInfo_vtable, (u32) &data_02131808, (u32) &data_0213161c, 0x00000000,
+                               (u32) &data_02131864};
+u32 CVolumeSlider_vtable[9] = {
+    (u32) &CVolumeSlider_Dtor,        (u32) &CVolumeSlider_DeletingDtor, (u32) &IActorStylusSlider_Update,
+    (u32) &CActorSprite_Draw,         (u32) &CActorSprite_DrawOam,       (u32) &CVolumeSlider_OnTouchStart,
+    (u32) &CVolumeSlider_OnTouchMove, (u32) &CVolumeSlider_OnTouchEnd,   (u32) &IActorStylus_OnClick};

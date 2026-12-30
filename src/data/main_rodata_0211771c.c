@@ -1,20 +1,22 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020045c0[];
-extern u8 func_020045d8[];
-extern u8 func_020045f0[];
-extern u8 func_02004608[];
-extern u8 func_0200467c[];
-extern u8 func_02004694[];
-extern u8 func_0200474c[];
-extern u8 func_02004764[];
-extern u8 func_02004824[];
-extern u8 func_020048e4[];
+extern u8 CPirateCards_StateDrawOne[];
+extern u8 CPirateCards_StateDeal[];
+extern u8 CPirateCards_StateSwitchPlayers[];
+extern u8 CPirateCards_StateTreasureCard[];
+extern u8 CPirateCards_StateDrawTwo[];
+extern u8 CPirateCards_StateFireCannon[];
+extern u8 CPirateCards_StateWalkPlank[];
+extern u8 CPirateCards_StateDiscard[];
+extern u8 CPirateCards_StatePlay[];
+extern u8 CPirateCards_StateDraw[];
 
-const u32 data_0211771c[10] = {(u32) &func_020048e4, (u32) &func_02004824, (u32) &func_02004764, (u32) &func_0200474c,
-                               (u32) &func_02004694, (u32) &func_0200467c, (u32) &func_020045f0, (u32) &func_020045d8,
-                               (u32) &func_020045c0, (u32) &func_02004608};
+const u32 gPirateStates[10] = {(u32) &CPirateCards_StateDraw,          (u32) &CPirateCards_StatePlay,
+                               (u32) &CPirateCards_StateDiscard,       (u32) &CPirateCards_StateWalkPlank,
+                               (u32) &CPirateCards_StateFireCannon,    (u32) &CPirateCards_StateDrawTwo,
+                               (u32) &CPirateCards_StateSwitchPlayers, (u32) &CPirateCards_StateDeal,
+                               (u32) &CPirateCards_StateDrawOne,       (u32) &CPirateCards_StateTreasureCard};
 const u32 data_02117744[32] = {0x19411940, 0x00021942, 0x19441943, 0x00021945, 0x19511950, 0x00021952, 0x199E199D, 0x0002199F,
                                0x19A119A0, 0x000219A2, 0x19BC19BB, 0x000219BD, 0x19D319D2, 0x000219D4, 0x19BF19BE, 0x000219C0,
                                0x19A419A3, 0x000219A5, 0x19A719A6, 0x000219A8, 0x19AA19A9, 0x000219AB, 0x19AD19AC, 0x000219AE,

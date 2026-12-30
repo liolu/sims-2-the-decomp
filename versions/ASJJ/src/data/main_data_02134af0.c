@@ -1,11 +1,11 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020b2a44[];
-extern u8 func_020b2a78[];
-extern u8 func_020b2cd0[];
-extern u8 func_020b2d50[];
-extern u8 func_020b2f9c[];
+extern u8 CSocialScreen_Dtor[];
+extern u8 CSocialScreen_DeletingDtor[];
+extern u8 CSocialScreen_Stop[];
+extern u8 CSocialScreen_Update[];
+extern u8 CSocialScreen_Start[];
 
-u32 data_02134af0[5] = {(u32) &func_020b2a44, (u32) &func_020b2a78, (u32) &func_020b2f9c, (u32) &func_020b2d50,
-                        (u32) &func_020b2cd0};
+u32 CSocialScreen_vtable[5] = {(u32) &CSocialScreen_Dtor, (u32) &CSocialScreen_DeletingDtor, (u32) &CSocialScreen_Start,
+                               (u32) &CSocialScreen_Update, (u32) &CSocialScreen_Stop};

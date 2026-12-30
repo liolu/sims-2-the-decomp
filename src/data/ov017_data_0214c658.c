@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_ov017_02149b40[];
-extern u8 func_ov017_02149b5c[];
-extern u8 func_ov017_0214bea8[];
-extern u8 func_ov017_0214aca0[];
-extern u8 func_ov017_02149b8c[];
-u32 data_ov017_0214c658[5] = {(u32) &func_ov017_02149b40, (u32) &func_ov017_02149b5c, (u32) &func_ov017_0214bea8,
-                              (u32) &func_ov017_0214aca0, (u32) &func_ov017_02149b8c};
+extern u8 CVacuumMGMenu_Dtor[];
+extern u8 CVacuumMGMenu_DeletingDtor[];
+extern u8 CVacuumMGMenu_Start[];
+extern u8 CVacuumMGMenu_Update[];
+extern u8 CVacuumMGMenu_Stop[];
+u32 CVacuumMGMenu_vtable[5] = {(u32) &CVacuumMGMenu_Dtor, (u32) &CVacuumMGMenu_DeletingDtor, (u32) &CVacuumMGMenu_Start,
+                               (u32) &CVacuumMGMenu_Update, (u32) &CVacuumMGMenu_Stop};

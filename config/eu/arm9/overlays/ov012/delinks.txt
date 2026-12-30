@@ -32,30 +32,30 @@ src/data/ov012_rodata_0214a968.c:
     complete
     .rodata     start:0x0214a968 end:0x0214a96c
 
-src/auto/func_ov012_02149b40.c:
+src/hotel/CRoomInfoMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov012_02149b8c.c:
+src/hotel/CRoomInfoMenu_Stop.c:
     complete
     .text       start:0x02149b8c end:0x02149bc4
 
-src/auto/func_ov012_02149b5c.c:
+src/hotel/CRoomInfoMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov012_02149bc4.c:
+src/hotel/CRoomInfoMenu_ShowHelp.c:
     complete
     .text       start:0x02149bc4 end:0x02149d74
 
-src/auto/func_ov012_0214a2a8.c:
+src/hotel/CRoomInfoMenu_Update.c:
     complete
     .text       start:0x0214a2a8 end:0x0214a684
 
-src/auto/func_ov012_0214a684.cpp:
+src/hotel/CRoomInfoMenu_Start.cpp:
     complete
     .text       start:0x0214a684 end:0x0214a964
 
-src/auto/func_ov012_02149d74.cpp:
+src/hotel/CRoomInfoMenu_DrawInfo.cpp:
     complete
     .text       start:0x02149d74 end:0x0214a2a8

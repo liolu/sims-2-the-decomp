@@ -296,262 +296,262 @@ src/data/ov010_rodata_02152d94.c:
     complete
     .rodata     start:0x02152d94 end:0x02152da8
 
-src/auto/func_ov010_02152660.c:
+src/minigames/CMooGooActor_Dtor.c:
     complete
     .text       start:0x02152660 end:0x02152684
 
-src/auto/func_ov010_02152684.c:
+src/minigames/CMooGooActor_DeletingDtor.c:
     complete
     .text       start:0x02152684 end:0x021526b0
 
-src/auto/func_ov010_021527d0.cpp:
+src/minigames/CMooGooIntro_Stop.cpp:
     complete
     .text       start:0x021527d0 end:0x02152808
 
-src/auto/func_ov010_02149b40.c:
+src/minigames/CMooGooMonkey_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov010_021526e0.c:
+src/minigames/CExitButton_DeletingDtor.c:
     complete
     .text       start:0x021526e0 end:0x02152718
 
-src/auto/func_ov010_02152718.c:
+src/minigames/CMooGooActor_Update.c:
     complete
     .text       start:0x02152718 end:0x02152740
 
-src/auto/func_ov010_02152784.c:
+src/minigames/CMooGooIntro_Dtor.c:
     complete
     .text       start:0x02152784 end:0x021527a0
 
-src/auto/func_ov010_0214c0c0.c:
+src/minigames/CMooGooMonkey_UpdateShuffleEffect.c:
     complete
     .text       start:0x0214c0c0 end:0x0214c11c
 
-src/auto/func_ov010_021525f8.c:
+src/minigames/CMooGooMonkey_Ctor.c:
     complete
     .text       start:0x021525f8 end:0x02152660
 
-src/auto/func_ov010_02152740.c:
+src/minigames/CExitButton_SetPressed.c:
     complete
     .text       start:0x02152740 end:0x02152784
 
-src/auto/func_ov010_02152ac4.c:
+src/minigames/CMooGooIntro_Ctor.c:
     complete
     .text       start:0x02152ac4 end:0x02152b0c
 
-src/auto/func_ov010_02152808.c:
+src/minigames/CMooGooIntro_Update.c:
     complete
     .text       start:0x02152808 end:0x02152884
 
-src/auto/func_ov010_02151e28.c:
+src/minigames/CMooGooMonkey_UpdateLinkIcon.c:
     complete
     .text       start:0x02151e28 end:0x02151eb4
 
-src/auto/func_ov010_02149b5c.c:
+src/minigames/CMooGooMonkey_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov010_021526b0.c:
+src/minigames/CExitButton_Dtor.c:
     complete
     .text       start:0x021526b0 end:0x021526e0
 
-src/auto/func_ov010_021527a0.c:
+src/minigames/CMooGooIntro_DeletingDtor.c:
     complete
     .text       start:0x021527a0 end:0x021527d0
 
-src/auto/func_ov010_0214a024.c:
+src/minigames/CMooGooMonkey_DrawPlayerCountMenu.c:
     complete
     .text       start:0x0214a024 end:0x0214a1bc
 
-src/auto/func_ov010_0214a300.c:
+src/minigames/CMooGooMonkey_DrawTurnMessage.c:
     complete
     .text       start:0x0214a300 end:0x0214a4b0
 
-src/auto/func_ov010_0214b3a4.c:
+src/minigames/CMooGooMonkey_SetCardSprite.c:
     complete
     .text       start:0x0214b3a4 end:0x0214b508
 
-src/auto/func_ov010_0214b090.c:
+src/minigames/CMooGooMonkey_RandomizeTopCards.c:
     complete
     .text       start:0x0214b090 end:0x0214b108
 
-src/auto/func_ov010_0214b108.c:
+src/minigames/CMooGooMonkey_PlayCard.c:
     complete
     .text       start:0x0214b108 end:0x0214b244
 
-src/auto/func_ov010_0214c11c.c:
+src/minigames/CMooGooMonkey_CreateShuffleEffect.c:
     complete
     .text       start:0x0214c11c end:0x0214c250
 
-src/auto/func_ov010_0214c250.c:
+src/minigames/CMooGooMonkey_AttachCardToMover.c:
     complete
     .text       start:0x0214c250 end:0x0214c35c
 
-src/auto/func_ov010_0214fc34.c:
+src/minigames/CMooGooMonkey_BuildDeck.c:
     complete
     .text       start:0x0214fc34 end:0x0214fd38
 
-src/auto/func_ov010_02149d18.c:
+src/minigames/CMooGooMonkey_OnHandCardTouched.c:
     complete
     .text       start:0x02149d18 end:0x02149e7c
 
-src/auto/func_ov010_0214a4b0.c:
+src/minigames/CMooGooMonkey_DrawRoundMessage.c:
     complete
     .text       start:0x0214a4b0 end:0x0214a600
 
-src/auto/func_ov010_0214a938.c:
+src/minigames/CMooGooMonkey_DrawTutorialPage.c:
     complete
     .text       start:0x0214a938 end:0x0214aae0
 
-src/auto/func_ov010_0214ff7c.c:
+src/minigames/CMooGooMonkey_Stop.c:
     complete
     .text       start:0x0214ff7c end:0x02150110
 
-src/auto/func_ov010_02149b8c.c:
+src/minigames/CMooGooMonkey_OnMonkeyCardTouched.c:
     complete
     .text       start:0x02149b8c end:0x02149d18
 
-src/auto/func_ov010_0214a1bc.cpp:
+src/minigames/CMooGooMonkey_CreateTurnFruit.cpp:
     complete
     .text       start:0x0214a1bc end:0x0214a300
 
-src/auto/func_ov010_0214a600.c:
+src/minigames/CMooGooMonkey_DrawFirstBetMessage.c:
     complete
     .text       start:0x0214a600 end:0x0214a938
 
-src/auto/func_ov010_0214b508.c:
+src/minigames/CMooGooMonkey_CreateHandCard.c:
     complete
     .text       start:0x0214b508 end:0x0214b754
 
-src/auto/func_ov010_0214b754.c:
+src/minigames/CMooGooMonkey_CreateMonkeyCard.c:
     complete
     .text       start:0x0214b754 end:0x0214b9a0
 
-src/auto/func_ov010_0214bc84.c:
+src/minigames/CMooGooMonkey_UpdateTurnMarker.c:
     complete
     .text       start:0x0214bc84 end:0x0214bd4c
 
-src/auto/func_ov010_0214bd4c.c:
+src/minigames/CMooGooMonkey_CreateTurnMarker.c:
     complete
     .text       start:0x0214bd4c end:0x0214beb4
 
-src/auto/func_ov010_0214beb4.c:
+src/minigames/CMooGooMonkey_CreateEliminationEffect.c:
     complete
     .text       start:0x0214beb4 end:0x0214c0c0
 
-src/auto/func_ov010_0214d044.c:
+src/minigames/CMooGooMonkey_CreateCardMover.c:
     complete
     .text       start:0x0214d044 end:0x0214d18c
 
-src/auto/func_ov010_0214d18c.c:
+src/minigames/CMooGooMonkey_UpdateDeck.c:
     complete
     .text       start:0x0214d18c end:0x0214d854
 
-src/auto/func_ov010_0214d854.c:
+src/minigames/CMooGooMonkey_CreateDeck.c:
     complete
     .text       start:0x0214d854 end:0x0214da54
 
-src/auto/func_ov010_0214da54.c:
+src/minigames/CMooGooMonkey_FindLowestMonkey.c:
     complete
     .text       start:0x0214da54 end:0x0214dbcc
 
-src/auto/func_ov010_0214e6ec.c:
+src/minigames/CMooGooMonkey_FindGorillaTarget.c:
     complete
     .text       start:0x0214e6ec end:0x0214e7c4
 
-src/auto/func_ov010_0214e7c4.c:
+src/minigames/CMooGooMonkey_FindBonkoTarget.c:
     complete
     .text       start:0x0214e7c4 end:0x0214e8a0
 
-src/auto/func_ov010_0214e8a0.c:
+src/minigames/CMooGooMonkey_IsCardUseful.c:
     complete
     .text       start:0x0214e8a0 end:0x0214e994
 
-src/auto/func_ov010_0214eb8c.c:
+src/minigames/CMooGooMonkey_ChooseProtectiveCard.c:
     complete
     .text       start:0x0214eb8c end:0x0214ecfc
 
-src/auto/func_ov010_0214ee58.c:
+src/minigames/CMooGooMonkey_ChooseAttackCard.c:
     complete
     .text       start:0x0214ee58 end:0x0214ef60
 
-src/auto/func_ov010_0214f084.c:
+src/minigames/CMooGooMonkey_UpdateCpuTurn.c:
     complete
     .text       start:0x0214f084 end:0x0214f618
 
-src/auto/func_ov010_0214f618.c:
+src/minigames/CMooGooMonkey_DispatchTouch.c:
     complete
     .text       start:0x0214f618 end:0x0214fac4
 
-src/auto/func_ov010_0214fac4.c:
+src/minigames/CMooGooMonkey_ReplaceMonkeyCards.c:
     complete
     .text       start:0x0214fac4 end:0x0214fc34
 
-src/auto/func_ov010_0214fdec.c:
+src/minigames/CMooGooMonkey_SetupBoard.c:
     complete
     .text       start:0x0214fdec end:0x0214ff7c
 
-src/auto/func_ov010_02151eb4.cpp:
+src/minigames/CMooGooMonkey_Start.cpp:
     complete
     .text       start:0x02151eb4 end:0x021525f8
 
-src/auto/func_ov010_02152884.cpp:
+src/minigames/CMooGooIntro_Start.cpp:
     complete
     .text       start:0x02152884 end:0x02152ac4
 
-src/auto/func_ov010_0214c35c.c:
+src/minigames/CMooGooMonkey_MoveCardMover.c:
     complete
     .text       start:0x0214c35c end:0x0214c4a4
 
-src/auto/func_ov010_0214b244.c:
+src/minigames/CMooGooMonkey_PlaceBet.c:
     complete
     .text       start:0x0214b244 end:0x0214b3a4
 
-src/auto/func_ov010_0214ef60.c:
+src/minigames/CMooGooMonkey_ChooseBetMonkey.c:
     complete
     .text       start:0x0214ef60 end:0x0214f084
 
-src/auto/func_ov010_02149e7c.c:
+src/minigames/CMooGooMonkey_OnMonkeyTouched.c:
     complete
     .text       start:0x02149e7c end:0x0214a024
 
-src/auto/func_ov010_0214fd38.c:
+src/minigames/CMooGooMonkey_ClearTable.c:
     complete
     .text       start:0x0214fd38 end:0x0214fdec
 
-src/auto/func_ov010_0214b9a0.c:
+src/minigames/CMooGooMonkey_CreateBetFruit.c:
     complete
     .text       start:0x0214b9a0 end:0x0214baf0
 
-src/auto/func_ov010_0214ecfc.c:
+src/minigames/CMooGooMonkey_FindAttackCard.c:
     complete
     .text       start:0x0214ecfc end:0x0214ee58
 
-src/auto/func_ov010_0214baf0.c:
+src/minigames/CMooGooMonkey_CreateMonkey.c:
     complete
     .text       start:0x0214baf0 end:0x0214bc84
 
-src/auto/func_ov010_0214e994.c:
+src/minigames/CMooGooMonkey_ChooseUsefulCard.c:
     complete
     .text       start:0x0214e994 end:0x0214eb8c
 
-src/auto/func_ov010_0214aae0.c:
+src/minigames/CMooGooMonkey_DrawResults.c:
     complete
     .text       start:0x0214aae0 end:0x0214ae2c
 
-src/auto/func_ov010_0214c4a4.c:
+src/minigames/CMooGooMonkey_UpdateCardMover.c:
     complete
     .text       start:0x0214c4a4 end:0x0214d044
 
-src/auto/func_ov010_0214ae2c.c:
+src/minigames/CMooGooMonkey_ComputeResults.c:
     complete
     .text       start:0x0214ae2c end:0x0214b090
 
-src/auto/func_ov010_02150110.c:
+src/minigames/CMooGooMonkey_Update.c:
     complete
     .text       start:0x02150110 end:0x02151e28
 
-src/auto/func_ov010_0214dbcc.cpp:
+src/minigames/CMooGooMonkey_UpdateHumanTurn.cpp:
     complete
     .text       start:0x0214dbcc end:0x0214e6ec

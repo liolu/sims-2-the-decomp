@@ -2,20 +2,26 @@
 #include "m2c.h"
 
 extern u8 data_021344e0[];
-extern u8 func_02014e20[];
-extern u8 func_02014e2c[];
-extern u8 func_0208b034[];
-extern u8 func_0208b11c[];
-extern u8 func_0208b174[];
-extern u8 func_0208b224[];
-extern u8 func_0208c014[];
-extern u8 func_0208c1fc[];
-extern u8 func_02099400[];
-extern u8 func_02099410[];
-extern u8 func_020994b0[];
-extern u8 func_020994d4[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_DoAction[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 IPocketable_UseFromPocket[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CInteractableSlotMachine_DeletingDtor_Thunk[];
+extern u8 CInteractableSlotMachine_Dtor_Thunk[];
+extern u8 CInteractableStatPanel_Dtor[];
+extern u8 CInteractableStatPanel_DeletingDtor[];
 
-u32 data_0213448c[6] = {(u32) &func_02099410, (u32) &func_02099400, (u32) &func_0208c1fc,
-                        (u32) &func_0208c014, 0x00000000,           (u32) &data_021344e0};
-u32 data_021344a4[8] = {(u32) &func_020994b0, (u32) &func_020994d4, (u32) &func_02014e20, (u32) &func_0208b224,
-                        (u32) &func_0208b174, (u32) &func_0208b034, (u32) &func_02014e2c, (u32) &func_0208b11c};
+u32 data_0213448c[6]                 = {(u32) &CInteractableSlotMachine_Dtor_Thunk,
+                                        (u32) &CInteractableSlotMachine_DeletingDtor_Thunk,
+                                        (u32) &IPocketable_CanUseFromPocket,
+                                        (u32) &IPocketable_UseFromPocket,
+                                        0x00000000,
+                                        (u32) &data_021344e0};
+u32 CInteractableStatPanel_vtable[8] = {(u32) &CInteractableStatPanel_Dtor,   (u32) &CInteractableStatPanel_DeletingDtor,
+                                        (u32) &IInteractable_GetIcon,         (u32) &IInteractable_GetActionText,
+                                        (u32) &IInteractable_IsActionEnabled, (u32) &IInteractable_DoAction,
+                                        (u32) &IInteractable_OnStylusTap,     (u32) &IInteractable_GetDefinition};

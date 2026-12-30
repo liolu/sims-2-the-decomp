@@ -2,15 +2,17 @@
 #include "m2c.h"
 
 extern u8 data_02130190[];
-extern u8 func_0201865c[];
-extern u8 func_02018664[];
-extern u8 func_02019d48[];
-extern u8 func_02019d78[];
-extern u8 func_02019db0[];
-extern u8 func_02019db8[];
-extern u8 func_0201a050[];
-extern u8 func_0201a3b4[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CMoveToController_Dtor[];
+extern u8 CMoveToController_DeletingDtor[];
+extern u8 CMoveToController_GetParams[];
+extern u8 CMoveToController_OnActivate[];
+extern u8 CMoveToController_Update[];
+extern u8 CMoveToController_SetParams[];
 
 u32 data_0213019c[7] = {0x4D433731, 0x5465766F, 0x6E6F436F, 0x6C6F7274, 0x0072656C, 0x00000000, (u32) &data_02130190};
-u32 data_021301b8[8] = {(u32) &func_02019d48, (u32) &func_02019d78, (u32) &func_0201a050, (u32) &func_0201a3b4,
-                        (u32) &func_02019db0, (u32) &func_02018664, (u32) &func_02019db8, (u32) &func_0201865c};
+u32 CMoveToController_vtable[8] = {(u32) &CMoveToController_Dtor,       (u32) &CMoveToController_DeletingDtor,
+                                   (u32) &CMoveToController_Update,     (u32) &CMoveToController_SetParams,
+                                   (u32) &CMoveToController_GetParams,  (u32) &CController_OnDeactivate,
+                                   (u32) &CMoveToController_OnActivate, (u32) &CController_OnMessage};

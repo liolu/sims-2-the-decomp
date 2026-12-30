@@ -1,3 +1,0 @@
-#include "m2c.h"
-
-void func_0202caf4(void) {}

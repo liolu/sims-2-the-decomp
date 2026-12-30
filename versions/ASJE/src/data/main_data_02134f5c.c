@@ -1,9 +1,10 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020bbf9c[];
-extern u8 func_020bc3a4[];
-extern u8 func_020bd1ec[];
-extern u8 func_020bd3a0[];
+extern u8 CVRAMObject_Reload[];
+extern u8 CVRAMObject_IsLoaded[];
+extern u8 CNNSG3dResTex_Unload[];
+extern u8 CNNSG3dResTex_Load[];
 
-u32 data_02134f5c[4] = {(u32) &func_020bc3a4, (u32) &func_020bd3a0, (u32) &func_020bd1ec, (u32) &func_020bbf9c};
+u32 CNNSG3dResTex_vtable[4] = {(u32) &CVRAMObject_IsLoaded, (u32) &CNNSG3dResTex_Load, (u32) &CNNSG3dResTex_Unload,
+                               (u32) &CVRAMObject_Reload};

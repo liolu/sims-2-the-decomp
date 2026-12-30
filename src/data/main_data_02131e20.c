@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_02058f24[];
-extern u8 func_02058f40[];
-extern u8 func_02059088[];
-extern u8 func_02058fb8[];
-extern u8 func_02058f70[];
-u32 data_02131e20[5] = {(u32) &func_02058f24, (u32) &func_02058f40, (u32) &func_02059088, (u32) &func_02058fb8,
-                        (u32) &func_02058f70};
+extern u8 CVideoScreenMenu_Dtor[];
+extern u8 CVideoScreenMenu_DeletingDtor[];
+extern u8 CVideoScreenMenu_Start[];
+extern u8 CVideoScreenMenu_Update[];
+extern u8 CVideoScreenMenu_Stop[];
+u32 CVideoScreenMenu_vtable[5] = {(u32) &CVideoScreenMenu_Dtor, (u32) &CVideoScreenMenu_DeletingDtor,
+                                  (u32) &CVideoScreenMenu_Start, (u32) &CVideoScreenMenu_Update, (u32) &CVideoScreenMenu_Stop};

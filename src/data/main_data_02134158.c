@@ -1,6 +1,8 @@
 #include "m2c.h"
-extern u8 func_02093768[];
-extern u8 func_020938a0[];
-extern u8 func_02093784[];
-extern u8 func_020937b4[];
-u32 data_02134158[4] = {(u32) &func_02093768, (u32) &func_02093784, (u32) &func_020938a0, (u32) &func_020937b4};
+extern u8 CPocketableGrowthPotion_Dtor[];
+extern u8 CPocketableGrowthPotion_CanUseFromPocket[];
+extern u8 CPocketableGrowthPotion_DeletingDtor[];
+extern u8 CPocketableGrowthPotion_UseFromPocket[];
+u32 CPocketableGrowthPotion_vtable[4] = {(u32) &CPocketableGrowthPotion_Dtor, (u32) &CPocketableGrowthPotion_DeletingDtor,
+                                         (u32) &CPocketableGrowthPotion_CanUseFromPocket,
+                                         (u32) &CPocketableGrowthPotion_UseFromPocket};

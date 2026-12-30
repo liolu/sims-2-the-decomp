@@ -1,6 +1,7 @@
 #include "m2c.h"
-extern u8 func_0208d240[];
-extern u8 func_0208c348[];
-extern u8 func_0208d25c[];
-extern u8 func_0208c14c[];
-u32 data_02133658[4] = {(u32) &func_0208d240, (u32) &func_0208d25c, (u32) &func_0208c348, (u32) &func_0208c14c};
+extern u8 CPocketableLipstick_Dtor[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CPocketableLipstick_DeletingDtor[];
+extern u8 IPocketable_UseFromPocket[];
+u32 CPocketableLipstick_vtable[4] = {(u32) &CPocketableLipstick_Dtor, (u32) &CPocketableLipstick_DeletingDtor,
+                                     (u32) &IPocketable_CanUseFromPocket, (u32) &IPocketable_UseFromPocket};

@@ -1,7 +1,7 @@
 #include "m2c.h"
-extern u8 func_ov003_0214f448[];
-extern u8 func_ov003_0214b440[];
-extern u8 func_ov003_0214f39c[];
-extern u8 func_ov003_0214ee54[];
-u32 data_ov003_02150bf4[4] = {(u32) &func_ov003_0214f448, (u32) &func_ov003_0214f39c, (u32) &func_ov003_0214b440,
-                              (u32) &func_ov003_0214ee54};
+extern u8 CCreateASim_Threads_Dtor[];
+extern u8 CCreateASimMenu_Close[];
+extern u8 CCreateASim_Threads_DeletingDtor[];
+extern u8 CCreateASim_Threads_Update[];
+u32 CCreateASim_Threads_vtable[4] = {(u32) &CCreateASim_Threads_Dtor, (u32) &CCreateASim_Threads_DeletingDtor,
+                                     (u32) &CCreateASimMenu_Close, (u32) &CCreateASim_Threads_Update};

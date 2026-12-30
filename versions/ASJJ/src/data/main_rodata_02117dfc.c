@@ -45,8 +45,8 @@ extern u8 data_0211b674[];
 extern u8 data_0211b92c[];
 extern u8 data_0211bcd4[];
 
-const u32 data_02117dfc[1]   = {(u32) &data_02117ca8};
-const u32 data_02117e00[125] = {
+const u32 gCharacterModels[1] = {(u32) &data_02117ca8};
+const u32 data_02117e00[125]  = {
     0x0019000F, (u32) &data_02117d40, 0x001F0014, (u32) &data_02119e18, 0x0073008F, (u32) &data_0211a0cc,
     0x007301A9, (u32) &data_0211a380, 0x0073022B, (u32) &data_0211845c, 0x005F0347, (u32) &data_02118b54,
     0x006E0A07, (u32) &data_0211a634, 0x00730B4A, (u32) &data_0211a8e8, 0x00730ED1, (u32) &data_0211ab9c,

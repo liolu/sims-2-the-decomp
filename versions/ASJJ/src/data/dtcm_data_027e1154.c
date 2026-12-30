@@ -2,8 +2,8 @@
 #include "m2c.h"
 
 #pragma explicit_zero_data on
-u32 data_027e1154[3] = {0};
+u32 gVec3One[3] = {0};
 #pragma explicit_zero_data on
-u32 data_027e1160[16] = {0};
+u32 gMtxIdentity[16] = {0};
 #pragma explicit_zero_data on
 u32 data_027e11a0[193] = {0};

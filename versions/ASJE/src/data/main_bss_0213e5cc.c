@@ -2,5 +2,5 @@
 #include "m2c.h"
 
 u32 data_0213e5cc[1];
-u32 data_0213e5d0[192];
+u32 gPaintings[192];
 u32 data_0213e8d0[832];

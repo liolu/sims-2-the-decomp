@@ -7,16 +7,18 @@ extern u8 data_0211e198[];
 extern u8 data_0211e1d4[];
 extern u8 data_0211e260[];
 extern u8 data_021311d4[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020303a8[];
-extern u8 func_020303b0[];
-extern u8 func_02030b14[];
-extern u8 func_02030c0c[];
-extern u8 func_02030ca4[];
-extern u8 func_02030cf4[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CTVController_GetParams[];
+extern u8 CTVController_OnMessage[];
+extern u8 CTVController_Update[];
+extern u8 CTVController_SetParams[];
+extern u8 CTVController_DeletingDtor[];
+extern u8 CTVController_Dtor[];
 
-u32 data_021311f0[7] = {(u32) &data_0211e160, (u32) &data_0211e17c, (u32) &data_0211e198, (u32) &data_0211e260,
-                        (u32) &data_0211e1d4, 0x00000000,           (u32) &data_021311d4};
-u32 data_0213120c[8] = {(u32) &func_02030cf4, (u32) &func_02030ca4, (u32) &func_02030b14, (u32) &func_02030c0c,
-                        (u32) &func_020303a8, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_020303b0};
+u32 gTvFrames[7]            = {(u32) &data_0211e160, (u32) &data_0211e17c, (u32) &data_0211e198, (u32) &data_0211e260,
+                               (u32) &data_0211e1d4, 0x00000000,           (u32) &data_021311d4};
+u32 CTVController_vtable[8] = {(u32) &CTVController_Dtor,      (u32) &CTVController_DeletingDtor,
+                               (u32) &CTVController_Update,    (u32) &CTVController_SetParams,
+                               (u32) &CTVController_GetParams, (u32) &CController_OnDeactivate,
+                               (u32) &CController_OnActivate,  (u32) &CTVController_OnMessage};

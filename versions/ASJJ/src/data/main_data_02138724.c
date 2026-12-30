@@ -1,28 +1,52 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_01ffcecc[];
-extern u8 func_01ffcf38[];
-extern u8 func_01ffd380[];
-extern u8 func_01ffd4d4[];
-extern u8 func_01ffd9c0[];
-extern u8 func_01ffda98[];
-extern u8 func_01ffdc24[];
-extern u8 func_01ffdc50[];
-extern u8 func_020eec9c[];
-extern u8 func_020ef030[];
-extern u8 func_020ef354[];
-extern u8 func_020ef438[];
-extern u8 func_020efaac[];
-extern u8 func_020efe44[];
+extern u8 NNSi_G3dFuncSbc_POSSCALE[];
+extern u8 NNSi_G3dFuncSbc_NODEDESC[];
+extern u8 NNSi_G3dFuncSbc_SHP[];
+extern u8 NNSi_G3dFuncSbc_MAT[];
+extern u8 NNSi_G3dFuncSbc_MTX[];
+extern u8 NNSi_G3dFuncSbc_NODE[];
+extern u8 NNSi_G3dFuncSbc_RET[];
+extern u8 NNSi_G3dFuncSbc_NOP[];
+extern u8 NNSi_G3dFuncSbc_PRJMAP[];
+extern u8 NNSi_G3dFuncSbc_ENVMAP[];
+extern u8 NNSi_G3dFuncSbc_CALLDL[];
+extern u8 NNSi_G3dFuncSbc_NODEMIX[];
+extern u8 NNSi_G3dFuncSbc_BBY[];
+extern u8 NNSi_G3dFuncSbc_BB[];
 
 #pragma explicit_zero_data on
 u32 data_02138724[3]  = {0};
-u32 data_02138730[32] = {(u32) &func_01ffdc50, (u32) &func_01ffdc24, (u32) &func_01ffda98, (u32) &func_01ffd9c0,
-                         (u32) &func_01ffd4d4, (u32) &func_01ffd380, (u32) &func_01ffcf38, (u32) &func_020efe44,
-                         (u32) &func_020efaac, (u32) &func_020ef438, (u32) &func_020ef354, (u32) &func_01ffcecc,
-                         (u32) &func_020ef030, (u32) &func_020eec9c, 0x00000000,           0x00000000,
-                         0x00000000,           0x00000000,           0x00000000,           0x00000000,
-                         0x00000000,           0x00000000,           0x00000000,           0x00000000,
-                         0x00000000,           0x00000000,           0x00000000,           0x00000000,
-                         0x00000000,           0x00000000,           0x00000000,           0x00000000};
+u32 data_02138730[32] = {(u32) &NNSi_G3dFuncSbc_NOP,
+                         (u32) &NNSi_G3dFuncSbc_RET,
+                         (u32) &NNSi_G3dFuncSbc_NODE,
+                         (u32) &NNSi_G3dFuncSbc_MTX,
+                         (u32) &NNSi_G3dFuncSbc_MAT,
+                         (u32) &NNSi_G3dFuncSbc_SHP,
+                         (u32) &NNSi_G3dFuncSbc_NODEDESC,
+                         (u32) &NNSi_G3dFuncSbc_BB,
+                         (u32) &NNSi_G3dFuncSbc_BBY,
+                         (u32) &NNSi_G3dFuncSbc_NODEMIX,
+                         (u32) &NNSi_G3dFuncSbc_CALLDL,
+                         (u32) &NNSi_G3dFuncSbc_POSSCALE,
+                         (u32) &NNSi_G3dFuncSbc_ENVMAP,
+                         (u32) &NNSi_G3dFuncSbc_PRJMAP,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000,
+                         0x00000000};

@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202b74c[];
-extern u8 func_0202b744[];
-extern u8 func_0202b9fc[];
-extern u8 data_02035e78[];
-extern u8 func_0202b9a0[];
-extern u8 func_0202b964[];
-extern u8 func_0202b9b0[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130dec[8] = {(u32) &func_0202b9fc, (u32) &func_0202b9b0, (u32) &func_0202b964, (u32) &func_0202b9a0,
-                        (u32) &func_0202b744, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202b74c};
+extern u8 CCowthuluController_OnMessage[];
+extern u8 CCowthuluController_GetParams[];
+extern u8 CCowthuluController_Dtor[];
+extern u8 CCowthuluController_SetParams[];
+extern u8 CCowthuluController_Update[];
+extern u8 CCowthuluController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CCowthuluController_vtable[8] = {(u32) &CCowthuluController_Dtor,      (u32) &CCowthuluController_DeletingDtor,
+                                     (u32) &CCowthuluController_Update,    (u32) &CCowthuluController_SetParams,
+                                     (u32) &CCowthuluController_GetParams, (u32) &CController_OnDeactivate,
+                                     (u32) &CController_OnActivate,        (u32) &CCowthuluController_OnMessage};

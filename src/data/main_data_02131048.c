@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202d7d8[];
-extern u8 func_0202d2f0[];
-extern u8 func_0202d288[];
-extern u8 data_02035e78[];
-extern u8 func_0202d970[];
-extern u8 func_0202d96c[];
-extern u8 func_0202d2b8[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02131048[8] = {(u32) &func_0202d288, (u32) &func_0202d2b8, (u32) &func_0202d96c, (u32) &func_0202d970,
-                        (u32) &func_0202d2f0, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202d7d8};
+extern u8 CModBedController_OnMessage[];
+extern u8 CModBedController_GetParams[];
+extern u8 CModBedController_Dtor[];
+extern u8 CModBedController_SetParams[];
+extern u8 CModBedController_Update[];
+extern u8 CModBedController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CModBedController_vtable[8] = {(u32) &CModBedController_Dtor,      (u32) &CModBedController_DeletingDtor,
+                                   (u32) &CModBedController_Update,    (u32) &CModBedController_SetParams,
+                                   (u32) &CModBedController_GetParams, (u32) &CController_OnDeactivate,
+                                   (u32) &CController_OnActivate,      (u32) &CModBedController_OnMessage};

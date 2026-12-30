@@ -1,0 +1,21 @@
+/* compiler: 1.2/sp2p3  */
+#include "m2c.h"
+
+extern u8 gTextParam3;
+
+/* Copies string string into text parameter @3 (gTextParam3). */
+void Text_SetThirdString(u8 *string) {
+    u8 *src;
+    u8 *dst;
+
+    src = string;
+    dst = &gTextParam3;
+    if ((src != NULL) && (*src != 0)) {
+        do {
+            *dst = *src;
+            dst += 1;
+            src += 1;
+        } while (*src != 0);
+    }
+    *dst = 0;
+}

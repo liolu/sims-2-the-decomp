@@ -1,14 +1,17 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202e130[];
-extern u8 func_0202e128[];
-extern u8 func_0202e0c0[];
-extern u8 data_02035e78[];
-extern u8 func_0202e2e4[];
-extern u8 func_0202e2e0[];
-extern u8 func_0202e0f0[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021310e8[8] = {(u32) &func_0202e0c0, (u32) &func_0202e0f0, (u32) &func_0202e2e0, (u32) &func_0202e2e4,
-                        (u32) &func_0202e128, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202e130};
+extern u8 CMusicKeyboardController_OnMessage[];
+extern u8 CMusicKeyboardController_GetParams[];
+extern u8 CMusicKeyboardController_Dtor[];
+extern u8 CMusicKeyboardController_SetParams[];
+extern u8 CMusicKeyboardController_Update[];
+extern u8 CMusicKeyboardController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CMusicKeyboardController_vtable[8] = {(u32) &CMusicKeyboardController_Dtor,
+                                          (u32) &CMusicKeyboardController_DeletingDtor,
+                                          (u32) &CMusicKeyboardController_Update,
+                                          (u32) &CMusicKeyboardController_SetParams,
+                                          (u32) &CMusicKeyboardController_GetParams,
+                                          (u32) &CController_OnDeactivate,
+                                          (u32) &CController_OnActivate,
+                                          (u32) &CMusicKeyboardController_OnMessage};

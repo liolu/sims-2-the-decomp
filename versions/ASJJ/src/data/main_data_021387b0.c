@@ -1,14 +1,15 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020f31f4[];
-extern u8 func_020f3218[];
-extern u8 func_020f325c[];
-extern u8 func_020f3320[];
-extern u8 func_020f340c[];
-extern u8 func_020f3454[];
-extern u8 func_020f34d4[];
-extern u8 func_020f35b0[];
+extern u8 texmtxCalc_flagTRS_[];
+extern u8 texmtxCalc_flagTR_[];
+extern u8 texmtxCalc_flagTS_[];
+extern u8 texmtxCalc_flagT_[];
+extern u8 texmtxCalc_flagRS_[];
+extern u8 texmtxCalc_flagR_[];
+extern u8 texmtxCalc_flagS_[];
+extern u8 texmtxCalc_flag_[];
 
-u32 data_021387b0[8] = {(u32) &func_020f35b0, (u32) &func_020f34d4, (u32) &func_020f3454, (u32) &func_020f340c,
-                        (u32) &func_020f3320, (u32) &func_020f325c, (u32) &func_020f3218, (u32) &func_020f31f4};
+u32 gTexMtxMayaFuncs[8] = {(u32) &texmtxCalc_flag_,   (u32) &texmtxCalc_flagS_,  (u32) &texmtxCalc_flagR_,
+                           (u32) &texmtxCalc_flagRS_, (u32) &texmtxCalc_flagT_,  (u32) &texmtxCalc_flagTS_,
+                           (u32) &texmtxCalc_flagTR_, (u32) &texmtxCalc_flagTRS_};

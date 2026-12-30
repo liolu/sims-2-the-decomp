@@ -1,13 +1,14 @@
 #include "m2c.h"
-extern u8 func_02017224[];
-extern u8 func_020c0e74[];
-extern u8 func_020c0df0[];
-extern u8 func_020be5c0[];
-extern u8 func_02015980[];
-extern u8 func_020c0ee8[];
-extern u8 func_020168bc[];
-extern u8 func_02017454[];
-extern u8 func_020be59c[];
-u32 data_0213521c[9] = {(u32) &func_020be59c, (u32) &func_020be5c0, (u32) &func_02017454,
-                        (u32) &func_020168bc, (u32) &func_02015980, (u32) &func_020c0ee8,
-                        (u32) &func_020c0e74, (u32) &func_020c0df0, (u32) &func_02017224};
+extern u8 IActorStylus_OnClick[];
+extern u8 CRotateButton_OnTouchMove[];
+extern u8 CRotateButton_OnTouchEnd[];
+extern u8 CRotateButton_DeletingDtor[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CRotateButton_OnTouchStart[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_Update[];
+extern u8 CRotateButton_Dtor[];
+u32 CRotateButton_vtable[9] = {
+    (u32) &CRotateButton_Dtor,        (u32) &CRotateButton_DeletingDtor, (u32) &IActorStylus_Update,
+    (u32) &CActorSprite_Draw,         (u32) &CActorSprite_DrawOam,       (u32) &CRotateButton_OnTouchStart,
+    (u32) &CRotateButton_OnTouchMove, (u32) &CRotateButton_OnTouchEnd,   (u32) &IActorStylus_OnClick};

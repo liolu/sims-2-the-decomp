@@ -2,23 +2,36 @@
 #include "m2c.h"
 
 extern u8 data_0212fc78[];
-extern u8 func_020110d0[];
-extern u8 func_0201166c[];
-extern u8 func_02011734[];
-extern u8 func_02014be0[];
-extern u8 func_02014c0c[];
-extern u8 func_02014d90[];
-extern u8 func_02014de0[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_02014fcc[];
-extern u8 func_0208b0d0[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b2c0[];
+extern u8 CModelAnimActor_Draw[];
+extern u8 CModelAnimActor_UpdateCollision[];
+extern u8 CModelAnimActor_Update[];
+extern u8 CActorObject_DeletingDtor[];
+extern u8 CActorObject_Dtor[];
+extern u8 CInteractableTestPickup_DeletingDtor[];
+extern u8 CInteractableTestPickup_Dtor[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 CActorPhysics_SetAnimCollision[];
+extern u8 IInteractable_DoAction[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
 
-u32 data_0212fc04[8]  = {(u32) &func_02014c0c, (u32) &func_02014be0, (u32) &func_02011734, (u32) &func_020110d0,
-                         (u32) &func_02014fcc, (u32) &func_0201166c, 0x00000000,           (u32) &data_0212fc78};
-u32 data_0212fc24[10] = {(u32) &func_02014de0, (u32) &func_02014d90, (u32) &func_02014e28, (u32) &func_0208b2c0,
-                         (u32) &func_0208b210, (u32) &func_0208b0d0, (u32) &func_02014e34, (u32) &func_0208b1b8,
-                         0xFFFFFFE0,           (u32) &data_0212fc78};
+u32 CActorObject_vtable[8]             = {(u32) &CActorObject_Dtor,
+                                          (u32) &CActorObject_DeletingDtor,
+                                          (u32) &CModelAnimActor_Update,
+                                          (u32) &CModelAnimActor_Draw,
+                                          (u32) &CActorPhysics_SetAnimCollision,
+                                          (u32) &CModelAnimActor_UpdateCollision,
+                                          0x00000000,
+                                          (u32) &data_0212fc78};
+u32 CInteractableTestPickup_vtable[10] = {(u32) &CInteractableTestPickup_Dtor,
+                                          (u32) &CInteractableTestPickup_DeletingDtor,
+                                          (u32) &IInteractable_GetIcon,
+                                          (u32) &IInteractable_GetActionText,
+                                          (u32) &IInteractable_IsActionEnabled,
+                                          (u32) &IInteractable_DoAction,
+                                          (u32) &IInteractable_OnStylusTap,
+                                          (u32) &IInteractable_GetDefinition,
+                                          0xFFFFFFE0,
+                                          (u32) &data_0212fc78};

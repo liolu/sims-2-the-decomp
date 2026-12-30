@@ -69,134 +69,134 @@ src/data/ov009_ctor_0214bfa8.c:
     complete
     .ctor       start:0x0214bfa8 end:0x0214bfac
 
-src/auto/func_ov009_02149a00.c:
+src/minigames/MD_Controller_Stop.c:
     complete
     .text       start:0x02149a00 end:0x02149a30
 
-src/auto/func_ov009_0214a3a4.cpp:
+src/minigames/MD_Controller_Dtor.cpp:
     complete
     .text       start:0x0214a3a4 end:0x0214a448
 
-src/auto/func_ov009_0214a448.c:
+src/minigames/MD_Controller_Ctor.c:
     complete
     .text       start:0x0214a448 end:0x0214a4c4
 
-src/auto/func_ov009_0214a4c4.c:
+src/minigames/CButtonPower_Dtor.c:
     complete
     .text       start:0x0214a4c4 end:0x0214a4e8
 
-src/auto/func_ov009_0214a4e8.c:
+src/minigames/CButtonPower_DeletingDtor.c:
     complete
     .text       start:0x0214a4e8 end:0x0214a514
 
-src/auto/func_ov009_0214a514.c:
+src/minigames/CButtonRetrieve_Dtor.c:
     complete
     .text       start:0x0214a514 end:0x0214a538
 
-src/auto/func_ov009_0214a538.c:
+src/minigames/CButtonRetrieve_DeletingDtor.c:
     complete
     .text       start:0x0214a538 end:0x0214a564
 
-src/auto/func_ov009_0214a564.c:
+src/minigames/CButtonPower_OnClick.c:
     complete
     .text       start:0x0214a564 end:0x0214a5c4
 
-src/auto/func_ov009_0214a5c4.c:
+src/minigames/CSliderDepth_Dtor.c:
     complete
     .text       start:0x0214a5c4 end:0x0214a608
 
-src/auto/func_ov009_0214a608.c:
+src/minigames/CSliderDepth_Update.c:
     complete
     .text       start:0x0214a608 end:0x0214a63c
 
-src/auto/func_ov009_0214a63c.c:
+src/minigames/CSliderDepth_OnTouchStart.c:
     complete
     .text       start:0x0214a63c end:0x0214a658
 
-src/auto/func_ov009_0214a658.c:
+src/minigames/CSliderDepth_OnTouchEnd.c:
     complete
     .text       start:0x0214a658 end:0x0214a688
 
-src/auto/func_ov009_0214ac24.c:
+src/minigames/MetalDetector_SetDepthGap.c:
     complete
     .text       start:0x0214ac24 end:0x0214ac2c
 
-src/auto/func_ov009_0214ac2c.c:
+src/minigames/MetalDetector_ShowFindResult.c:
     complete
     .text       start:0x0214ac2c end:0x0214ae30
 
-src/auto/func_ov009_0214ae30.cpp:
+src/minigames/MetalDetector_UpdateNeedle.cpp:
     complete
     .text       start:0x0214ae30 end:0x0214afc0
 
-src/auto/func_ov009_0214b354.cpp:
+src/minigames/MetalDetector_SetDisplayState.cpp:
     complete
     .text       start:0x0214b354 end:0x0214b4c0
 
-src/auto/func_ov009_0214a688.c:
+src/minigames/CSliderDepth_DeletingDtor.c:
     complete
     .text       start:0x0214a688 end:0x0214a6d4
 
-src/auto/func_ov009_0214a75c.c:
+src/minigames/MetalDetector_SyncSliderShadow.c:
     complete
     .text       start:0x0214a75c end:0x0214a790
 
-src/auto/func_ov009_0214a790.c:
+src/minigames/MetalDetector_UpdateGround.c:
     complete
     .text       start:0x0214a790 end:0x0214a7a4
 
-src/auto/func_ov009_0214a7a4.c:
+src/minigames/MetalDetector_HideTarget.c:
     complete
     .text       start:0x0214a7a4 end:0x0214a818
 
-src/auto/func_ov009_0214b4c0.c:
+src/minigames/MetalDetector_UpdateDisplayState.c:
     complete
     .text       start:0x0214b4c0 end:0x0214b71c
 
-src/auto/func_ov009_0214b7cc.c:
+src/minigames/MetalDetector_StopDisplay.c:
     complete
     .text       start:0x0214b7cc end:0x0214b824
 
-src/auto/func_ov009_0214b824.c:
+src/minigames/MetalDetector_AddSprite.c:
     complete
     .text       start:0x0214b824 end:0x0214b99c
 
-src/auto/func_ov009_02149a30.cpp:
+src/minigames/MD_Controller_UpdatePosition.cpp:
     complete
     .text       start:0x02149a30 end:0x02149c00
 
-src/auto/func_ov009_02149fc4.cpp:
+src/minigames/MD_Controller_Start.cpp:
     complete
     .text       start:0x02149fc4 end:0x0214a2f8
 
-src/auto/__sinit_ov009_0214bf94.c:
+src/static-init/__sinit_ov009_0214bf94.c:
     complete
     .init       start:0x0214bf94 end:0x0214bfa8
 
-src/auto/func_ov009_0214a6d4.cpp:
+src/minigames/MetalDetector_SetNeedleTarget.cpp:
     complete
     .text       start:0x0214a6d4 end:0x0214a75c
 
-src/auto/func_ov009_0214a2f8.cpp:
+src/minigames/MD_Controller_DeletingDtor.cpp:
     complete
     .text       start:0x0214a2f8 end:0x0214a3a4
 
-src/auto/func_ov009_0214b71c.cpp:
+src/minigames/MetalDetector_SetGroundPosition.cpp:
     complete
     .text       start:0x0214b71c end:0x0214b7cc
 
-src/auto/func_ov009_02149c00.cpp:
+src/minigames/MD_Controller_Update.cpp:
     complete
     .text       start:0x02149c00 end:0x02149fc4
 
-src/auto/func_ov009_0214b99c.cpp:
+src/minigames/MetalDetector_InitDisplay.cpp:
     complete
     .text       start:0x0214b99c end:0x0214bf0c
 
-src/auto/func_ov009_0214a818.cpp:
+src/minigames/MetalDetector_ShowTarget.cpp:
     complete
     .text       start:0x0214a818 end:0x0214ac24
 
-src/auto/func_ov009_0214afc0.cpp:
+src/minigames/MetalDetector_UpdateDistortion.cpp:
     complete
     .text       start:0x0214afc0 end:0x0214b354

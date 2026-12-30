@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 #pragma explicit_zero_data on
-u32 data_027e1128[1] = {0};
+u32 gFxTenth[1] = {0};

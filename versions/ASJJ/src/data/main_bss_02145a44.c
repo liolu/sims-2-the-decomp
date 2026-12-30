@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_02145a44[1];
-u32 data_02145a48[2];
+u32 gGxVramState[2];

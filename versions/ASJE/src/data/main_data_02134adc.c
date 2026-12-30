@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b2c0[];
-extern u8 func_0209a974[];
-extern u8 func_0209a998[];
-extern u8 func_0209a9c4[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableVacuum_Dtor[];
+extern u8 CInteractableVacuum_DeletingDtor[];
+extern u8 CInteractableVacuum_DoAction[];
 
-u32 data_02134adc[8] = {(u32) &func_0209a974, (u32) &func_0209a998, (u32) &func_02014e28, (u32) &func_0208b2c0,
-                        (u32) &func_0208b210, (u32) &func_0209a9c4, (u32) &func_02014e34, (u32) &func_0208b1b8};
+u32 CInteractableVacuum_vtable[8] = {(u32) &CInteractableVacuum_Dtor,      (u32) &CInteractableVacuum_DeletingDtor,
+                                     (u32) &IInteractable_GetIcon,         (u32) &IInteractable_GetActionText,
+                                     (u32) &IInteractable_IsActionEnabled, (u32) &CInteractableVacuum_DoAction,
+                                     (u32) &IInteractable_OnStylusTap,     (u32) &IInteractable_GetDefinition};

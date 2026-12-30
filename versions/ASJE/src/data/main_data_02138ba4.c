@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020f4354[];
-extern u8 func_020f4378[];
-extern u8 func_020f43c8[];
-extern u8 func_020f44ac[];
-extern u8 func_020f45b0[];
-extern u8 func_020f45f8[];
-extern u8 func_020f4680[];
-extern u8 func_020f4778[];
+extern u8 texmtxCalc_3dsMax_flagTRS_[];
+extern u8 texmtxCalc_3dsMax_flagTR_[];
+extern u8 texmtxCalc_3dsMax_flagTS_[];
+extern u8 texmtxCalc_3dsMax_flagT_[];
+extern u8 texmtxCalc_3dsMax_flagRS_[];
+extern u8 texmtxCalc_3dsMax_flagR_[];
+extern u8 texmtxCalc_3dsMax_flagS_[];
+extern u8 texmtxCalc_3dsMax_flag_[];
 
-u32 data_02138ba4[8] = {(u32) &func_020f4778, (u32) &func_020f4680, (u32) &func_020f45f8, (u32) &func_020f45b0,
-                        (u32) &func_020f44ac, (u32) &func_020f43c8, (u32) &func_020f4378, (u32) &func_020f4354};
+u32 gTexMtx3dsMaxFuncs[8] = {(u32) &texmtxCalc_3dsMax_flag_,   (u32) &texmtxCalc_3dsMax_flagS_,
+                             (u32) &texmtxCalc_3dsMax_flagR_,  (u32) &texmtxCalc_3dsMax_flagRS_,
+                             (u32) &texmtxCalc_3dsMax_flagT_,  (u32) &texmtxCalc_3dsMax_flagTS_,
+                             (u32) &texmtxCalc_3dsMax_flagTR_, (u32) &texmtxCalc_3dsMax_flagTRS_};

@@ -4,25 +4,28 @@
 extern u8 data_0212f428[];
 extern u8 data_02132e50[];
 extern u8 data_02132ec0[];
-extern u8 data_02138c7c[];
-extern u8 func_02015978[];
-extern u8 func_020168b4[];
-extern u8 func_02017218[];
-extern u8 func_0201744c[];
-extern u8 func_020886dc[];
-extern u8 func_020886f8[];
-extern u8 func_02088728[];
-extern u8 func_02088760[];
-extern u8 func_02088a10[];
-extern u8 func_0208903c[];
-extern u8 func_02089060[];
-extern u8 func_02089114[];
-extern u8 func_02089140[];
-extern u8 func_0208916c[];
+extern u8 SiClassTypeInfo_vtable[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnTouchMove[];
+extern u8 IActorStylus_Update[];
+extern u8 CSpamMenu_Dtor[];
+extern u8 CSpamMenu_DeletingDtor[];
+extern u8 CSpamMenu_Stop[];
+extern u8 CSpamMenu_Update[];
+extern u8 CSpamMenu_Start[];
+extern u8 CActionButton_Dtor[];
+extern u8 CActionButton_DeletingDtor[];
+extern u8 CActionButton_OnTouchStart[];
+extern u8 CActionButton_OnTouchEnd[];
+extern u8 CActionButton_OnClick[];
 
-u32 data_02132e5c[5] = {(u32) &data_02138c7c, (u32) &data_02132e50, (u32) &data_0212f428, 0x00000000, (u32) &data_02132e5c};
-u32 data_02132e70[7] = {(u32) &func_020886dc, (u32) &func_020886f8, (u32) &func_02088a10, (u32) &func_02088760,
-                        (u32) &func_02088728, 0x00000000,           (u32) &data_02132ec0};
-u32 data_02132e8c[9] = {(u32) &func_0208903c, (u32) &func_02089060, (u32) &func_0201744c,
-                        (u32) &func_020168b4, (u32) &func_02015978, (u32) &func_02089114,
-                        (u32) &func_02017218, (u32) &func_02089140, (u32) &func_0208916c};
+u32 data_02132e5c[5]        = {(u32) &SiClassTypeInfo_vtable, (u32) &data_02132e50, (u32) &data_0212f428, 0x00000000,
+                               (u32) &data_02132e5c};
+u32 CSpamMenu_vtable[7]     = {(u32) &CSpamMenu_Dtor,   (u32) &CSpamMenu_DeletingDtor, (u32) &CSpamMenu_Start,
+                               (u32) &CSpamMenu_Update, (u32) &CSpamMenu_Stop,         0x00000000,
+                               (u32) &data_02132ec0};
+u32 CActionButton_vtable[9] = {
+    (u32) &CActionButton_Dtor,       (u32) &CActionButton_DeletingDtor, (u32) &IActorStylus_Update,
+    (u32) &CActorSprite_Draw,        (u32) &CActorSprite_DrawOam,       (u32) &CActionButton_OnTouchStart,
+    (u32) &IActorStylus_OnTouchMove, (u32) &CActionButton_OnTouchEnd,   (u32) &CActionButton_OnClick};

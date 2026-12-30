@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_0201d8f0[];
-extern u8 func_0201d888[];
-extern u8 data_02035e78[];
-extern u8 func_0201dbdc[];
-extern u8 func_0201d968[];
-extern u8 func_0201d8b8[];
-extern u8 func_02018664[];
-extern u8 func_0201d8f8[];
-extern u8 func_020211e8[];
-u32 data_02130514[8] = {(u32) &func_0201d888, (u32) &func_0201d8b8, (u32) &func_0201d968, (u32) &func_0201dbdc,
-                        (u32) &func_0201d8f0, (u32) &func_02018664, (u32) &func_0201d8f8, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CFadeController_GetParams[];
+extern u8 CFadeController_Dtor[];
+extern u8 CFadeController_SetParams[];
+extern u8 CFadeController_Update[];
+extern u8 CFadeController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CFadeController_OnActivate[];
+u32 CFadeController_vtable[8] = {(u32) &CFadeController_Dtor,       (u32) &CFadeController_DeletingDtor,
+                                 (u32) &CFadeController_Update,     (u32) &CFadeController_SetParams,
+                                 (u32) &CFadeController_GetParams,  (u32) &CController_OnDeactivate,
+                                 (u32) &CFadeController_OnActivate, (u32) &CController_OnMessage};

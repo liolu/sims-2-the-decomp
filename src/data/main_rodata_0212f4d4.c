@@ -1,13 +1,13 @@
 #include "m2c.h"
-extern u8 func_020fe6fc[];
-extern u8 func_020fe33c[];
-extern u8 func_020fe298[];
-extern u8 func_020fe2c0[];
-extern u8 func_020fe918[];
-extern u8 func_020feaf8[];
-extern u8 func_020fea28[];
-extern u8 func_020feac0[];
-extern u8 func_020fe290[];
-const u32 data_0212f4d4[9] = {(u32) &func_020feaf8, (u32) &func_020feac0, (u32) &func_020fea28,
-                              (u32) &func_020fe918, (u32) &func_020fe6fc, (u32) &func_020fe33c,
-                              (u32) &func_020fe2c0, (u32) &func_020fe298, (u32) &func_020fe290};
+extern u8 FSi_FindPathCommand[];
+extern u8 FSi_GetPathCommand[];
+extern u8 FSi_OpenFileDirectCommand[];
+extern u8 FSi_OpenFileFastCommand[];
+extern u8 FSi_ReadDirCommand[];
+extern u8 FSi_ReadFileCommand[];
+extern u8 FSi_SeekDirCommand[];
+extern u8 FSi_WriteFileCommand[];
+extern u8 FSi_CloseFileCommand[];
+const u32 data_0212f4d4[9] = {(u32) &FSi_ReadFileCommand,     (u32) &FSi_WriteFileCommand,      (u32) &FSi_SeekDirCommand,
+                              (u32) &FSi_ReadDirCommand,      (u32) &FSi_FindPathCommand,       (u32) &FSi_GetPathCommand,
+                              (u32) &FSi_OpenFileFastCommand, (u32) &FSi_OpenFileDirectCommand, (u32) &FSi_CloseFileCommand};

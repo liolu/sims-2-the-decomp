@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202c9e8[];
-extern u8 func_0202c764[];
-extern u8 func_0202c6fc[];
-extern u8 data_02035e78[];
-extern u8 func_0202caf8[];
-extern u8 func_0202caf4[];
-extern u8 func_0202c72c[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130f68[8] = {(u32) &func_0202c6fc, (u32) &func_0202c72c, (u32) &func_0202caf4, (u32) &func_0202caf8,
-                        (u32) &func_0202c764, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202c9e8};
+extern u8 CDresserController_OnMessage[];
+extern u8 CDresserController_GetParams[];
+extern u8 CDresserController_Dtor[];
+extern u8 CDresserController_SetParams[];
+extern u8 CDresserController_Update[];
+extern u8 CDresserController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CDresserController_vtable[8] = {(u32) &CDresserController_Dtor,      (u32) &CDresserController_DeletingDtor,
+                                    (u32) &CDresserController_Update,    (u32) &CDresserController_SetParams,
+                                    (u32) &CDresserController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CDresserController_OnMessage};

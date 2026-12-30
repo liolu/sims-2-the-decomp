@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 #pragma explicit_zero_data on
-u32 data_027e0000[1] = {0};
+u32 gScreen[1] = {0};

@@ -4,17 +4,25 @@
 extern u8 data_0212fde8[];
 extern u8 data_021336a4[];
 extern u8 data_02133720[];
-extern u8 data_02139190[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b148[];
-extern u8 func_0208b230[];
-extern u8 func_0208b288[];
-extern u8 func_0208b338[];
-extern u8 func_0208d174[];
-extern u8 func_0208d1b8[];
+extern u8 SiClassTypeInfo_vtable[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_DoAction[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableChair_DeletingDtor[];
+extern u8 CInteractableChair_Dtor[];
 
-u32 data_021336bc[5]  = {(u32) &data_02139190, (u32) &data_021336a4, (u32) &data_0212fde8, 0x00000000, (u32) &data_02133720};
-u32 data_021336d0[10] = {(u32) &func_0208d1b8, (u32) &func_0208d174, (u32) &func_02014e28, (u32) &func_0208b338,
-                         (u32) &func_0208b288, (u32) &func_0208b148, (u32) &func_02014e34, (u32) &func_0208b230,
-                         0xFFFFFFE0,           (u32) &data_02133720};
+u32 data_021336bc[5]              = {(u32) &SiClassTypeInfo_vtable, (u32) &data_021336a4, (u32) &data_0212fde8, 0x00000000,
+                                     (u32) &data_02133720};
+u32 CInteractableChair_vtable[10] = {(u32) &CInteractableChair_Dtor,
+                                     (u32) &CInteractableChair_DeletingDtor,
+                                     (u32) &IInteractable_GetIcon,
+                                     (u32) &IInteractable_GetActionText,
+                                     (u32) &IInteractable_IsActionEnabled,
+                                     (u32) &IInteractable_DoAction,
+                                     (u32) &IInteractable_OnStylusTap,
+                                     (u32) &IInteractable_GetDefinition,
+                                     0xFFFFFFE0,
+                                     (u32) &data_02133720};

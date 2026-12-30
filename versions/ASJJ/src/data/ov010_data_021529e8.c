@@ -1,11 +1,11 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_ov010_021522a4[];
-extern u8 func_ov010_021522c0[];
-extern u8 func_ov010_021522f0[];
-extern u8 func_ov010_02152328[];
-extern u8 func_ov010_021523a4[];
+extern u8 CMooGooIntro_Dtor[];
+extern u8 CMooGooIntro_DeletingDtor[];
+extern u8 CMooGooIntro_Stop[];
+extern u8 CMooGooIntro_Update[];
+extern u8 CMooGooIntro_Start[];
 
-u32 data_ov010_021529e8[6] = {(u32) &func_ov010_021522a4, (u32) &func_ov010_021522c0, (u32) &func_ov010_021523a4,
-                              (u32) &func_ov010_02152328, (u32) &func_ov010_021522f0, 0x00000000};
+u32 CMooGooIntro_vtable[6] = {(u32) &CMooGooIntro_Dtor,   (u32) &CMooGooIntro_DeletingDtor, (u32) &CMooGooIntro_Start,
+                              (u32) &CMooGooIntro_Update, (u32) &CMooGooIntro_Stop,         0x00000000};

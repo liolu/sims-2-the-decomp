@@ -64,42 +64,42 @@ src/data/ov016_data_0214ab90.c:
     complete
     .data       start:0x0214ab90 end:0x0214abe0
 
-src/auto/func_ov016_02149b8c.c:
+src/menu-ui/CTitleSceenMenu_ClearSelection.c:
     complete
     .text       start:0x02149b8c end:0x02149b98
 
-src/auto/func_ov016_02149b40.c:
+src/menu-ui/CTitleSceenMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov016_0214a630.c:
+src/menu-ui/CTitleSceenMenu_Update.c:
     complete
     .text       start:0x0214a630 end:0x0214a658
 
-src/auto/func_ov016_0214a5a4.c:
+src/menu-ui/CTitleSceenMenu_Stop.c:
     complete
     .text       start:0x0214a5a4 end:0x0214a630
 
-src/auto/func_ov016_0214a4f0.c:
+src/menu-ui/CTitleSceenMenu_WaitForTouch.c:
     complete
     .text       start:0x0214a4f0 end:0x0214a5a4
 
-src/auto/func_ov016_02149b5c.c:
+src/menu-ui/CTitleSceenMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov016_02149b98.c:
+src/menu-ui/CTitleSceenMenu_UpdateButtons.c:
     complete
     .text       start:0x02149b98 end:0x02149ed4
 
-src/auto/func_ov016_0214a658.c:
+src/menu-ui/CTitleSceenMenu_Start.c:
     complete
     .text       start:0x0214a658 end:0x0214ab1c
 
-src/auto/func_ov016_02149ed4.c:
+src/menu-ui/CTitleSceenMenu_FadeInButtons.c:
     complete
     .text       start:0x02149ed4 end:0x0214a15c
 
-src/auto/func_ov016_0214a15c.c:
+src/menu-ui/CTitleSceenMenu_CreateButtons.c:
     complete
     .text       start:0x0214a15c end:0x0214a4f0

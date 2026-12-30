@@ -1,13 +1,13 @@
 #include "m2c.h"
-extern u8 func_02017224[];
-extern u8 func_ov014_0214aa74[];
-extern u8 func_ov014_0214aa20[];
-extern u8 func_ov014_02149b64[];
-extern u8 func_02015980[];
-extern u8 func_ov014_0214aab4[];
-extern u8 func_020168bc[];
-extern u8 func_02017454[];
-extern u8 func_ov014_02149b40[];
-u32 data_ov014_0214b5e8[9] = {(u32) &func_ov014_02149b40, (u32) &func_ov014_02149b64, (u32) &func_02017454,
-                              (u32) &func_020168bc,       (u32) &func_02015980,       (u32) &func_ov014_0214aab4,
-                              (u32) &func_ov014_0214aa74, (u32) &func_ov014_0214aa20, (u32) &func_02017224};
+extern u8 IActorStylus_OnClick[];
+extern u8 CNavButton_OnTouchMove[];
+extern u8 CNavButton_OnTouchEnd[];
+extern u8 CNavButton_DeletingDtor[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CNavButton_OnTouchStart[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_Update[];
+extern u8 CNavButton_Dtor[];
+u32 CNavButton_vtable[9] = {(u32) &CNavButton_Dtor,        (u32) &CNavButton_DeletingDtor, (u32) &IActorStylus_Update,
+                            (u32) &CActorSprite_Draw,      (u32) &CActorSprite_DrawOam,    (u32) &CNavButton_OnTouchStart,
+                            (u32) &CNavButton_OnTouchMove, (u32) &CNavButton_OnTouchEnd,   (u32) &IActorStylus_OnClick};

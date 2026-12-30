@@ -3,26 +3,40 @@
 
 extern u8 data_021322a4[];
 extern u8 data_021322b0[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_0206bf98[];
-extern u8 func_0206bfb4[];
-extern u8 func_0206bfe4[];
-extern u8 func_0206c07c[];
-extern u8 func_0206c324[];
-extern u8 func_0206c358[];
-extern u8 func_0206c3c4[];
-extern u8 func_0206d8bc[];
-extern u8 func_0206d914[];
-extern u8 func_0206da38[];
-extern u8 func_0206e324[];
-extern u8 func_0206e328[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 GPMenu_CTabPockets_Dtor[];
+extern u8 GPMenu_CTabPockets_DeletingDtor[];
+extern u8 GPMenu_CPocketButton_Dtor[];
+extern u8 GPMenu_CPocketButton_DeletingDtor[];
+extern u8 GPMenu_CPocketButton_OnTouchEnd[];
+extern u8 GPMenu_CPocketButton_OnTouchMove[];
+extern u8 GPMenu_CPocketButton_OnTouchStart[];
+extern u8 GPMenu_CTabPockets_Update[];
+extern u8 GPMenu_CTabPockets_Close[];
+extern u8 GPMenu_CTabPockets_Open[];
+extern u8 GPMenu_CTabPockets_OnHide[];
+extern u8 GPMenu_CTabPockets_OnShow[];
 
-u32 data_0213232c[9]  = {(u32) &func_0206bf98, (u32) &func_0206bfb4, (u32) &func_0206e328,
-                         (u32) &func_0206e324, (u32) &func_0206da38, (u32) &func_0206d8bc,
-                         (u32) &func_0206d914, 0x00000000,           (u32) &data_021322b0};
-u32 data_02132350[11] = {(u32) &func_0206bfe4, (u32) &func_0206c07c, (u32) &func_02017454, (u32) &func_020168bc,
-                         (u32) &func_02015980, (u32) &func_0206c3c4, (u32) &func_0206c358, (u32) &func_0206c324,
-                         (u32) &func_02017224, 0x00000000,           (u32) &data_021322a4};
+u32 GPMenu_CTabPockets_vtable[9]    = {(u32) &GPMenu_CTabPockets_Dtor,
+                                       (u32) &GPMenu_CTabPockets_DeletingDtor,
+                                       (u32) &GPMenu_CTabPockets_OnShow,
+                                       (u32) &GPMenu_CTabPockets_OnHide,
+                                       (u32) &GPMenu_CTabPockets_Open,
+                                       (u32) &GPMenu_CTabPockets_Update,
+                                       (u32) &GPMenu_CTabPockets_Close,
+                                       0x00000000,
+                                       (u32) &data_021322b0};
+u32 GPMenu_CPocketButton_vtable[11] = {(u32) &GPMenu_CPocketButton_Dtor,
+                                       (u32) &GPMenu_CPocketButton_DeletingDtor,
+                                       (u32) &IActorStylus_Update,
+                                       (u32) &CActorSprite_Draw,
+                                       (u32) &CActorSprite_DrawOam,
+                                       (u32) &GPMenu_CPocketButton_OnTouchStart,
+                                       (u32) &GPMenu_CPocketButton_OnTouchMove,
+                                       (u32) &GPMenu_CPocketButton_OnTouchEnd,
+                                       (u32) &IActorStylus_OnClick,
+                                       0x00000000,
+                                       (u32) &data_021322a4};

@@ -4,7 +4,7 @@
 extern u8 data_0212fca8[];
 extern u8 data_0213266c[];
 extern u8 data_02133c68[];
-extern u8 data_02139040[];
+extern u8 VmiClassTypeInfo_vtable[];
 
-u32 data_02133c88[8] = {(u32) &data_02139040, (u32) &data_02133c68, 0x00000000,           0x00000002,
-                        (u32) &data_0213266c, 0x00000002,           (u32) &data_0212fca8, 0x00004C02};
+u32 data_02133c88[8] = {(u32) &VmiClassTypeInfo_vtable, (u32) &data_02133c68, 0x00000000,           0x00000002,
+                        (u32) &data_0213266c,           0x00000002,           (u32) &data_0212fca8, 0x00004C02};

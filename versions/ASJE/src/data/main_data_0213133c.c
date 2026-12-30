@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_02031b44[];
-extern u8 func_02031b74[];
-extern u8 func_02031bac[];
-extern u8 func_020342b0[];
-extern u8 func_02034770[];
-extern u8 func_02034968[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CBasePlayerController_Dtor[];
+extern u8 CBasePlayerController_DeletingDtor[];
+extern u8 CBasePlayerController_GetParams[];
+extern u8 CBasePlayerController_OnMessage[];
+extern u8 CBasePlayerController_Update[];
+extern u8 CBasePlayerController_SetParams[];
 
-u32 data_0213133c[8] = {(u32) &func_02031b44, (u32) &func_02031b74, (u32) &func_02034770, (u32) &func_02034968,
-                        (u32) &func_02031bac, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_020342b0};
+u32 CBasePlayerController_vtable[8] = {(u32) &CBasePlayerController_Dtor,      (u32) &CBasePlayerController_DeletingDtor,
+                                       (u32) &CBasePlayerController_Update,    (u32) &CBasePlayerController_SetParams,
+                                       (u32) &CBasePlayerController_GetParams, (u32) &CController_OnDeactivate,
+                                       (u32) &CController_OnActivate,          (u32) &CBasePlayerController_OnMessage};

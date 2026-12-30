@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_02142d00[2];
-u32 data_02142d08[10];
+u32 gSoundDeclick[10];

@@ -52,50 +52,50 @@ src/data/ov001_rodata_0214acb0.c:
     complete
     .rodata     start:0x0214acb0 end:0x0214acb4
 
-src/auto/func_ov001_0214967c.c:
+src/menu-ui/CBuildMenu_DeletingDtor.c:
     complete
     .text       start:0x0214967c end:0x021496ac
 
-src/auto/func_ov001_021497dc.cpp:
+src/menu-ui/CBuildMenu_CreateButtons.cpp:
     complete
     .text       start:0x021497dc end:0x02149960
 
-src/auto/func_ov001_02149e3c.c:
+src/menu-ui/CBuildMenu_ShowConfirm.c:
     complete
     .text       start:0x02149e3c end:0x02149fc8
 
-src/auto/func_ov001_0214a6c4.cpp:
+src/menu-ui/CBuildMenu_Stop.cpp:
     complete
     .text       start:0x0214a6c4 end:0x0214a780
 
-src/auto/func_ov001_0214a780.c:
+src/menu-ui/CBuildMenu_Update.c:
     complete
     .text       start:0x0214a780 end:0x0214a818
 
-src/auto/func_ov001_0214aba4.c:
+src/menu-ui/CBuildMenu_Ctor.c:
     complete
     .text       start:0x0214aba4 end:0x0214ac10
 
-src/auto/func_ov001_02149660.c:
+src/menu-ui/CBuildMenu_Dtor.c:
     complete
     .text       start:0x02149660 end:0x0214967c
 
-src/auto/func_ov001_0214a49c.c:
+src/menu-ui/CBuildMenu_ShowRoomList.c:
     complete
     .text       start:0x0214a49c end:0x0214a6c4
 
-src/auto/func_ov001_0214a818.cpp:
+src/menu-ui/CBuildMenu_Start.cpp:
     complete
     .text       start:0x0214a818 end:0x0214aba4
 
-src/auto/func_ov001_02149fc8.c:
+src/menu-ui/CBuildMenu_UpdateRoomList.c:
     complete
     .text       start:0x02149fc8 end:0x0214a49c
 
-src/auto/func_ov001_02149960.c:
+src/hotel/CBuildMenu_UpdateConfirm.c:
     complete
     .text       start:0x02149960 end:0x02149e3c
 
-src/auto/func_ov001_021496ac.c:
+src/hotel/CBuildMenu_BuildRoomList.c:
     complete
     .text       start:0x021496ac end:0x021497dc

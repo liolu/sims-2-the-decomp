@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_0202c358[];
-extern u8 func_0202c360[];
-extern u8 func_0202c4d4[];
-extern u8 func_0202c510[];
-extern u8 func_0202c520[];
-extern u8 func_0202c56c[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CDecorativeController_GetParams[];
+extern u8 CDecorativeController_OnMessage[];
+extern u8 CDecorativeController_Update[];
+extern u8 CDecorativeController_SetParams[];
+extern u8 CDecorativeController_DeletingDtor[];
+extern u8 CDecorativeController_Dtor[];
 
-u32 data_02130ddc[8] = {(u32) &func_0202c56c, (u32) &func_0202c520, (u32) &func_0202c4d4, (u32) &func_0202c510,
-                        (u32) &func_0202c358, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202c360};
+u32 CDecorativeController_vtable[8] = {(u32) &CDecorativeController_Dtor,      (u32) &CDecorativeController_DeletingDtor,
+                                       (u32) &CDecorativeController_Update,    (u32) &CDecorativeController_SetParams,
+                                       (u32) &CDecorativeController_GetParams, (u32) &CController_OnDeactivate,
+                                       (u32) &CController_OnActivate,          (u32) &CDecorativeController_OnMessage};

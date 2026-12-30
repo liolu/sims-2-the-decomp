@@ -1,11 +1,11 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02053f4c[];
-extern u8 func_02053f68[];
-extern u8 func_020540fc[];
-extern u8 func_02054100[];
-extern u8 func_020544ec[];
+extern u8 CBGDisplayMenu_Dtor[];
+extern u8 CBGDisplayMenu_DeletingDtor[];
+extern u8 CBGDisplayMenu_Stop[];
+extern u8 CBGDisplayMenu_Update[];
+extern u8 CBGDisplayMenu_Start[];
 
-u32 data_02131930[5] = {(u32) &func_02053f4c, (u32) &func_02053f68, (u32) &func_020544ec, (u32) &func_02054100,
-                        (u32) &func_020540fc};
+u32 CBGDisplayMenu_vtable[5] = {(u32) &CBGDisplayMenu_Dtor, (u32) &CBGDisplayMenu_DeletingDtor, (u32) &CBGDisplayMenu_Start,
+                                (u32) &CBGDisplayMenu_Update, (u32) &CBGDisplayMenu_Stop};

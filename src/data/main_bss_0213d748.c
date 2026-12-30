@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_0213d748[3];
-u32 data_0213d754[14];
+u32 gRoomLights[14];

@@ -1,11 +1,11 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02015978[];
-extern u8 func_020168b4[];
-extern u8 func_ov010_02152180[];
-extern u8 func_ov010_021521a4[];
-extern u8 func_ov010_02152238[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 CMooGooActor_Dtor[];
+extern u8 CMooGooActor_DeletingDtor[];
+extern u8 CMooGooActor_Update[];
 
-u32 data_ov010_02152994[5] = {(u32) &func_ov010_02152180, (u32) &func_ov010_021521a4, (u32) &func_ov010_02152238,
-                              (u32) &func_020168b4, (u32) &func_02015978};
+u32 CMooGooActor_vtable[5] = {(u32) &CMooGooActor_Dtor, (u32) &CMooGooActor_DeletingDtor, (u32) &CMooGooActor_Update,
+                              (u32) &CActorSprite_Draw, (u32) &CActorSprite_DrawOam};

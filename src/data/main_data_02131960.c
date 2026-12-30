@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_020482a0[];
-extern u8 func_020482bc[];
-extern u8 func_020482ec[];
-extern u8 func_020482f0[];
-extern u8 func_020482f4[];
-u32 data_02131960[5] = {(u32) &func_020482a0, (u32) &func_020482bc, (u32) &func_020482ec, (u32) &func_020482f0,
-                        (u32) &func_020482f4};
+extern u8 CInvalidMenu_Dtor[];
+extern u8 CInvalidMenu_DeletingDtor[];
+extern u8 CInvalidMenu_Start[];
+extern u8 CInvalidMenu_Update[];
+extern u8 CInvalidMenu_Stop[];
+u32 CInvalidMenu_vtable[5] = {(u32) &CInvalidMenu_Dtor, (u32) &CInvalidMenu_DeletingDtor, (u32) &CInvalidMenu_Start,
+                              (u32) &CInvalidMenu_Update, (u32) &CInvalidMenu_Stop};

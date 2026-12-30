@@ -1,9 +1,9 @@
-func_ov004_02149660 kind:function(arm,size=0x1c) addr:0x02149660
-func_ov004_0214967c kind:function(arm,size=0x30) addr:0x0214967c
-func_ov004_021496ac kind:function(arm,size=0xc8) addr:0x021496ac
-func_ov004_02149774 kind:function(arm,size=0x268) addr:0x02149774
-func_ov004_021499dc kind:function(arm,size=0x3d0) addr:0x021499dc
-func_ov004_02149dac kind:function(arm,size=0x478) addr:0x02149dac
+CCheckInMenu_Dtor kind:function(arm,size=0x1c) addr:0x02149660
+CCheckInMenu_DeletingDtor kind:function(arm,size=0x30) addr:0x0214967c
+CCheckInMenu_Stop kind:function(arm,size=0xc8) addr:0x021496ac
+CCheckInMenu_DrawText kind:function(arm,size=0x268) addr:0x02149774
+CCheckInMenu_Update kind:function(arm,size=0x3d0) addr:0x021499dc
+CCheckInMenu_Start kind:function(arm,size=0x478) addr:0x02149dac
 data_ov004_0214a224 kind:data(any) addr:0x0214a224
 data_ov004_0214a22c kind:data(any) addr:0x0214a22c
 data_ov004_0214a234 kind:data(any) addr:0x0214a234
@@ -14,4 +14,4 @@ data_ov004_0214a250 kind:data(any) addr:0x0214a250
 data_ov004_0214a258 kind:data(any) addr:0x0214a258
 data_ov004_0214a260 kind:data(any) addr:0x0214a260
 data_ov004_0214a26c kind:data(any) addr:0x0214a26c
-data_ov004_0214a284 kind:data(any) addr:0x0214a284
+CCheckInMenu_vtable kind:data(any) addr:0x0214a284

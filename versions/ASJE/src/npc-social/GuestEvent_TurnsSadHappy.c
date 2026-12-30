@@ -1,0 +1,11 @@
+/* compiler: 1.2/sp2p3 */
+#include "game.h"
+#include "m2c.h"
+
+M2C_UNK Npc_SetMood(s32, M2C_UNK, M2C_UNK);
+extern GameState *gState;
+
+/* Call from a happy guest (text 0x85F), who feels lonely; the function changes the mood to sad (3). */
+void GuestEvent_TurnsSadHappy(s32 caller) {
+    Npc_SetMood((0x2C * caller) + (((s32) gState) + 0x21DC), 3, 0);
+}

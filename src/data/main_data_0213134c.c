@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_02030428[];
-extern u8 func_02030420[];
-extern u8 func_02030d6c[];
-extern u8 data_02035e78[];
-extern u8 func_02030c84[];
-extern u8 func_02030b8c[];
-extern u8 func_02030d1c[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_0213134c[8] = {(u32) &func_02030d6c, (u32) &func_02030d1c, (u32) &func_02030b8c, (u32) &func_02030c84,
-                        (u32) &func_02030420, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_02030428};
+extern u8 CTVController_OnMessage[];
+extern u8 CTVController_GetParams[];
+extern u8 CTVController_Dtor[];
+extern u8 CTVController_SetParams[];
+extern u8 CTVController_Update[];
+extern u8 CTVController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CTVController_vtable[8] = {(u32) &CTVController_Dtor,      (u32) &CTVController_DeletingDtor,
+                               (u32) &CTVController_Update,    (u32) &CTVController_SetParams,
+                               (u32) &CTVController_GetParams, (u32) &CController_OnDeactivate,
+                               (u32) &CController_OnActivate,  (u32) &CTVController_OnMessage};

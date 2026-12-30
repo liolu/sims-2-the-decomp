@@ -31,11 +31,11 @@ const u32 data_ov010_02152798[1]  = {(u32) &data_ov010_021526c4};
 const u32 data_ov010_0215279c[11] = {0x00000030, (u32) &data_ov010_021526cc, 0x00000050, (u32) &data_ov010_021526d4,
                                      0x00000070, (u32) &data_ov010_021526e4, 0x00000090, (u32) &data_ov010_021526ec,
                                      0x000000B0, (u32) &data_ov010_021526f4, 0x000000D0};
-const u32 data_ov010_021527c8[12] = {0x2B3D2B30, 0x383D3830, 0x2B5D2B50, 0x385D3850, 0x2B7D2B70, 0x387D3870,
+const u32 gMooGooBetPositions[12] = {0x2B3D2B30, 0x383D3830, 0x2B5D2B50, 0x385D3850, 0x2B7D2B70, 0x387D3870,
                                      0x2B9D2B90, 0x389D3890, 0x2BBD2BB0, 0x38BD38B0, 0x2BDD2BD0, 0x38DD38D0};
 const u32 data_ov010_021527f8[14] = {0x000006B5, 0x00000002, 0x000006B7, 0x00000002, 0x000006B9, 0x00000003, 0x000006BC,
                                      0x00000001, 0x000006BD, 0x00000002, 0x000006BF, 0x00000002, 0x000006C1, 0x00000001};
-const u32 data_ov010_02152830[15] = {(u32) &data_ov010_021527f8,
+const u32 gMooGooHelpPages[15]    = {(u32) &data_ov010_021527f8,
                                      0x00320064,
                                      0x0A230019,
                                      0x00000000,

@@ -4,4 +4,4 @@
 u32 data_02138d5c[1];
 u32 data_02138d60[2];
 u32 data_02138d68[3];
-u32 data_02138d74[13];
+u32 gActorListsOther[13];

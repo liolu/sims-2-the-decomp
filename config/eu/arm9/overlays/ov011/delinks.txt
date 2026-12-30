@@ -28,26 +28,26 @@ src/data/ov011_rodata_0214a000.c:
     complete
     .rodata     start:0x0214a000 end:0x0214a014
 
-src/auto/func_ov011_02149b40.c:
+src/menu-ui/CNoteMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov011_02149f94.c:
+src/menu-ui/CNoteMenu_Ctor.c:
     complete
     .text       start:0x02149f94 end:0x02149ff8
 
-src/auto/func_ov011_02149c34.c:
+src/menu-ui/CNoteMenu_Update.c:
     complete
     .text       start:0x02149c34 end:0x02149cac
 
-src/auto/func_ov011_02149b5c.c:
+src/menu-ui/CNoteMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov011_02149b8c.cpp:
+src/menu-ui/CNoteMenu_Stop.cpp:
     complete
     .text       start:0x02149b8c end:0x02149c34
 
-src/auto/func_ov011_02149cac.cpp:
+src/menu-ui/CNoteMenu_Start.cpp:
     complete
     .text       start:0x02149cac end:0x02149f94

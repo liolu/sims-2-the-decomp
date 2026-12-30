@@ -1,9 +1,10 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020bc3a4[];
-extern u8 func_020be258[];
-extern u8 func_020be2d4[];
-extern u8 func_020be34c[];
+extern u8 CVRAMObject_IsLoaded[];
+extern u8 CVRAMImage_Unload[];
+extern u8 CVRAMImage_Reload[];
+extern u8 CVRAMImage_Load[];
 
-u32 data_02134fa0[4] = {(u32) &func_020bc3a4, (u32) &func_020be34c, (u32) &func_020be258, (u32) &func_020be2d4};
+u32 CVRAMImage_vtable[4] = {(u32) &CVRAMObject_IsLoaded, (u32) &CVRAMImage_Load, (u32) &CVRAMImage_Unload,
+                            (u32) &CVRAMImage_Reload};

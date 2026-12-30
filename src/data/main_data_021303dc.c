@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_0201cb38[];
-extern u8 func_0201cad0[];
-extern u8 data_02035e78[];
-extern u8 func_0201cb84[];
-extern u8 func_0201cb40[];
-extern u8 func_0201cb00[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021303dc[8] = {(u32) &func_0201cad0, (u32) &func_0201cb00, (u32) &func_0201cb40, (u32) &func_0201cb84,
-                        (u32) &func_0201cb38, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CActorFlagController_GetParams[];
+extern u8 CActorFlagController_Dtor[];
+extern u8 CActorFlagController_SetParams[];
+extern u8 CActorFlagController_Update[];
+extern u8 CActorFlagController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CActorFlagController_vtable[8] = {(u32) &CActorFlagController_Dtor,      (u32) &CActorFlagController_DeletingDtor,
+                                      (u32) &CActorFlagController_Update,    (u32) &CActorFlagController_SetParams,
+                                      (u32) &CActorFlagController_GetParams, (u32) &CController_OnDeactivate,
+                                      (u32) &CController_OnActivate,         (u32) &CController_OnMessage};

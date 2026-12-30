@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_02036330[];
-extern u8 func_02034f88[];
-extern u8 func_020363f4[];
-extern u8 data_02035e78[];
-extern u8 func_02036390[];
-extern u8 func_02036350[];
-extern u8 func_020363bc[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02131520[8] = {(u32) &func_020363f4, (u32) &func_020363bc, (u32) &func_02036350, (u32) &func_02036390,
-                        (u32) &func_02034f88, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_02036330};
+extern u8 CCrimeController_OnMessage[];
+extern u8 CCrimeController_GetParams[];
+extern u8 CCrimeController_Dtor[];
+extern u8 CCrimeController_SetParams[];
+extern u8 CCrimeController_Update[];
+extern u8 CCrimeController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CCrimeController_vtable[8] = {(u32) &CCrimeController_Dtor,      (u32) &CCrimeController_DeletingDtor,
+                                  (u32) &CCrimeController_Update,    (u32) &CCrimeController_SetParams,
+                                  (u32) &CCrimeController_GetParams, (u32) &CController_OnDeactivate,
+                                  (u32) &CController_OnActivate,     (u32) &CCrimeController_OnMessage};

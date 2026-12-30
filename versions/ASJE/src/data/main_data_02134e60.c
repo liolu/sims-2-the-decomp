@@ -2,12 +2,18 @@
 #include "m2c.h"
 
 extern u8 data_02134e38[];
-extern u8 func_020ac9b4[];
-extern u8 func_020ac9fc[];
-extern u8 func_020acc5c[];
-extern u8 func_020ace84[];
-extern u8 func_020acf1c[];
-extern u8 func_020ad160[];
+extern u8 CMusicSaveMenu_Dtor[];
+extern u8 CMusicSaveMenu_DeletingDtor[];
+extern u8 CMusicSaveMenu_OnPopupResult[];
+extern u8 CMusicSaveMenu_Stop[];
+extern u8 CMusicSaveMenu_Update[];
+extern u8 CMusicSaveMenu_Start[];
 
-u32 data_02134e60[8] = {(u32) &func_020ac9b4, (u32) &func_020ac9fc, (u32) &func_020ad160, (u32) &func_020acf1c,
-                        (u32) &func_020ace84, (u32) &func_020acc5c, 0xFFFFFFDC,           (u32) &data_02134e38};
+u32 CMusicSaveMenu_vtable[8] = {(u32) &CMusicSaveMenu_Dtor,
+                                (u32) &CMusicSaveMenu_DeletingDtor,
+                                (u32) &CMusicSaveMenu_Start,
+                                (u32) &CMusicSaveMenu_Update,
+                                (u32) &CMusicSaveMenu_Stop,
+                                (u32) &CMusicSaveMenu_OnPopupResult,
+                                0xFFFFFFDC,
+                                (u32) &data_02134e38};

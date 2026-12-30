@@ -32,34 +32,34 @@ src/data/ov015_rodata_0214a4c8.c:
     complete
     .rodata     start:0x0214a4c8 end:0x0214a4dc
 
-src/auto/func_ov015_02149660.c:
+src/conversation/CTextConversationMenu_Dtor.c:
     complete
     .text       start:0x02149660 end:0x0214967c
 
-src/auto/func_ov015_0214967c.c:
+src/conversation/CTextConversationMenu_DeletingDtor.c:
     complete
     .text       start:0x0214967c end:0x021496ac
 
-src/auto/func_ov015_02149c8c.cpp:
+src/conversation/CTextConversationMenu_Stop.cpp:
     complete
     .text       start:0x02149c8c end:0x02149cf0
 
-src/auto/func_ov015_02149ed4.cpp:
+src/conversation/CTextConversationMenu_Start.cpp:
     complete
     .text       start:0x02149ed4 end:0x0214a1a4
 
-src/auto/func_ov015_021496ac.c:
+src/conversation/CTextConversationMenu_TakeMetalBars.c:
     complete
     .text       start:0x021496ac end:0x021497f0
 
-src/auto/func_ov015_02149cf0.c:
+src/conversation/CTextConversationMenu_Update.c:
     complete
     .text       start:0x02149cf0 end:0x02149ed4
 
-src/auto/func_ov015_0214a1a4.cpp:
+src/conversation/CTextConversationMenu_Ctor.cpp:
     complete
     .text       start:0x0214a1a4 end:0x0214a4b8
 
-src/auto/func_ov015_021497f0.c:
+src/conversation/CTextConversationMenu_ShowNextLine.c:
     complete
     .text       start:0x021497f0 end:0x02149c8c

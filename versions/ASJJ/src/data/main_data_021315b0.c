@@ -1,11 +1,11 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02054c10[];
-extern u8 func_02054c2c[];
-extern u8 func_02054d70[];
-extern u8 func_02054db8[];
-extern u8 func_02055110[];
+extern u8 CCreditsMenu_Dtor[];
+extern u8 CCreditsMenu_DeletingDtor[];
+extern u8 CCreditsMenu_Stop[];
+extern u8 CCreditsMenu_Update[];
+extern u8 CCreditsMenu_Start[];
 
-u32 data_021315b0[5] = {(u32) &func_02054c10, (u32) &func_02054c2c, (u32) &func_02055110, (u32) &func_02054db8,
-                        (u32) &func_02054d70};
+u32 CCreditsMenu_vtable[5] = {(u32) &CCreditsMenu_Dtor, (u32) &CCreditsMenu_DeletingDtor, (u32) &CCreditsMenu_Start,
+                              (u32) &CCreditsMenu_Update, (u32) &CCreditsMenu_Stop};

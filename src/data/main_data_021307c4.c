@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_020263d8[];
-extern u8 func_020263d0[];
-extern u8 func_02026368[];
-extern u8 data_02035e78[];
-extern u8 func_02026890[];
-extern u8 func_02026470[];
-extern u8 func_02026398[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021307c4[8] = {(u32) &func_02026368, (u32) &func_02026398, (u32) &func_02026470, (u32) &func_02026890,
-                        (u32) &func_020263d0, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_020263d8};
+extern u8 CWaitForController_OnMessage[];
+extern u8 CWaitForController_GetParams[];
+extern u8 CWaitForController_Dtor[];
+extern u8 CWaitForController_SetParams[];
+extern u8 CWaitForController_Update[];
+extern u8 CWaitForController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CWaitForController_vtable[8] = {(u32) &CWaitForController_Dtor,      (u32) &CWaitForController_DeletingDtor,
+                                    (u32) &CWaitForController_Update,    (u32) &CWaitForController_SetParams,
+                                    (u32) &CWaitForController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CWaitForController_OnMessage};

@@ -2,8 +2,9 @@
 #include "m2c.h"
 
 extern u8 data_021319cc[];
-extern u8 func_0204efd8[];
-extern u8 func_0204effc[];
-extern u8 func_0204f1c0[];
+extern u8 CSimpleScroller_Dtor[];
+extern u8 CSimpleScroller_DeletingDtor[];
+extern u8 CSimpleScroller_OnVBlank[];
 
-u32 data_02131a10[5] = {(u32) &func_0204efd8, (u32) &func_0204effc, (u32) &func_0204f1c0, 0x00000000, (u32) &data_021319cc};
+u32 CSimpleScroller_vtable[5] = {(u32) &CSimpleScroller_Dtor, (u32) &CSimpleScroller_DeletingDtor,
+                                 (u32) &CSimpleScroller_OnVBlank, 0x00000000, (u32) &data_021319cc};

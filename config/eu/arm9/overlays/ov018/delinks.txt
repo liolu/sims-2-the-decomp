@@ -60,38 +60,38 @@ src/data/ov018_rodata_0214b828.c:
     complete
     .rodata     start:0x0214b828 end:0x0214b82c
 
-src/auto/func_ov018_02149b40.c:
+src/minigames/CWatergunMGMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov018_02149b8c.c:
+src/minigames/Watergun_IsTargetable.c:
     complete
     .text       start:0x02149b8c end:0x02149bc8
 
-src/auto/func_ov018_02149bc8.c:
+src/minigames/CWatergunMGMenu_Stop.c:
     complete
     .text       start:0x02149bc8 end:0x02149c7c
 
-src/auto/func_ov018_02149f9c.c:
+src/minigames/CWatergunMGMenu_PressButton.c:
     complete
     .text       start:0x02149f9c end:0x0214a0ac
 
-src/auto/func_ov018_02149e2c.c:
+src/minigames/CWatergunMGMenu_UpdateButtons.c:
     complete
     .text       start:0x02149e2c end:0x02149f9c
 
-src/auto/func_ov018_02149b5c.c:
+src/minigames/CWatergunMGMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov018_02149c7c.c:
+src/minigames/CWatergunMGMenu_ShowHelp.c:
     complete
     .text       start:0x02149c7c end:0x02149e2c
 
-src/auto/func_ov018_0214aec0.c:
+src/minigames/CWatergunMGMenu_Start.c:
     complete
     .text       start:0x0214aec0 end:0x0214b828
 
-src/auto/func_ov018_0214a0ac.cpp:
+src/minigames/CWatergunMGMenu_Update.cpp:
     complete
     .text       start:0x0214a0ac end:0x0214aec0

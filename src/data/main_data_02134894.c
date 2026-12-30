@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0208b230[];
-extern u8 func_0208b288[];
-extern u8 func_02098e8c[];
-extern u8 data_02035e78[];
-extern u8 func_02098fa0[];
-extern u8 func_02014e28[];
-extern u8 func_02098eb0[];
-extern u8 func_02098edc[];
-extern u8 func_02014e34[];
-extern u8 func_020211e8[];
-u32 data_02134894[8] = {(u32) &func_02098e8c, (u32) &func_02098eb0, (u32) &func_02014e28, (u32) &func_02098fa0,
-                        (u32) &func_0208b288, (u32) &func_02098edc, (u32) &func_02014e34, (u32) &func_0208b230};
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 CInteractableSkillpoint_Dtor[];
+extern u8 CInteractableSkillpoint_GetActionText[];
+extern u8 IInteractable_GetIcon[];
+extern u8 CInteractableSkillpoint_DeletingDtor[];
+extern u8 CInteractableSkillpoint_DoAction[];
+extern u8 IInteractable_OnStylusTap[];
+u32 CInteractableSkillpoint_vtable[8] = {(u32) &CInteractableSkillpoint_Dtor,  (u32) &CInteractableSkillpoint_DeletingDtor,
+                                         (u32) &IInteractable_GetIcon,         (u32) &CInteractableSkillpoint_GetActionText,
+                                         (u32) &IInteractable_IsActionEnabled, (u32) &CInteractableSkillpoint_DoAction,
+                                         (u32) &IInteractable_OnStylusTap,     (u32) &IInteractable_GetDefinition};

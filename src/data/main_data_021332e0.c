@@ -35,7 +35,7 @@ extern u8 data_02122728[];
 extern u8 data_02122754[];
 extern u8 data_02122780[];
 
-u32 data_021332e0[33] = {
+u32 gRoomModelTable[33] = {
     (u32) &data_021223d0, (u32) &data_0212252c, (u32) &data_021226d0, (u32) &data_02122574, (u32) &data_02122598,
     (u32) &data_02122780, (u32) &data_02122754, (u32) &data_02122440, (u32) &data_02122604, (u32) &data_02122478,
     (u32) &data_02122328, (u32) &data_02122344, (u32) &data_021226a4, (u32) &data_0212249c, (u32) &data_021224c0,

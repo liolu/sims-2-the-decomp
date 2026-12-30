@@ -19,8 +19,14 @@ original.
 Each version is a complete project, with its own `config/`, `src/` and `tools/`. How the USA and Japanese versions were
 made from the European one: [`versions/README.md`](versions/README.md).
 
-"100 %" means byte-identical, not finished: many functions still have raw names and code to clean up, and a small part is
-kept in assembly.
+"100 %" means byte-identical, not finished: every function has a name, a role comment and a folder by
+category; the structures are in `include/game.h` and `include/classes.h`. Some members are still unknown (`unk_XX`,
+`M2C_FIELD`) and a small part is kept in assembly.
+
+## Modding
+
+In French: [modding guide](docs/modding.fr.md) and [all the functions by category](docs/fonctions/README.md), with addresses and
+mod recipes. Other versions: [USA](versions/ASJE/docs/fonctions/README.md), [Japan](versions/ASJJ/docs/fonctions/README.md).
 
 ## Build
 

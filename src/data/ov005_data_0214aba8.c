@@ -1,7 +1,7 @@
 #include "m2c.h"
-extern u8 func_ov005_02149b40[];
-extern u8 func_ov005_0214a1cc[];
-extern u8 func_ov005_02149b5c[];
-extern u8 func_ov005_02149c50[];
-u32 data_ov005_0214aba8[4] = {(u32) &func_ov005_02149b40, (u32) &func_ov005_02149b5c, (u32) &func_ov005_0214a1cc,
-                              (u32) &func_ov005_02149c50};
+extern u8 CHotelMusicMenu_Dtor[];
+extern u8 CHotelMusicMenu_Start[];
+extern u8 CHotelMusicMenu_DeletingDtor[];
+extern u8 CHotelMusicMenu_Update[];
+u32 CHotelMusicMenu_vtable[4] = {(u32) &CHotelMusicMenu_Dtor, (u32) &CHotelMusicMenu_DeletingDtor,
+                                 (u32) &CHotelMusicMenu_Start, (u32) &CHotelMusicMenu_Update};

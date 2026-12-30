@@ -1,14 +1,17 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0208b230[];
-extern u8 func_0208d724[];
-extern u8 func_0208d2f8[];
-extern u8 data_02035e78[];
-extern u8 func_0208d74c[];
-extern u8 func_02014e28[];
-extern u8 func_0208d328[];
-extern u8 func_0208d360[];
-extern u8 func_02014e34[];
-extern u8 func_020211e8[];
-u32 data_02133770[8] = {(u32) &func_0208d2f8, (u32) &func_0208d328, (u32) &func_02014e28, (u32) &func_0208d74c,
-                        (u32) &func_0208d724, (u32) &func_0208d360, (u32) &func_02014e34, (u32) &func_0208b230};
+extern u8 IInteractable_GetDefinition[];
+extern u8 CInteractableCountable_IsActionEnabled[];
+extern u8 CInteractableCountable_Dtor[];
+extern u8 CInteractableCountable_GetActionText[];
+extern u8 IInteractable_GetIcon[];
+extern u8 CInteractableCountable_DeletingDtor[];
+extern u8 CInteractableCountable_DoAction[];
+extern u8 IInteractable_OnStylusTap[];
+u32 CInteractableCountable_vtable[8] = {(u32) &CInteractableCountable_Dtor,
+                                        (u32) &CInteractableCountable_DeletingDtor,
+                                        (u32) &IInteractable_GetIcon,
+                                        (u32) &CInteractableCountable_GetActionText,
+                                        (u32) &CInteractableCountable_IsActionEnabled,
+                                        (u32) &CInteractableCountable_DoAction,
+                                        (u32) &IInteractable_OnStylusTap,
+                                        (u32) &IInteractable_GetDefinition};

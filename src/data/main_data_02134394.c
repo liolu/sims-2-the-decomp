@@ -1,14 +1,14 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0208b230[];
-extern u8 func_0208b288[];
-extern u8 func_02094c38[];
-extern u8 data_02035e78[];
-extern u8 func_0208b338[];
-extern u8 func_02014e28[];
-extern u8 func_02094c5c[];
-extern u8 func_02094c88[];
-extern u8 func_02014e34[];
-extern u8 func_020211e8[];
-u32 data_02134394[8] = {(u32) &func_02094c38, (u32) &func_02094c5c, (u32) &func_02014e28, (u32) &func_0208b338,
-                        (u32) &func_0208b288, (u32) &func_02094c88, (u32) &func_02014e34, (u32) &func_0208b230};
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 CInteractableMoogooMonkey_Dtor[];
+extern u8 IInteractable_GetActionText[];
+extern u8 IInteractable_GetIcon[];
+extern u8 CInteractableMoogooMonkey_DeletingDtor[];
+extern u8 CInteractableMoogooMonkey_DoAction[];
+extern u8 IInteractable_OnStylusTap[];
+u32 CInteractableMoogooMonkey_vtable[8] = {
+    (u32) &CInteractableMoogooMonkey_Dtor, (u32) &CInteractableMoogooMonkey_DeletingDtor,
+    (u32) &IInteractable_GetIcon,          (u32) &IInteractable_GetActionText,
+    (u32) &IInteractable_IsActionEnabled,  (u32) &CInteractableMoogooMonkey_DoAction,
+    (u32) &IInteractable_OnStylusTap,      (u32) &IInteractable_GetDefinition};

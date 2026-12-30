@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_020388f4[];
-extern u8 func_02038510[];
-extern u8 func_020384a8[];
-extern u8 data_02035e78[];
-extern u8 func_020389b8[];
-extern u8 func_020389b4[];
-extern u8 func_020384d8[];
-extern u8 func_02018664[];
-extern u8 func_02038518[];
-extern u8 func_020211e8[];
-u32 data_02131654[8] = {(u32) &func_020384a8, (u32) &func_020384d8, (u32) &func_020389b4, (u32) &func_020389b8,
-                        (u32) &func_02038510, (u32) &func_02018664, (u32) &func_02038518, (u32) &func_020388f4};
+extern u8 CUseFridgeController_OnMessage[];
+extern u8 CUseFridgeController_GetParams[];
+extern u8 CUseFridgeController_Dtor[];
+extern u8 CUseFridgeController_SetParams[];
+extern u8 CUseFridgeController_Update[];
+extern u8 CUseFridgeController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CUseFridgeController_OnActivate[];
+u32 CUseFridgeController_vtable[8] = {(u32) &CUseFridgeController_Dtor,       (u32) &CUseFridgeController_DeletingDtor,
+                                      (u32) &CUseFridgeController_Update,     (u32) &CUseFridgeController_SetParams,
+                                      (u32) &CUseFridgeController_GetParams,  (u32) &CController_OnDeactivate,
+                                      (u32) &CUseFridgeController_OnActivate, (u32) &CUseFridgeController_OnMessage};

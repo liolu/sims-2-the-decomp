@@ -4,45 +4,72 @@
 extern u8 data_0212ff70[];
 extern u8 data_0212ff84[];
 extern u8 data_02131844[];
-extern u8 func_0204529c[];
-extern u8 func_020452b4[];
-extern u8 func_020452cc[];
-extern u8 func_020453c0[];
-extern u8 func_0204542c[];
-extern u8 func_02045554[];
-extern u8 func_02045570[];
-extern u8 func_020455ac[];
-extern u8 func_02045634[];
-extern u8 func_020456b0[];
-extern u8 func_020456d8[];
-extern u8 func_02045740[];
-extern u8 func_02045770[];
-extern u8 func_0204581c[];
-extern u8 func_02045924[];
-extern u8 func_02045958[];
-extern u8 func_02045a4c[];
-extern u8 func_02045b30[];
-extern u8 func_02045b8c[];
-extern u8 func_02045be8[];
-extern u8 func_02045c3c[];
-extern u8 func_02045d98[];
-extern u8 func_02045e70[];
-extern u8 func_02045eec[];
-extern u8 func_02045f94[];
-extern u8 func_02045fa0[];
-extern u8 func_02045fe4[];
-extern u8 func_0204605c[];
-extern u8 func_02046084[];
-extern u8 func_020460dc[];
-extern u8 func_02046118[];
+extern u8 Screen_SetMainBrightness[];
+extern u8 Screen_SetSubBrightness[];
+extern u8 CListManager_CountNodes[];
+extern u8 CListManager_InitNodeBlock[];
+extern u8 CListManager_Grow[];
+extern u8 CListManager_GetPrev[];
+extern u8 CListManager_GetNext[];
+extern u8 CListManager_Clear[];
+extern u8 CListManager_UnlinkNode[];
+extern u8 CListManager_RemoveNode[];
+extern u8 CListManager_Remove[];
+extern u8 CListManager_Find[];
+extern u8 CListManager_AddHead[];
+extern u8 CListManager_Add[];
+extern u8 CListManager_DeletingDtor[];
+extern u8 CListManager_Dtor[];
+extern u8 CListManagerParallel_CountNodes[];
+extern u8 CListManagerParallel_GetPrev[];
+extern u8 CListManagerParallel_GetNext[];
+extern u8 CListManagerParallel_FindParallel[];
+extern u8 CListManagerParallel_UnlinkNode[];
+extern u8 CListManagerParallel_InsertParallel[];
+extern u8 CListManagerParallel_InitNodeBlock[];
+extern u8 CListManagerParallel_Grow[];
+extern u8 CListManagerParallel_ClearCounters[];
+extern u8 CListManagerParallel_Remove[];
+extern u8 CListManagerParallel_Clear[];
+extern u8 CListManagerParallel_AddParallel[];
+extern u8 CListManagerParallel_Add[];
+extern u8 CListManagerParallel_DeletingDtor[];
+extern u8 CListManagerParallel_Dtor[];
 
-u32 data_02131780[4]  = {(u32) &func_0204529c, (u32) &func_020452b4, 0x00000000, (u32) &data_0212ff70};
-u32 data_02131790[16] = {(u32) &func_02045958, (u32) &func_02045924, (u32) &func_0204581c, (u32) &func_020456d8,
-                         (u32) &func_020456b0, (u32) &func_02045770, (u32) &func_02045740, (u32) &func_020455ac,
-                         (u32) &func_02045570, (u32) &func_02045554, (u32) &func_02045634, (u32) &func_0204542c,
-                         (u32) &func_020453c0, (u32) &func_020452cc, 0x00000000,           (u32) &data_0212ff84};
-u32 data_021317d0[20] = {(u32) &func_02046118, (u32) &func_020460dc, (u32) &func_02046084, (u32) &func_02045fa0,
-                         (u32) &func_020456b0, (u32) &func_02045770, (u32) &func_02045740, (u32) &func_02045fe4,
-                         (u32) &func_02045b8c, (u32) &func_02045b30, (u32) &func_02045c3c, (u32) &func_02045eec,
-                         (u32) &func_02045e70, (u32) &func_02045a4c, (u32) &func_0204605c, (u32) &func_02045f94,
-                         (u32) &func_02045be8, (u32) &func_02045d98, 0x00000000,           (u32) &data_02131844};
+u32 data_02131780[4] = {(u32) &Screen_SetMainBrightness, (u32) &Screen_SetSubBrightness, 0x00000000, (u32) &data_0212ff70};
+u32 CListManager_vtable[16]         = {(u32) &CListManager_Dtor,
+                                       (u32) &CListManager_DeletingDtor,
+                                       (u32) &CListManager_Add,
+                                       (u32) &CListManager_Remove,
+                                       (u32) &CListManager_RemoveNode,
+                                       (u32) &CListManager_AddHead,
+                                       (u32) &CListManager_Find,
+                                       (u32) &CListManager_Clear,
+                                       (u32) &CListManager_GetNext,
+                                       (u32) &CListManager_GetPrev,
+                                       (u32) &CListManager_UnlinkNode,
+                                       (u32) &CListManager_Grow,
+                                       (u32) &CListManager_InitNodeBlock,
+                                       (u32) &CListManager_CountNodes,
+                                       0x00000000,
+                                       (u32) &data_0212ff84};
+u32 CListManagerParallel_vtable[20] = {(u32) &CListManagerParallel_Dtor,
+                                       (u32) &CListManagerParallel_DeletingDtor,
+                                       (u32) &CListManagerParallel_Add,
+                                       (u32) &CListManagerParallel_Remove,
+                                       (u32) &CListManager_RemoveNode,
+                                       (u32) &CListManager_AddHead,
+                                       (u32) &CListManager_Find,
+                                       (u32) &CListManagerParallel_Clear,
+                                       (u32) &CListManagerParallel_GetNext,
+                                       (u32) &CListManagerParallel_GetPrev,
+                                       (u32) &CListManagerParallel_UnlinkNode,
+                                       (u32) &CListManagerParallel_Grow,
+                                       (u32) &CListManagerParallel_InitNodeBlock,
+                                       (u32) &CListManagerParallel_CountNodes,
+                                       (u32) &CListManagerParallel_AddParallel,
+                                       (u32) &CListManagerParallel_ClearCounters,
+                                       (u32) &CListManagerParallel_FindParallel,
+                                       (u32) &CListManagerParallel_InsertParallel,
+                                       0x00000000,
+                                       (u32) &data_02131844};

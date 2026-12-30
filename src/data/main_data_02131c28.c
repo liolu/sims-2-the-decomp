@@ -3,23 +3,32 @@
 
 extern u8 data_02131b24[];
 extern u8 data_02131ca4[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_0201721c[];
-extern u8 func_02017220[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_02055448[];
-extern u8 func_020555d8[];
-extern u8 func_02055604[];
-extern u8 func_02055608[];
-extern u8 func_0205626c[];
-extern u8 func_020562ac[];
-extern u8 func_020562e4[];
-extern u8 func_020562f8[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnTouchEnd[];
+extern u8 IActorStylus_OnTouchMove[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 CArtButton_Dtor[];
+extern u8 CArtButton_DeletingDtor[];
+extern u8 IOptionPage_Update[];
+extern u8 CArtButton_OnTouchStart[];
+extern u8 IOptionPage_DeletingDtor[];
+extern u8 IOptionPage_Dtor[];
+extern u8 IOptionPage_Close[];
+extern u8 IOptionPage_Open[];
 
-u32 data_02131c28[7]  = {(u32) &func_020562ac, (u32) &func_0205626c, (u32) &func_020562f8, (u32) &func_020562e4,
-                         (u32) &func_02055604, 0x00000000,           (u32) &data_02131b24};
-u32 data_02131c44[11] = {(u32) &func_02055448, (u32) &func_020555d8, (u32) &func_02017454, (u32) &func_020168bc,
-                         (u32) &func_02015980, (u32) &func_02055608, (u32) &func_02017220, (u32) &func_0201721c,
-                         (u32) &func_02017224, 0x00000000,           (u32) &data_02131ca4};
+u32 IOptionPage_vtable[7] = {(u32) &IOptionPage_Dtor,  (u32) &IOptionPage_DeletingDtor, (u32) &IOptionPage_Open,
+                             (u32) &IOptionPage_Close, (u32) &IOptionPage_Update,       0x00000000,
+                             (u32) &data_02131b24};
+u32 CArtButton_vtable[11] = {(u32) &CArtButton_Dtor,
+                             (u32) &CArtButton_DeletingDtor,
+                             (u32) &IActorStylus_Update,
+                             (u32) &CActorSprite_Draw,
+                             (u32) &CActorSprite_DrawOam,
+                             (u32) &CArtButton_OnTouchStart,
+                             (u32) &IActorStylus_OnTouchMove,
+                             (u32) &IActorStylus_OnTouchEnd,
+                             (u32) &IActorStylus_OnClick,
+                             0x00000000,
+                             (u32) &data_02131ca4};

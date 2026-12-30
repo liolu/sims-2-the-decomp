@@ -1,14 +1,14 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0208dcdc[];
-extern u8 func_0208b288[];
-extern u8 func_0208d848[];
-extern u8 data_02035e78[];
-extern u8 func_0208b338[];
-extern u8 func_02014e28[];
-extern u8 func_0208d86c[];
-extern u8 func_0208d898[];
-extern u8 func_02014e34[];
-extern u8 func_020211e8[];
-u32 data_021337c0[8] = {(u32) &func_0208d848, (u32) &func_0208d86c, (u32) &func_02014e28, (u32) &func_0208b338,
-                        (u32) &func_0208b288, (u32) &func_0208d898, (u32) &func_02014e34, (u32) &func_0208dcdc};
+extern u8 CInteractableAlienAutopsy_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 CInteractableAlienAutopsy_Dtor[];
+extern u8 IInteractable_GetActionText[];
+extern u8 IInteractable_GetIcon[];
+extern u8 CInteractableAlienAutopsy_DeletingDtor[];
+extern u8 CInteractableAlienAutopsy_DoAction[];
+extern u8 IInteractable_OnStylusTap[];
+u32 CInteractableAlienAutopsy_vtable[8] = {
+    (u32) &CInteractableAlienAutopsy_Dtor, (u32) &CInteractableAlienAutopsy_DeletingDtor,
+    (u32) &IInteractable_GetIcon,          (u32) &IInteractable_GetActionText,
+    (u32) &IInteractable_IsActionEnabled,  (u32) &CInteractableAlienAutopsy_DoAction,
+    (u32) &IInteractable_OnStylusTap,      (u32) &CInteractableAlienAutopsy_GetDefinition};

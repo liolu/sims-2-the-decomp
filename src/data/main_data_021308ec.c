@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_020271f8[];
-extern u8 func_020271f0[];
-extern u8 func_02027188[];
-extern u8 data_02035e78[];
-extern u8 func_02027244[];
-extern u8 func_02027218[];
-extern u8 func_020271b8[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021308ec[8] = {(u32) &func_02027188, (u32) &func_020271b8, (u32) &func_02027218, (u32) &func_02027244,
-                        (u32) &func_020271f0, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_020271f8};
+extern u8 CSocialController_OnMessage[];
+extern u8 CSocialController_GetParams[];
+extern u8 CSocialController_Dtor[];
+extern u8 CSocialController_SetParams[];
+extern u8 CSocialController_Update[];
+extern u8 CSocialController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CSocialController_vtable[8] = {(u32) &CSocialController_Dtor,      (u32) &CSocialController_DeletingDtor,
+                                   (u32) &CSocialController_Update,    (u32) &CSocialController_SetParams,
+                                   (u32) &CSocialController_GetParams, (u32) &CController_OnDeactivate,
+                                   (u32) &CController_OnActivate,      (u32) &CSocialController_OnMessage};

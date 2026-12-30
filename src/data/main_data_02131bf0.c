@@ -2,11 +2,12 @@
 #include "m2c.h"
 
 extern u8 data_02131b48[];
-extern u8 func_0205558c[];
-extern u8 func_020555a8[];
-extern u8 func_0205630c[];
-extern u8 func_020563cc[];
-extern u8 func_02056554[];
+extern u8 COptionsMenu_Dtor[];
+extern u8 COptionsMenu_DeletingDtor[];
+extern u8 COptionsMenu_Stop[];
+extern u8 COptionsMenu_Update[];
+extern u8 COptionsMenu_Start[];
 
-u32 data_02131bf0[7] = {(u32) &func_0205558c, (u32) &func_020555a8, (u32) &func_02056554, (u32) &func_020563cc,
-                        (u32) &func_0205630c, 0x00000000,           (u32) &data_02131b48};
+u32 COptionsMenu_vtable[7] = {(u32) &COptionsMenu_Dtor,   (u32) &COptionsMenu_DeletingDtor, (u32) &COptionsMenu_Start,
+                              (u32) &COptionsMenu_Update, (u32) &COptionsMenu_Stop,         0x00000000,
+                              (u32) &data_02131b48};

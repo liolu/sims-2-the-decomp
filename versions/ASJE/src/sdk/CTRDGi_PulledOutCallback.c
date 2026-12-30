@@ -1,0 +1,24 @@
+/* compiler: 1.2/sp2p3 */
+#include "m2c.h"
+
+M2C_UNK CTRDG_TerminateForPulledOut();
+M2C_UNK OS_Terminate();
+extern s32 (*data_021493ec)();
+
+/* Library function: PXI callback telling that the GBA cartridge was pulled out. */
+void CTRDGi_PulledOutCallback(s32 tag, s32 data) {
+    s32 var_r0;
+
+    if ((data & 0x3F) == 0x11) {
+        var_r0 = 0;
+        if (data_021493ec != NULL) {
+            var_r0 = data_021493ec();
+        }
+        if (var_r0 == 0) {
+            return;
+        }
+        CTRDG_TerminateForPulledOut();
+        return;
+    }
+    OS_Terminate();
+}

@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_0201ddc4[];
-extern u8 func_0201dd5c[];
-extern u8 data_02035e78[];
-extern u8 func_0201e0e8[];
-extern u8 func_0201de14[];
-extern u8 func_0201dd8c[];
-extern u8 func_02018664[];
-extern u8 func_0201ddcc[];
-extern u8 func_020211e8[];
-u32 data_0213055c[8] = {(u32) &func_0201dd5c, (u32) &func_0201dd8c, (u32) &func_0201de14, (u32) &func_0201e0e8,
-                        (u32) &func_0201ddc4, (u32) &func_02018664, (u32) &func_0201ddcc, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CScaleController_GetParams[];
+extern u8 CScaleController_Dtor[];
+extern u8 CScaleController_SetParams[];
+extern u8 CScaleController_Update[];
+extern u8 CScaleController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CScaleController_OnActivate[];
+u32 CScaleController_vtable[8] = {(u32) &CScaleController_Dtor,       (u32) &CScaleController_DeletingDtor,
+                                  (u32) &CScaleController_Update,     (u32) &CScaleController_SetParams,
+                                  (u32) &CScaleController_GetParams,  (u32) &CController_OnDeactivate,
+                                  (u32) &CScaleController_OnActivate, (u32) &CController_OnMessage};

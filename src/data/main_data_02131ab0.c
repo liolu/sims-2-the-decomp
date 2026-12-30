@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_02054a00[];
-extern u8 func_02054a1c[];
-extern u8 func_02054f00[];
-extern u8 func_02054ba8[];
-extern u8 func_02054b60[];
-u32 data_02131ab0[5] = {(u32) &func_02054a00, (u32) &func_02054a1c, (u32) &func_02054f00, (u32) &func_02054ba8,
-                        (u32) &func_02054b60};
+extern u8 CCreditsMenu_Dtor[];
+extern u8 CCreditsMenu_DeletingDtor[];
+extern u8 CCreditsMenu_Start[];
+extern u8 CCreditsMenu_Update[];
+extern u8 CCreditsMenu_Stop[];
+u32 CCreditsMenu_vtable[5] = {(u32) &CCreditsMenu_Dtor, (u32) &CCreditsMenu_DeletingDtor, (u32) &CCreditsMenu_Start,
+                              (u32) &CCreditsMenu_Update, (u32) &CCreditsMenu_Stop};

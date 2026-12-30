@@ -2,18 +2,24 @@
 #include "m2c.h"
 
 extern u8 data_ov008_0214b0d0[];
-extern u8 func_ov008_02149b40[];
-extern u8 func_ov008_02149bb0[];
-extern u8 func_ov008_0214a2e4[];
-extern u8 func_ov008_0214a428[];
-extern u8 func_ov008_0214a820[];
-extern u8 func_ov008_0214a824[];
-extern u8 func_ov008_0214a830[];
-extern u8 func_ov008_0214ab6c[];
-extern u8 func_ov008_0214af98[];
+extern u8 CWirelessLoadMenu_Dtor[];
+extern u8 CWirelessLoadMenu_DeletingDtor[];
+extern u8 CWirelessLoadMenu_OnSlotSelected[];
+extern u8 ILoadSaveMenu_StartCardAccess[];
+extern u8 ILoadSaveMenu_OnDone[];
+extern u8 ILoadSaveMenu_Stop[];
+extern u8 ILoadSaveMenu_Update[];
+extern u8 ILoadSaveMenu_Start[];
+extern u8 CLoadMenu_StartCardAccess_Thunk[];
 
-u32 data_ov008_0214b184[3]  = {(u32) &func_ov008_0214af98, 0x00000000, (u32) &data_ov008_0214b0d0};
-u32 data_ov008_0214b190[10] = {(u32) &func_ov008_02149b40, (u32) &func_ov008_02149bb0, (u32) &func_ov008_0214ab6c,
-                               (u32) &func_ov008_0214a830, (u32) &func_ov008_0214a824, (u32) &func_ov008_0214a2e4,
-                               (u32) &func_ov008_0214a820, (u32) &func_ov008_0214a428, 0xFFFFFFDC,
-                               (u32) &data_ov008_0214b0d0};
+u32 data_ov008_0214b184[3]       = {(u32) &CLoadMenu_StartCardAccess_Thunk, 0x00000000, (u32) &data_ov008_0214b0d0};
+u32 CWirelessLoadMenu_vtable[10] = {(u32) &CWirelessLoadMenu_Dtor,
+                                    (u32) &CWirelessLoadMenu_DeletingDtor,
+                                    (u32) &ILoadSaveMenu_Start,
+                                    (u32) &ILoadSaveMenu_Update,
+                                    (u32) &ILoadSaveMenu_Stop,
+                                    (u32) &CWirelessLoadMenu_OnSlotSelected,
+                                    (u32) &ILoadSaveMenu_OnDone,
+                                    (u32) &ILoadSaveMenu_StartCardAccess,
+                                    0xFFFFFFDC,
+                                    (u32) &data_ov008_0214b0d0};

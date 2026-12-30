@@ -69,46 +69,46 @@ src/data/ov006_ctor_0214aa24.c:
     complete
     .ctor       start:0x0214aa24 end:0x0214aa28
 
-src/auto/func_ov006_02149a00.c:
+src/npc-social/CGiveGiftMenu_Dtor.c:
     complete
     .text       start:0x02149a00 end:0x02149a1c
 
-src/auto/func_ov006_02149a1c.c:
+src/npc-social/CGiveGiftMenu_DeletingDtor.c:
     complete
     .text       start:0x02149a1c end:0x02149a4c
 
-src/auto/func_ov006_02149a4c.c:
+src/npc-social/CGiveGiftMenu_SelectPocket.c:
     complete
     .text       start:0x02149a4c end:0x02149d0c
 
-src/auto/func_ov006_02149d0c.cpp:
+src/npc-social/CGiveGiftMenu_Stop.cpp:
     complete
     .text       start:0x02149d0c end:0x02149e5c
 
-src/auto/func_ov006_02149e5c.c:
+src/npc-social/CActorGiftPocket_DeletingDtor.c:
     complete
     .text       start:0x02149e5c end:0x02149e88
 
-src/auto/func_ov006_0214a8b0.c:
+src/npc-social/CGiveGiftMenu_Ctor.c:
     complete
     .text       start:0x0214a8b0 end:0x0214a91c
 
-src/auto/func_ov006_0214a91c.c:
+src/npc-social/CActorGiftPocket_Dtor.c:
     complete
     .text       start:0x0214a91c end:0x0214a940
 
-src/auto/func_ov006_0214a940.c:
+src/npc-social/CActorGiftPocket_OnTouchStart.c:
     complete
     .text       start:0x0214a940 end:0x0214a968
 
-src/auto/func_ov006_02149e88.c:
+src/npc-social/CGiveGiftMenu_Update.c:
     complete
     .text       start:0x02149e88 end:0x0214a230
 
-src/auto/func_ov006_0214a230.cpp:
+src/npc-social/CGiveGiftMenu_Start.cpp:
     complete
     .text       start:0x0214a230 end:0x0214a8b0
 
-src/auto/__sinit_ov006_0214a99c.c:
+src/static-init/__sinit_ov006_0214a99c.c:
     complete
     .init       start:0x0214a99c end:0x0214aa24

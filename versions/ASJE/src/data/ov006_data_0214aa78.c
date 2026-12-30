@@ -2,17 +2,18 @@
 #include "m2c.h"
 
 extern u8 data_ov006_0214aab8[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_0201721c[];
-extern u8 func_02017220[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_ov006_02149e5c[];
-extern u8 func_ov006_0214a91c[];
-extern u8 func_ov006_0214a940[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnTouchEnd[];
+extern u8 IActorStylus_OnTouchMove[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 CActorGiftPocket_DeletingDtor[];
+extern u8 CActorGiftPocket_Dtor[];
+extern u8 CActorGiftPocket_OnTouchStart[];
 
-u32 data_ov006_0214aa78[2] = {0x00000000, (u32) &data_ov006_0214aab8};
-u32 data_ov006_0214aa80[9] = {(u32) &func_ov006_0214a91c, (u32) &func_ov006_02149e5c, (u32) &func_02017454,
-                              (u32) &func_020168bc,       (u32) &func_02015980,       (u32) &func_ov006_0214a940,
-                              (u32) &func_02017220,       (u32) &func_0201721c,       (u32) &func_02017224};
+u32 data_ov006_0214aa78[2]     = {0x00000000, (u32) &data_ov006_0214aab8};
+u32 CActorGiftPocket_vtable[9] = {
+    (u32) &CActorGiftPocket_Dtor,    (u32) &CActorGiftPocket_DeletingDtor, (u32) &IActorStylus_Update,
+    (u32) &CActorSprite_Draw,        (u32) &CActorSprite_DrawOam,          (u32) &CActorGiftPocket_OnTouchStart,
+    (u32) &IActorStylus_OnTouchMove, (u32) &IActorStylus_OnTouchEnd,       (u32) &IActorStylus_OnClick};

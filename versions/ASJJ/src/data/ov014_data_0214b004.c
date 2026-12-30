@@ -2,8 +2,8 @@
 #include "m2c.h"
 
 extern u8 data_ov014_0214af90[];
-extern u8 func_ov014_02149898[];
-extern u8 func_ov014_02149a0c[];
+extern u8 CScreenSkills_Open[];
+extern u8 CScreenSkills_Draw[];
 
-u32 data_ov014_0214b004[2] = {(u32) &func_ov014_02149a0c, (u32) &func_ov014_02149898};
-u32 data_ov014_0214b00c[6] = {0x53433331, 0x65657263, 0x696B536E, 0x00736C6C, 0x00000000, (u32) &data_ov014_0214af90};
+u32 CScreenSkills_vtable[2] = {(u32) &CScreenSkills_Draw, (u32) &CScreenSkills_Open};
+u32 data_ov014_0214b00c[6]  = {0x53433331, 0x65657263, 0x696B536E, 0x00736C6C, 0x00000000, (u32) &data_ov014_0214af90};

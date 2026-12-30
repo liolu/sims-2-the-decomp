@@ -120,34 +120,34 @@ src/data/ov002_rodata_0214bc1a.c:
     complete
     .rodata     start:0x0214bc1a end:0x0214bc1c
 
-src/auto/func_ov002_02149660.c:
+src/menu-ui/CBuyMenu_Dtor.c:
     complete
     .text       start:0x02149660 end:0x0214967c
 
-src/auto/func_ov002_0214967c.c:
+src/menu-ui/CBuyMenu_DeletingDtor.c:
     complete
     .text       start:0x0214967c end:0x021496ac
 
-src/auto/func_ov002_021496ac.c:
+src/menu-ui/CBuyMenu_Stop.c:
     complete
     .text       start:0x021496ac end:0x02149700
 
-src/auto/func_ov002_0214ae5c.c:
+src/menu-ui/CBuyMenu_FillFoodShop.c:
     complete
     .text       start:0x0214ae5c end:0x0214b218
 
-src/auto/func_ov002_0214b218.c:
+src/menu-ui/CBuyMenu_Start.c:
     complete
     .text       start:0x0214b218 end:0x0214bbf0
 
-src/auto/func_ov002_0214a3c8.c:
+src/menu-ui/CBuyMenu_DrawText.c:
     complete
     .text       start:0x0214a3c8 end:0x0214a91c
 
-src/auto/func_ov002_02149700.cpp:
+src/menu-ui/CBuyMenu_Update.cpp:
     complete
     .text       start:0x02149700 end:0x0214a3c8
 
-src/auto/func_ov002_0214a91c.cpp:
+src/menu-ui/CBuyMenu_FillGeneralStore.cpp:
     complete
     .text       start:0x0214a91c end:0x0214ae5c

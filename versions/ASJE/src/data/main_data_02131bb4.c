@@ -1,11 +1,11 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0205558c[];
-extern u8 func_02056b78[];
-extern u8 func_02056bbc[];
-extern u8 func_02056cbc[];
-extern u8 func_02056e34[];
+extern u8 IOptionPage_Update[];
+extern u8 COptionPageMusic_Dtor[];
+extern u8 COptionPageMusic_DeletingDtor[];
+extern u8 COptionPageMusic_Open[];
+extern u8 COptionPageMusic_Close[];
 
-u32 data_02131bb4[5] = {(u32) &func_02056b78, (u32) &func_02056bbc, (u32) &func_02056cbc, (u32) &func_02056e34,
-                        (u32) &func_0205558c};
+u32 COptionPageMusic_vtable[5] = {(u32) &COptionPageMusic_Dtor, (u32) &COptionPageMusic_DeletingDtor,
+                                  (u32) &COptionPageMusic_Open, (u32) &COptionPageMusic_Close, (u32) &IOptionPage_Update};

@@ -1,14 +1,17 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_0201d638[];
-extern u8 func_0201d5d0[];
-extern u8 data_02035e78[];
-extern u8 func_0201d770[];
-extern u8 func_0201d640[];
-extern u8 func_0201d600[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021304cc[8] = {(u32) &func_0201d5d0, (u32) &func_0201d600, (u32) &func_0201d640, (u32) &func_0201d770,
-                        (u32) &func_0201d638, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CAttachedObjAnimController_GetParams[];
+extern u8 CAttachedObjAnimController_Dtor[];
+extern u8 CAttachedObjAnimController_SetParams[];
+extern u8 CAttachedObjAnimController_Update[];
+extern u8 CAttachedObjAnimController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CAttachedObjAnimController_vtable[8] = {(u32) &CAttachedObjAnimController_Dtor,
+                                            (u32) &CAttachedObjAnimController_DeletingDtor,
+                                            (u32) &CAttachedObjAnimController_Update,
+                                            (u32) &CAttachedObjAnimController_SetParams,
+                                            (u32) &CAttachedObjAnimController_GetParams,
+                                            (u32) &CController_OnDeactivate,
+                                            (u32) &CController_OnActivate,
+                                            (u32) &CController_OnMessage};

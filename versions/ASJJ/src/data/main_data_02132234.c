@@ -2,6 +2,6 @@
 #include "m2c.h"
 
 extern u8 data_02132220[];
-extern u8 func_02072c08[];
+extern u8 CMoodMeter_Update[];
 
-u32 data_02132234[3] = {(u32) &func_02072c08, 0x00000000, (u32) &data_02132220};
+u32 CMoodMeter_vtable[3] = {(u32) &CMoodMeter_Update, 0x00000000, (u32) &data_02132220};

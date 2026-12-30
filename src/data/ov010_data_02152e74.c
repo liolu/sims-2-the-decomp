@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_ov010_02152660[];
-extern u8 func_ov010_02152684[];
-extern u8 func_ov010_02152718[];
-extern u8 func_020168bc[];
-extern u8 func_02015980[];
-u32 data_ov010_02152e74[5] = {(u32) &func_ov010_02152660, (u32) &func_ov010_02152684, (u32) &func_ov010_02152718,
-                              (u32) &func_020168bc, (u32) &func_02015980};
+extern u8 CMooGooActor_Dtor[];
+extern u8 CMooGooActor_DeletingDtor[];
+extern u8 CMooGooActor_Update[];
+extern u8 CActorSprite_Draw[];
+extern u8 CActorSprite_DrawOam[];
+u32 CMooGooActor_vtable[5] = {(u32) &CMooGooActor_Dtor, (u32) &CMooGooActor_DeletingDtor, (u32) &CMooGooActor_Update,
+                              (u32) &CActorSprite_Draw, (u32) &CActorSprite_DrawOam};

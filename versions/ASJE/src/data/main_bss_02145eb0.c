@@ -2,7 +2,7 @@
 #include "m2c.h"
 
 u32 data_02145eb0[1];
-u32 data_02145eb4[2];
+u32 gOsThreadInfo[2];
 u32 data_02145ebc[3];
 u32 data_02145ec8[16];
 u32 data_02145f08[37];

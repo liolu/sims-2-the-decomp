@@ -2,6 +2,6 @@
 #include "m2c.h"
 
 extern u8 data_0212f9d8[];
-extern u8 data_02139060[];
+extern u8 ClassTypeInfo_vtable[];
 
-u32 data_0212f944[2] = {(u32) &data_02139060, (u32) &data_0212f9d8};
+u32 data_0212f944[2] = {(u32) &ClassTypeInfo_vtable, (u32) &data_0212f9d8};

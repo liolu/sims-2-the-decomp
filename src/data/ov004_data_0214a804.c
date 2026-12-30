@@ -1,19 +1,13 @@
 #include "m2c.h"
-extern u8 func_ov004_02149b40[];
-extern u8 func_ov004_02149b5c[];
-extern u8 func_ov004_0214a318[];
-extern u8 func_ov004_02149f3c[];
-extern u8 func_ov004_02149b8c[];
-extern u8 func_ov004_020c3a8c[];
-extern u8 func_ov004_020c3a9c[];
-extern u8 func_ov004_020c3aa4[];
-extern u8 func_ov004_020c3aac[];
-extern u8 func_ov004_020c3ad0[];
-extern u8 func_ov004_020c3af0[];
-u32 data_ov004_0214a804[7] = {(u32) &func_ov004_02149b40,
-                              (u32) &func_ov004_02149b5c,
-                              (u32) &func_ov004_0214a318,
-                              (u32) &func_ov004_02149f3c,
-                              (u32) &func_ov004_02149b8c,
+extern u8 CCheckInMenu_Dtor[];
+extern u8 CCheckInMenu_DeletingDtor[];
+extern u8 CCheckInMenu_Start[];
+extern u8 CCheckInMenu_Update[];
+extern u8 CCheckInMenu_Stop[];
+u32 CCheckInMenu_vtable[7] = {(u32) &CCheckInMenu_Dtor,
+                              (u32) &CCheckInMenu_DeletingDtor,
+                              (u32) &CCheckInMenu_Start,
+                              (u32) &CCheckInMenu_Update,
+                              (u32) &CCheckInMenu_Stop,
                               0x00000000,
                               0x00000000};

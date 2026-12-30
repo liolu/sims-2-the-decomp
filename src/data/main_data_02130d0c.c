@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202aa38[];
-extern u8 func_0202aa30[];
-extern u8 func_0202a9c8[];
-extern u8 data_02035e78[];
-extern u8 func_0202ace0[];
-extern u8 func_0202aa40[];
-extern u8 func_0202a9f8[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130d0c[8] = {(u32) &func_0202a9c8, (u32) &func_0202a9f8, (u32) &func_0202aa40, (u32) &func_0202ace0,
-                        (u32) &func_0202aa30, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202aa38};
+extern u8 CBlurController_OnMessage[];
+extern u8 CBlurController_GetParams[];
+extern u8 CBlurController_Dtor[];
+extern u8 CBlurController_SetParams[];
+extern u8 CBlurController_Update[];
+extern u8 CBlurController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CBlurController_vtable[8] = {(u32) &CBlurController_Dtor,      (u32) &CBlurController_DeletingDtor,
+                                 (u32) &CBlurController_Update,    (u32) &CBlurController_SetParams,
+                                 (u32) &CBlurController_GetParams, (u32) &CController_OnDeactivate,
+                                 (u32) &CController_OnActivate,    (u32) &CBlurController_OnMessage};

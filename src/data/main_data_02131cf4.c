@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_02056bf0[];
-extern u8 func_02056c34[];
-extern u8 func_02056d34[];
-extern u8 func_02056eac[];
-extern u8 func_02055604[];
-u32 data_02131cf4[5] = {(u32) &func_02056bf0, (u32) &func_02056c34, (u32) &func_02056d34, (u32) &func_02056eac,
-                        (u32) &func_02055604};
+extern u8 COptionPageMusic_Dtor[];
+extern u8 COptionPageMusic_DeletingDtor[];
+extern u8 COptionPageMusic_Open[];
+extern u8 COptionPageMusic_Close[];
+extern u8 IOptionPage_Update[];
+u32 COptionPageMusic_vtable[5] = {(u32) &COptionPageMusic_Dtor, (u32) &COptionPageMusic_DeletingDtor,
+                                  (u32) &COptionPageMusic_Open, (u32) &COptionPageMusic_Close, (u32) &IOptionPage_Update};

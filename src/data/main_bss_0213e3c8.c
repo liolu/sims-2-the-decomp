@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 u32 data_0213e3c8[3];
-u32 data_0213e3d4[14];
+u32 gVBlankProcesses[14];

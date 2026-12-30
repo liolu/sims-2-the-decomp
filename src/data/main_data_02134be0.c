@@ -1,6 +1,7 @@
 #include "m2c.h"
-extern u8 func_0209aa2c[];
-extern u8 func_0208c348[];
-extern u8 func_0209aa1c[];
-extern u8 func_0208c14c[];
-u32 data_02134be0[4] = {(u32) &func_0209aa2c, (u32) &func_0209aa1c, (u32) &func_0208c348, (u32) &func_0208c14c};
+extern u8 CInteractableTV_Dtor_Thunk[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CInteractableTV_DeletingDtor_Thunk[];
+extern u8 IPocketable_UseFromPocket[];
+u32 data_02134be0[4] = {(u32) &CInteractableTV_Dtor_Thunk, (u32) &CInteractableTV_DeletingDtor_Thunk,
+                        (u32) &IPocketable_CanUseFromPocket, (u32) &IPocketable_UseFromPocket};

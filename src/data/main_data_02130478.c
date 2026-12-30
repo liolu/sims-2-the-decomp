@@ -1,14 +1,17 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_0201d21c[];
-extern u8 func_0201d1b4[];
-extern u8 data_02035e78[];
-extern u8 func_0201d450[];
-extern u8 func_0201d224[];
-extern u8 func_0201d1e4[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130478[8] = {(u32) &func_0201d1b4, (u32) &func_0201d1e4, (u32) &func_0201d224, (u32) &func_0201d450,
-                        (u32) &func_0201d21c, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CAttachObjectController_GetParams[];
+extern u8 CAttachObjectController_Dtor[];
+extern u8 CAttachObjectController_SetParams[];
+extern u8 CAttachObjectController_Update[];
+extern u8 CAttachObjectController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CAttachObjectController_vtable[8] = {(u32) &CAttachObjectController_Dtor,
+                                         (u32) &CAttachObjectController_DeletingDtor,
+                                         (u32) &CAttachObjectController_Update,
+                                         (u32) &CAttachObjectController_SetParams,
+                                         (u32) &CAttachObjectController_GetParams,
+                                         (u32) &CController_OnDeactivate,
+                                         (u32) &CController_OnActivate,
+                                         (u32) &CController_OnMessage};

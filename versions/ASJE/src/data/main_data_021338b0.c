@@ -1,14 +1,17 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b210[];
-extern u8 func_0208b2c0[];
-extern u8 func_0208ed88[];
-extern u8 func_0208edac[];
-extern u8 func_0208ee44[];
-extern u8 func_0208ee78[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableBrochureRack_Dtor[];
+extern u8 CInteractableBrochureRack_DeletingDtor[];
+extern u8 CInteractableBrochureRack_GetDefinition[];
+extern u8 CInteractableBrochureRack_DoAction[];
 
-u32 data_021338b0[8] = {(u32) &func_0208ed88, (u32) &func_0208edac, (u32) &func_02014e28, (u32) &func_0208b2c0,
-                        (u32) &func_0208b210, (u32) &func_0208ee78, (u32) &func_02014e34, (u32) &func_0208ee44};
+u32 CInteractableBrochureRack_vtable[8] = {
+    (u32) &CInteractableBrochureRack_Dtor, (u32) &CInteractableBrochureRack_DeletingDtor,
+    (u32) &IInteractable_GetIcon,          (u32) &IInteractable_GetActionText,
+    (u32) &IInteractable_IsActionEnabled,  (u32) &CInteractableBrochureRack_DoAction,
+    (u32) &IInteractable_OnStylusTap,      (u32) &CInteractableBrochureRack_GetDefinition};

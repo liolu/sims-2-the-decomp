@@ -4,19 +4,28 @@
 extern u8 data_0212fde8[];
 extern u8 data_021327ac[];
 extern u8 data_02133f8c[];
-extern u8 data_02139180[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b230[];
-extern u8 func_0208b288[];
-extern u8 func_0208b338[];
-extern u8 func_0208b4f8[];
-extern u8 func_02092744[];
-extern u8 func_02092794[];
-extern u8 func_020927dc[];
+extern u8 VmiClassTypeInfo_vtable[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 IInteractablePlaceable_OnPlaced[];
+extern u8 CInteractableFridge_DeletingDtor[];
+extern u8 CInteractableFridge_Dtor[];
+extern u8 CInteractableFridge_DoAction[];
 
-u32 data_02133fa4[10] = {(u32) &data_02139180, (u32) &data_02133f8c, 0x00000000, 0x00000002, (u32) &data_021327ac,
-                         0x00000002,           (u32) &data_0212fde8, 0x00004C02, 0x00000000, (u32) &data_02133fa4};
-u32 data_02133fcc[11] = {(u32) &func_02092794, (u32) &func_02092744, (u32) &func_02014e28, (u32) &func_0208b338,
-                         (u32) &func_0208b288, (u32) &func_020927dc, (u32) &func_02014e34, (u32) &func_0208b230,
-                         (u32) &func_0208b4f8, 0xFFFFFFB4,           (u32) &data_02133fa4};
+u32 data_02133fa4[10] = {
+    (u32) &VmiClassTypeInfo_vtable, (u32) &data_02133f8c, 0x00000000, 0x00000002,          (u32) &data_021327ac, 0x00000002,
+    (u32) &data_0212fde8,           0x00004C02,           0x00000000, (u32) &data_02133fa4};
+u32 CInteractableFridge_vtable[11] = {(u32) &CInteractableFridge_Dtor,
+                                      (u32) &CInteractableFridge_DeletingDtor,
+                                      (u32) &IInteractable_GetIcon,
+                                      (u32) &IInteractable_GetActionText,
+                                      (u32) &IInteractable_IsActionEnabled,
+                                      (u32) &CInteractableFridge_DoAction,
+                                      (u32) &IInteractable_OnStylusTap,
+                                      (u32) &IInteractable_GetDefinition,
+                                      (u32) &IInteractablePlaceable_OnPlaced,
+                                      0xFFFFFFB4,
+                                      (u32) &data_02133fa4};

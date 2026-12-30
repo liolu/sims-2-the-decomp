@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 #pragma explicit_zero_data on
-u32 data_02132f80[2] = {0};
+u32 gWeatherTable[2] = {0};

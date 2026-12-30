@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020269d4[];
-extern u8 func_02026a04[];
-extern u8 func_02026a3c[];
-extern u8 func_02026a44[];
-extern u8 func_02026ac4[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CCoreStateController_Dtor[];
+extern u8 CCoreStateController_DeletingDtor[];
+extern u8 CCoreStateController_GetParams[];
+extern u8 CCoreStateController_Update[];
+extern u8 CCoreStateController_SetParams[];
 
-u32 data_021306d0[8] = {(u32) &func_020269d4, (u32) &func_02026a04, (u32) &func_02026a44, (u32) &func_02026ac4,
-                        (u32) &func_02026a3c, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+u32 CCoreStateController_vtable[8] = {(u32) &CCoreStateController_Dtor,      (u32) &CCoreStateController_DeletingDtor,
+                                      (u32) &CCoreStateController_Update,    (u32) &CCoreStateController_SetParams,
+                                      (u32) &CCoreStateController_GetParams, (u32) &CController_OnDeactivate,
+                                      (u32) &CController_OnActivate,         (u32) &CController_OnMessage};

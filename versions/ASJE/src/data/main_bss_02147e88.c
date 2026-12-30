@@ -2,5 +2,5 @@
 #include "m2c.h"
 
 u32 data_02147e88[1];
-u32 data_02147e8c[6];
+u32 gTpWork[6];
 u32 data_02147ea4[8];

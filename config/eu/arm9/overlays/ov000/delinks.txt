@@ -97,122 +97,122 @@ src/data/ov000_ctor_0214eb48.c:
     complete
     .ctor       start:0x0214eb48 end:0x0214eb4c
 
-src/auto/func_ov000_0214e834.c:
+src/minigames/CAlienAutopsy_Dtor.c:
     complete
     .text       start:0x0214e834 end:0x0214e850
 
-src/auto/func_ov000_0214c378.c:
+src/minigames/CAlienAutopsy_HBlankSetWindows.c:
     complete
     .text       start:0x0214c378 end:0x0214c398
 
-src/auto/func_ov000_0214e804.c:
+src/minigames/CAlienAutopsy_DeletingDtor.c:
     complete
     .text       start:0x0214e804 end:0x0214e834
 
-src/auto/func_ov000_0214e944.c:
+src/minigames/CVBlankMembraneMask_OnVBlank.c:
     complete
     .text       start:0x0214e944 end:0x0214e964
 
-src/auto/func_ov000_0214bf9c.c:
+src/minigames/CVBlankMembraneMask_DeletingDtor.c:
     complete
     .text       start:0x0214bf9c end:0x0214c000
 
-src/auto/func_ov000_0214e8e8.c:
+src/minigames/CVBlankMembraneMask_Dtor.c:
     complete
     .text       start:0x0214e8e8 end:0x0214e944
 
-src/auto/func_ov000_0214a370.c:
+src/minigames/CAlienAutopsy_UploadCutTile.c:
     complete
     .text       start:0x0214a370 end:0x0214a400
 
-src/auto/func_ov000_0214e850.c:
+src/minigames/CAlienAutopsy_Ctor.c:
     complete
     .text       start:0x0214e850 end:0x0214e8e8
 
-src/auto/func_ov000_0214b978.c:
+src/minigames/CAlienAutopsy_UpdateParasites.c:
     complete
     .text       start:0x0214b978 end:0x0214ba40
 
-src/auto/func_ov000_0214a2a0.c:
+src/minigames/CAlienAutopsy_SetButtonState.c:
     complete
     .text       start:0x0214a2a0 end:0x0214a370
 
-src/auto/func_ov000_0214a400.c:
+src/minigames/CAlienAutopsy_BurnPoint.c:
     complete
     .text       start:0x0214a400 end:0x0214a4f0
 
-src/auto/func_ov000_0214b72c.c:
+src/minigames/CAlienAutopsy_SpawnParasite.c:
     complete
     .text       start:0x0214b72c end:0x0214b978
 
-src/auto/func_ov000_0214e274.c:
+src/minigames/CAlienAutopsy_Start.c:
     complete
     .text       start:0x0214e274 end:0x0214e804
 
-src/auto/func_ov000_0214dba0.cpp:
+src/minigames/CAlienAutopsy_Stop.cpp:
     complete
     .text       start:0x0214dba0 end:0x0214dd74
 
-src/auto/func_ov000_0214ba40.cpp:
+src/minigames/CAlienAutopsy_UpdateOrganDecay.cpp:
     complete
     .text       start:0x0214ba40 end:0x0214bb4c
 
-src/auto/func_ov000_0214a114.cpp:
+src/minigames/CAlienAutopsy_ComputeOrganValue.cpp:
     complete
     .text       start:0x0214a114 end:0x0214a2a0
 
-src/auto/func_ov000_0214a910.cpp:
+src/minigames/CAlienAutopsy_LoadOrgans.cpp:
     complete
     .text       start:0x0214a910 end:0x0214aab8
 
-src/auto/func_ov000_0214aab8.cpp:
+src/minigames/CAlienAutopsy_PickParasiteTarget.cpp:
     complete
     .text       start:0x0214aab8 end:0x0214acdc
 
-src/auto/func_ov000_0214c000.cpp:
+src/minigames/CAlienAutopsy_UpdateTearInput.cpp:
     complete
     .text       start:0x0214c000 end:0x0214c378
 
-src/auto/func_ov000_0214c398.cpp:
+src/minigames/CAlienAutopsy_UpdateLayerChange.cpp:
     complete
     .text       start:0x0214c398 end:0x0214c6cc
 
-src/auto/func_ov000_0214dd74.c:
+src/minigames/CAlienAutopsy_Update.c:
     complete
     .text       start:0x0214dd74 end:0x0214e274
 
-src/auto/__sinit_ov000_0214ead8.c:
+src/static-init/__sinit_ov000_0214ead8.c:
     complete
     .init       start:0x0214ead8 end:0x0214eb48
 
-src/auto/func_ov000_0214d3d0.c:
+src/minigames/CAlienAutopsy_UpdateLaser.c:
     complete
     .text       start:0x0214d3d0 end:0x0214dba0
 
-src/auto/func_ov000_02149e70.cpp:
+src/minigames/CAlienAutopsy_RecolorCut.cpp:
     complete
     .text       start:0x02149e70 end:0x0214a114
 
-src/auto/func_ov000_02149b40.c:
+src/minigames/CAlienAutopsy_FloodFillCut.c:
     complete
     .text       start:0x02149b40 end:0x02149e70
 
-src/auto/func_ov000_0214a4f0.c:
+src/minigames/CAlienAutopsy_BurnLine.c:
     complete
     .text       start:0x0214a4f0 end:0x0214a910
 
-src/auto/func_ov000_0214c6cc.cpp:
+src/minigames/CAlienAutopsy_UpdateTweezers.cpp:
     complete
     .text       start:0x0214c6cc end:0x0214cc30
 
-src/auto/func_ov000_0214cc30.cpp:
+src/minigames/CAlienAutopsy_UpdateOrganGrab.cpp:
     complete
     .text       start:0x0214cc30 end:0x0214d3d0
 
-src/auto/func_ov000_0214acdc.cpp:
+src/minigames/CAlienAutopsy_UpdateParasite.cpp:
     complete
     .text       start:0x0214acdc end:0x0214b72c
 
-src/auto/func_ov000_0214bb4c.cpp:
+src/minigames/CAlienAutopsy_UpdateTear.cpp:
     complete
     .text       start:0x0214bb4c end:0x0214bf9c

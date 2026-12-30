@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202f6b4[];
-extern u8 func_0202f6ac[];
-extern u8 func_0202f644[];
-extern u8 data_02035e78[];
-extern u8 func_0202fc2c[];
-extern u8 func_0202fc28[];
-extern u8 func_0202f674[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02131214[8] = {(u32) &func_0202f644, (u32) &func_0202f674, (u32) &func_0202fc28, (u32) &func_0202fc2c,
-                        (u32) &func_0202f6ac, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202f6b4};
+extern u8 CSlotMachineController_OnMessage[];
+extern u8 CSlotMachineController_GetParams[];
+extern u8 CSlotMachineController_Dtor[];
+extern u8 CSlotMachineController_SetParams[];
+extern u8 CSlotMachineController_Update[];
+extern u8 CSlotMachineController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CSlotMachineController_vtable[8] = {(u32) &CSlotMachineController_Dtor,      (u32) &CSlotMachineController_DeletingDtor,
+                                        (u32) &CSlotMachineController_Update,    (u32) &CSlotMachineController_SetParams,
+                                        (u32) &CSlotMachineController_GetParams, (u32) &CController_OnDeactivate,
+                                        (u32) &CController_OnActivate,           (u32) &CSlotMachineController_OnMessage};

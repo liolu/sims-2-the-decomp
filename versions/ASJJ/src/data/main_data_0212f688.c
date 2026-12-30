@@ -2,10 +2,11 @@
 #include "m2c.h"
 
 extern u8 data_0212f5ac[];
-extern u8 func_0200c638[];
-extern u8 func_0200c660[];
-extern u8 func_0200c710[];
-extern u8 func_0200c71c[];
+extern u8 CShape_SetParams[];
+extern u8 CShape_UpdateTransform[];
+extern u8 CShape_GetPushDirection[];
+extern u8 CShape_Intersects[];
 
-u32 data_0212f688[7] = {(u32) &func_0200c71c, (u32) &func_0200c710, 0x00000000,          (u32) &func_0200c660,
-                        (u32) &func_0200c638, 0x00000000,           (u32) &data_0212f5ac};
+u32 CShape_vtable[7] = {(u32) &CShape_Intersects,      (u32) &CShape_GetPushDirection, 0x00000000,
+                        (u32) &CShape_UpdateTransform, (u32) &CShape_SetParams,        0x00000000,
+                        (u32) &data_0212f5ac};

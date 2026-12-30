@@ -3,23 +3,32 @@
 
 extern u8 data_02134fb0[];
 extern u8 data_02134fbc[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_020be574[];
-extern u8 func_020be590[];
-extern u8 func_020be7f4[];
-extern u8 func_020beca0[];
-extern u8 func_020beda4[];
-extern u8 func_020c0b10[];
-extern u8 func_020c0bcc[];
-extern u8 func_020c252c[];
-extern u8 func_020c2708[];
-extern u8 func_020c2de4[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 CPlacementMenu_Dtor[];
+extern u8 CPlacementMenu_DeletingDtor[];
+extern u8 CObjectButton_OnTouchEnd[];
+extern u8 CObjectButton_OnTouchMove[];
+extern u8 CObjectButton_OnTouchStart[];
+extern u8 CObjectButton_DeletingDtor[];
+extern u8 CObjectButton_Dtor[];
+extern u8 CPlacementMenu_Stop[];
+extern u8 CPlacementMenu_Update[];
+extern u8 CPlacementMenu_Start[];
 
-u32 data_02135068[7]  = {(u32) &func_020be574, (u32) &func_020be590, (u32) &func_020c2de4, (u32) &func_020c2708,
-                         (u32) &func_020c252c, 0x00000000,           (u32) &data_02134fb0};
-u32 data_02135084[11] = {(u32) &func_020c0bcc, (u32) &func_020c0b10, (u32) &func_02017454, (u32) &func_020168bc,
-                         (u32) &func_02015980, (u32) &func_020beda4, (u32) &func_020beca0, (u32) &func_020be7f4,
-                         (u32) &func_02017224, 0x00000000,           (u32) &data_02134fbc};
+u32 CPlacementMenu_vtable[7] = {(u32) &CPlacementMenu_Dtor,   (u32) &CPlacementMenu_DeletingDtor, (u32) &CPlacementMenu_Start,
+                                (u32) &CPlacementMenu_Update, (u32) &CPlacementMenu_Stop,         0x00000000,
+                                (u32) &data_02134fb0};
+u32 CObjectButton_vtable[11] = {(u32) &CObjectButton_Dtor,
+                                (u32) &CObjectButton_DeletingDtor,
+                                (u32) &IActorStylus_Update,
+                                (u32) &CActorSprite_Draw,
+                                (u32) &CActorSprite_DrawOam,
+                                (u32) &CObjectButton_OnTouchStart,
+                                (u32) &CObjectButton_OnTouchMove,
+                                (u32) &CObjectButton_OnTouchEnd,
+                                (u32) &IActorStylus_OnClick,
+                                0x00000000,
+                                (u32) &data_02134fbc};

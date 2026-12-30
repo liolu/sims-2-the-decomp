@@ -2,4 +2,4 @@
 #include "m2c.h"
 
 #pragma explicit_zero_data on
-u32 data_027e2070[1] = {0};
+u32 gOsIrqThreadQueue[1] = {0};

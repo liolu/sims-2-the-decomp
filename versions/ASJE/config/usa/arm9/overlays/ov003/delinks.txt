@@ -312,350 +312,350 @@ src/data/ov003_rodata_021505fc.c:
     complete
     .rodata     start:0x021505fc end:0x021507cc
 
-src/auto/func_ov003_0214a104.c:
+src/create-a-sim/CCreateASim_SetHairAccessoryColor.c:
     complete
     .text       start:0x0214a104 end:0x0214a120
 
-src/auto/func_ov003_0214a120.c:
+src/create-a-sim/CCreateASim_SetBottomColorC.c:
     complete
     .text       start:0x0214a120 end:0x0214a13c
 
-src/auto/func_ov003_0214a13c.c:
+src/create-a-sim/CCreateASim_SetTopColorB.c:
     complete
     .text       start:0x0214a13c end:0x0214a158
 
-src/auto/func_ov003_0214a158.c:
+src/create-a-sim/CCreateASim_SetBottomColorB.c:
     complete
     .text       start:0x0214a158 end:0x0214a174
 
-src/auto/func_ov003_0214a174.c:
+src/create-a-sim/CCreateASim_SetTopColorA.c:
     complete
     .text       start:0x0214a174 end:0x0214a190
 
-src/auto/func_ov003_0214a190.c:
+src/create-a-sim/CCreateASim_SetTopTexture.c:
     complete
     .text       start:0x0214a190 end:0x0214a1ac
 
-src/auto/func_ov003_0214a1ac.c:
+src/create-a-sim/CCreateASim_SetTopVariant.c:
     complete
     .text       start:0x0214a1ac end:0x0214a1ec
 
-src/auto/func_ov003_0214a1ec.c:
+src/create-a-sim/CCreateASim_SetBottomColorA.c:
     complete
     .text       start:0x0214a1ec end:0x0214a208
 
-src/auto/func_ov003_0214a2d0.c:
+src/create-a-sim/CCreateASim_SetHairColor.c:
     complete
     .text       start:0x0214a2d0 end:0x0214a2ec
 
-src/auto/func_ov003_0214a2ec.c:
+src/create-a-sim/CCreateASim_SetTemporaryTan.c:
     complete
     .text       start:0x0214a2ec end:0x0214a308
 
-src/auto/func_ov003_0214a308.c:
+src/create-a-sim/CCreateASim_SetSkinTone.c:
     complete
     .text       start:0x0214a308 end:0x0214a324
 
-src/auto/func_ov003_0214a324.c:
+src/create-a-sim/CCreateASim_SetSpecialOutfit.c:
     complete
     .text       start:0x0214a324 end:0x0214a33c
 
-src/auto/func_ov003_0214a208.c:
+src/create-a-sim/CCreateASim_SetBottomTexture.c:
     complete
     .text       start:0x0214a208 end:0x0214a224
 
-src/auto/func_ov003_0214a224.c:
+src/create-a-sim/CCreateASim_SetBottomVariant.c:
     complete
     .text       start:0x0214a224 end:0x0214a264
 
-src/auto/func_ov003_0214a264.c:
+src/create-a-sim/CCreateASim_SetFaceTexture.c:
     complete
     .text       start:0x0214a264 end:0x0214a280
 
-src/auto/func_ov003_0214a280.c:
+src/create-a-sim/CCreateASim_SetHairStyle.c:
     complete
     .text       start:0x0214a280 end:0x0214a2d0
 
-src/auto/func_ov003_0214a33c.c:
+src/create-a-sim/CCreateASim_SetGender.c:
     complete
     .text       start:0x0214a33c end:0x0214a3cc
 
-src/auto/func_ov003_0214a3cc.c:
+src/create-a-sim/CCreateASim_HitTest.c:
     complete
     .text       start:0x0214a3cc end:0x0214a48c
 
-src/auto/func_ov003_0214a48c.cpp:
+src/create-a-sim/CCreateASim_OpenPage.cpp:
     complete
     .text       start:0x0214a48c end:0x0214a654
 
-src/auto/func_ov003_0214a654.c:
+src/create-a-sim/CCreateASimMenu_DeletingDtor.c:
     complete
     .text       start:0x0214a654 end:0x0214a684
 
-src/auto/func_ov003_0214a684.c:
+src/create-a-sim/CCreateASim_LoadPageBackgrounds.c:
     complete
     .text       start:0x0214a684 end:0x0214aa0c
 
-src/auto/func_ov003_0214ae94.cpp:
+src/create-a-sim/CCreateASim_Stop.cpp:
     complete
     .text       start:0x0214ae94 end:0x0214afc0
 
-src/auto/func_ov003_0214b300.c:
+src/create-a-sim/CCreateASimMenu_Close.c:
     complete
     .text       start:0x0214b300 end:0x0214b314
 
-src/auto/func_ov003_0214b688.cpp:
+src/create-a-sim/CCreateASim_DeletingDtor.cpp:
     complete
     .text       start:0x0214b688 end:0x0214b6e4
 
-src/auto/func_ov003_0214b6e4.cpp:
+src/create-a-sim/CCreateASim_Dtor.cpp:
     complete
     .text       start:0x0214b6e4 end:0x0214b738
 
-src/auto/func_ov003_0214b738.c:
+src/create-a-sim/CCreateASim_Ctor.c:
     complete
     .text       start:0x0214b738 end:0x0214b890
 
-src/auto/func_ov003_0214b89c.c:
+src/create-a-sim/CCreateASimMenu_Dtor.c:
     complete
     .text       start:0x0214b89c end:0x0214b8c4
 
-src/auto/func_ov003_0214b8c4.c:
+src/create-a-sim/CCreateASim_Confirm_CheckButtons.c:
     complete
     .text       start:0x0214b8c4 end:0x0214b9f4
 
-src/auto/func_ov003_0214bcdc.c:
+src/create-a-sim/CCreateASim_Confirm_DeletingDtor.c:
     complete
     .text       start:0x0214bcdc end:0x0214bd18
 
-src/auto/func_ov003_0214bd18.c:
+src/create-a-sim/CCreateASim_Confirm_Dtor.c:
     complete
     .text       start:0x0214bd18 end:0x0214bd4c
 
-src/auto/func_ov003_0214bd4c.c:
+src/create-a-sim/CCreateASim_Confirm_Ctor.c:
     complete
     .text       start:0x0214bd4c end:0x0214bde4
 
-src/auto/func_ov003_0214bde4.c:
+src/create-a-sim/CCreateASim_Face_LoadPalettes.c:
     complete
     .text       start:0x0214bde4 end:0x0214bf90
 
-src/auto/func_ov003_0214bf90.c:
+src/create-a-sim/CCreateASim_Face_UpdateSelection.c:
     complete
     .text       start:0x0214bf90 end:0x0214c124
 
-src/auto/func_ov003_0214c124.c:
+src/create-a-sim/CCreateASim_Face_Update.c:
     complete
     .text       start:0x0214c124 end:0x0214c17c
 
-src/auto/func_ov003_0214c17c.c:
+src/create-a-sim/CCreateASim_Face_DeletingDtor.c:
     complete
     .text       start:0x0214c17c end:0x0214c1b8
 
-src/auto/func_ov003_0214c1b8.c:
+src/create-a-sim/CCreateASim_Face_Dtor.c:
     complete
     .text       start:0x0214c1b8 end:0x0214c1ec
 
-src/auto/func_ov003_0214c1ec.c:
+src/create-a-sim/CCreateASim_Face_Ctor.c:
     complete
     .text       start:0x0214c1ec end:0x0214c26c
 
-src/auto/func_ov003_0214c26c.c:
+src/create-a-sim/CCreateASim_Hair_CheckButtons.c:
     complete
     .text       start:0x0214c26c end:0x0214c378
 
-src/auto/func_ov003_0214c378.c:
+src/create-a-sim/CCreateASim_Hair_DrawStyles.c:
     complete
     .text       start:0x0214c378 end:0x0214c5b8
 
-src/auto/func_ov003_0214c5b8.c:
+src/create-a-sim/CCreateASim_Hair_CreateIcons.c:
     complete
     .text       start:0x0214c5b8 end:0x0214c728
 
-src/auto/func_ov003_0214d610.c:
+src/create-a-sim/CCreateASim_Name_Update.c:
     complete
     .text       start:0x0214d610 end:0x0214d790
 
-src/auto/func_ov003_0214d790.c:
+src/create-a-sim/CCreateASim_Name_DeletingDtor.c:
     complete
     .text       start:0x0214d790 end:0x0214d818
 
-src/auto/func_ov003_0214d818.c:
+src/create-a-sim/CCreateASim_Name_Dtor.c:
     complete
     .text       start:0x0214d818 end:0x0214d898
 
-src/auto/func_ov003_0214d898.c:
+src/create-a-sim/CCreateASim_Name_Ctor.c:
     complete
     .text       start:0x0214d898 end:0x0214d990
 
-src/auto/func_ov003_0214cf68.cpp:
+src/create-a-sim/CCreateASim_Hair_Dtor.cpp:
     complete
     .text       start:0x0214cf68 end:0x0214cfd4
 
-src/auto/func_ov003_0214cfd4.c:
+src/create-a-sim/CCreateASim_Hair_Ctor.c:
     complete
     .text       start:0x0214cfd4 end:0x0214d3a4
 
-src/auto/func_ov003_0214d3a4.c:
+src/create-a-sim/CCreateASim_Name_UpdateGender.c:
     complete
     .text       start:0x0214d3a4 end:0x0214d4a4
 
-src/auto/func_ov003_0214d4a4.c:
+src/create-a-sim/CCreateASim_Name_UpdateSkinTone.c:
     complete
     .text       start:0x0214d4a4 end:0x0214d610
 
-src/auto/func_ov003_0214d990.c:
+src/create-a-sim/CCreateASim_Tan_CheckButtons.c:
     complete
     .text       start:0x0214d990 end:0x0214da98
 
-src/auto/func_ov003_0214dd9c.c:
+src/create-a-sim/CCreateASim_Tan_DeletingDtor.c:
     complete
     .text       start:0x0214dd9c end:0x0214ddd8
 
-src/auto/func_ov003_0214ddd8.c:
+src/create-a-sim/CCreateASim_Tan_Dtor.c:
     complete
     .text       start:0x0214ddd8 end:0x0214de0c
 
-src/auto/func_ov003_0214de0c.c:
+src/create-a-sim/CCreateASim_Tan_Ctor.c:
     complete
     .text       start:0x0214de0c end:0x0214deb4
 
-src/auto/func_ov003_0214deb4.c:
+src/create-a-sim/CCreateASim_Threads_CheckButtons.c:
     complete
     .text       start:0x0214deb4 end:0x0214dfc0
 
-src/auto/func_ov003_0214dfc0.c:
+src/create-a-sim/CCreateASim_Threads_ApplyOutfit.c:
     complete
     .text       start:0x0214dfc0 end:0x0214e084
 
-src/auto/func_ov003_0214e084.c:
+src/create-a-sim/CCreateASim_Threads_ApplyBottom.c:
     complete
     .text       start:0x0214e084 end:0x0214e20c
 
-src/auto/func_ov003_0214e20c.c:
+src/create-a-sim/CCreateASim_Threads_ApplyTop.c:
     complete
     .text       start:0x0214e20c end:0x0214e3ac
 
-src/auto/func_ov003_0214e3ac.c:
+src/create-a-sim/CCreateASim_Threads_ApplyPiece.c:
     complete
     .text       start:0x0214e3ac end:0x0214e3f8
 
-src/auto/func_ov003_0214e3f8.c:
+src/create-a-sim/CCreateASim_Threads_DrawIcons.c:
     complete
     .text       start:0x0214e3f8 end:0x0214e508
 
-src/auto/func_ov003_0214e6e4.c:
+src/create-a-sim/CCreateASim_Threads_UpdateCursor.c:
     complete
     .text       start:0x0214e6e4 end:0x0214e928
 
-src/auto/func_ov003_0214e9dc.c:
+src/create-a-sim/CCreateASim_Threads_UpdateSelection.c:
     complete
     .text       start:0x0214e9dc end:0x0214ea9c
 
-src/auto/func_ov003_0214ea9c.c:
+src/create-a-sim/CCreateASim_Threads_UpdateCategory.c:
     complete
     .text       start:0x0214ea9c end:0x0214ed14
 
-src/auto/func_ov003_0214ed14.c:
+src/create-a-sim/CCreateASim_Threads_Update.c:
     complete
     .text       start:0x0214ed14 end:0x0214ef00
 
-src/auto/func_ov003_0214ef00.c:
+src/create-a-sim/CCreateASim_Threads_DecodePiece.c:
     complete
     .text       start:0x0214ef00 end:0x0214f0d4
 
-src/auto/func_ov003_0214f0d4.c:
+src/create-a-sim/CCreateASim_Threads_GetOutfitLook.c:
     complete
     .text       start:0x0214f0d4 end:0x0214f25c
 
-src/auto/func_ov003_02149a00.c:
+src/create-a-sim/CCreateASim_Main_Dtor.c:
     complete
     .text       start:0x02149a00 end:0x02149a1c
 
-src/auto/func_ov003_02149a1c.c:
+src/create-a-sim/CCreateASim_Main_DeletingDtor.c:
     complete
     .text       start:0x02149a1c end:0x02149a4c
 
-src/auto/func_ov003_02149a4c.c:
+src/create-a-sim/CCreateASim_UpdateIdleAnim.c:
     complete
     .text       start:0x02149a4c end:0x02149b78
 
-src/auto/func_ov003_02149e68.c:
+src/create-a-sim/CCreateASim_SaveLook.c:
     complete
     .text       start:0x02149e68 end:0x0214a104
 
-src/auto/func_ov003_0214c728.c:
+src/create-a-sim/CCreateASim_Hair_UpdateArrows.c:
     complete
     .text       start:0x0214c728 end:0x0214c92c
 
-src/auto/func_ov003_0214cbec.c:
+src/create-a-sim/CCreateASim_Hair_Update.c:
     complete
     .text       start:0x0214cbec end:0x0214cebc
 
-src/auto/func_ov003_0214cebc.c:
+src/create-a-sim/CCreateASim_Hair_Close.c:
     complete
     .text       start:0x0214cebc end:0x0214cef4
 
-src/auto/func_ov003_0214cef4.cpp:
+src/create-a-sim/CCreateASim_Hair_DeletingDtor.cpp:
     complete
     .text       start:0x0214cef4 end:0x0214cf68
 
-src/auto/func_ov003_0214f25c.c:
+src/create-a-sim/CCreateASim_Threads_DeletingDtor.c:
     complete
     .text       start:0x0214f25c end:0x0214f308
 
-src/auto/func_ov003_0214f308.c:
+src/create-a-sim/CCreateASim_Threads_Dtor.c:
     complete
     .text       start:0x0214f308 end:0x0214f3ac
 
-src/auto/func_ov003_0214f3ac.c:
+src/create-a-sim/CCreateASim_Threads_Ctor.c:
     complete
     .text       start:0x0214f3ac end:0x0214f660
 
-src/auto/func_ov003_0214afc0.cpp:
+src/create-a-sim/CCreateASim_Update.cpp:
     complete
     .text       start:0x0214afc0 end:0x0214b300
 
-src/auto/func_ov003_0214c92c.c:
+src/create-a-sim/CCreateASim_Hair_UpdateSelection.c:
     complete
     .text       start:0x0214c92c end:0x0214cbec
 
-src/auto/func_ov003_0214e508.c:
+src/create-a-sim/CCreateASim_Threads_UpdateArrows.c:
     complete
     .text       start:0x0214e508 end:0x0214e6e4
 
-src/auto/func_ov003_02149b78.cpp:
+src/create-a-sim/CCreateASim_UpdateCameraZoom.cpp:
     complete
     .text       start:0x02149b78 end:0x02149e68
 
-src/auto/func_ov003_0214aa0c.cpp:
+src/create-a-sim/CCreateASim_CreateModels.cpp:
     complete
     .text       start:0x0214aa0c end:0x0214ae94
 
-src/auto/func_ov003_0214b9f4.cpp:
+src/create-a-sim/CCreateASim_Confirm_Update.cpp:
     complete
     .text       start:0x0214b9f4 end:0x0214bcdc
 
-src/auto/func_ov003_0214b314.cpp:
+src/create-a-sim/CCreateASim_Start.cpp:
     complete
     .text       start:0x0214b314 end:0x0214b688
 
-src/auto/func_ov003_0214e928.c:
+src/create-a-sim/CCreateASim_Threads_ApplyItem.c:
     complete
     .text       start:0x0214e928 end:0x0214e9dc
 
-src/auto/func_ov003_0214da98.c:
+src/create-a-sim/CCreateASim_Tan_Update.c:
     complete
     .text       start:0x0214da98 end:0x0214dd9c
 
-src/auto/func_ov003_0214b890.c:
+src/create-a-sim/CCreateASim_Main_Stop.c:
     complete
     .text       start:0x0214b890 end:0x0214b894
 
-src/auto/func_ov003_0214b894.c:
+src/create-a-sim/CCreateASim_Main_Update.c:
     complete
     .text       start:0x0214b894 end:0x0214b898
 
-src/auto/func_ov003_0214b898.c:
+src/create-a-sim/CCreateASim_Main_Start.c:
     complete
     .text       start:0x0214b898 end:0x0214b89c

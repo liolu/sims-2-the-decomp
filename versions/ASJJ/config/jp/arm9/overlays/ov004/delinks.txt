@@ -36,26 +36,26 @@ src/data/ov004_rodata_0214a234.c:
     complete
     .rodata     start:0x0214a234 end:0x0214a23c
 
-src/auto/func_ov004_02149660.c:
+src/hotel/CCheckInMenu_Dtor.c:
     complete
     .text       start:0x02149660 end:0x0214967c
 
-src/auto/func_ov004_0214967c.c:
+src/hotel/CCheckInMenu_DeletingDtor.c:
     complete
     .text       start:0x0214967c end:0x021496ac
 
-src/auto/func_ov004_021496ac.c:
+src/hotel/CCheckInMenu_Stop.c:
     complete
     .text       start:0x021496ac end:0x02149774
 
-src/auto/func_ov004_021499dc.c:
+src/hotel/CCheckInMenu_Update.c:
     complete
     .text       start:0x021499dc end:0x02149dac
 
-src/auto/func_ov004_02149774.c:
+src/hotel/CCheckInMenu_DrawText.c:
     complete
     .text       start:0x02149774 end:0x021499dc
 
-src/auto/func_ov004_02149dac.c:
+src/hotel/CCheckInMenu_Start.c:
     complete
     .text       start:0x02149dac end:0x0214a224

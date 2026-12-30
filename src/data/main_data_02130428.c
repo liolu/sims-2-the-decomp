@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_0201ccd4[];
-extern u8 func_0201cc6c[];
-extern u8 data_02035e78[];
-extern u8 func_0201cff4[];
-extern u8 func_0201cd00[];
-extern u8 func_0201cc9c[];
-extern u8 func_0201cce8[];
-extern u8 func_0201ccdc[];
-extern u8 func_020211e8[];
-u32 data_02130428[8] = {(u32) &func_0201cc6c, (u32) &func_0201cc9c, (u32) &func_0201cd00, (u32) &func_0201cff4,
-                        (u32) &func_0201ccd4, (u32) &func_0201cce8, (u32) &func_0201ccdc, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CAnimationController_GetParams[];
+extern u8 CAnimationController_Dtor[];
+extern u8 CAnimationController_SetParams[];
+extern u8 CAnimationController_Update[];
+extern u8 CAnimationController_DeletingDtor[];
+extern u8 CAnimationController_OnDeactivate[];
+extern u8 CAnimationController_OnActivate[];
+u32 CAnimationController_vtable[8] = {(u32) &CAnimationController_Dtor,       (u32) &CAnimationController_DeletingDtor,
+                                      (u32) &CAnimationController_Update,     (u32) &CAnimationController_SetParams,
+                                      (u32) &CAnimationController_GetParams,  (u32) &CAnimationController_OnDeactivate,
+                                      (u32) &CAnimationController_OnActivate, (u32) &CController_OnMessage};

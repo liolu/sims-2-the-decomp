@@ -20,22 +20,22 @@ src/data/ov007_rodata_02149e3c.c:
     complete
     .rodata     start:0x02149e3c end:0x02149e40
 
-src/auto/func_ov007_02149b40.c:
+src/menu-ui/CLegalMenu_Dtor.c:
     complete
     .text       start:0x02149b40 end:0x02149b5c
 
-src/auto/func_ov007_02149b8c.c:
+src/menu-ui/CLegalMenu_Stop.c:
     complete
     .text       start:0x02149b8c end:0x02149be4
 
-src/auto/func_ov007_02149b5c.c:
+src/menu-ui/CLegalMenu_DeletingDtor.c:
     complete
     .text       start:0x02149b5c end:0x02149b8c
 
-src/auto/func_ov007_02149be4.c:
+src/menu-ui/CLegalMenu_Update.c:
     complete
     .text       start:0x02149be4 end:0x02149c7c
 
-src/auto/func_ov007_02149c7c.c:
+src/menu-ui/CLegalMenu_Start.c:
     complete
     .text       start:0x02149c7c end:0x02149e3c

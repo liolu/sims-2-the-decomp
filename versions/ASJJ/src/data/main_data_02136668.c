@@ -2,12 +2,18 @@
 #include "m2c.h"
 
 extern u8 data_02136640[];
-extern u8 func_020cbb98[];
-extern u8 func_020cbbc0[];
-extern u8 func_020cc5a0[];
-extern u8 func_020cf7d8[];
-extern u8 func_020cf868[];
-extern u8 func_020cfbe8[];
+extern u8 CTradingGame_Dtor[];
+extern u8 CTradingGame_DeletingDtor[];
+extern u8 CTradingGame_OnPopupResult[];
+extern u8 CTradingGame_Stop[];
+extern u8 CTradingGame_Update[];
+extern u8 CTradingGame_Start[];
 
-u32 data_02136668[8] = {(u32) &func_020cbb98, (u32) &func_020cbbc0, (u32) &func_020cfbe8, (u32) &func_020cf868,
-                        (u32) &func_020cf7d8, (u32) &func_020cc5a0, 0xFFFFFFDC,           (u32) &data_02136640};
+u32 CTradingGame_vtable[8] = {(u32) &CTradingGame_Dtor,
+                              (u32) &CTradingGame_DeletingDtor,
+                              (u32) &CTradingGame_Start,
+                              (u32) &CTradingGame_Update,
+                              (u32) &CTradingGame_Stop,
+                              (u32) &CTradingGame_OnPopupResult,
+                              0xFFFFFFDC,
+                              (u32) &data_02136640};

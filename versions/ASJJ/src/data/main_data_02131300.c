@@ -2,6 +2,6 @@
 #include "m2c.h"
 
 extern u8 data_0213131c[];
-extern u8 func_02044d00[];
+extern u8 CCollisionTranslateCylinder_Parse[];
 
-u32 data_02131300[3] = {(u32) &func_02044d00, 0x00000000, (u32) &data_0213131c};
+u32 CCollisionTranslateCylinder_vtable[3] = {(u32) &CCollisionTranslateCylinder_Parse, 0x00000000, (u32) &data_0213131c};

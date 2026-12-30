@@ -1,0 +1,18 @@
+/* compiler: 1.2/sp2p3 */
+#include "engine.h"
+#include "m2c.h"
+
+void MI_DmaCopy16(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+void MIi_CpuCopy16(M2C_UNK, M2C_UNK, M2C_UNK);
+
+extern s32 data_02138814;
+
+/* Copies a sprite palette of the main screen to 0x05000200: srcData source, offset offset, size size, by DMA if a
+ * channel is chosen. */
+void GX_LoadOBJPltt(s32 srcData, s32 offset, s32 size) {
+    if ((data_02138814 != -1) && ((u32) size > 0x1CU)) {
+        MI_DmaCopy16(data_02138814, srcData, offset + 0x5000200, size);
+        return;
+    }
+    MIi_CpuCopy16(srcData, offset + 0x5000200, size);
+}

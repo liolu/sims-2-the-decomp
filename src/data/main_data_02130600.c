@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201f190[];
-extern u8 func_0201e818[];
-extern u8 func_0201e7b0[];
-extern u8 data_02035e78[];
-extern u8 func_02021080[];
-extern u8 func_0201ff64[];
-extern u8 func_0201e7e0[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130600[8] = {(u32) &func_0201e7b0, (u32) &func_0201e7e0, (u32) &func_0201ff64, (u32) &func_02021080,
-                        (u32) &func_0201e818, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201f190};
+extern u8 CGuisseppiController_OnMessage[];
+extern u8 CGuisseppiController_GetParams[];
+extern u8 CGuisseppiController_Dtor[];
+extern u8 CGuisseppiController_SetParams[];
+extern u8 CGuisseppiController_Update[];
+extern u8 CGuisseppiController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CGuisseppiController_vtable[8] = {(u32) &CGuisseppiController_Dtor,      (u32) &CGuisseppiController_DeletingDtor,
+                                      (u32) &CGuisseppiController_Update,    (u32) &CGuisseppiController_SetParams,
+                                      (u32) &CGuisseppiController_GetParams, (u32) &CController_OnDeactivate,
+                                      (u32) &CController_OnActivate,         (u32) &CGuisseppiController_OnMessage};

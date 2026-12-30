@@ -1,5 +1,5 @@
 #include "m2c.h"
-extern u8 func_02017454[];
-extern u8 func_ov009_0214a678[];
-extern u8 func_ov009_0214a654[];
-u32 data_ov009_0214c188[3] = {(u32) &func_ov009_0214a654, (u32) &func_ov009_0214a678, (u32) &func_02017454};
+extern u8 IActorStylus_Update[];
+extern u8 CButtonRetrieve_DeletingDtor[];
+extern u8 CButtonRetrieve_Dtor[];
+u32 CButtonRetrieve_vtable[3] = {(u32) &CButtonRetrieve_Dtor, (u32) &CButtonRetrieve_DeletingDtor, (u32) &IActorStylus_Update};

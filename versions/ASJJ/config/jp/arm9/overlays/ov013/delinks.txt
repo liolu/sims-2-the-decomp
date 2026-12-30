@@ -77,70 +77,70 @@ src/data/ov013_ctor_0214aa8c.c:
     complete
     .ctor       start:0x0214aa8c end:0x0214aa90
 
-src/auto/func_ov013_02149660.c:
+src/minigames/CActorScratch_Dtor.c:
     complete
     .text       start:0x02149660 end:0x02149684
 
-src/auto/func_ov013_02149684.c:
+src/minigames/CActorScratch_DeletingDtor.c:
     complete
     .text       start:0x02149684 end:0x021496b0
 
-src/auto/func_ov013_02149f74.c:
+src/minigames/CScratchPlayMenu_PlaceSymbol.c:
     complete
     .text       start:0x02149f74 end:0x0214a050
 
-src/auto/func_ov013_0214a050.c:
+src/minigames/CScratchPlayMenu_ShuffleSymbols.c:
     complete
     .text       start:0x0214a050 end:0x0214a10c
 
-src/auto/func_ov013_0214a10c.c:
+src/minigames/CScratchPlayMenu_CheckResult.c:
     complete
     .text       start:0x0214a10c end:0x0214a278
 
-src/auto/func_ov013_0214a278.c:
+src/minigames/CScratchPlayMenu_Stop.c:
     complete
     .text       start:0x0214a278 end:0x0214a304
 
-src/auto/func_ov013_021496b0.c:
+src/minigames/CScratchPlayMenu_Dtor.c:
     complete
     .text       start:0x021496b0 end:0x021496cc
 
-src/auto/func_ov013_021496cc.c:
+src/minigames/CScratchPlayMenu_DeletingDtor.c:
     complete
     .text       start:0x021496cc end:0x021496fc
 
-src/auto/func_ov013_02149ba8.cpp:
+src/minigames/CActorScratch_OnTouchMove.cpp:
     complete
     .text       start:0x02149ba8 end:0x02149c20
 
-src/auto/func_ov013_02149c20.c:
+src/minigames/CActorScratch_OnTouchStart.c:
     complete
     .text       start:0x02149c20 end:0x02149cc4
 
-src/auto/func_ov013_021496fc.c:
+src/minigames/CActorScratch_Update.c:
     complete
     .text       start:0x021496fc end:0x02149890
 
-src/auto/func_ov013_02149890.c:
+src/minigames/CActorScratch_ErasePixels.c:
     complete
     .text       start:0x02149890 end:0x02149a3c
 
-src/auto/func_ov013_02149a3c.cpp:
+src/minigames/CActorScratch_EraseStroke.cpp:
     complete
     .text       start:0x02149a3c end:0x02149ba8
 
-src/auto/func_ov013_02149cc4.cpp:
+src/minigames/CScratchPlayMenu_CreateBoxes.cpp:
     complete
     .text       start:0x02149cc4 end:0x02149f74
 
-src/auto/func_ov013_0214a510.cpp:
+src/minigames/CScratchPlayMenu_Start.cpp:
     complete
     .text       start:0x0214a510 end:0x0214a8d0
 
-src/auto/__sinit_ov013_0214aa2c.cpp:
+src/static-init/__sinit_ov013_0214aa2c.cpp:
     complete
     .init       start:0x0214aa2c end:0x0214aa8c
 
-src/auto/func_ov013_0214a304.c:
+src/minigames/CScratchPlayMenu_Update.c:
     complete
     .text       start:0x0214a304 end:0x0214a510

@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_ov006_02149b40[];
-extern u8 func_ov006_02149b5c[];
-extern u8 func_ov006_0214a370[];
-extern u8 func_ov006_02149fc8[];
-extern u8 func_ov006_02149e4c[];
-u32 data_ov006_0214aba4[5] = {(u32) &func_ov006_02149b40, (u32) &func_ov006_02149b5c, (u32) &func_ov006_0214a370,
-                              (u32) &func_ov006_02149fc8, (u32) &func_ov006_02149e4c};
+extern u8 CGiveGiftMenu_Dtor[];
+extern u8 CGiveGiftMenu_DeletingDtor[];
+extern u8 CGiveGiftMenu_Start[];
+extern u8 CGiveGiftMenu_Update[];
+extern u8 CGiveGiftMenu_Stop[];
+u32 CGiveGiftMenu_vtable[5] = {(u32) &CGiveGiftMenu_Dtor, (u32) &CGiveGiftMenu_DeletingDtor, (u32) &CGiveGiftMenu_Start,
+                               (u32) &CGiveGiftMenu_Update, (u32) &CGiveGiftMenu_Stop};

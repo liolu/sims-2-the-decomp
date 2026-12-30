@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0202ae80[];
-extern u8 func_0202ae78[];
-extern u8 func_0202ae10[];
-extern u8 data_02035e78[];
-extern u8 func_0202b3f0[];
-extern u8 func_0202b3ec[];
-extern u8 func_0202ae40[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_02130d58[8] = {(u32) &func_0202ae10, (u32) &func_0202ae40, (u32) &func_0202b3ec, (u32) &func_0202b3f0,
-                        (u32) &func_0202ae78, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0202ae80};
+extern u8 CBubblerController_OnMessage[];
+extern u8 CBubblerController_GetParams[];
+extern u8 CBubblerController_Dtor[];
+extern u8 CBubblerController_SetParams[];
+extern u8 CBubblerController_Update[];
+extern u8 CBubblerController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CBubblerController_vtable[8] = {(u32) &CBubblerController_Dtor,      (u32) &CBubblerController_DeletingDtor,
+                                    (u32) &CBubblerController_Update,    (u32) &CBubblerController_SetParams,
+                                    (u32) &CBubblerController_GetParams, (u32) &CController_OnDeactivate,
+                                    (u32) &CController_OnActivate,       (u32) &CBubblerController_OnMessage};

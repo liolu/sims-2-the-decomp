@@ -2,11 +2,13 @@
 #include "m2c.h"
 
 extern u8 data_0212f960[];
-extern u8 func_0200bee8[];
-extern u8 func_0200c11c[];
-extern u8 func_0200c638[];
-extern u8 func_0200c710[];
-extern u8 func_0200c71c[];
+extern u8 CShapeCube_UpdateTransform[];
+extern u8 CShapeCube_GetBounds[];
+extern u8 CShape_SetParams[];
+extern u8 CShape_GetPushDirection[];
+extern u8 CShape_Intersects[];
 
-u32 data_0212fa10[7] = {(u32) &func_0200c71c, (u32) &func_0200c710, (u32) &func_0200c11c, (u32) &func_0200bee8,
-                        (u32) &func_0200c638, 0x00000000,           (u32) &data_0212f960};
+u32 CShapeCube_vtable[7] = {(u32) &CShape_Intersects,    (u32) &CShape_GetPushDirection,
+                            (u32) &CShapeCube_GetBounds, (u32) &CShapeCube_UpdateTransform,
+                            (u32) &CShape_SetParams,     0x00000000,
+                            (u32) &data_0212f960};

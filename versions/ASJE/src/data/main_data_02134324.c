@@ -1,14 +1,17 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b2c0[];
-extern u8 func_02095050[];
-extern u8 func_02095074[];
-extern u8 func_020950a0[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableMusicKeyboard_Dtor[];
+extern u8 CInteractableMusicKeyboard_DeletingDtor[];
+extern u8 CInteractableMusicKeyboard_DoAction[];
 
-u32 data_02134324[8] = {(u32) &func_02095050, (u32) &func_02095074, (u32) &func_02014e28, (u32) &func_0208b2c0,
-                        (u32) &func_0208b210, (u32) &func_020950a0, (u32) &func_02014e34, (u32) &func_0208b1b8};
+u32 CInteractableMusicKeyboard_vtable[8] = {
+    (u32) &CInteractableMusicKeyboard_Dtor, (u32) &CInteractableMusicKeyboard_DeletingDtor,
+    (u32) &IInteractable_GetIcon,           (u32) &IInteractable_GetActionText,
+    (u32) &IInteractable_IsActionEnabled,   (u32) &CInteractableMusicKeyboard_DoAction,
+    (u32) &IInteractable_OnStylusTap,       (u32) &IInteractable_GetDefinition};

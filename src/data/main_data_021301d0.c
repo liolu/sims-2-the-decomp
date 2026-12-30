@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0201865c[];
-extern u8 func_020191fc[];
-extern u8 func_02019194[];
-extern u8 data_02035e78[];
-extern u8 func_020193dc[];
-extern u8 func_02019204[];
-extern u8 func_020191c4[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_020211e8[];
-u32 data_021301d0[8] = {(u32) &func_02019194, (u32) &func_020191c4, (u32) &func_02019204, (u32) &func_020193dc,
-                        (u32) &func_020191fc, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+extern u8 CController_OnMessage[];
+extern u8 CIdleController_GetParams[];
+extern u8 CIdleController_Dtor[];
+extern u8 CIdleController_SetParams[];
+extern u8 CIdleController_Update[];
+extern u8 CIdleController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+u32 CIdleController_vtable[8] = {(u32) &CIdleController_Dtor,      (u32) &CIdleController_DeletingDtor,
+                                 (u32) &CIdleController_Update,    (u32) &CIdleController_SetParams,
+                                 (u32) &CIdleController_GetParams, (u32) &CController_OnDeactivate,
+                                 (u32) &CController_OnActivate,    (u32) &CController_OnMessage};

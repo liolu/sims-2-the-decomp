@@ -1,7 +1,7 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_021124f0[];
-extern u8 func_0211251c[];
+extern u8 VmiClassTypeInfo_DeletingDtor[];
+extern u8 VmiClassTypeInfo_Dtor[];
 
-u32 data_02139040[2] = {(u32) &func_0211251c, (u32) &func_021124f0};
+u32 VmiClassTypeInfo_vtable[2] = {(u32) &VmiClassTypeInfo_Dtor, (u32) &VmiClassTypeInfo_DeletingDtor};

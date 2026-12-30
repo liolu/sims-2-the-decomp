@@ -1,3 +1,3 @@
 #include "m2c.h"
-extern u8 func_020f31e0[];
-u32 data_02138ab8[1] = {(u32) &func_020f31e0};
+extern u8 NNSi_G3dAnmCalcNsBtp[];
+u32 data_02138ab8[1] = {(u32) &NNSi_G3dAnmCalcNsBtp};

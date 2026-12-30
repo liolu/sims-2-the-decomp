@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_02021cfc[];
-extern u8 func_02021228[];
-extern u8 func_020211c0[];
-extern u8 data_02035e78[];
-extern u8 func_020248b4[];
-extern u8 func_02024808[];
-extern u8 func_020211f0[];
-extern u8 func_02018664[];
-extern u8 func_02021230[];
-extern u8 func_020211e8[];
-u32 data_02130648[8] = {(u32) &func_020211c0, (u32) &func_020211f0, (u32) &func_02024808, (u32) &func_020248b4,
-                        (u32) &func_02021228, (u32) &func_02018664, (u32) &func_02021230, (u32) &func_02021cfc};
+extern u8 CGoonController_OnMessage[];
+extern u8 CGoonController_GetParams[];
+extern u8 CGoonController_Dtor[];
+extern u8 CGoonController_SetParams[];
+extern u8 CGoonController_Update[];
+extern u8 CGoonController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CGoonController_OnActivate[];
+u32 CGoonController_vtable[8] = {(u32) &CGoonController_Dtor,       (u32) &CGoonController_DeletingDtor,
+                                 (u32) &CGoonController_Update,     (u32) &CGoonController_SetParams,
+                                 (u32) &CGoonController_GetParams,  (u32) &CController_OnDeactivate,
+                                 (u32) &CGoonController_OnActivate, (u32) &CGoonController_OnMessage};

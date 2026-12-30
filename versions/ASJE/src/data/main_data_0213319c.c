@@ -36,8 +36,8 @@ extern u8 data_02122618[];
 extern u8 data_02122644[];
 
 #pragma explicit_zero_data on
-u32 data_0213319c[1]  = {0};
-u32 data_021331a0[33] = {
+u32 data_0213319c[1]    = {0};
+u32 gRoomModelTable[33] = {
     (u32) &data_02122294, (u32) &data_021223f0, (u32) &data_02122594, (u32) &data_02122438, (u32) &data_0212245c,
     (u32) &data_02122644, (u32) &data_02122618, (u32) &data_02122304, (u32) &data_021224c8, (u32) &data_0212233c,
     (u32) &data_021221ec, (u32) &data_02122208, (u32) &data_02122568, (u32) &data_02122360, (u32) &data_02122384,

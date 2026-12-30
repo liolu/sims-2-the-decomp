@@ -1,14 +1,13 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_0203a2bc[];
-extern u8 func_02039da8[];
-extern u8 func_0203a4e0[];
-extern u8 data_02035e78[];
-extern u8 func_0203a3e4[];
-extern u8 func_0203a3a4[];
-extern u8 func_0203a3f4[];
-extern u8 func_02018664[];
-extern u8 func_0203a2b8[];
-extern u8 func_020211e8[];
-u32 data_02131738[8] = {(u32) &func_0203a4e0, (u32) &func_0203a3f4, (u32) &func_0203a3a4, (u32) &func_0203a3e4,
-                        (u32) &func_02039da8, (u32) &func_02018664, (u32) &func_0203a2b8, (u32) &func_0203a2bc};
+extern u8 CVacuumController_OnMessage[];
+extern u8 CVacuumController_GetParams[];
+extern u8 CVacuumController_Dtor[];
+extern u8 CVacuumController_SetParams[];
+extern u8 CVacuumController_Update[];
+extern u8 CVacuumController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CVacuumController_OnActivate[];
+u32 CVacuumController_vtable[8] = {(u32) &CVacuumController_Dtor,       (u32) &CVacuumController_DeletingDtor,
+                                   (u32) &CVacuumController_Update,     (u32) &CVacuumController_SetParams,
+                                   (u32) &CVacuumController_GetParams,  (u32) &CController_OnDeactivate,
+                                   (u32) &CVacuumController_OnActivate, (u32) &CVacuumController_OnMessage};

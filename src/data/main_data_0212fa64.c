@@ -1,9 +1,10 @@
 #include "m2c.h"
-extern u8 func_0200acdc[];
-extern u8 func_0200ac74[];
-extern u8 func_0200abd8[];
-extern u8 func_020110d0[];
-extern u8 func_02014fcc[];
-extern u8 func_0201166c[];
-u32 data_0212fa64[6] = {(u32) &func_0200acdc, (u32) &func_0200ac74, (u32) &func_0200abd8,
-                        (u32) &func_020110d0, (u32) &func_02014fcc, (u32) &func_0201166c};
+extern u8 CActorCharacter_Dtor[];
+extern u8 CActorCharacter_DeletingDtor[];
+extern u8 CActorCharacter_Update[];
+extern u8 CModelAnimActor_Draw[];
+extern u8 CActorPhysics_SetAnimCollision[];
+extern u8 CModelAnimActor_UpdateCollision[];
+u32 CActorCharacter_vtable[6] = {(u32) &CActorCharacter_Dtor,           (u32) &CActorCharacter_DeletingDtor,
+                                 (u32) &CActorCharacter_Update,         (u32) &CModelAnimActor_Draw,
+                                 (u32) &CActorPhysics_SetAnimCollision, (u32) &CModelAnimActor_UpdateCollision};

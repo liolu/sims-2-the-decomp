@@ -1,13 +1,15 @@
 #include "m2c.h"
-extern u8 func_02017224[];
-extern u8 func_02017220[];
-extern u8 func_02070a3c[];
-extern u8 func_020709f4[];
-extern u8 func_02015980[];
-extern u8 func_02070b54[];
-extern u8 func_020168bc[];
-extern u8 func_02070bac[];
-extern u8 func_020709b4[];
-u32 data_0213268c[9] = {(u32) &func_020709b4, (u32) &func_020709f4, (u32) &func_02070bac,
-                        (u32) &func_020168bc, (u32) &func_02015980, (u32) &func_02070b54,
-                        (u32) &func_02017220, (u32) &func_02070a3c, (u32) &func_02017224};
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_OnTouchMove[];
+extern u8 GPMenu_CSoundSlider_OnTouchEnd[];
+extern u8 GPMenu_CSoundSlider_DeletingDtor[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 GPMenu_CSoundSlider_OnTouchStart[];
+extern u8 CActorSprite_Draw[];
+extern u8 GPMenu_CSoundSlider_Update[];
+extern u8 GPMenu_CSoundSlider_Dtor[];
+u32 GPMenu_CSoundSlider_vtable[9] = {(u32) &GPMenu_CSoundSlider_Dtor,   (u32) &GPMenu_CSoundSlider_DeletingDtor,
+                                     (u32) &GPMenu_CSoundSlider_Update, (u32) &CActorSprite_Draw,
+                                     (u32) &CActorSprite_DrawOam,       (u32) &GPMenu_CSoundSlider_OnTouchStart,
+                                     (u32) &IActorStylus_OnTouchMove,   (u32) &GPMenu_CSoundSlider_OnTouchEnd,
+                                     (u32) &IActorStylus_OnClick};

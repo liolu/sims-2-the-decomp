@@ -4,19 +4,28 @@
 extern u8 data_0212fca8[];
 extern u8 data_0213343c[];
 extern u8 data_021341a8[];
-extern u8 data_02139040[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b480[];
-extern u8 func_0208b690[];
-extern u8 func_02094908[];
-extern u8 func_02094964[];
-extern u8 func_020949b8[];
+extern u8 VmiClassTypeInfo_vtable[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractablePlaceable_OnPlaced[];
+extern u8 IInteractableMonthly_GetActionText[];
+extern u8 CInteractableModBed_DeletingDtor[];
+extern u8 CInteractableModBed_Dtor[];
+extern u8 CInteractableModBed_DoAction[];
 
-u32 data_021341c0[10] = {(u32) &data_02139040, (u32) &data_021341a8, 0x00000000, 0x00000002, (u32) &data_0213343c,
-                         0x00000002,           (u32) &data_0212fca8, 0x00004C02, 0x00000000, (u32) &data_021341c0};
-u32 data_021341e8[11] = {(u32) &func_02094964, (u32) &func_02094908, (u32) &func_02014e28, (u32) &func_0208b690,
-                         (u32) &func_0208b210, (u32) &func_020949b8, (u32) &func_02014e34, (u32) &func_0208b1b8,
-                         (u32) &func_0208b480, 0xFFFFFFB4,           (u32) &data_021341c0};
+u32 data_021341c0[10] = {
+    (u32) &VmiClassTypeInfo_vtable, (u32) &data_021341a8, 0x00000000, 0x00000002,          (u32) &data_0213343c, 0x00000002,
+    (u32) &data_0212fca8,           0x00004C02,           0x00000000, (u32) &data_021341c0};
+u32 CInteractableModBed_vtable[11] = {(u32) &CInteractableModBed_Dtor,
+                                      (u32) &CInteractableModBed_DeletingDtor,
+                                      (u32) &IInteractable_GetIcon,
+                                      (u32) &IInteractableMonthly_GetActionText,
+                                      (u32) &IInteractable_IsActionEnabled,
+                                      (u32) &CInteractableModBed_DoAction,
+                                      (u32) &IInteractable_OnStylusTap,
+                                      (u32) &IInteractable_GetDefinition,
+                                      (u32) &IInteractablePlaceable_OnPlaced,
+                                      0xFFFFFFB4,
+                                      (u32) &data_021341c0};

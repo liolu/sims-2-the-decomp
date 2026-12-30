@@ -2,12 +2,18 @@
 #include "m2c.h"
 
 extern u8 data_02134834[];
-extern u8 func_0209c9f0[];
-extern u8 func_0209ca38[];
-extern u8 func_0209d3b8[];
-extern u8 func_0209d448[];
-extern u8 func_0209d4b0[];
-extern u8 func_0209d964[];
+extern u8 CArtGallery_DeletingDtor[];
+extern u8 CArtGallery_Dtor[];
+extern u8 CArtGallery_OnVBlank[];
+extern u8 CArtGallery_Stop[];
+extern u8 CArtGallery_Update[];
+extern u8 CArtGallery_Start[];
 
-u32 data_0213485c[8] = {(u32) &func_0209ca38, (u32) &func_0209c9f0, (u32) &func_0209d964, (u32) &func_0209d4b0,
-                        (u32) &func_0209d448, (u32) &func_0209d3b8, 0xFFFFFFDC,           (u32) &data_02134834};
+u32 CArtGallery_vtable[8] = {(u32) &CArtGallery_Dtor,
+                             (u32) &CArtGallery_DeletingDtor,
+                             (u32) &CArtGallery_Start,
+                             (u32) &CArtGallery_Update,
+                             (u32) &CArtGallery_Stop,
+                             (u32) &CArtGallery_OnVBlank,
+                             0xFFFFFFDC,
+                             (u32) &data_02134834};

@@ -2,15 +2,17 @@
 #include "m2c.h"
 
 extern u8 data_0213073c[];
-extern u8 func_0201865c[];
-extern u8 func_02018664[];
-extern u8 func_02018668[];
-extern u8 func_02026df4[];
-extern u8 func_02026e24[];
-extern u8 func_02026e5c[];
-extern u8 func_02026e64[];
-extern u8 func_02026fc8[];
+extern u8 CController_OnMessage[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CCreateController_Dtor[];
+extern u8 CCreateController_DeletingDtor[];
+extern u8 CCreateController_GetParams[];
+extern u8 CCreateController_Update[];
+extern u8 CCreateController_SetParams[];
 
 u32 data_02130748[7] = {0x43433731, 0x74616572, 0x6E6F4365, 0x6C6F7274, 0x0072656C, 0x00000000, (u32) &data_0213073c};
-u32 data_02130764[8] = {(u32) &func_02026df4, (u32) &func_02026e24, (u32) &func_02026e64, (u32) &func_02026fc8,
-                        (u32) &func_02026e5c, (u32) &func_02018664, (u32) &func_02018668, (u32) &func_0201865c};
+u32 CCreateController_vtable[8] = {(u32) &CCreateController_Dtor,      (u32) &CCreateController_DeletingDtor,
+                                   (u32) &CCreateController_Update,    (u32) &CCreateController_SetParams,
+                                   (u32) &CCreateController_GetParams, (u32) &CController_OnDeactivate,
+                                   (u32) &CController_OnActivate,      (u32) &CController_OnMessage};

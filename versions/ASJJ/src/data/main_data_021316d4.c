@@ -2,11 +2,16 @@
 #include "m2c.h"
 
 extern u8 data_0213163c[];
-extern u8 func_0205570c[];
-extern u8 func_02055750[];
-extern u8 func_02055cec[];
-extern u8 func_02056130[];
-extern u8 func_0205618c[];
+extern u8 COptionPageCredits_Dtor[];
+extern u8 COptionPageCredits_DeletingDtor[];
+extern u8 COptionPageCredits_Update[];
+extern u8 COptionPageCredits_Close[];
+extern u8 COptionPageCredits_Open[];
 
-u32 data_021316d4[7] = {(u32) &func_0205570c, (u32) &func_02055750, (u32) &func_0205618c, (u32) &func_02056130,
-                        (u32) &func_02055cec, 0x00000000,           (u32) &data_0213163c};
+u32 COptionPageCredits_vtable[7] = {(u32) &COptionPageCredits_Dtor,
+                                    (u32) &COptionPageCredits_DeletingDtor,
+                                    (u32) &COptionPageCredits_Open,
+                                    (u32) &COptionPageCredits_Close,
+                                    (u32) &COptionPageCredits_Update,
+                                    0x00000000,
+                                    (u32) &data_0213163c};

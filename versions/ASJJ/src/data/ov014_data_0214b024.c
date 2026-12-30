@@ -2,7 +2,7 @@
 #include "m2c.h"
 
 extern u8 data_ov014_0214af78[];
-extern u8 func_ov014_02149a8c[];
-extern u8 func_ov014_02149b4c[];
+extern u8 CScreenHotel_Open[];
+extern u8 CScreenHotel_Draw[];
 
-u32 data_ov014_0214b024[4] = {(u32) &func_ov014_02149b4c, (u32) &func_ov014_02149a8c, 0x00000000, (u32) &data_ov014_0214af78};
+u32 CScreenHotel_vtable[4] = {(u32) &CScreenHotel_Draw, (u32) &CScreenHotel_Open, 0x00000000, (u32) &data_ov014_0214af78};

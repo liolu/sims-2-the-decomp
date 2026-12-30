@@ -1,6 +1,7 @@
 #include "m2c.h"
-extern u8 func_02092aec[];
-extern u8 func_0208c348[];
-extern u8 func_02092adc[];
-extern u8 func_0208c14c[];
-u32 data_02133ff8[4] = {(u32) &func_02092aec, (u32) &func_02092adc, (u32) &func_0208c348, (u32) &func_0208c14c};
+extern u8 CInteractableFridge_Dtor_Thunk[];
+extern u8 IPocketable_CanUseFromPocket[];
+extern u8 CInteractableFridge_DeletingDtor_Thunk[];
+extern u8 IPocketable_UseFromPocket[];
+u32 data_02133ff8[4] = {(u32) &CInteractableFridge_Dtor_Thunk, (u32) &CInteractableFridge_DeletingDtor_Thunk,
+                        (u32) &IPocketable_CanUseFromPocket, (u32) &IPocketable_UseFromPocket};

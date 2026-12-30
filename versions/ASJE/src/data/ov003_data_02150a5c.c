@@ -1,10 +1,10 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_ov003_0214b300[];
-extern u8 func_ov003_0214da98[];
-extern u8 func_ov003_0214dd9c[];
-extern u8 func_ov003_0214ddd8[];
+extern u8 CCreateASimMenu_Close[];
+extern u8 CCreateASim_Tan_Update[];
+extern u8 CCreateASim_Tan_DeletingDtor[];
+extern u8 CCreateASim_Tan_Dtor[];
 
-u32 data_ov003_02150a5c[4] = {(u32) &func_ov003_0214ddd8, (u32) &func_ov003_0214dd9c, (u32) &func_ov003_0214b300,
-                              (u32) &func_ov003_0214da98};
+u32 CCreateASim_Tan_vtable[4] = {(u32) &CCreateASim_Tan_Dtor, (u32) &CCreateASim_Tan_DeletingDtor,
+                                 (u32) &CCreateASimMenu_Close, (u32) &CCreateASim_Tan_Update};

@@ -1,4 +1,4 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-u32 data_0213f498[1];
+u32 gArcadeMazeImage[1];

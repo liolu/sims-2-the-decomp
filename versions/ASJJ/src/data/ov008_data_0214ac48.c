@@ -2,15 +2,21 @@
 #include "m2c.h"
 
 extern u8 data_ov008_0214ac20[];
-extern u8 func_ov008_02149918[];
-extern u8 func_ov008_02149970[];
-extern u8 func_ov008_02149f48[];
-extern u8 func_ov008_0214a340[];
-extern u8 func_ov008_0214a344[];
-extern u8 func_ov008_0214a350[];
-extern u8 func_ov008_0214a68c[];
+extern u8 ILoadSaveMenu_Dtor[];
+extern u8 ILoadSaveMenu_DeletingDtor[];
+extern u8 ILoadSaveMenu_StartCardAccess[];
+extern u8 ILoadSaveMenu_OnDone[];
+extern u8 ILoadSaveMenu_Stop[];
+extern u8 ILoadSaveMenu_Update[];
+extern u8 ILoadSaveMenu_Start[];
 
-u32 data_ov008_0214ac48[10] = {(u32) &func_ov008_02149918, (u32) &func_ov008_02149970, (u32) &func_ov008_0214a68c,
-                               (u32) &func_ov008_0214a350, (u32) &func_ov008_0214a344, 0x00000000,
-                               (u32) &func_ov008_0214a340, (u32) &func_ov008_02149f48, 0xFFFFFFDC,
-                               (u32) &data_ov008_0214ac20};
+u32 ILoadSaveMenu_vtable[10] = {(u32) &ILoadSaveMenu_Dtor,
+                                (u32) &ILoadSaveMenu_DeletingDtor,
+                                (u32) &ILoadSaveMenu_Start,
+                                (u32) &ILoadSaveMenu_Update,
+                                (u32) &ILoadSaveMenu_Stop,
+                                0x00000000,
+                                (u32) &ILoadSaveMenu_OnDone,
+                                (u32) &ILoadSaveMenu_StartCardAccess,
+                                0xFFFFFFDC,
+                                (u32) &data_ov008_0214ac20};

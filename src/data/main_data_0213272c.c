@@ -1,3 +1,3 @@
 #include "m2c.h"
-extern u8 func_02072060[];
-u32 data_0213272c[1] = {(u32) &func_02072060};
+extern u8 CHudDisplay_Update[];
+u32 CHudDisplay_vtable[1] = {(u32) &CHudDisplay_Update};

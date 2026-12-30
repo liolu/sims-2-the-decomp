@@ -2,6 +2,8 @@
 /* func_02039964 from battle-of-giants-dinosaurs/src/auto/func_02039964.c (same code in another game of this workspace), reused
  * by tools/donor_match.py */
 typedef unsigned long long u64;
+
+/* MSL runtime function: 64-bit multiplication. */
 // clang-format off
 asm u64 _ll_mul(u64 left, u64 right)
 {

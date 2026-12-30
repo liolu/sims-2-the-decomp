@@ -3,26 +3,40 @@
 
 extern u8 data_021323d8[];
 extern u8 data_021324cc[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_0206fae4[];
-extern u8 func_0206fb00[];
-extern u8 func_0206fb30[];
-extern u8 func_0206fb54[];
-extern u8 func_0206fb80[];
-extern u8 func_0206fb90[];
-extern u8 func_0206fc7c[];
-extern u8 func_02070080[];
-extern u8 func_02070178[];
-extern u8 func_02070270[];
-extern u8 func_02070868[];
-extern u8 func_0207086c[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 GPMenu_CTabRelations_Dtor[];
+extern u8 GPMenu_CTabRelations_DeletingDtor[];
+extern u8 GPMenu_CButtonArrow_Dtor[];
+extern u8 GPMenu_CButtonArrow_DeletingDtor[];
+extern u8 GPMenu_CButtonArrow_OnTouchEnd[];
+extern u8 GPMenu_CButtonArrow_OnTouchMove[];
+extern u8 GPMenu_CButtonArrow_OnTouchStart[];
+extern u8 GPMenu_CTabRelations_Update[];
+extern u8 GPMenu_CTabRelations_Close[];
+extern u8 GPMenu_CTabRelations_Open[];
+extern u8 GPMenu_CTabRelations_OnHide[];
+extern u8 GPMenu_CTabRelations_OnShow[];
 
-u32 data_02132440[9]  = {(u32) &func_0206fae4, (u32) &func_0206fb00, (u32) &func_0207086c,
-                         (u32) &func_02070868, (u32) &func_02070270, (u32) &func_02070080,
-                         (u32) &func_02070178, 0x00000000,           (u32) &data_021323d8};
-u32 data_02132464[11] = {(u32) &func_0206fb30, (u32) &func_0206fb54, (u32) &func_02017454, (u32) &func_020168bc,
-                         (u32) &func_02015980, (u32) &func_0206fc7c, (u32) &func_0206fb90, (u32) &func_0206fb80,
-                         (u32) &func_02017224, 0x00000000,           (u32) &data_021324cc};
+u32 GPMenu_CTabRelations_vtable[9] = {(u32) &GPMenu_CTabRelations_Dtor,
+                                      (u32) &GPMenu_CTabRelations_DeletingDtor,
+                                      (u32) &GPMenu_CTabRelations_OnShow,
+                                      (u32) &GPMenu_CTabRelations_OnHide,
+                                      (u32) &GPMenu_CTabRelations_Open,
+                                      (u32) &GPMenu_CTabRelations_Update,
+                                      (u32) &GPMenu_CTabRelations_Close,
+                                      0x00000000,
+                                      (u32) &data_021323d8};
+u32 GPMenu_CButtonArrow_vtable[11] = {(u32) &GPMenu_CButtonArrow_Dtor,
+                                      (u32) &GPMenu_CButtonArrow_DeletingDtor,
+                                      (u32) &IActorStylus_Update,
+                                      (u32) &CActorSprite_Draw,
+                                      (u32) &CActorSprite_DrawOam,
+                                      (u32) &GPMenu_CButtonArrow_OnTouchStart,
+                                      (u32) &GPMenu_CButtonArrow_OnTouchMove,
+                                      (u32) &GPMenu_CButtonArrow_OnTouchEnd,
+                                      (u32) &IActorStylus_OnClick,
+                                      0x00000000,
+                                      (u32) &data_021324cc};

@@ -1,7 +1,7 @@
 #include "m2c.h"
-extern u8 func_ov003_0214d958[];
-extern u8 func_ov003_0214b440[];
-extern u8 func_ov003_0214d8d0[];
-extern u8 func_ov003_0214d750[];
-u32 data_ov003_02150b54[4] = {(u32) &func_ov003_0214d958, (u32) &func_ov003_0214d8d0, (u32) &func_ov003_0214b440,
-                              (u32) &func_ov003_0214d750};
+extern u8 CCreateASim_Name_Dtor[];
+extern u8 CCreateASimMenu_Close[];
+extern u8 CCreateASim_Name_DeletingDtor[];
+extern u8 CCreateASim_Name_Update[];
+u32 CCreateASim_Name_vtable[4] = {(u32) &CCreateASim_Name_Dtor, (u32) &CCreateASim_Name_DeletingDtor,
+                                  (u32) &CCreateASimMenu_Close, (u32) &CCreateASim_Name_Update};

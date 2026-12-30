@@ -2,6 +2,6 @@
 #include "m2c.h"
 
 #pragma explicit_zero_data on
-u32 data_027e14a8[1] = {0};
+u32 gCollisionStack[1] = {0};
 #pragma explicit_zero_data on
 u32 data_027e14ac[600] = {0};

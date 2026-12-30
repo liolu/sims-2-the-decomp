@@ -1,15 +1,15 @@
-func_ov001_02149a00 kind:function(arm,size=0x1c) addr:0x02149a00
-func_ov001_02149a1c kind:function(arm,size=0x30) addr:0x02149a1c
-func_ov001_02149a4c kind:function(arm,size=0x12c) addr:0x02149a4c
-func_ov001_02149b78 kind:function(arm,size=0x184) addr:0x02149b78
-func_ov001_02149cfc kind:function(arm,size=0x4e4) addr:0x02149cfc
-func_ov001_0214a1e0 kind:function(arm,size=0x18c) addr:0x0214a1e0
-func_ov001_0214a36c kind:function(arm,size=0x4d4) addr:0x0214a36c
-func_ov001_0214a840 kind:function(arm,size=0x228) addr:0x0214a840
-func_ov001_0214aa68 kind:function(arm,size=0xbc) addr:0x0214aa68
-func_ov001_0214ab24 kind:function(arm,size=0x98) addr:0x0214ab24
-func_ov001_0214abbc kind:function(arm,size=0x38c) addr:0x0214abbc
-func_ov001_0214af48 kind:function(arm,size=0x6c) addr:0x0214af48
+CBuildMenu_Dtor kind:function(arm,size=0x1c) addr:0x02149a00
+CBuildMenu_DeletingDtor kind:function(arm,size=0x30) addr:0x02149a1c
+CBuildMenu_BuildRoomList kind:function(arm,size=0x12c) addr:0x02149a4c
+CBuildMenu_CreateButtons kind:function(arm,size=0x184) addr:0x02149b78
+CBuildMenu_UpdateConfirm kind:function(arm,size=0x4e4) addr:0x02149cfc
+CBuildMenu_ShowConfirm kind:function(arm,size=0x18c) addr:0x0214a1e0
+CBuildMenu_UpdateRoomList kind:function(arm,size=0x4d4) addr:0x0214a36c
+CBuildMenu_ShowRoomList kind:function(arm,size=0x228) addr:0x0214a840
+CBuildMenu_Stop kind:function(arm,size=0xbc) addr:0x0214aa68
+CBuildMenu_Update kind:function(arm,size=0x98) addr:0x0214ab24
+CBuildMenu_Start kind:function(arm,size=0x38c) addr:0x0214abbc
+CBuildMenu_Ctor kind:function(arm,size=0x6c) addr:0x0214af48
 data_ov001_0214afb4 kind:data(any) addr:0x0214afb4
 data_ov001_0214afb8 kind:data(any) addr:0x0214afb8
 data_ov001_0214afbc kind:data(any) addr:0x0214afbc
@@ -27,5 +27,5 @@ data_ov001_0214b064 kind:data(any) addr:0x0214b064
 data_ov001_0214b06c kind:data(any) addr:0x0214b06c
 data_ov001_0214b078 kind:data(any) addr:0x0214b078
 data_ov001_0214b084 kind:data(any) addr:0x0214b084 ambiguous
-data_ov001_0214b090 kind:data(any) addr:0x0214b090
+CBuildMenu_vtable kind:data(any) addr:0x0214b090
 data_ov001_0214b0ac kind:data(any) addr:0x0214b0ac ambiguous

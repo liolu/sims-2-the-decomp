@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b1b8[];
-extern u8 func_0208b210[];
-extern u8 func_0208b2c0[];
-extern u8 func_0208fc7c[];
-extern u8 func_0208fca0[];
-extern u8 func_0208fccc[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractable_GetActionText[];
+extern u8 CInteractableConcierge_Dtor[];
+extern u8 CInteractableConcierge_DeletingDtor[];
+extern u8 CInteractableConcierge_DoAction[];
 
-u32 data_02133af0[8] = {(u32) &func_0208fc7c, (u32) &func_0208fca0, (u32) &func_02014e28, (u32) &func_0208b2c0,
-                        (u32) &func_0208b210, (u32) &func_0208fccc, (u32) &func_02014e34, (u32) &func_0208b1b8};
+u32 CInteractableConcierge_vtable[8] = {(u32) &CInteractableConcierge_Dtor,   (u32) &CInteractableConcierge_DeletingDtor,
+                                        (u32) &IInteractable_GetIcon,         (u32) &IInteractable_GetActionText,
+                                        (u32) &IInteractable_IsActionEnabled, (u32) &CInteractableConcierge_DoAction,
+                                        (u32) &IInteractable_OnStylusTap,     (u32) &IInteractable_GetDefinition};

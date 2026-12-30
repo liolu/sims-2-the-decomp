@@ -1,11 +1,12 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02055358[];
-extern u8 func_02055374[];
-extern u8 func_020553a4[];
-extern u8 func_020553a8[];
-extern u8 func_0205543c[];
+extern u8 CCommunicationErrorMenu_Dtor[];
+extern u8 CCommunicationErrorMenu_DeletingDtor[];
+extern u8 CCommunicationErrorMenu_Stop[];
+extern u8 CCommunicationErrorMenu_Update[];
+extern u8 CCommunicationErrorMenu_Start[];
 
-u32 data_021315fc[5] = {(u32) &func_02055358, (u32) &func_02055374, (u32) &func_0205543c, (u32) &func_020553a8,
-                        (u32) &func_020553a4};
+u32 CCommunicationErrorMenu_vtable[5] = {(u32) &CCommunicationErrorMenu_Dtor, (u32) &CCommunicationErrorMenu_DeletingDtor,
+                                         (u32) &CCommunicationErrorMenu_Start, (u32) &CCommunicationErrorMenu_Update,
+                                         (u32) &CCommunicationErrorMenu_Stop};

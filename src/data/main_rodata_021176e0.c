@@ -1,8 +1,9 @@
 #include "m2c.h"
-extern u8 func_02004454[];
-extern u8 func_020044bc[];
-extern u8 func_020044d4[];
-extern u8 func_02004590[];
-extern u8 func_020045a8[];
-const u32 data_021176e0[5] = {(u32) &func_020045a8, (u32) &func_02004590, (u32) &func_020044d4, (u32) &func_020044bc,
-                              (u32) &func_02004454};
+extern u8 CPirateCards_PlankStageSplash[];
+extern u8 CPirateCards_PlankStageFall[];
+extern u8 CPirateCards_PlankStageWalk[];
+extern u8 CPirateCards_PlankStagePuff[];
+extern u8 CPirateCards_PlankStageCards[];
+const u32 gPiratePlankStages[5] = {(u32) &CPirateCards_PlankStageCards, (u32) &CPirateCards_PlankStagePuff,
+                                   (u32) &CPirateCards_PlankStageWalk, (u32) &CPirateCards_PlankStageFall,
+                                   (u32) &CPirateCards_PlankStageSplash};

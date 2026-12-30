@@ -2,7 +2,7 @@
 #include "m2c.h"
 
 extern u8 data_02131e40[];
-extern u8 func_02065d94[];
-extern u8 func_020661e0[];
+extern u8 CToolVacuum_Use[];
+extern u8 CToolVacuum_CanUse[];
 
-u32 data_02131e9c[4] = {(u32) &func_020661e0, (u32) &func_02065d94, 0x00000000, (u32) &data_02131e40};
+u32 CToolVacuum_vtable[4] = {(u32) &CToolVacuum_CanUse, (u32) &CToolVacuum_Use, 0x00000000, (u32) &data_02131e40};

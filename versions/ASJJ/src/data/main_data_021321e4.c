@@ -2,9 +2,10 @@
 #include "m2c.h"
 
 extern u8 data_021321a0[];
-extern u8 func_0207149c[];
-extern u8 func_020714c0[];
-extern u8 func_02071970[];
+extern u8 IHBlankEffect_Dtor[];
+extern u8 IHBlankEffect_DeletingDtor[];
+extern u8 IHBlankEffect_UpdateTable[];
 
-u32 data_021321e4[6] = {(u32) &func_0207149c, (u32) &func_020714c0, 0x00000000,
-                        (u32) &func_02071970, 0x00000000,           (u32) &data_021321a0};
+u32 IHBlankEffect_vtable[6] = {
+    (u32) &IHBlankEffect_Dtor, (u32) &IHBlankEffect_DeletingDtor, 0x00000000, (u32) &IHBlankEffect_UpdateTable, 0x00000000,
+    (u32) &data_021321a0};

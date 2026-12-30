@@ -2,8 +2,8 @@
 #include "m2c.h"
 
 extern u8 data_0212f7e8[];
-extern u8 func_0200a948[];
-extern u8 func_0200a958[];
+extern u8 CMenu_Dtor[];
+extern u8 CMenu_DeletingDtor[];
 
 u32 data_0212f878[3] = {0x00006425, 0x00000000, (u32) &data_0212f7e8};
-u32 data_0212f884[5] = {(u32) &func_0200a948, (u32) &func_0200a958, 0x00000000, 0x00000000, 0x00000000};
+u32 CMenu_vtable[5]  = {(u32) &CMenu_Dtor, (u32) &CMenu_DeletingDtor, 0x00000000, 0x00000000, 0x00000000};

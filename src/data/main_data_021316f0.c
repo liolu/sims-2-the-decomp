@@ -1,14 +1,14 @@
 #include "m2c.h"
-extern u8 func_02108038[];
-extern u8 func_02039970[];
-extern u8 func_0203993c[];
-extern u8 func_02039bc8[];
-extern u8 data_02035e78[];
-extern u8 func_02039ad8[];
-extern u8 func_020399f8[];
-extern u8 func_02039ae8[];
-extern u8 func_02018664[];
-extern u8 func_02039944[];
-extern u8 func_020211e8[];
-u32 data_021316f0[8] = {(u32) &func_02039bc8, (u32) &func_02039ae8, (u32) &func_020399f8, (u32) &func_02039ad8,
-                        (u32) &func_0203993c, (u32) &func_02018664, (u32) &func_02039944, (u32) &func_02039970};
+extern u8 CMetalDetectorController_OnMessage[];
+extern u8 CMetalDetectorController_GetParams[];
+extern u8 CMetalDetectorController_Dtor[];
+extern u8 CMetalDetectorController_SetParams[];
+extern u8 CMetalDetectorController_Update[];
+extern u8 CMetalDetectorController_DeletingDtor[];
+extern u8 CController_OnDeactivate[];
+extern u8 CMetalDetectorController_OnActivate[];
+u32 CMetalDetectorController_vtable[8] = {
+    (u32) &CMetalDetectorController_Dtor,       (u32) &CMetalDetectorController_DeletingDtor,
+    (u32) &CMetalDetectorController_Update,     (u32) &CMetalDetectorController_SetParams,
+    (u32) &CMetalDetectorController_GetParams,  (u32) &CController_OnDeactivate,
+    (u32) &CMetalDetectorController_OnActivate, (u32) &CMetalDetectorController_OnMessage};

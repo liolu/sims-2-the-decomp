@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e20[];
-extern u8 func_02014e2c[];
-extern u8 func_0208b11c[];
-extern u8 func_0208b174[];
-extern u8 func_02096ef8[];
-extern u8 func_02096f1c[];
-extern u8 func_02096f48[];
-extern u8 func_02097364[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 CInteractableSheriff_Dtor[];
+extern u8 CInteractableSheriff_DeletingDtor[];
+extern u8 CInteractableSheriff_DoAction[];
+extern u8 CInteractableSheriff_GetActionText[];
 
-u32 data_02134264[8] = {(u32) &func_02096ef8, (u32) &func_02096f1c, (u32) &func_02014e20, (u32) &func_02097364,
-                        (u32) &func_0208b174, (u32) &func_02096f48, (u32) &func_02014e2c, (u32) &func_0208b11c};
+u32 CInteractableSheriff_vtable[8] = {(u32) &CInteractableSheriff_Dtor,     (u32) &CInteractableSheriff_DeletingDtor,
+                                      (u32) &IInteractable_GetIcon,         (u32) &CInteractableSheriff_GetActionText,
+                                      (u32) &IInteractable_IsActionEnabled, (u32) &CInteractableSheriff_DoAction,
+                                      (u32) &IInteractable_OnStylusTap,     (u32) &IInteractable_GetDefinition};

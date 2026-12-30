@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_02014e20[];
-extern u8 func_02014e2c[];
-extern u8 func_0208b11c[];
-extern u8 func_0208b174[];
-extern u8 func_02096118[];
-extern u8 func_0209613c[];
-extern u8 func_02096168[];
-extern u8 func_020963bc[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 CInteractablePileOfMoney_Dtor[];
+extern u8 CInteractablePileOfMoney_DeletingDtor[];
+extern u8 CInteractablePileOfMoney_DoAction[];
+extern u8 CInteractablePileOfMoney_GetActionText[];
 
-u32 data_0213403c[8] = {(u32) &func_02096118, (u32) &func_0209613c, (u32) &func_02014e20, (u32) &func_020963bc,
-                        (u32) &func_0208b174, (u32) &func_02096168, (u32) &func_02014e2c, (u32) &func_0208b11c};
+u32 CInteractablePileOfMoney_vtable[8] = {(u32) &CInteractablePileOfMoney_Dtor, (u32) &CInteractablePileOfMoney_DeletingDtor,
+                                          (u32) &IInteractable_GetIcon,         (u32) &CInteractablePileOfMoney_GetActionText,
+                                          (u32) &IInteractable_IsActionEnabled, (u32) &CInteractablePileOfMoney_DoAction,
+                                          (u32) &IInteractable_OnStylusTap,     (u32) &IInteractable_GetDefinition};

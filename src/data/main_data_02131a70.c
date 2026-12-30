@@ -1,8 +1,8 @@
 #include "m2c.h"
-extern u8 func_02053fc4[];
-extern u8 func_02053fe0[];
-extern u8 func_02054564[];
-extern u8 func_02054178[];
-extern u8 func_02054174[];
-u32 data_02131a70[5] = {(u32) &func_02053fc4, (u32) &func_02053fe0, (u32) &func_02054564, (u32) &func_02054178,
-                        (u32) &func_02054174};
+extern u8 CBGDisplayMenu_Dtor[];
+extern u8 CBGDisplayMenu_DeletingDtor[];
+extern u8 CBGDisplayMenu_Start[];
+extern u8 CBGDisplayMenu_Update[];
+extern u8 CBGDisplayMenu_Stop[];
+u32 CBGDisplayMenu_vtable[5] = {(u32) &CBGDisplayMenu_Dtor, (u32) &CBGDisplayMenu_DeletingDtor, (u32) &CBGDisplayMenu_Start,
+                                (u32) &CBGDisplayMenu_Update, (u32) &CBGDisplayMenu_Stop};

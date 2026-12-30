@@ -2,11 +2,12 @@
 #include "m2c.h"
 
 extern u8 data_02134c0c[];
-extern u8 func_020168b4[];
-extern u8 func_02016c10[];
-extern u8 func_020be144[];
-extern u8 func_020be1e8[];
-extern u8 func_020be20c[];
+extern u8 CActorSprite_Draw[];
+extern u8 CActorSprite_Update[];
+extern u8 CGridObject_DeletingDtor[];
+extern u8 CGridObject_Dtor[];
+extern u8 CGridObject_DrawOam[];
 
-u32 data_02134c78[7] = {(u32) &func_020be1e8, (u32) &func_020be144, (u32) &func_02016c10, (u32) &func_020168b4,
-                        (u32) &func_020be20c, 0x00000000,           (u32) &data_02134c0c};
+u32 CGridObject_vtable[7] = {(u32) &CGridObject_Dtor,  (u32) &CGridObject_DeletingDtor, (u32) &CActorSprite_Update,
+                             (u32) &CActorSprite_Draw, (u32) &CGridObject_DrawOam,      0x00000000,
+                             (u32) &data_02134c0c};

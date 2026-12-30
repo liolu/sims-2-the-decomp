@@ -1,13 +1,15 @@
 #include "m2c.h"
-extern u8 func_0206c0d4[];
-extern u8 func_02017220[];
-extern u8 func_0201721c[];
-extern u8 func_0206c02c[];
-extern u8 func_02015980[];
-extern u8 func_02017228[];
-extern u8 func_020168bc[];
-extern u8 func_02017454[];
-extern u8 func_0206c008[];
-u32 data_021323a8[9] = {(u32) &func_0206c008, (u32) &func_0206c02c, (u32) &func_02017454,
-                        (u32) &func_020168bc, (u32) &func_02015980, (u32) &func_02017228,
-                        (u32) &func_02017220, (u32) &func_0201721c, (u32) &func_0206c0d4};
+extern u8 GPMenu_CActionButton_OnClick[];
+extern u8 IActorStylus_OnTouchMove[];
+extern u8 IActorStylus_OnTouchEnd[];
+extern u8 GPMenu_CActionButton_DeletingDtor[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 IActorStylus_OnTouchStart[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_Update[];
+extern u8 GPMenu_CActionButton_Dtor[];
+u32 GPMenu_CActionButton_vtable[9] = {(u32) &GPMenu_CActionButton_Dtor,   (u32) &GPMenu_CActionButton_DeletingDtor,
+                                      (u32) &IActorStylus_Update,         (u32) &CActorSprite_Draw,
+                                      (u32) &CActorSprite_DrawOam,        (u32) &IActorStylus_OnTouchStart,
+                                      (u32) &IActorStylus_OnTouchMove,    (u32) &IActorStylus_OnTouchEnd,
+                                      (u32) &GPMenu_CActionButton_OnClick};

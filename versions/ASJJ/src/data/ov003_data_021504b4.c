@@ -2,12 +2,13 @@
 #include "m2c.h"
 
 extern u8 data_ov003_0215045c[];
-extern u8 func_ov003_02149660[];
-extern u8 func_ov003_0214967c[];
-extern u8 func_ov003_0214b4f0[];
-extern u8 func_ov003_0214b4f4[];
-extern u8 func_ov003_0214b4f8[];
+extern u8 CCreateASim_Main_Dtor[];
+extern u8 CCreateASim_Main_DeletingDtor[];
+extern u8 CCreateASim_Main_Stop[];
+extern u8 CCreateASim_Main_Update[];
+extern u8 CCreateASim_Main_Start[];
 
-u32 data_ov003_021504b4[7] = {(u32) &func_ov003_02149660, (u32) &func_ov003_0214967c, (u32) &func_ov003_0214b4f8,
-                              (u32) &func_ov003_0214b4f4, (u32) &func_ov003_0214b4f0, 0x00000000,
-                              (u32) &data_ov003_0215045c};
+u32 CCreateASim_Main_vtable[7] = {(u32) &CCreateASim_Main_Dtor,  (u32) &CCreateASim_Main_DeletingDtor,
+                                  (u32) &CCreateASim_Main_Start, (u32) &CCreateASim_Main_Update,
+                                  (u32) &CCreateASim_Main_Stop,  0x00000000,
+                                  (u32) &data_ov003_0215045c};

@@ -157,8 +157,8 @@ extern u8 data_0211ca88[];
 extern u8 data_0211caa0[];
 extern u8 data_0211cac0[];
 
-const u32 data_0211cae0[8]  = {0x03BF0027, 0x002803B7, 0x03B803B9, 0x03C00029, 0x002A03B7, 0x03BA03BB, 0x03C100C8, 0x0000FFFF};
-const u32 data_0211cb00[60] = {
+const u32 data_0211cae0[8] = {0x03BF0027, 0x002803B7, 0x03B803B9, 0x03C00029, 0x002A03B7, 0x03BA03BB, 0x03C100C8, 0x0000FFFF};
+const u32 gDoorModels[60]  = {
     (u32) &data_0211c668, 0x00010A56, (u32) &data_0211c640, 0x00010A5F, (u32) &data_0211c628, 0x00010A65,
     (u32) &data_0211c618, 0x00010A68, (u32) &data_0211c608, 0x00010A6B, (u32) &data_0211c790, 0x00010A6E,
     (u32) &data_0211c768, 0x00010A71, (u32) &data_0211c738, 0x00010A74, (u32) &data_0211c5b8, 0x00010A77,
@@ -169,7 +169,7 @@ const u32 data_0211cb00[60] = {
     (u32) &data_0211c680, 0x00010AA6, (u32) &data_0211c550, 0x00010AA9, (u32) &data_0211c620, 0x00010AAC,
     (u32) &data_0211c780, 0x00010AAF, (u32) &data_0211c5a0, 0x00010AB3, (u32) &data_0211c670, 0x00010AB8,
     (u32) &data_0211c650, 0x00010A59, (u32) &data_0211c630, 0x00010A62, (u32) &data_0211c610, 0x00010A99};
-const u32 data_0211cbf0[662] = {
+const u32 gObjectModels[662] = {
     (u32) &data_0211c740, 0x00011DE2, (u32) &data_0211c758, 0x00010A89, (u32) &data_0211c750, 0x00010A6B,
     (u32) &data_02117e4c, 0x00001CBA, (u32) &data_0211c700, 0x00012285, (u32) &data_02117e4c, 0x00001AA5,
     (u32) &data_0211c490, 0x00011F6F, (u32) &data_0211c4d8, 0x00011F67, (u32) &data_0211c4e0, 0x00011F5F,

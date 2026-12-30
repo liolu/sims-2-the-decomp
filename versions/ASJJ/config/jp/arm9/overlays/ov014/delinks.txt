@@ -252,90 +252,90 @@ src/data/ov014_rodata_0214af20.c:
     complete
     .rodata     start:0x0214af20 end:0x0214af28
 
-src/auto/func_ov014_021496fc.c:
+src/menu-ui/CScreenStats_Open.c:
     complete
     .text       start:0x021496fc end:0x021497d0
 
-src/auto/func_ov014_02149a0c.c:
+src/menu-ui/CScreenSkills_Draw.c:
     complete
     .text       start:0x02149a0c end:0x02149a8c
 
-src/auto/func_ov014_02149a8c.c:
+src/menu-ui/CScreenHotel_Open.c:
     complete
     .text       start:0x02149a8c end:0x02149b4c
 
-src/auto/func_ov014_0214a368.c:
+src/menu-ui/CScreenMain_Draw.c:
     complete
     .text       start:0x0214a368 end:0x0214a43c
 
-src/auto/func_ov014_0214a43c.cpp:
+src/menu-ui/IStatScreen_OpenWithBackButton.cpp:
     complete
     .text       start:0x0214a43c end:0x0214a538
 
-src/auto/func_ov014_0214a538.cpp:
+src/menu-ui/CNavButton_OnTouchEnd.cpp:
     complete
     .text       start:0x0214a538 end:0x0214a58c
 
-src/auto/func_ov014_0214a58c.cpp:
+src/menu-ui/CNavButton_OnTouchMove.cpp:
     complete
     .text       start:0x0214a58c end:0x0214a5cc
 
-src/auto/func_ov014_0214a5cc.c:
+src/menu-ui/CNavButton_OnTouchStart.c:
     complete
     .text       start:0x0214a5cc end:0x0214a5f4
 
-src/auto/func_ov014_02149660.c:
+src/menu-ui/CNavButton_Dtor.c:
     complete
     .text       start:0x02149660 end:0x02149684
 
-src/auto/func_ov014_02149684.c:
+src/menu-ui/CNavButton_DeletingDtor.c:
     complete
     .text       start:0x02149684 end:0x021496b0
 
-src/auto/func_ov014_021496b0.c:
+src/menu-ui/CStatPanelMenu_Dtor.c:
     complete
     .text       start:0x021496b0 end:0x021496cc
 
-src/auto/func_ov014_021496cc.c:
+src/menu-ui/CStatPanelMenu_DeletingDtor.c:
     complete
     .text       start:0x021496cc end:0x021496fc
 
-src/auto/func_ov014_0214a794.c:
+src/menu-ui/CStatPanelMenu_Stop.c:
     complete
     .text       start:0x0214a794 end:0x0214a7cc
 
-src/auto/func_ov014_0214a0a8.cpp:
+src/menu-ui/CScreenMain_Open.cpp:
     complete
     .text       start:0x0214a0a8 end:0x0214a368
 
-src/auto/func_ov014_0214a7cc.cpp:
+src/menu-ui/CStatPanelMenu_Update.cpp:
     complete
     .text       start:0x0214a7cc end:0x0214a9a4
 
-src/auto/func_ov014_0214a9a4.cpp:
+src/menu-ui/CStatPanelMenu_Start.cpp:
     complete
     .text       start:0x0214a9a4 end:0x0214adb8
 
-src/auto/func_ov014_021497d0.c:
+src/menu-ui/CScreenStats_Draw.c:
     complete
     .text       start:0x021497d0 end:0x02149898
 
-src/auto/func_ov014_02149898.cpp:
+src/menu-ui/CScreenSkills_Open.cpp:
     complete
     .text       start:0x02149898 end:0x02149a0c
 
-src/auto/func_ov014_02149d6c.cpp:
+src/menu-ui/CScreenAspirations_Open.cpp:
     complete
     .text       start:0x02149d6c end:0x02149fcc
 
-src/auto/func_ov014_0214a5f4.c:
+src/menu-ui/CStatPanelMenu_GoToScreen.c:
     complete
     .text       start:0x0214a5f4 end:0x0214a794
 
-src/auto/func_ov014_02149fcc.c:
+src/menu-ui/CScreenAspirations_Draw.c:
     complete
     .text       start:0x02149fcc end:0x0214a0a8
 
-src/auto/func_ov014_02149b4c.c:
+src/menu-ui/CScreenHotel_Draw.c:
     complete
     .text       start:0x02149b4c end:0x02149d6c

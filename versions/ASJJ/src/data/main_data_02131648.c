@@ -3,6 +3,6 @@
 
 extern u8 data_0213161c[];
 extern u8 data_0213169c[];
-extern u8 data_02138c7c[];
+extern u8 SiClassTypeInfo_vtable[];
 
-u32 data_02131648[3] = {(u32) &data_02138c7c, (u32) &data_0213169c, (u32) &data_0213161c};
+u32 data_02131648[3] = {(u32) &SiClassTypeInfo_vtable, (u32) &data_0213169c, (u32) &data_0213161c};

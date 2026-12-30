@@ -2,16 +2,24 @@
 #include "m2c.h"
 
 extern u8 data_0213214c[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_0206bfe0[];
-extern u8 func_0206c030[];
-extern u8 func_0206c178[];
-extern u8 func_0206c1bc[];
-extern u8 func_0206c244[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 GPMenu_CToolButton_Dtor[];
+extern u8 GPMenu_CToolButton_DeletingDtor[];
+extern u8 GPMenu_CToolButton_OnTouchEnd[];
+extern u8 GPMenu_CToolButton_OnTouchMove[];
+extern u8 GPMenu_CToolButton_OnTouchStart[];
 
-u32 data_0213223c[11] = {(u32) &func_0206bfe0, (u32) &func_0206c030, (u32) &func_02017454, (u32) &func_020168bc,
-                         (u32) &func_02015980, (u32) &func_0206c244, (u32) &func_0206c1bc, (u32) &func_0206c178,
-                         (u32) &func_02017224, 0x00000000,           (u32) &data_0213214c};
+u32 GPMenu_CToolButton_vtable[11] = {(u32) &GPMenu_CToolButton_Dtor,
+                                     (u32) &GPMenu_CToolButton_DeletingDtor,
+                                     (u32) &IActorStylus_Update,
+                                     (u32) &CActorSprite_Draw,
+                                     (u32) &CActorSprite_DrawOam,
+                                     (u32) &GPMenu_CToolButton_OnTouchStart,
+                                     (u32) &GPMenu_CToolButton_OnTouchMove,
+                                     (u32) &GPMenu_CToolButton_OnTouchEnd,
+                                     (u32) &IActorStylus_OnClick,
+                                     0x00000000,
+                                     (u32) &data_0213214c};

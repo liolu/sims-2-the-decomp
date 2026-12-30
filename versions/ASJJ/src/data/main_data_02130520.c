@@ -1,14 +1,16 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_0201865c[];
-extern u8 func_02018660[];
-extern u8 func_02027940[];
-extern u8 func_02027948[];
-extern u8 func_020279a4[];
-extern u8 func_02027cb0[];
-extern u8 func_02027d44[];
-extern u8 func_02027da0[];
+extern u8 CController_OnDeactivate[];
+extern u8 CController_OnActivate[];
+extern u8 CNPCConverseController_GetParams[];
+extern u8 CNPCConverseController_OnMessage[];
+extern u8 CNPCConverseController_Update[];
+extern u8 CNPCConverseController_SetParams[];
+extern u8 CNPCConverseController_DeletingDtor[];
+extern u8 CNPCConverseController_Dtor[];
 
-u32 data_02130520[8] = {(u32) &func_02027da0, (u32) &func_02027d44, (u32) &func_020279a4, (u32) &func_02027cb0,
-                        (u32) &func_02027940, (u32) &func_0201865c, (u32) &func_02018660, (u32) &func_02027948};
+u32 CNPCConverseController_vtable[8] = {(u32) &CNPCConverseController_Dtor,      (u32) &CNPCConverseController_DeletingDtor,
+                                        (u32) &CNPCConverseController_Update,    (u32) &CNPCConverseController_SetParams,
+                                        (u32) &CNPCConverseController_GetParams, (u32) &CController_OnDeactivate,
+                                        (u32) &CController_OnActivate,           (u32) &CNPCConverseController_OnMessage};

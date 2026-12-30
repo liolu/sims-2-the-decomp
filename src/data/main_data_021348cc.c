@@ -4,19 +4,28 @@
 extern u8 data_0212fde8[];
 extern u8 data_0213357c[];
 extern u8 data_021348b4[];
-extern u8 data_02139180[];
-extern u8 func_02014e28[];
-extern u8 func_02014e34[];
-extern u8 func_0208b230[];
-extern u8 func_0208b288[];
-extern u8 func_0208b4f8[];
-extern u8 func_0208b708[];
-extern u8 func_02099044[];
-extern u8 func_020990a0[];
-extern u8 func_020990f4[];
+extern u8 VmiClassTypeInfo_vtable[];
+extern u8 IInteractable_GetIcon[];
+extern u8 IInteractable_OnStylusTap[];
+extern u8 IInteractable_GetDefinition[];
+extern u8 IInteractable_IsActionEnabled[];
+extern u8 IInteractablePlaceable_OnPlaced[];
+extern u8 IInteractableMonthly_GetActionText[];
+extern u8 CInteractableSkyDive_DeletingDtor[];
+extern u8 CInteractableSkyDive_Dtor[];
+extern u8 CInteractableSkyDive_DoAction[];
 
-u32 data_021348cc[10] = {(u32) &data_02139180, (u32) &data_021348b4, 0x00000000, 0x00000002, (u32) &data_0213357c,
-                         0x00000002,           (u32) &data_0212fde8, 0x00004C02, 0x00000000, (u32) &data_021348cc};
-u32 data_021348f4[11] = {(u32) &func_020990a0, (u32) &func_02099044, (u32) &func_02014e28, (u32) &func_0208b708,
-                         (u32) &func_0208b288, (u32) &func_020990f4, (u32) &func_02014e34, (u32) &func_0208b230,
-                         (u32) &func_0208b4f8, 0xFFFFFFB4,           (u32) &data_021348cc};
+u32 data_021348cc[10] = {
+    (u32) &VmiClassTypeInfo_vtable, (u32) &data_021348b4, 0x00000000, 0x00000002,          (u32) &data_0213357c, 0x00000002,
+    (u32) &data_0212fde8,           0x00004C02,           0x00000000, (u32) &data_021348cc};
+u32 CInteractableSkyDive_vtable[11] = {(u32) &CInteractableSkyDive_Dtor,
+                                       (u32) &CInteractableSkyDive_DeletingDtor,
+                                       (u32) &IInteractable_GetIcon,
+                                       (u32) &IInteractableMonthly_GetActionText,
+                                       (u32) &IInteractable_IsActionEnabled,
+                                       (u32) &CInteractableSkyDive_DoAction,
+                                       (u32) &IInteractable_OnStylusTap,
+                                       (u32) &IInteractable_GetDefinition,
+                                       (u32) &IInteractablePlaceable_OnPlaced,
+                                       0xFFFFFFB4,
+                                       (u32) &data_021348cc};

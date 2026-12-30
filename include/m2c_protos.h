@@ -45,8582 +45,8582 @@ void *_Z20__DecodeSignedNumberPcPl(void *, s32 *);
 #ifndef M2C_SELF__Z22__DecodeUnsignedNumberPcPm
 unsigned char *_Z22__DecodeUnsignedNumberPcPm(unsigned char *, int *);
 #endif
-#ifndef M2C_SELF__Z24EnableSpecificInterruptsj
-u32 _Z24EnableSpecificInterruptsj(u32);
+#ifndef M2C_SELF_OS_EnableIrqMask
+u32 OS_EnableIrqMask(u32);
 #endif
-#ifndef M2C_SELF__Z29AcknowledgeSpecificInterruptsj
-s32 _Z29AcknowledgeSpecificInterruptsj(s32);
+#ifndef M2C_SELF_OS_SetIrqMask
+s32 OS_SetIrqMask(s32);
 #endif
 #ifndef M2C_SELF__ZSt9terminatev
 void _ZSt9terminatev(void);
 #endif
-#ifndef M2C_SELF_func_01ff90e8
-void func_01ff90e8(void);
+#ifndef M2C_SELF_CControllerManager_CountNodes
+void CControllerManager_CountNodes(void);
 #endif
-#ifndef M2C_SELF_func_01ff9aa0
-void func_01ff9aa0(u8 *);
+#ifndef M2C_SELF_CControllerManager_PurgeKilled
+void CControllerManager_PurgeKilled(u8 *);
 #endif
-#ifndef M2C_SELF_func_01ffab70
-void func_01ffab70(void *, s32);
+#ifndef M2C_SELF_CControllerManager_SetOwner
+void CControllerManager_SetOwner(void *, s32);
 #endif
-#ifndef M2C_SELF_func_01ffab78
-s32 func_01ffab78(void);
+#ifndef M2C_SELF_CControllerManager_GetPrev
+s32 CControllerManager_GetPrev(void);
 #endif
-#ifndef M2C_SELF_func_01ffab80
-s32 func_01ffab80(void *, s32, s32);
+#ifndef M2C_SELF_CControllerManager_GetNext
+s32 CControllerManager_GetNext(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_01ffaddc
-void func_01ffaddc(void *);
+#ifndef M2C_SELF_CControllerManager_Clear
+void CControllerManager_Clear(void *);
 #endif
-#ifndef M2C_SELF_func_01ffae48
-void func_01ffae48(void *);
+#ifndef M2C_SELF_CControllerManager_Update
+void CControllerManager_Update(void *);
 #endif
-#ifndef M2C_SELF_func_01ffaf28
-u8 func_01ffaf28(void);
+#ifndef M2C_SELF_CControllerManager_HasController
+u8 CControllerManager_HasController(void);
 #endif
-#ifndef M2C_SELF_func_01ffaf60
-u8 func_01ffaf60(void);
+#ifndef M2C_SELF_CControllerManager_IsControllerActive
+u8 CControllerManager_IsControllerActive(void);
 #endif
-#ifndef M2C_SELF_func_01ffafdc
-s32 func_01ffafdc(s32 *, u16 **, s32, s32);
+#ifndef M2C_SELF_CollisionAnim_LoadTrack
+s32 CollisionAnim_LoadTrack(s32 *, u16 **, s32, s32);
 #endif
-#ifndef M2C_SELF_func_01ffb024
-void func_01ffb024(void *, s32);
+#ifndef M2C_SELF_CollisionAnim_Unload
+void CollisionAnim_Unload(void *, s32);
 #endif
-#ifndef M2C_SELF_func_01ffb068
-void func_01ffb068(void *, void *, u16);
+#ifndef M2C_SELF_CollisionAnim_SetTable
+void CollisionAnim_SetTable(void *, void *, u16);
 #endif
-#ifndef M2C_SELF_func_01ffb1f0
-void func_01ffb1f0(s32);
+#ifndef M2C_SELF_Fade_QueueBrightness
+void Fade_QueueBrightness(s32);
 #endif
-#ifndef M2C_SELF_func_01ffc2ec
-void func_01ffc2ec(s32 *, s32 *);
+#ifndef M2C_SELF_Vec3_GetNormalized
+void Vec3_GetNormalized(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_01ffc54c
-void func_01ffc54c(void);
+#ifndef M2C_SELF_Collision_SweepBox
+void Collision_SweepBox(void);
 #endif
-#ifndef M2C_SELF_func_01ffdc24
-void func_01ffdc24(u8 *);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_RET
+void NNSi_G3dFuncSbc_RET(u8 *);
 #endif
-#ifndef M2C_SELF_func_01ffdc50
-void func_01ffdc50(u8 *);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_NOP
+void NNSi_G3dFuncSbc_NOP(u8 *);
 #endif
-#ifndef M2C_SELF_func_01ffde88
-void func_01ffde88(void *);
+#ifndef M2C_SELF_G3dDrawInternal_Loop_
+void G3dDrawInternal_Loop_(void *);
 #endif
-#ifndef M2C_SELF_func_01ffe190
-void func_01ffe190(s32, s32, s32, s32);
+#ifndef M2C_SELF_MIi_DmaSetParams
+void MIi_DmaSetParams(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02001914
-void func_02001914(void);
+#ifndef M2C_SELF_Screen_PopCurrent
+void Screen_PopCurrent(void);
 #endif
-#ifndef M2C_SELF_func_02001944
-void func_02001944(s32);
+#ifndef M2C_SELF_Screen_PushCurrent
+void Screen_PushCurrent(s32);
 #endif
-#ifndef M2C_SELF_func_02001980
-void func_02001980(void);
+#ifndef M2C_SELF_VBlankIntr
+void VBlankIntr(void);
 #endif
-#ifndef M2C_SELF_func_0200199c
-void func_0200199c(void);
+#ifndef M2C_SELF_NitroStartUp
+void NitroStartUp(void);
 #endif
-#ifndef M2C_SELF_func_02001a8c
-void func_02001a8c(void);
+#ifndef M2C_SELF_CPirateCards_Update
+void CPirateCards_Update(void);
 #endif
-#ifndef M2C_SELF_func_02001aa4
-void func_02001aa4(void);
+#ifndef M2C_SELF_CPirateCards_Start
+void CPirateCards_Start(void);
 #endif
-#ifndef M2C_SELF_func_0200260c
-void func_0200260c(u8 *);
+#ifndef M2C_SELF_CPirateCards_DrawPlayerNames
+void CPirateCards_DrawPlayerNames(u8 *);
 #endif
-#ifndef M2C_SELF_func_020042f0
-void func_020042f0(void);
+#ifndef M2C_SELF_CPirateCards_DiscardHotSeat
+void CPirateCards_DiscardHotSeat(void);
 #endif
-#ifndef M2C_SELF_func_0200430c
-void func_0200430c(void);
+#ifndef M2C_SELF_CPirateCards_DiscardAi
+void CPirateCards_DiscardAi(void);
 #endif
-#ifndef M2C_SELF_func_02004328
-void func_02004328(void);
+#ifndef M2C_SELF_CPirateCards_PlayHotSeat
+void CPirateCards_PlayHotSeat(void);
 #endif
-#ifndef M2C_SELF_func_02004344
-void func_02004344(void);
+#ifndef M2C_SELF_CPirateCards_PlayAi
+void CPirateCards_PlayAi(void);
 #endif
-#ifndef M2C_SELF_func_0200435c
-void func_0200435c(void);
+#ifndef M2C_SELF_CPirateCards_DrawWireless
+void CPirateCards_DrawWireless(void);
 #endif
-#ifndef M2C_SELF_func_02004374
-void func_02004374(void);
+#ifndef M2C_SELF_CPirateCards_DrawHotSeat
+void CPirateCards_DrawHotSeat(void);
 #endif
-#ifndef M2C_SELF_func_02004390
-void func_02004390(void);
+#ifndef M2C_SELF_CPirateCards_DrawAi
+void CPirateCards_DrawAi(void);
 #endif
-#ifndef M2C_SELF_func_0200443c
-void func_0200443c(void);
+#ifndef M2C_SELF_CPirateCards_CannonStageFly
+void CPirateCards_CannonStageFly(void);
 #endif
-#ifndef M2C_SELF_func_020044bc
-void func_020044bc(void);
+#ifndef M2C_SELF_CPirateCards_PlankStageFall
+void CPirateCards_PlankStageFall(void);
 #endif
-#ifndef M2C_SELF_func_02004590
-void func_02004590(void);
+#ifndef M2C_SELF_CPirateCards_PlankStagePuff
+void CPirateCards_PlankStagePuff(void);
 #endif
-#ifndef M2C_SELF_func_020045a8
-void func_020045a8(void);
+#ifndef M2C_SELF_CPirateCards_PlankStageCards
+void CPirateCards_PlankStageCards(void);
 #endif
-#ifndef M2C_SELF_func_020045c0
-void func_020045c0(void);
+#ifndef M2C_SELF_CPirateCards_StateDrawOne
+void CPirateCards_StateDrawOne(void);
 #endif
-#ifndef M2C_SELF_func_020045d8
-void func_020045d8(void);
+#ifndef M2C_SELF_CPirateCards_StateDeal
+void CPirateCards_StateDeal(void);
 #endif
-#ifndef M2C_SELF_func_020045f0
-void func_020045f0(void);
+#ifndef M2C_SELF_CPirateCards_StateSwitchPlayers
+void CPirateCards_StateSwitchPlayers(void);
 #endif
-#ifndef M2C_SELF_func_0200467c
-void func_0200467c(void);
+#ifndef M2C_SELF_CPirateCards_StateDrawTwo
+void CPirateCards_StateDrawTwo(void);
 #endif
-#ifndef M2C_SELF_func_0200474c
-void func_0200474c(void);
+#ifndef M2C_SELF_CPirateCards_StateWalkPlank
+void CPirateCards_StateWalkPlank(void);
 #endif
-#ifndef M2C_SELF_func_02004764
-void func_02004764(void);
+#ifndef M2C_SELF_CPirateCards_StateDiscard
+void CPirateCards_StateDiscard(void);
 #endif
-#ifndef M2C_SELF_func_02004824
-void func_02004824(void);
+#ifndef M2C_SELF_CPirateCards_StatePlay
+void CPirateCards_StatePlay(void);
 #endif
-#ifndef M2C_SELF_func_02005834
-void func_02005834(void *);
+#ifndef M2C_SELF_CPirateCards_ChooseAiDraw
+void CPirateCards_ChooseAiDraw(void *);
 #endif
-#ifndef M2C_SELF_func_02007370
-void func_02007370(void *);
+#ifndef M2C_SELF_CPirateCards_UpdateSwitchPlayers
+void CPirateCards_UpdateSwitchPlayers(void *);
 #endif
-#ifndef M2C_SELF_func_02008804
-void func_02008804(void *);
+#ifndef M2C_SELF_CPirateCards_UpdateStatusText
+void CPirateCards_UpdateStatusText(void *);
 #endif
-#ifndef M2C_SELF_func_020089a8
-void func_020089a8(u8 *);
+#ifndef M2C_SELF_CPirateCards_UpdateHandSprites
+void CPirateCards_UpdateHandSprites(u8 *);
 #endif
-#ifndef M2C_SELF_func_0200962c
-void func_0200962c(u8 *);
+#ifndef M2C_SELF_CPirateCards_InitHands
+void CPirateCards_InitHands(u8 *);
 #endif
-#ifndef M2C_SELF_func_0200a380
-void func_0200a380(void *);
+#ifndef M2C_SELF_CPirateCards_DealHands
+void CPirateCards_DealHands(void *);
 #endif
-#ifndef M2C_SELF_func_0200a674
-M2C_UNK **func_0200a674(M2C_UNK **);
+#ifndef M2C_SELF_CPirateCards_DeletingDtor
+M2C_UNK **CPirateCards_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200a6d0
-M2C_UNK **func_0200a6d0(M2C_UNK **);
+#ifndef M2C_SELF_CPirateCards_Dtor
+M2C_UNK **CPirateCards_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200a948
-void func_0200a948(M2C_UNK **);
+#ifndef M2C_SELF_CMenu_Dtor
+void CMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200a958
-M2C_UNK **func_0200a958(M2C_UNK **);
+#ifndef M2C_SELF_CMenu_DeletingDtor
+M2C_UNK **CMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200a980
-M2C_UNK **func_0200a980(M2C_UNK **);
+#ifndef M2C_SELF_CActor_BaseDtor
+M2C_UNK **CActor_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200a9c4
-M2C_UNK **func_0200a9c4(M2C_UNK **);
+#ifndef M2C_SELF_CActor_DeletingDtor
+M2C_UNK **CActor_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200aa10
-M2C_UNK **func_0200aa10(M2C_UNK **);
+#ifndef M2C_SELF_CActor_Dtor
+M2C_UNK **CActor_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200aa54
-void *func_0200aa54(void *);
+#ifndef M2C_SELF_CActor_Ctor
+void *CActor_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0200aac4
-u32 func_0200aac4(u8 *, s32);
+#ifndef M2C_SELF_CActor_GetBasicAnim
+u32 CActor_GetBasicAnim(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0200abd8
-void func_0200abd8(void *);
+#ifndef M2C_SELF_CActorCharacter_Update
+void CActorCharacter_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0200ac14
-void *func_0200ac14(void *);
+#ifndef M2C_SELF_CActorCharacter_BaseDtor
+void *CActorCharacter_BaseDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0200ac74
-void *func_0200ac74(void *);
+#ifndef M2C_SELF_CActorCharacter_DeletingDtor
+void *CActorCharacter_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0200acdc
-void *func_0200acdc(void *);
+#ifndef M2C_SELF_CActorCharacter_Dtor
+void *CActorCharacter_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0200b448
-u8 *func_0200b448(u8 *, s32);
+#ifndef M2C_SELF_CActorCharacter_Ctor
+u8 *CActorCharacter_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0200b5a8
-void *func_0200b5a8(u8 *, s32);
+#ifndef M2C_SELF_CActorCharacter_CtorForHero
+void *CActorCharacter_CtorForHero(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0200b8ac
-s32 func_0200b8ac(void *);
+#ifndef M2C_SELF_CObjBgCollision_GetMainShape
+s32 CObjBgCollision_GetMainShape(void *);
 #endif
-#ifndef M2C_SELF_func_0200bbbc
-void func_0200bbbc(void *, s8);
+#ifndef M2C_SELF_CObjBgCollision_AllocShapes
+void CObjBgCollision_AllocShapes(void *, s8);
 #endif
-#ifndef M2C_SELF_func_0200bcd0
-u8 *func_0200bcd0(u8 *);
+#ifndef M2C_SELF_CObjBgCollision_Dtor
+u8 *CObjBgCollision_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0200bd88
-void func_0200bd88(void *);
+#ifndef M2C_SELF_CObjBgCollision_Ctor
+void CObjBgCollision_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0200bdb0
-void func_0200bdb0(u8 *, s32, u8 *, u8 *);
+#ifndef M2C_SELF_CShapeCylinder_UpdateTransform
+void CShapeCylinder_UpdateTransform(u8 *, s32, u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0200be7c
-void func_0200be7c(volatile s32 *, s32 *);
+#ifndef M2C_SELF_CShapeCylinder_GetBounds
+void CShapeCylinder_GetBounds(volatile s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0200c11c
-void func_0200c11c(u8 *, s32 *);
+#ifndef M2C_SELF_CShapeCube_GetBounds
+void CShapeCube_GetBounds(u8 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0200c188
-void func_0200c188(void *);
+#ifndef M2C_SELF_CShapeCube_Ctor
+void CShapeCube_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0200c334
-void func_0200c334(void *, void *);
+#ifndef M2C_SELF_CShapeCubeRot_GetBounds
+void CShapeCubeRot_GetBounds(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0200c4ec
-void func_0200c4ec(s32 *, s32 *);
+#ifndef M2C_SELF_CShapeSphere_GetBounds
+void CShapeSphere_GetBounds(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0200c5d8
-void func_0200c5d8(void *);
+#ifndef M2C_SELF_CShapeSphere_Ctor
+void CShapeSphere_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0200c638
-u8 func_0200c638(void *, void *);
+#ifndef M2C_SELF_CShape_SetParams
+u8 CShape_SetParams(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0200c710
-void func_0200c710(void);
+#ifndef M2C_SELF_CShape_GetPushDirection
+void CShape_GetPushDirection(void);
 #endif
-#ifndef M2C_SELF_func_0200c71c
-void func_0200c71c(void);
+#ifndef M2C_SELF_CShape_Intersects
+void CShape_Intersects(void);
 #endif
-#ifndef M2C_SELF_func_0200d474
-s32 func_0200d474(u8 *, u8 *);
+#ifndef M2C_SELF_CShape_OverlapCylinderCylinder
+s32 CShape_OverlapCylinderCylinder(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0200d6e0
-s32 func_0200d6e0(s32 *, s32 *);
+#ifndef M2C_SELF_CShape_OverlapCubeCube
+s32 CShape_OverlapCubeCube(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0200e1ac
-u16 func_0200e1ac(u8 *, s32);
+#ifndef M2C_SELF_CActorHero_GetVoiceSound
+u16 CActorHero_GetVoiceSound(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0200e2c0
-u16 func_0200e2c0(void *);
+#ifndef M2C_SELF_CActorHero_GetBottomTexture
+u16 CActorHero_GetBottomTexture(void *);
 #endif
-#ifndef M2C_SELF_func_0200e2cc
-void func_0200e2cc(void *, u16, s32);
+#ifndef M2C_SELF_CActorHero_SetBottomTexture
+void CActorHero_SetBottomTexture(void *, u16, s32);
 #endif
-#ifndef M2C_SELF_func_0200e330
-u16 func_0200e330(void *);
+#ifndef M2C_SELF_CActorHero_GetTopTexture
+u16 CActorHero_GetTopTexture(void *);
 #endif
-#ifndef M2C_SELF_func_0200e33c
-void func_0200e33c(void *, u16, s32);
+#ifndef M2C_SELF_CActorHero_SetTopTexture
+void CActorHero_SetTopTexture(void *, u16, s32);
 #endif
-#ifndef M2C_SELF_func_0200e3a0
-u16 func_0200e3a0(void *);
+#ifndef M2C_SELF_CActorHero_GetFaceTexture
+u16 CActorHero_GetFaceTexture(void *);
 #endif
-#ifndef M2C_SELF_func_0200e3ac
-void func_0200e3ac(void *, u16, s32);
+#ifndef M2C_SELF_CActorHero_SetFaceTexture
+void CActorHero_SetFaceTexture(void *, u16, s32);
 #endif
-#ifndef M2C_SELF_func_0200e410
-u16 func_0200e410(void *);
+#ifndef M2C_SELF_CActorHero_GetHairAccessoryColor
+u16 CActorHero_GetHairAccessoryColor(void *);
 #endif
-#ifndef M2C_SELF_func_0200e41c
-u16 func_0200e41c(void *);
+#ifndef M2C_SELF_CActorHero_GetBottomColorC
+u16 CActorHero_GetBottomColorC(void *);
 #endif
-#ifndef M2C_SELF_func_0200e428
-u16 func_0200e428(void *);
+#ifndef M2C_SELF_CActorHero_GetTopColorB
+u16 CActorHero_GetTopColorB(void *);
 #endif
-#ifndef M2C_SELF_func_0200e434
-u16 func_0200e434(void *);
+#ifndef M2C_SELF_CActorHero_GetBottomColorB
+u16 CActorHero_GetBottomColorB(void *);
 #endif
-#ifndef M2C_SELF_func_0200e7a0
-u16 func_0200e7a0(void *);
+#ifndef M2C_SELF_CActorHero_GetBottomColorA
+u16 CActorHero_GetBottomColorA(void *);
 #endif
-#ifndef M2C_SELF_func_0200e86c
-u16 func_0200e86c(void *);
+#ifndef M2C_SELF_CActorHero_GetTopColorA
+u16 CActorHero_GetTopColorA(void *);
 #endif
-#ifndef M2C_SELF_func_0200e938
-u16 func_0200e938(void *);
+#ifndef M2C_SELF_CActorHero_GetTemporaryTan
+u16 CActorHero_GetTemporaryTan(void *);
 #endif
-#ifndef M2C_SELF_func_0200e944
-u16 func_0200e944(void *);
+#ifndef M2C_SELF_CActorHero_GetSkinTone
+u16 CActorHero_GetSkinTone(void *);
 #endif
-#ifndef M2C_SELF_func_0200e950
-void func_0200e950(void *, u16, s32);
+#ifndef M2C_SELF_CActorHero_SetTemporaryTan
+void CActorHero_SetTemporaryTan(void *, u16, s32);
 #endif
-#ifndef M2C_SELF_func_0200e9d0
-void func_0200e9d0(void *, u16, s32);
+#ifndef M2C_SELF_CActorHero_SetSkinTone
+void CActorHero_SetSkinTone(void *, u16, s32);
 #endif
-#ifndef M2C_SELF_func_0200ea1c
-u16 func_0200ea1c(void *);
+#ifndef M2C_SELF_CActorHero_GetHairColor
+u16 CActorHero_GetHairColor(void *);
 #endif
-#ifndef M2C_SELF_func_0200ea28
-void func_0200ea28(void *, u16, s32);
+#ifndef M2C_SELF_CActorHero_SetHairColor
+void CActorHero_SetHairColor(void *, u16, s32);
 #endif
-#ifndef M2C_SELF_func_0200ea74
-void func_0200ea74(void *, void *);
+#ifndef M2C_SELF_CActorHero_ApplyLook
+void CActorHero_ApplyLook(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0200f1c4
-u8 func_0200f1c4(void *);
+#ifndef M2C_SELF_CActorHero_GetSpecialOutfit
+u8 CActorHero_GetSpecialOutfit(void *);
 #endif
-#ifndef M2C_SELF_func_0200fab0
-void func_0200fab0(void *, s32);
+#ifndef M2C_SELF_CActorHero_SetSpecialOutfit
+void CActorHero_SetSpecialOutfit(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0200fae4
-void func_0200fae4(s32, s32, s8);
+#ifndef M2C_SELF_CActorHero_SetPartNode
+void CActorHero_SetPartNode(s32, s32, s8);
 #endif
-#ifndef M2C_SELF_func_0200fb30
-s32 func_0200fb30(s32, s32, s32);
+#ifndef M2C_SELF_State_SetInputLock
+s32 State_SetInputLock(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0200fb6c
-M2C_UNK **func_0200fb6c(M2C_UNK **);
+#ifndef M2C_SELF_CActorHero_DeletingDtor
+M2C_UNK **CActorHero_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200fb98
-M2C_UNK **func_0200fb98(M2C_UNK **);
+#ifndef M2C_SELF_CActorHero_Dtor
+M2C_UNK **CActorHero_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0200fbbc
-void *func_0200fbbc(void *, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_Ctor
+void *CActorHero_Ctor(void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010820
-void func_02010820(void);
+#ifndef M2C_SELF_ActorList_UpdateCurrentScreen
+void ActorList_UpdateCurrentScreen(void);
 #endif
-#ifndef M2C_SELF_func_0201092c
-void func_0201092c(void);
+#ifndef M2C_SELF_ActorList_DestroyScreenLists
+void ActorList_DestroyScreenLists(void);
 #endif
-#ifndef M2C_SELF_func_02010950
-void func_02010950(void);
+#ifndef M2C_SELF_ActorList_DestroyOtherLists
+void ActorList_DestroyOtherLists(void);
 #endif
-#ifndef M2C_SELF_func_02010974
-M2C_UNK **func_02010974(M2C_UNK **);
+#ifndef M2C_SELF_CActorMapExit_Dtor
+M2C_UNK **CActorMapExit_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02010998
-M2C_UNK **func_02010998(M2C_UNK **);
+#ifndef M2C_SELF_CActorMapExit_DeletingDtor
+M2C_UNK **CActorMapExit_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02010b18
-void func_02010b18(void *);
+#ifndef M2C_SELF_CActorMapExit_Update
+void CActorMapExit_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02011080
-void func_02011080(M2C_UNK, s32);
+#ifndef M2C_SELF_Actor_FaceActor
+void Actor_FaceActor(M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02011734
-void func_02011734(s32);
+#ifndef M2C_SELF_CModelAnimActor_Update
+void CModelAnimActor_Update(s32);
 #endif
-#ifndef M2C_SELF_func_020117d0
-void func_020117d0(void *, s8);
+#ifndef M2C_SELF_CModelAnimActor_EnableControllers
+void CModelAnimActor_EnableControllers(void *, s8);
 #endif
-#ifndef M2C_SELF_func_020117d8
-void func_020117d8(s32);
+#ifndef M2C_SELF_Actor_AddController
+void Actor_AddController(s32);
 #endif
-#ifndef M2C_SELF_func_020117e8
-void func_020117e8(s32);
+#ifndef M2C_SELF_Actor_PushController
+void Actor_PushController(s32);
 #endif
-#ifndef M2C_SELF_func_020117f8
-void func_020117f8(s32, M2C_UNK, M2C_UNK, s32);
+#ifndef M2C_SELF_Actor_SendMessage
+void Actor_SendMessage(s32, M2C_UNK, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_0201180c
-void func_0201180c(void *, s16, s16, void *);
+#ifndef M2C_SELF_CModelAnimActor_SetModel
+void CModelAnimActor_SetModel(void *, s16, s16, void *);
 #endif
-#ifndef M2C_SELF_func_02011b64
-u8 *func_02011b64(u8 *);
+#ifndef M2C_SELF_CModelAnimActor_CtorStandalone
+u8 *CModelAnimActor_CtorStandalone(u8 *);
 #endif
-#ifndef M2C_SELF_func_02011c20
-void *func_02011c20(void *);
+#ifndef M2C_SELF_CModelAnimActor_Ctor
+void *CModelAnimActor_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02014bbc
-M2C_UNK **func_02014bbc(M2C_UNK **);
+#ifndef M2C_SELF_CActorObject_BaseDtor
+M2C_UNK **CActorObject_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02014be0
-M2C_UNK **func_02014be0(M2C_UNK **);
+#ifndef M2C_SELF_CActorObject_DeletingDtor
+M2C_UNK **CActorObject_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02014c0c
-M2C_UNK **func_02014c0c(M2C_UNK **);
+#ifndef M2C_SELF_CActorObject_Dtor
+M2C_UNK **CActorObject_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02014d10
-M2C_UNK **func_02014d10(M2C_UNK **);
+#ifndef M2C_SELF_CActorObject_Ctor
+M2C_UNK **CActorObject_Ctor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02014d40
-M2C_UNK **func_02014d40(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableTakeable_Dtor
+M2C_UNK **CInteractableTakeable_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02014d64
-M2C_UNK **func_02014d64(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableTakeable_DeletingDtor
+M2C_UNK **CInteractableTakeable_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02014d90
-void *func_02014d90(void *);
+#ifndef M2C_SELF_CInteractableTestPickup_DeletingDtor
+void *CInteractableTestPickup_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02014de0
-void *func_02014de0(void *);
+#ifndef M2C_SELF_CInteractableTestPickup_Dtor
+void *CInteractableTestPickup_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02014e28
-s32 func_02014e28(void);
+#ifndef M2C_SELF_IInteractable_GetIcon
+s32 IInteractable_GetIcon(void);
 #endif
-#ifndef M2C_SELF_func_02014e34
-s32 func_02014e34(void);
+#ifndef M2C_SELF_IInteractable_OnStylusTap
+s32 IInteractable_OnStylusTap(void);
 #endif
-#ifndef M2C_SELF_func_02014fcc
-void func_02014fcc(void *, s32);
+#ifndef M2C_SELF_CActorPhysics_SetAnimCollision
+void CActorPhysics_SetAnimCollision(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02015284
-M2C_UNK **func_02015284(M2C_UNK **);
+#ifndef M2C_SELF_CActorPhysics_BaseDtor
+M2C_UNK **CActorPhysics_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020152bc
-M2C_UNK **func_020152bc(M2C_UNK **);
+#ifndef M2C_SELF_CActorPhysics_DeletingDtor
+M2C_UNK **CActorPhysics_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020152fc
-M2C_UNK **func_020152fc(M2C_UNK **);
+#ifndef M2C_SELF_CActorPhysics_Dtor
+M2C_UNK **CActorPhysics_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02015338
-void func_02015338(void *, s32 *, s32 *, s32 *);
+#ifndef M2C_SELF_Vec3_Set
+void Vec3_Set(void *, s32 *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_02015354
-void func_02015354(s32 *, s32);
+#ifndef M2C_SELF_Fx_FromInt
+void Fx_FromInt(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_02015360
-void func_02015360(s32 *);
+#ifndef M2C_SELF_Vec3_CtorZero
+void Vec3_CtorZero(s32 *);
 #endif
-#ifndef M2C_SELF_func_02015394
-void func_02015394(void *);
+#ifndef M2C_SELF_Vec3_Clear
+void Vec3_Clear(void *);
 #endif
-#ifndef M2C_SELF_func_020153a8
-void *func_020153a8(void *);
+#ifndef M2C_SELF_CActorPhysics_Ctor
+void *CActorPhysics_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020156b0
-void func_020156b0(void *);
+#ifndef M2C_SELF_CActorSprite_FreeAffine
+void CActorSprite_FreeAffine(void *);
 #endif
-#ifndef M2C_SELF_func_02015720
-M2C_UNK **func_02015720(M2C_UNK **);
+#ifndef M2C_SELF_CActorScriptVarMonitor_Dtor
+M2C_UNK **CActorScriptVarMonitor_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02015744
-M2C_UNK **func_02015744(M2C_UNK **);
+#ifndef M2C_SELF_CActorScriptVarMonitor_DeletingDtor
+M2C_UNK **CActorScriptVarMonitor_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02015770
-void func_02015770(void *);
+#ifndef M2C_SELF_CActorScriptVarMonitor_Update
+void CActorScriptVarMonitor_Update(void *);
 #endif
-#ifndef M2C_SELF_func_020158e0
-void func_020158e0(void *, s32, s32);
+#ifndef M2C_SELF_CActorScriptVarMonitor_SetConversation
+void CActorScriptVarMonitor_SetConversation(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020158f4
-void func_020158f4(void *, s16);
+#ifndef M2C_SELF_CActorScriptVarMonitor_SetTimer
+void CActorScriptVarMonitor_SetTimer(void *, s16);
 #endif
-#ifndef M2C_SELF_func_02015904
-void func_02015904(void *, s16);
+#ifndef M2C_SELF_CActorScriptVarMonitor_WaitForFlag
+void CActorScriptVarMonitor_WaitForFlag(void *, s16);
 #endif
-#ifndef M2C_SELF_func_02015914
-void *func_02015914(void *, s8, s8, s8);
+#ifndef M2C_SELF_CActorScriptVarMonitor_Ctor
+void *CActorScriptVarMonitor_Ctor(void *, s8, s8, s8);
 #endif
-#ifndef M2C_SELF_func_02015ee8
-void func_02015ee8(void *, void *);
+#ifndef M2C_SELF_Oam_CopyAttributes
+void Oam_CopyAttributes(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02015efc
-s32 func_02015efc(s32 *);
+#ifndef M2C_SELF_Fx_GetRaw
+s32 Fx_GetRaw(s32 *);
 #endif
-#ifndef M2C_SELF_func_02016550
-s32 func_02016550(void *, u32, void *);
+#ifndef M2C_SELF_CActorSprite_GetAnchorPoint
+s32 CActorSprite_GetAnchorPoint(void *, u32, void *);
 #endif
-#ifndef M2C_SELF_func_0201661c
-s32 func_0201661c(void *, s32, s16, s32);
+#ifndef M2C_SELF_CActorSprite_SetAnimation
+s32 CActorSprite_SetAnimation(void *, s32, s16, s32);
 #endif
-#ifndef M2C_SELF_func_02016688
-void *func_02016688(void *, s16, s32);
+#ifndef M2C_SELF_CActorSprite_PlayAnimScript
+void *CActorSprite_PlayAnimScript(void *, s16, s32);
 #endif
-#ifndef M2C_SELF_func_02016878
-void func_02016878(void *, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_AllocTiles
+void CActorSprite_AllocTiles(void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020168a4
-void func_020168a4(void *, s32);
+#ifndef M2C_SELF_CActorSprite_SetPriority
+void CActorSprite_SetPriority(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02016fb4
-void *func_02016fb4(void *);
+#ifndef M2C_SELF_CActorSprite_BaseDtor
+void *CActorSprite_BaseDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0201700c
-void *func_0201700c(void *);
+#ifndef M2C_SELF_CActorSprite_DeletingDtor
+void *CActorSprite_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0201706c
-void *func_0201706c(void *);
+#ifndef M2C_SELF_CActorSprite_Dtor
+void *CActorSprite_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020170c4
-u8 *func_020170c4(u8 *, s32);
+#ifndef M2C_SELF_CActorSprite_CtorAlloc
+u8 *CActorSprite_CtorAlloc(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02017214
-s32 func_02017214(void);
+#ifndef M2C_SELF_Fx_GetShift
+s32 Fx_GetShift(void);
 #endif
-#ifndef M2C_SELF_func_02017298
-M2C_UNK **func_02017298(M2C_UNK **);
+#ifndef M2C_SELF_IActorStylusRegion_DeletingDtor
+M2C_UNK **IActorStylusRegion_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02017640
-void *func_02017640(void *);
+#ifndef M2C_SELF_IActorStylus_BaseDtor
+void *IActorStylus_BaseDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02017708
-void *func_02017708(void *);
+#ifndef M2C_SELF_IActorStylus_Dtor
+void *IActorStylus_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02017768
-void *func_02017768(void *);
+#ifndef M2C_SELF_IActorStylus_Ctor
+void *IActorStylus_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0201779c
-void func_0201779c(M2C_UNK **);
+#ifndef M2C_SELF_CRegionBox_Dtor
+void CRegionBox_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020177b8
-M2C_UNK **func_020177b8(M2C_UNK **);
+#ifndef M2C_SELF_CRegionBox_DeletingDtor
+M2C_UNK **CRegionBox_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020177e8
-void func_020177e8(M2C_UNK **);
+#ifndef M2C_SELF_CRegionCircle_Dtor
+void CRegionCircle_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02017804
-M2C_UNK **func_02017804(M2C_UNK **);
+#ifndef M2C_SELF_CRegionCircle_DeletingDtor
+M2C_UNK **CRegionCircle_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02017834
-void func_02017834(M2C_UNK **);
+#ifndef M2C_SELF_IActorStylusRegion_Dtor
+void IActorStylusRegion_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201796c
-M2C_UNK **func_0201796c(M2C_UNK **);
+#ifndef M2C_SELF_CActorStylusPushbutton_Dtor
+M2C_UNK **CActorStylusPushbutton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02017990
-M2C_UNK **func_02017990(M2C_UNK **);
+#ifndef M2C_SELF_CActorStylusPushbutton_DeletingDtor
+M2C_UNK **CActorStylusPushbutton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020179bc
-void func_020179bc(void *, s32);
+#ifndef M2C_SELF_CActorStylusPushbutton_SetPressed
+void CActorStylusPushbutton_SetPressed(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02017d98
-void func_02017d98(void *, volatile s32);
+#ifndef M2C_SELF_IActorStylusSlider_SetRatio
+void IActorStylusSlider_SetRatio(void *, volatile s32);
 #endif
-#ifndef M2C_SELF_func_0201814c
-M2C_UNK **func_0201814c(M2C_UNK **);
+#ifndef M2C_SELF_IActorStylusSlider_BaseDtor
+M2C_UNK **IActorStylusSlider_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02018170
-M2C_UNK **func_02018170(M2C_UNK **);
+#ifndef M2C_SELF_IActorStylusSlider_DeletingDtor
+M2C_UNK **IActorStylusSlider_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201819c
-M2C_UNK **func_0201819c(M2C_UNK **);
+#ifndef M2C_SELF_IActorStylusSlider_Dtor
+M2C_UNK **IActorStylusSlider_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020181c0
-M2C_UNK **func_020181c0(M2C_UNK **);
+#ifndef M2C_SELF_IActorStylusSlider_Ctor
+M2C_UNK **IActorStylusSlider_Ctor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02018458
-void func_02018458(void *, M2C_UNK, s16, s16, s32);
+#ifndef M2C_SELF_CActorSprite_SetTextPosition
+void CActorSprite_SetTextPosition(void *, M2C_UNK, s16, s16, s32);
 #endif
-#ifndef M2C_SELF_func_02018520
-void func_02018520(u8 *, s32, s32);
+#ifndef M2C_SELF_CActorSprite_CenterTextAt
+void CActorSprite_CenterTextAt(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02018554
-void func_02018554(s32, s32, s32, s32);
+#ifndef M2C_SELF_CActorSprite_SetText
+void CActorSprite_SetText(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02018578
-void *func_02018578(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_CreateText
+void *CActorSprite_CreateText(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201863c
-s32 func_0201863c(void *);
+#ifndef M2C_SELF_ControllerParams_GetCallback
+s32 ControllerParams_GetCallback(void *);
 #endif
-#ifndef M2C_SELF_func_02018644
-void func_02018644(void *);
+#ifndef M2C_SELF_CController_SaveCurrentAnim
+void CController_SaveCurrentAnim(void *);
 #endif
-#ifndef M2C_SELF_func_0201865c
-s32 func_0201865c(void);
+#ifndef M2C_SELF_CController_OnMessage
+s32 CController_OnMessage(void);
 #endif
-#ifndef M2C_SELF_func_0201866c
-void *func_0201866c(void *);
+#ifndef M2C_SELF_CController_BaseDtor
+void *CController_BaseDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020186ac
-void *func_020186ac(void *);
+#ifndef M2C_SELF_CController_DeletingDtor
+void *CController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020186f4
-void *func_020186f4(void *);
+#ifndef M2C_SELF_CController_Dtor
+void *CController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02018734
-void func_02018734(void *, void *, s32);
+#ifndef M2C_SELF_CController_Ctor
+void CController_Ctor(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_0201877c
-s32 func_0201877c(void *);
+#ifndef M2C_SELF_ListNode_GetChild
+s32 ListNode_GetChild(void *);
 #endif
-#ifndef M2C_SELF_func_02018784
-s32 func_02018784(void *);
+#ifndef M2C_SELF_ListNode_GetPrev
+s32 ListNode_GetPrev(void *);
 #endif
-#ifndef M2C_SELF_func_0201878c
-s32 func_0201878c(void *);
+#ifndef M2C_SELF_ListNode_GetParent
+s32 ListNode_GetParent(void *);
 #endif
-#ifndef M2C_SELF_func_02018794
-s32 func_02018794(void *);
+#ifndef M2C_SELF_ListNode_GetNext
+s32 ListNode_GetNext(void *);
 #endif
-#ifndef M2C_SELF_func_0201879c
-u8 func_0201879c(void *);
+#ifndef M2C_SELF_CController_GetFlags
+u8 CController_GetFlags(void *);
 #endif
-#ifndef M2C_SELF_func_020187a4
-s32 func_020187a4(s32 *);
+#ifndef M2C_SELF_ListNode_GetData
+s32 ListNode_GetData(s32 *);
 #endif
-#ifndef M2C_SELF_func_020187ac
-void func_020187ac(void *, s32);
+#ifndef M2C_SELF_CController_AddFlags
+void CController_AddFlags(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020187bc
-s32 func_020187bc(void);
+#ifndef M2C_SELF_CControllerManager_GetParamsOfType
+s32 CControllerManager_GetParamsOfType(void);
 #endif
-#ifndef M2C_SELF_func_020187ec
-u16 func_020187ec(void *);
+#ifndef M2C_SELF_CControllerManager_GetTopType
+u16 CControllerManager_GetTopType(void *);
 #endif
-#ifndef M2C_SELF_func_02018a10
-M2C_UNK **func_02018a10(M2C_UNK **);
+#ifndef M2C_SELF_CControllerManager_DeletingDtor
+M2C_UNK **CControllerManager_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02018a3c
-M2C_UNK **func_02018a3c(M2C_UNK **);
+#ifndef M2C_SELF_CControllerManager_Dtor
+M2C_UNK **CControllerManager_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02018a60
-void *func_02018a60(void *);
+#ifndef M2C_SELF_CControllerManager_Ctor
+void *CControllerManager_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02018aa0
-void func_02018aa0(void *, s32);
+#ifndef M2C_SELF_ControllerParams_SetType
+void ControllerParams_SetType(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02018aa8
-void func_02018aa8(void *, void *);
+#ifndef M2C_SELF_ControllerParams_Copy
+void ControllerParams_Copy(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02018ad0
-void func_02018ad0(void *);
+#ifndef M2C_SELF_ControllerParams_Ctor
+void ControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02018af0
-void func_02018af0(s32 *, s32);
+#ifndef M2C_SELF_ControllerLink_Set
+void ControllerLink_Set(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_02018bd8
-void func_02018bd8(s32 *);
+#ifndef M2C_SELF_ControllerLink_Clear
+void ControllerLink_Clear(s32 *);
 #endif
-#ifndef M2C_SELF_func_02018be4
-M2C_UNK **func_02018be4(M2C_UNK **);
+#ifndef M2C_SELF_CFollowController_Dtor
+M2C_UNK **CFollowController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02018c14
-u8 **func_02018c14(u8 **);
+#ifndef M2C_SELF_CFollowController_DeletingDtor
+u8 **CFollowController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02018c4c
-s32 func_02018c4c(s32);
+#ifndef M2C_SELF_CFollowController_GetParams
+s32 CFollowController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020190b0
-s32 func_020190b0(s32);
+#ifndef M2C_SELF_CMoveToControllerParams_Dtor
+s32 CMoveToControllerParams_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_020190c8
-void func_020190c8(void *, void *);
+#ifndef M2C_SELF_CFollowController_SetParams
+void CFollowController_SetParams(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02019194
-M2C_UNK **func_02019194(M2C_UNK **);
+#ifndef M2C_SELF_CIdleController_Dtor
+M2C_UNK **CIdleController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020191c4
-u8 **func_020191c4(u8 **);
+#ifndef M2C_SELF_CIdleController_DeletingDtor
+u8 **CIdleController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020191fc
-s32 func_020191fc(s32);
+#ifndef M2C_SELF_CIdleController_GetParams
+s32 CIdleController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02019204
-void func_02019204(u8 *);
+#ifndef M2C_SELF_CIdleController_Update
+void CIdleController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_020193c4
-s32 func_020193c4(s32);
+#ifndef M2C_SELF_CAnimationControllerParams_Dtor
+s32 CAnimationControllerParams_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_020193dc
-void func_020193dc(s32, s32);
+#ifndef M2C_SELF_CIdleController_SetParams
+void CIdleController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02019498
-void *func_02019498(void *);
+#ifndef M2C_SELF_CIdleControllerParams_Ctor
+void *CIdleControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020194d8
-M2C_UNK **func_020194d8(M2C_UNK **);
+#ifndef M2C_SELF_CKillController_Dtor
+M2C_UNK **CKillController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02019508
-u8 **func_02019508(u8 **);
+#ifndef M2C_SELF_CKillController_DeletingDtor
+u8 **CKillController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02019540
-s32 func_02019540(s32);
+#ifndef M2C_SELF_CKillController_GetParams
+s32 CKillController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020195e4
-void func_020195e4(s32, s32);
+#ifndef M2C_SELF_CKillController_SetParams
+void CKillController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02019684
-void *func_02019684(void *);
+#ifndef M2C_SELF_CKillControllerParams_Ctor
+void *CKillControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020196b4
-M2C_UNK **func_020196b4(M2C_UNK **);
+#ifndef M2C_SELF_CLookAtController_Dtor
+M2C_UNK **CLookAtController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020196e4
-u8 **func_020196e4(u8 **);
+#ifndef M2C_SELF_CLookAtController_DeletingDtor
+u8 **CLookAtController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201971c
-s32 func_0201971c(s32);
+#ifndef M2C_SELF_CLookAtController_GetParams
+s32 CLookAtController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02019724
-void func_02019724(void *);
+#ifndef M2C_SELF_CLookAtController_Update
+void CLookAtController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02019758
-void func_02019758(s32, s32);
+#ifndef M2C_SELF_CLookAtController_SetParams
+void CLookAtController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020197ec
-void *func_020197ec(void *);
+#ifndef M2C_SELF_CLookAtControllerParams_Ctor
+void *CLookAtControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02019818
-M2C_UNK **func_02019818(M2C_UNK **);
+#ifndef M2C_SELF_CGradualLookAtController_Dtor
+M2C_UNK **CGradualLookAtController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02019848
-u8 **func_02019848(u8 **);
+#ifndef M2C_SELF_CGradualLookAtController_DeletingDtor
+u8 **CGradualLookAtController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02019880
-s32 func_02019880(s32);
+#ifndef M2C_SELF_CGradualLookAtController_GetParams
+s32 CGradualLookAtController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02019ba0
-void func_02019ba0(u8 *, u8 *);
+#ifndef M2C_SELF_CGradualLookAtController_SetParams
+void CGradualLookAtController_SetParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02019cdc
-void *func_02019cdc(void *);
+#ifndef M2C_SELF_CGradualLookAtControllerParams_Ctor
+void *CGradualLookAtControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02019d48
-M2C_UNK **func_02019d48(M2C_UNK **);
+#ifndef M2C_SELF_CMoveToController_Dtor
+M2C_UNK **CMoveToController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02019d78
-u8 **func_02019d78(u8 **);
+#ifndef M2C_SELF_CMoveToController_DeletingDtor
+u8 **CMoveToController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02019db0
-s32 func_02019db0(s32);
+#ifndef M2C_SELF_CMoveToController_GetParams
+s32 CMoveToController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201a544
-M2C_UNK **func_0201a544(M2C_UNK **);
+#ifndef M2C_SELF_CRandomWalkController_Dtor
+M2C_UNK **CRandomWalkController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201a574
-u8 **func_0201a574(u8 **);
+#ifndef M2C_SELF_CRandomWalkController_DeletingDtor
+u8 **CRandomWalkController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201a5ac
-s32 func_0201a5ac(s32);
+#ifndef M2C_SELF_CRandomWalkController_GetParams
+s32 CRandomWalkController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201af10
-void func_0201af10(u8 *, u8 *);
+#ifndef M2C_SELF_CRandomWalkController_SetParams
+void CRandomWalkController_SetParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0201b0d4
-s32 func_0201b0d4(s32);
+#ifndef M2C_SELF_CWaypointController_GetParams
+s32 CWaypointController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201c69c
-s32 func_0201c69c(s32);
+#ifndef M2C_SELF_CRebootAIControllerParams_Dtor
+s32 CRebootAIControllerParams_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_0201c6b4
-s32 func_0201c6b4(s32);
+#ifndef M2C_SELF_CFadeControllerParams_Dtor
+s32 CFadeControllerParams_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_0201c6cc
-s32 func_0201c6cc(s32);
+#ifndef M2C_SELF_CRunScriptControllerParams_Dtor
+s32 CRunScriptControllerParams_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_0201c8e0
-void *func_0201c8e0(void *);
+#ifndef M2C_SELF_CWaypointController_DeletingDtor
+void *CWaypointController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0201c978
-void *func_0201c978(void *);
+#ifndef M2C_SELF_CWaypointController_Dtor
+void *CWaypointController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0201cad0
-M2C_UNK **func_0201cad0(M2C_UNK **);
+#ifndef M2C_SELF_CActorFlagController_Dtor
+M2C_UNK **CActorFlagController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201cb00
-u8 **func_0201cb00(u8 **);
+#ifndef M2C_SELF_CActorFlagController_DeletingDtor
+u8 **CActorFlagController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201cb38
-s32 func_0201cb38(s32);
+#ifndef M2C_SELF_CActorFlagController_GetParams
+s32 CActorFlagController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201cb40
-void func_0201cb40(void *);
+#ifndef M2C_SELF_CActorFlagController_Update
+void CActorFlagController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0201cb84
-void func_0201cb84(s32, s32);
+#ifndef M2C_SELF_CActorFlagController_SetParams
+void CActorFlagController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0201cc34
-void *func_0201cc34(void *);
+#ifndef M2C_SELF_CActorFlagControllerParams_Ctor
+void *CActorFlagControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0201cc6c
-M2C_UNK **func_0201cc6c(M2C_UNK **);
+#ifndef M2C_SELF_CAnimationController_Dtor
+M2C_UNK **CAnimationController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201cc9c
-u8 **func_0201cc9c(u8 **);
+#ifndef M2C_SELF_CAnimationController_DeletingDtor
+u8 **CAnimationController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201ccd4
-s32 func_0201ccd4(s32);
+#ifndef M2C_SELF_CAnimationController_GetParams
+s32 CAnimationController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201ccdc
-void func_0201ccdc(void *);
+#ifndef M2C_SELF_CAnimationController_OnActivate
+void CAnimationController_OnActivate(void *);
 #endif
-#ifndef M2C_SELF_func_0201cce8
-void func_0201cce8(s32);
+#ifndef M2C_SELF_CAnimationController_OnDeactivate
+void CAnimationController_OnDeactivate(s32);
 #endif
-#ifndef M2C_SELF_func_0201cff4
-void func_0201cff4(s32);
+#ifndef M2C_SELF_CAnimationController_SetParams
+void CAnimationController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201d06c
-void *func_0201d06c(void *, void *);
+#ifndef M2C_SELF_CAnimationControllerParams_Copy
+void *CAnimationControllerParams_Copy(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0201d124
-void *func_0201d124(void *);
+#ifndef M2C_SELF_CAnimationControllerParams_Ctor
+void *CAnimationControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0201d1b4
-M2C_UNK **func_0201d1b4(M2C_UNK **);
+#ifndef M2C_SELF_CAttachObjectController_Dtor
+M2C_UNK **CAttachObjectController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201d1e4
-u8 **func_0201d1e4(u8 **);
+#ifndef M2C_SELF_CAttachObjectController_DeletingDtor
+u8 **CAttachObjectController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201d21c
-s32 func_0201d21c(s32);
+#ifndef M2C_SELF_CAttachObjectController_GetParams
+s32 CAttachObjectController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201d450
-void func_0201d450(void *, void *);
+#ifndef M2C_SELF_CAttachObjectController_SetParams
+void CAttachObjectController_SetParams(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0201d5d0
-M2C_UNK **func_0201d5d0(M2C_UNK **);
+#ifndef M2C_SELF_CAttachedObjAnimController_Dtor
+M2C_UNK **CAttachedObjAnimController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201d600
-u8 **func_0201d600(u8 **);
+#ifndef M2C_SELF_CAttachedObjAnimController_DeletingDtor
+u8 **CAttachedObjAnimController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201d638
-s32 func_0201d638(s32);
+#ifndef M2C_SELF_CAttachedObjAnimController_GetParams
+s32 CAttachedObjAnimController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201d770
-void func_0201d770(s32, s32);
+#ifndef M2C_SELF_CAttachedObjAnimController_SetParams
+void CAttachedObjAnimController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0201d844
-void *func_0201d844(void *);
+#ifndef M2C_SELF_CAttachedObjAnimControllerParams_Ctor
+void *CAttachedObjAnimControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0201d888
-M2C_UNK **func_0201d888(M2C_UNK **);
+#ifndef M2C_SELF_CFadeController_Dtor
+M2C_UNK **CFadeController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201d8b8
-u8 **func_0201d8b8(u8 **);
+#ifndef M2C_SELF_CFadeController_DeletingDtor
+u8 **CFadeController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201d8f0
-s32 func_0201d8f0(s32);
+#ifndef M2C_SELF_CFadeController_GetParams
+s32 CFadeController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201dbdc
-void func_0201dbdc(void *, void *);
+#ifndef M2C_SELF_CFadeController_SetParams
+void CFadeController_SetParams(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0201dcf0
-void *func_0201dcf0(void *);
+#ifndef M2C_SELF_CFadeControllerParams_Ctor
+void *CFadeControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0201dd5c
-M2C_UNK **func_0201dd5c(M2C_UNK **);
+#ifndef M2C_SELF_CScaleController_Dtor
+M2C_UNK **CScaleController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201dd8c
-u8 **func_0201dd8c(u8 **);
+#ifndef M2C_SELF_CScaleController_DeletingDtor
+u8 **CScaleController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201ddc4
-s32 func_0201ddc4(s32);
+#ifndef M2C_SELF_CScaleController_GetParams
+s32 CScaleController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201e0e8
-void func_0201e0e8(u8 *, u8 *);
+#ifndef M2C_SELF_CScaleController_SetParams
+void CScaleController_SetParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0201e290
-s32 func_0201e290(s32);
+#ifndef M2C_SELF_CNPCController_GetParams
+s32 CNPCController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201e2b4
-void func_0201e2b4(s32, s32);
+#ifndef M2C_SELF_CNPCController_SetParams
+void CNPCController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0201e2f0
-u8 **func_0201e2f0(u8 **);
+#ifndef M2C_SELF_CNPCController_DeletingDtor
+u8 **CNPCController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201e328
-M2C_UNK **func_0201e328(M2C_UNK **);
+#ifndef M2C_SELF_CNPCController_Dtor
+M2C_UNK **CNPCController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201e774
-void *func_0201e774(void *);
+#ifndef M2C_SELF_CNPCControllerParams_Ctor
+void *CNPCControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0201e7b0
-M2C_UNK **func_0201e7b0(M2C_UNK **);
+#ifndef M2C_SELF_CGuisseppiController_Dtor
+M2C_UNK **CGuisseppiController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0201e7e0
-u8 **func_0201e7e0(u8 **);
+#ifndef M2C_SELF_CGuisseppiController_DeletingDtor
+u8 **CGuisseppiController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0201e818
-s32 func_0201e818(s32);
+#ifndef M2C_SELF_CGuisseppiController_GetParams
+s32 CGuisseppiController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0201ecf8
-s32 func_0201ecf8(u8 *, u8 *);
+#ifndef M2C_SELF_CGuisseppiController_StartLeaveByDoor
+s32 CGuisseppiController_StartLeaveByDoor(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0201ef68
-s32 func_0201ef68(void *, void *);
+#ifndef M2C_SELF_CGuisseppiController_StartUseObject
+s32 CGuisseppiController_StartUseObject(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0201f128
-void func_0201f128(s32 *, s32 *);
+#ifndef M2C_SELF_Fx_CopyCtor
+void Fx_CopyCtor(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0201f134
-void func_0201f134(void *, void *);
+#ifndef M2C_SELF_Vec3_CopyCtor
+void Vec3_CopyCtor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0201f164
-void func_0201f164(void *, void *);
+#ifndef M2C_SELF_ControllerParams_CopyCtor
+void ControllerParams_CopyCtor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02021080
-void func_02021080(s32, s32);
+#ifndef M2C_SELF_CGuisseppiController_SetParams
+void CGuisseppiController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02021184
-void *func_02021184(void *);
+#ifndef M2C_SELF_CGuisseppiControllerParams_Ctor
+void *CGuisseppiControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020211c0
-M2C_UNK **func_020211c0(M2C_UNK **);
+#ifndef M2C_SELF_CGoonController_Dtor
+M2C_UNK **CGoonController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020211f0
-u8 **func_020211f0(u8 **);
+#ifndef M2C_SELF_CGoonController_DeletingDtor
+u8 **CGoonController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02021228
-s32 func_02021228(s32);
+#ifndef M2C_SELF_CGoonController_GetParams
+s32 CGoonController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02021230
-void func_02021230(void *);
+#ifndef M2C_SELF_CGoonController_OnActivate
+void CGoonController_OnActivate(void *);
 #endif
-#ifndef M2C_SELF_func_0202123c
-void func_0202123c(u8 *);
+#ifndef M2C_SELF_CGoonController_StartSurrender
+void CGoonController_StartSurrender(u8 *);
 #endif
-#ifndef M2C_SELF_func_0202167c
-s32 func_0202167c(u8 *, s32);
+#ifndef M2C_SELF_CGoonController_ScareVictim
+s32 CGoonController_ScareVictim(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02021908
-s32 func_02021908(u8 *);
+#ifndef M2C_SELF_CGoonController_OnStunned
+s32 CGoonController_OnStunned(u8 *);
 #endif
-#ifndef M2C_SELF_func_02021fd4
-s32 func_02021fd4(void *, s32);
+#ifndef M2C_SELF_CGoonController_GetSound
+s32 CGoonController_GetSound(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0202283c
-void func_0202283c(u8 *);
+#ifndef M2C_SELF_CGoonController_EscapeWithPropeller
+void CGoonController_EscapeWithPropeller(u8 *);
 #endif
-#ifndef M2C_SELF_func_02022a00
-void func_02022a00(void *);
+#ifndef M2C_SELF_CGoonController_EscapeWithLadder
+void CGoonController_EscapeWithLadder(void *);
 #endif
-#ifndef M2C_SELF_func_02022adc
-void func_02022adc(void *);
+#ifndef M2C_SELF_CGoonController_EscapeByTeleport
+void CGoonController_EscapeByTeleport(void *);
 #endif
-#ifndef M2C_SELF_func_02022c90
-void func_02022c90(void *);
+#ifndef M2C_SELF_CGoonController_EscapeXizzle
+void CGoonController_EscapeXizzle(void *);
 #endif
-#ifndef M2C_SELF_func_02022f0c
-void func_02022f0c(u8 *, s32);
+#ifndef M2C_SELF_CGoonController_XizzleHarassNpc
+void CGoonController_XizzleHarassNpc(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020235a0
-s32 func_020235a0(void *);
+#ifndef M2C_SELF_CGoonController_GetGoonType
+s32 CGoonController_GetGoonType(void *);
 #endif
-#ifndef M2C_SELF_func_020246b4
-s32 func_020246b4(u8 *);
+#ifndef M2C_SELF_CGoonController_OnTurnedToPuddle
+s32 CGoonController_OnTurnedToPuddle(u8 *);
 #endif
-#ifndef M2C_SELF_func_02024808
-void func_02024808(s32);
+#ifndef M2C_SELF_CGoonController_Update
+void CGoonController_Update(s32);
 #endif
-#ifndef M2C_SELF_func_020248b4
-void func_020248b4(s32);
+#ifndef M2C_SELF_CGoonController_SetParams
+void CGoonController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202496c
-s32 func_0202496c(s32);
+#ifndef M2C_SELF_CGoonControllerParams_Ctor
+s32 CGoonControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02024990
-M2C_UNK **func_02024990(M2C_UNK **);
+#ifndef M2C_SELF_CCowController_Dtor
+M2C_UNK **CCowController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020249c0
-u8 **func_020249c0(u8 **);
+#ifndef M2C_SELF_CCowController_DeletingDtor
+u8 **CCowController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020249f8
-s32 func_020249f8(s32);
+#ifndef M2C_SELF_CCowController_GetParams
+s32 CCowController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02024ac4
-s32 func_02024ac4(void *, void *);
+#ifndef M2C_SELF_CCowController_StartTipping
+s32 CCowController_StartTipping(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020250a8
-void func_020250a8(s32, s32);
+#ifndef M2C_SELF_CCowController_SetParams
+void CCowController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020251cc
-void *func_020251cc(void *);
+#ifndef M2C_SELF_CCowControllerParams_Ctor
+void *CCowControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02025208
-M2C_UNK **func_02025208(M2C_UNK **);
+#ifndef M2C_SELF_CGhostController_Dtor
+M2C_UNK **CGhostController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02025238
-u8 **func_02025238(u8 **);
+#ifndef M2C_SELF_CGhostController_DeletingDtor
+u8 **CGhostController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02025270
-s32 func_02025270(s32);
+#ifndef M2C_SELF_CGhostController_GetParams
+s32 CGhostController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020256e4
-s32 func_020256e4(void *, s32, void *);
+#ifndef M2C_SELF_CGhostController_OnMessage
+s32 CGhostController_OnMessage(void *, s32, void *);
 #endif
-#ifndef M2C_SELF_func_020258ac
-void func_020258ac(void *);
+#ifndef M2C_SELF_CGhostController_Update
+void CGhostController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_020259f8
-void func_020259f8(s32, s32);
+#ifndef M2C_SELF_CGhostController_SetParams
+void CGhostController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02025ad4
-void *func_02025ad4(void *);
+#ifndef M2C_SELF_CGhostControllerParams_Ctor
+void *CGhostControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02025b10
-M2C_UNK **func_02025b10(M2C_UNK **);
+#ifndef M2C_SELF_CNotGoonCommanderController_Dtor
+M2C_UNK **CNotGoonCommanderController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02025b40
-u8 **func_02025b40(u8 **);
+#ifndef M2C_SELF_CNotGoonCommanderController_DeletingDtor
+u8 **CNotGoonCommanderController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02025b78
-s32 func_02025b78(s32);
+#ifndef M2C_SELF_CNotGoonCommanderController_GetParams
+s32 CNotGoonCommanderController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02025b80
-s32 func_02025b80(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_CNotGoonCommanderController_OnMessage
+s32 CNotGoonCommanderController_OnMessage(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02025bd8
-s32 func_02025bd8(u8 *, void *);
+#ifndef M2C_SELF_CNotGoonCommanderController_ScareVictim
+s32 CNotGoonCommanderController_ScareVictim(u8 *, void *);
 #endif
-#ifndef M2C_SELF_func_02025ff8
-void func_02025ff8(u8 *);
+#ifndef M2C_SELF_CNotGoonCommanderController_Update
+void CNotGoonCommanderController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02026138
-void func_02026138(s32, s32);
+#ifndef M2C_SELF_CNotGoonCommanderController_SetParams
+void CNotGoonCommanderController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02026208
-void *func_02026208(void *);
+#ifndef M2C_SELF_CNotGoonCommanderControllerParams_Ctor
+void *CNotGoonCommanderControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02026244
-M2C_UNK **func_02026244(M2C_UNK **);
+#ifndef M2C_SELF_CRebootAIController_Dtor
+M2C_UNK **CRebootAIController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02026274
-u8 **func_02026274(u8 **);
+#ifndef M2C_SELF_CRebootAIController_DeletingDtor
+u8 **CRebootAIController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020262ac
-s32 func_020262ac(s32);
+#ifndef M2C_SELF_CRebootAIController_GetParams
+s32 CRebootAIController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020262b4
-void func_020262b4(void *);
+#ifndef M2C_SELF_CRebootAIController_Update
+void CRebootAIController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_020262d4
-void func_020262d4(s32);
+#ifndef M2C_SELF_CRebootAIController_SetParams
+void CRebootAIController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02026344
-s32 func_02026344(s32);
+#ifndef M2C_SELF_CRebootAIControllerParams_Ctor
+s32 CRebootAIControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02026368
-M2C_UNK **func_02026368(M2C_UNK **);
+#ifndef M2C_SELF_CWaitForController_Dtor
+M2C_UNK **CWaitForController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02026398
-u8 **func_02026398(u8 **);
+#ifndef M2C_SELF_CWaitForController_DeletingDtor
+u8 **CWaitForController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020263d0
-s32 func_020263d0(s32);
+#ifndef M2C_SELF_CWaitForController_GetParams
+s32 CWaitForController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020263d8
-s32 func_020263d8(void *, s32);
+#ifndef M2C_SELF_CWaitForController_OnMessage
+s32 CWaitForController_OnMessage(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02026890
-void func_02026890(s32);
+#ifndef M2C_SELF_CWaitForController_SetParams
+void CWaitForController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020268fc
-void *func_020268fc(void *, void *);
+#ifndef M2C_SELF_CWaitForControllerParams_Copy
+void *CWaitForControllerParams_Copy(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020269b4
-void *func_020269b4(void *);
+#ifndef M2C_SELF_CWaitForControllerParams_Ctor
+void *CWaitForControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02026a4c
-M2C_UNK **func_02026a4c(M2C_UNK **);
+#ifndef M2C_SELF_CCoreStateController_Dtor
+M2C_UNK **CCoreStateController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02026a7c
-u8 **func_02026a7c(u8 **);
+#ifndef M2C_SELF_CCoreStateController_DeletingDtor
+u8 **CCoreStateController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02026ab4
-s32 func_02026ab4(s32);
+#ifndef M2C_SELF_CCoreStateController_GetParams
+s32 CCoreStateController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02026b3c
-void func_02026b3c(s32, s32);
+#ifndef M2C_SELF_CCoreStateController_SetParams
+void CCoreStateController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02026be8
-void *func_02026be8(void *);
+#ifndef M2C_SELF_CCoreStateControllerParams_Ctor
+void *CCoreStateControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02026c1c
-M2C_UNK **func_02026c1c(M2C_UNK **);
+#ifndef M2C_SELF_CHighFiveController_Dtor
+M2C_UNK **CHighFiveController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02026c4c
-u8 **func_02026c4c(u8 **);
+#ifndef M2C_SELF_CHighFiveController_DeletingDtor
+u8 **CHighFiveController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02026c84
-s32 func_02026c84(s32);
+#ifndef M2C_SELF_CHighFiveController_GetParams
+s32 CHighFiveController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02026c8c
-void func_02026c8c(u8 *);
+#ifndef M2C_SELF_CHighFiveController_OnActivate
+void CHighFiveController_OnActivate(u8 *);
 #endif
-#ifndef M2C_SELF_func_02026dd8
-void func_02026dd8(s32, s32);
+#ifndef M2C_SELF_CHighFiveController_SetParams
+void CHighFiveController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02026e6c
-M2C_UNK **func_02026e6c(M2C_UNK **);
+#ifndef M2C_SELF_CCreateController_Dtor
+M2C_UNK **CCreateController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02026e9c
-u8 **func_02026e9c(u8 **);
+#ifndef M2C_SELF_CCreateController_DeletingDtor
+u8 **CCreateController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02026ed4
-s32 func_02026ed4(s32);
+#ifndef M2C_SELF_CCreateController_GetParams
+s32 CCreateController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02027040
-void func_02027040(u8 *, u8 *);
+#ifndef M2C_SELF_CCreateController_SetParams
+void CCreateController_SetParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02027110
-void *func_02027110(u8 *);
+#ifndef M2C_SELF_CCreateControllerParams_Ctor
+void *CCreateControllerParams_Ctor(u8 *);
 #endif
-#ifndef M2C_SELF_func_02027188
-M2C_UNK **func_02027188(M2C_UNK **);
+#ifndef M2C_SELF_CSocialController_Dtor
+M2C_UNK **CSocialController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020271b8
-u8 **func_020271b8(u8 **);
+#ifndef M2C_SELF_CSocialController_DeletingDtor
+u8 **CSocialController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020271f0
-s32 func_020271f0(s32);
+#ifndef M2C_SELF_CSocialController_GetParams
+s32 CSocialController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020271f8
-s32 func_020271f8(void *, s32);
+#ifndef M2C_SELF_CSocialController_OnMessage
+s32 CSocialController_OnMessage(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02027218
-void func_02027218(void *);
+#ifndef M2C_SELF_CSocialController_Update
+void CSocialController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02027244
-void func_02027244(s32, s32);
+#ifndef M2C_SELF_CSocialController_SetParams
+void CSocialController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020272e4
-void *func_020272e4(void *);
+#ifndef M2C_SELF_CSocialControllerParams_Ctor
+void *CSocialControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02027314
-M2C_UNK **func_02027314(M2C_UNK **);
+#ifndef M2C_SELF_CMenuSwitchController_Dtor
+M2C_UNK **CMenuSwitchController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02027344
-u8 **func_02027344(u8 **);
+#ifndef M2C_SELF_CMenuSwitchController_DeletingDtor
+u8 **CMenuSwitchController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202737c
-s32 func_0202737c(s32);
+#ifndef M2C_SELF_CMenuSwitchController_GetParams
+s32 CMenuSwitchController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02027384
-void func_02027384(u8 *);
+#ifndef M2C_SELF_CMenuSwitchController_Update
+void CMenuSwitchController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02027410
-void func_02027410(s32, s32);
+#ifndef M2C_SELF_CMenuSwitchController_SetParams
+void CMenuSwitchController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0202751c
-void *func_0202751c(void *);
+#ifndef M2C_SELF_CMenuSwitchControllerParams_Ctor
+void *CMenuSwitchControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02027578
-M2C_UNK **func_02027578(M2C_UNK **);
+#ifndef M2C_SELF_CMessageController_Dtor
+M2C_UNK **CMessageController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020275a8
-u8 **func_020275a8(u8 **);
+#ifndef M2C_SELF_CMessageController_DeletingDtor
+u8 **CMessageController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020275e0
-s32 func_020275e0(s32);
+#ifndef M2C_SELF_CMessageController_GetParams
+s32 CMessageController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020275e8
-void func_020275e8(void *);
+#ifndef M2C_SELF_CMessageController_Update
+void CMessageController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02027618
-void func_02027618(s32, s32);
+#ifndef M2C_SELF_CMessageController_SetParams
+void CMessageController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020276c8
-void *func_020276c8(void *);
+#ifndef M2C_SELF_CMessageControllerParams_Ctor
+void *CMessageControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02027700
-M2C_UNK **func_02027700(M2C_UNK **);
+#ifndef M2C_SELF_CMoneyController_Dtor
+M2C_UNK **CMoneyController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02027730
-u8 **func_02027730(u8 **);
+#ifndef M2C_SELF_CMoneyController_DeletingDtor
+u8 **CMoneyController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02027768
-s32 func_02027768(s32);
+#ifndef M2C_SELF_CMoneyController_GetParams
+s32 CMoneyController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02027770
-void func_02027770(u8 *);
+#ifndef M2C_SELF_CMoneyController_Update
+void CMoneyController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02027840
-void func_02027840(s32, s32);
+#ifndef M2C_SELF_CMoneyController_SetParams
+void CMoneyController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020278d4
-void *func_020278d4(void *);
+#ifndef M2C_SELF_CMoneyControllerParams_Ctor
+void *CMoneyControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02027900
-s32 func_02027900(s32);
+#ifndef M2C_SELF_CNPCConverseController_GetParams
+s32 CNPCConverseController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02027908
-s32 func_02027908(void *, s32);
+#ifndef M2C_SELF_CNPCConverseController_OnMessage
+s32 CNPCConverseController_OnMessage(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02027964
-void func_02027964(u8 *);
+#ifndef M2C_SELF_CNPCConverseController_Update
+void CNPCConverseController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02027c70
-void func_02027c70(s32, s32);
+#ifndef M2C_SELF_CNPCConverseController_SetParams
+void CNPCConverseController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02027d04
-void *func_02027d04(void *);
+#ifndef M2C_SELF_CNPCConverseController_DeletingDtor
+void *CNPCConverseController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02027d60
-void *func_02027d60(void *);
+#ifndef M2C_SELF_CNPCConverseController_Dtor
+void *CNPCConverseController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02027db4
-void *func_02027db4(void *);
+#ifndef M2C_SELF_CNPCConverseControllerParams_Ctor
+void *CNPCConverseControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02027de0
-M2C_UNK **func_02027de0(M2C_UNK **);
+#ifndef M2C_SELF_CScriptController_Dtor
+M2C_UNK **CScriptController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02027e10
-u8 **func_02027e10(u8 **);
+#ifndef M2C_SELF_CScriptController_DeletingDtor
+u8 **CScriptController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02027e48
-s32 func_02027e48(s32);
+#ifndef M2C_SELF_CScriptController_GetParams
+s32 CScriptController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028278
-void *func_02028278(void *);
+#ifndef M2C_SELF_CScriptControllerParams_Ctor
+void *CScriptControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020282c4
-M2C_UNK **func_020282c4(M2C_UNK **);
+#ifndef M2C_SELF_CSetDirtyController_Dtor
+M2C_UNK **CSetDirtyController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020282f4
-u8 **func_020282f4(u8 **);
+#ifndef M2C_SELF_CSetDirtyController_DeletingDtor
+u8 **CSetDirtyController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202832c
-s32 func_0202832c(s32);
+#ifndef M2C_SELF_CSetDirtyController_GetParams
+s32 CSetDirtyController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028334
-void func_02028334(void *);
+#ifndef M2C_SELF_CSetDirtyController_Update
+void CSetDirtyController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_020283b0
-void func_020283b0(s32, s32);
+#ifndef M2C_SELF_CSetDirtyController_SetParams
+void CSetDirtyController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02028464
-void *func_02028464(void *);
+#ifndef M2C_SELF_CSetDirtyControllerParams_Ctor
+void *CSetDirtyControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020284a0
-M2C_UNK **func_020284a0(M2C_UNK **);
+#ifndef M2C_SELF_CSFXController_Dtor
+M2C_UNK **CSFXController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020284d0
-u8 **func_020284d0(u8 **);
+#ifndef M2C_SELF_CSFXController_DeletingDtor
+u8 **CSFXController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02028508
-s32 func_02028508(s32);
+#ifndef M2C_SELF_CSFXController_GetParams
+s32 CSFXController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028510
-void func_02028510(u8 *);
+#ifndef M2C_SELF_CSFXController_Update
+void CSFXController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02028618
-void func_02028618(void *, void *);
+#ifndef M2C_SELF_CSFXController_SetParams
+void CSFXController_SetParams(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020287bc
-M2C_UNK **func_020287bc(M2C_UNK **);
+#ifndef M2C_SELF_CShopkeeperController_Dtor
+M2C_UNK **CShopkeeperController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020287ec
-u8 **func_020287ec(u8 **);
+#ifndef M2C_SELF_CShopkeeperController_DeletingDtor
+u8 **CShopkeeperController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02028824
-s32 func_02028824(s32);
+#ifndef M2C_SELF_CShopkeeperController_GetParams
+s32 CShopkeeperController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028830
-void func_02028830(s32);
+#ifndef M2C_SELF_CShopkeeperController_SetParams
+void CShopkeeperController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028900
-s32 func_02028900(s32);
+#ifndef M2C_SELF_CShopkeeperControllerParams_Ctor
+s32 CShopkeeperControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02028924
-M2C_UNK **func_02028924(M2C_UNK **);
+#ifndef M2C_SELF_CRunScriptController_Dtor
+M2C_UNK **CRunScriptController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02028954
-u8 **func_02028954(u8 **);
+#ifndef M2C_SELF_CRunScriptController_DeletingDtor
+u8 **CRunScriptController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202898c
-s32 func_0202898c(s32);
+#ifndef M2C_SELF_CRunScriptController_GetParams
+s32 CRunScriptController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028994
-s32 func_02028994(void);
+#ifndef M2C_SELF_CRunScriptController_OnMessage
+s32 CRunScriptController_OnMessage(void);
 #endif
-#ifndef M2C_SELF_func_0202899c
-void func_0202899c(void *);
+#ifndef M2C_SELF_CRunScriptController_Update
+void CRunScriptController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_020289e0
-void func_020289e0(s32, s32);
+#ifndef M2C_SELF_CRunScriptController_SetParams
+void CRunScriptController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02028a90
-void *func_02028a90(void *);
+#ifndef M2C_SELF_CRunScriptControllerParams_Ctor
+void *CRunScriptControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02028ac0
-M2C_UNK **func_02028ac0(M2C_UNK **);
+#ifndef M2C_SELF_CWeatherController_Dtor
+M2C_UNK **CWeatherController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02028af0
-u8 **func_02028af0(u8 **);
+#ifndef M2C_SELF_CWeatherController_DeletingDtor
+u8 **CWeatherController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02028b28
-s32 func_02028b28(s32);
+#ifndef M2C_SELF_CWeatherController_GetParams
+s32 CWeatherController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028bb8
-void func_02028bb8(u8 *, u8 *);
+#ifndef M2C_SELF_CWeatherController_SetParams
+void CWeatherController_SetParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02028c84
-void *func_02028c84(void *);
+#ifndef M2C_SELF_CWeatherControllerParams_Ctor
+void *CWeatherControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02028ccc
-M2C_UNK **func_02028ccc(M2C_UNK **);
+#ifndef M2C_SELF_CChairController_Dtor
+M2C_UNK **CChairController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02028cfc
-u8 **func_02028cfc(u8 **);
+#ifndef M2C_SELF_CChairController_DeletingDtor
+u8 **CChairController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02028d34
-s32 func_02028d34(s32);
+#ifndef M2C_SELF_CChairController_GetParams
+s32 CChairController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02028d3c
-s32 func_02028d3c(u8 *, u8 *);
+#ifndef M2C_SELF_CChairController_StartClean
+s32 CChairController_StartClean(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02028f54
-s32 func_02028f54(void *, s32);
+#ifndef M2C_SELF_CChairController_StartUse
+s32 CChairController_StartUse(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02029284
-s32 func_02029284(M2C_UNK, s32, M2C_UNK);
+#ifndef M2C_SELF_CChairController_OnMessage
+s32 CChairController_OnMessage(M2C_UNK, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020292f8
-void func_020292f8(s32);
+#ifndef M2C_SELF_CChairController_SetParams
+void CChairController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02029368
-s32 func_02029368(s32);
+#ifndef M2C_SELF_CChairControllerParams_Ctor
+s32 CChairControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202938c
-s32 func_0202938c(s32);
+#ifndef M2C_SELF_CArcadeController_GetParams
+s32 CArcadeController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02029394
-void func_02029394(u8 *);
+#ifndef M2C_SELF_CArcadeController_OnActivate
+void CArcadeController_OnActivate(u8 *);
 #endif
-#ifndef M2C_SELF_func_02029a68
-void func_02029a68(s32, s32);
+#ifndef M2C_SELF_CArcadeController_SetParams
+void CArcadeController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02029bcc
-void *func_02029bcc(void *);
+#ifndef M2C_SELF_CArcadeController_DeletingDtor
+void *CArcadeController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02029c64
-void *func_02029c64(void *);
+#ifndef M2C_SELF_CArcadeController_Dtor
+void *CArcadeController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02029cf4
-void *func_02029cf4(void *);
+#ifndef M2C_SELF_CArcadeControllerParams_Ctor
+void *CArcadeControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02029d20
-s32 func_02029d20(s32);
+#ifndef M2C_SELF_CArtGalleryPaintingController_GetParams
+s32 CArtGalleryPaintingController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202a408
-void func_0202a408(void *, void *);
+#ifndef M2C_SELF_Rot3_CopyCtor
+void Rot3_CopyCtor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0202a6e4
-void func_0202a6e4(s32, s32);
+#ifndef M2C_SELF_CArtGalleryPaintingController_SetParams
+void CArtGalleryPaintingController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0202a710
-void *func_0202a710(void *);
+#ifndef M2C_SELF_CArtGalleryPaintingController_DeletingDtor
+void *CArtGalleryPaintingController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0202a758
-void *func_0202a758(void *);
+#ifndef M2C_SELF_CArtGalleryPaintingController_Dtor
+void *CArtGalleryPaintingController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0202a99c
-void *func_0202a99c(void *);
+#ifndef M2C_SELF_CArtGalleryPaintingControllerParams_Ctor
+void *CArtGalleryPaintingControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0202a9c8
-M2C_UNK **func_0202a9c8(M2C_UNK **);
+#ifndef M2C_SELF_CBlurController_Dtor
+M2C_UNK **CBlurController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202a9f8
-u8 **func_0202a9f8(u8 **);
+#ifndef M2C_SELF_CBlurController_DeletingDtor
+u8 **CBlurController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202aa30
-s32 func_0202aa30(s32);
+#ifndef M2C_SELF_CBlurController_GetParams
+s32 CBlurController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202aa38
-s32 func_0202aa38(void);
+#ifndef M2C_SELF_CBlurController_OnMessage
+s32 CBlurController_OnMessage(void);
 #endif
-#ifndef M2C_SELF_func_0202ace0
-void func_0202ace0(u8 *, u8 *);
+#ifndef M2C_SELF_CBlurController_SetParams
+void CBlurController_SetParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0202ad94
-void *func_0202ad94(u8 *);
+#ifndef M2C_SELF_CBlurControllerParams_Ctor
+void *CBlurControllerParams_Ctor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0202ae10
-M2C_UNK **func_0202ae10(M2C_UNK **);
+#ifndef M2C_SELF_CBubblerController_Dtor
+M2C_UNK **CBubblerController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202ae40
-u8 **func_0202ae40(u8 **);
+#ifndef M2C_SELF_CBubblerController_DeletingDtor
+u8 **CBubblerController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202ae78
-s32 func_0202ae78(s32);
+#ifndef M2C_SELF_CBubblerController_GetParams
+s32 CBubblerController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202b3f0
-void func_0202b3f0(s32);
+#ifndef M2C_SELF_CBubblerController_SetParams
+void CBubblerController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202b460
-s32 func_0202b460(s32);
+#ifndef M2C_SELF_CBubblerControllerParams_Ctor
+s32 CBubblerControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202b484
-M2C_UNK **func_0202b484(M2C_UNK **);
+#ifndef M2C_SELF_CBunyipController_Dtor
+M2C_UNK **CBunyipController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202b4b4
-u8 **func_0202b4b4(u8 **);
+#ifndef M2C_SELF_CBunyipController_DeletingDtor
+u8 **CBunyipController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202b4ec
-s32 func_0202b4ec(s32);
+#ifndef M2C_SELF_CBunyipController_GetParams
+s32 CBunyipController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202b6b0
-void func_0202b6b0(s32);
+#ifndef M2C_SELF_CBunyipController_SetParams
+void CBunyipController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202b720
-s32 func_0202b720(s32);
+#ifndef M2C_SELF_CBunyipControllerParams_Ctor
+s32 CBunyipControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202b744
-s32 func_0202b744(s32);
+#ifndef M2C_SELF_CCowthuluController_GetParams
+s32 CCowthuluController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202b964
-void func_0202b964(void *);
+#ifndef M2C_SELF_CCowthuluController_Update
+void CCowthuluController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0202b9a0
-void func_0202b9a0(s32);
+#ifndef M2C_SELF_CCowthuluController_SetParams
+void CCowthuluController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202b9b0
-void *func_0202b9b0(u8 *);
+#ifndef M2C_SELF_CCowthuluController_DeletingDtor
+void *CCowthuluController_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0202b9fc
-void *func_0202b9fc(void *);
+#ifndef M2C_SELF_CCowthuluController_Dtor
+void *CCowthuluController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0202bac8
-s32 func_0202bac8(s32);
+#ifndef M2C_SELF_CCowthuluControllerParams_Ctor
+s32 CCowthuluControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202baec
-M2C_UNK **func_0202baec(M2C_UNK **);
+#ifndef M2C_SELF_CFlameController_Dtor
+M2C_UNK **CFlameController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202bb1c
-u8 **func_0202bb1c(u8 **);
+#ifndef M2C_SELF_CFlameController_DeletingDtor
+u8 **CFlameController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202bb54
-s32 func_0202bb54(s32);
+#ifndef M2C_SELF_CFlameController_GetParams
+s32 CFlameController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202bb5c
-void func_0202bb5c(void *);
+#ifndef M2C_SELF_CFlameController_OnActivate
+void CFlameController_OnActivate(void *);
 #endif
-#ifndef M2C_SELF_func_0202bd58
-void func_0202bd58(u8 *);
+#ifndef M2C_SELF_CFlameController_SetParams
+void CFlameController_SetParams(u8 *);
 #endif
-#ifndef M2C_SELF_func_0202bdf0
-s32 func_0202bdf0(s32);
+#ifndef M2C_SELF_CFlameControllerParams_Ctor
+s32 CFlameControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202be14
-M2C_UNK **func_0202be14(M2C_UNK **);
+#ifndef M2C_SELF_CFridgeController_Dtor
+M2C_UNK **CFridgeController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202be44
-u8 **func_0202be44(u8 **);
+#ifndef M2C_SELF_CFridgeController_DeletingDtor
+u8 **CFridgeController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202be7c
-s32 func_0202be7c(s32);
+#ifndef M2C_SELF_CFridgeController_GetParams
+s32 CFridgeController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202c0e8
-void func_0202c0e8(s32);
+#ifndef M2C_SELF_CFridgeController_SetParams
+void CFridgeController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202c160
-s32 func_0202c160(s32);
+#ifndef M2C_SELF_CFridgeControllerParams_Ctor
+s32 CFridgeControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202c184
-s32 func_0202c184(s32);
+#ifndef M2C_SELF_CPocketableObjectController_GetParams
+s32 CPocketableObjectController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202c18c
-s32 func_0202c18c(void *, s32);
+#ifndef M2C_SELF_CPocketableObjectController_OnMessage
+s32 CPocketableObjectController_OnMessage(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0202c1ec
-void func_0202c1ec(void *);
+#ifndef M2C_SELF_CPocketableObjectController_Update
+void CPocketableObjectController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0202c23c
-void func_0202c23c(s32, s32);
+#ifndef M2C_SELF_CPocketableObjectController_SetParams
+void CPocketableObjectController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0202c268
-M2C_UNK **func_0202c268(M2C_UNK **);
+#ifndef M2C_SELF_IPocketable_DeletingDtor
+M2C_UNK **IPocketable_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202c28c
-void *func_0202c28c(void *);
+#ifndef M2C_SELF_CPocketableObjectController_DeletingDtor
+void *CPocketableObjectController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0202c2dc
-void *func_0202c2dc(void *);
+#ifndef M2C_SELF_CPocketableObjectController_Dtor
+void *CPocketableObjectController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0202c3a4
-void *func_0202c3a4(void *);
+#ifndef M2C_SELF_CPocketableObjectControllerParams_Ctor
+void *CPocketableObjectControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0202c3d0
-s32 func_0202c3d0(s32);
+#ifndef M2C_SELF_CDecorativeController_GetParams
+s32 CDecorativeController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202c54c
-void func_0202c54c(void *);
+#ifndef M2C_SELF_CDecorativeController_Update
+void CDecorativeController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0202c588
-void func_0202c588(s32);
+#ifndef M2C_SELF_CDecorativeController_SetParams
+void CDecorativeController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202c598
-void *func_0202c598(u8 *);
+#ifndef M2C_SELF_CDecorativeController_DeletingDtor
+void *CDecorativeController_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0202c5e4
-void *func_0202c5e4(void *);
+#ifndef M2C_SELF_CDecorativeController_Dtor
+void *CDecorativeController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0202c6d8
-s32 func_0202c6d8(s32);
+#ifndef M2C_SELF_CDecorativeControllerParams_Ctor
+s32 CDecorativeControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202c6fc
-M2C_UNK **func_0202c6fc(M2C_UNK **);
+#ifndef M2C_SELF_CDresserController_Dtor
+M2C_UNK **CDresserController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202c72c
-u8 **func_0202c72c(u8 **);
+#ifndef M2C_SELF_CDresserController_DeletingDtor
+u8 **CDresserController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202c764
-s32 func_0202c764(s32);
+#ifndef M2C_SELF_CDresserController_GetParams
+s32 CDresserController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202c9e8
-s32 func_0202c9e8(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_CDresserController_OnMessage
+s32 CDresserController_OnMessage(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202caf8
-void func_0202caf8(s32);
+#ifndef M2C_SELF_CDresserController_SetParams
+void CDresserController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202cb68
-s32 func_0202cb68(s32);
+#ifndef M2C_SELF_CDresserControllerParams_Ctor
+s32 CDresserControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202cb8c
-M2C_UNK **func_0202cb8c(M2C_UNK **);
+#ifndef M2C_SELF_CLetterController_Dtor
+M2C_UNK **CLetterController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202cbbc
-u8 **func_0202cbbc(u8 **);
+#ifndef M2C_SELF_CLetterController_DeletingDtor
+u8 **CLetterController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202cbf4
-s32 func_0202cbf4(s32);
+#ifndef M2C_SELF_CLetterController_GetParams
+s32 CLetterController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202cdc4
-s32 func_0202cdc4(M2C_UNK, s32, s32);
+#ifndef M2C_SELF_CLetterController_OnMessage
+s32 CLetterController_OnMessage(M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0202ce74
-void func_0202ce74(s32);
+#ifndef M2C_SELF_CLetterController_SetParams
+void CLetterController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202cee4
-M2C_UNK **func_0202cee4(M2C_UNK **);
+#ifndef M2C_SELF_CLotteryTicketController_Dtor
+M2C_UNK **CLotteryTicketController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202cf14
-u8 **func_0202cf14(u8 **);
+#ifndef M2C_SELF_CLotteryTicketController_DeletingDtor
+u8 **CLotteryTicketController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202cf4c
-s32 func_0202cf4c(s32);
+#ifndef M2C_SELF_CLotteryTicketController_GetParams
+s32 CLotteryTicketController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202d1f4
-void func_0202d1f4(s32);
+#ifndef M2C_SELF_CLotteryTicketController_SetParams
+void CLotteryTicketController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202d264
-s32 func_0202d264(s32);
+#ifndef M2C_SELF_CLotteryTicketControllerParams_Ctor
+s32 CLotteryTicketControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202d288
-M2C_UNK **func_0202d288(M2C_UNK **);
+#ifndef M2C_SELF_CModBedController_Dtor
+M2C_UNK **CModBedController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202d2b8
-u8 **func_0202d2b8(u8 **);
+#ifndef M2C_SELF_CModBedController_DeletingDtor
+u8 **CModBedController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202d2f0
-s32 func_0202d2f0(s32);
+#ifndef M2C_SELF_CModBedController_GetParams
+s32 CModBedController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202d7d8
-s32 func_0202d7d8(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_CModBedController_OnMessage
+s32 CModBedController_OnMessage(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202d970
-void func_0202d970(s32);
+#ifndef M2C_SELF_CModBedController_SetParams
+void CModBedController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202d9e0
-s32 func_0202d9e0(s32);
+#ifndef M2C_SELF_CModBedControllerParams_Ctor
+s32 CModBedControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202da04
-M2C_UNK **func_0202da04(M2C_UNK **);
+#ifndef M2C_SELF_CMoneyMachineController_Dtor
+M2C_UNK **CMoneyMachineController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202da34
-u8 **func_0202da34(u8 **);
+#ifndef M2C_SELF_CMoneyMachineController_DeletingDtor
+u8 **CMoneyMachineController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202da6c
-s32 func_0202da6c(s32);
+#ifndef M2C_SELF_CMoneyMachineController_GetParams
+s32 CMoneyMachineController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e024
-void func_0202e024(s32);
+#ifndef M2C_SELF_CMoneyMachineController_SetParams
+void CMoneyMachineController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e09c
-s32 func_0202e09c(s32);
+#ifndef M2C_SELF_CMoneyMachineControllerParams_Ctor
+s32 CMoneyMachineControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202e0c0
-M2C_UNK **func_0202e0c0(M2C_UNK **);
+#ifndef M2C_SELF_CMusicKeyboardController_Dtor
+M2C_UNK **CMusicKeyboardController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202e0f0
-u8 **func_0202e0f0(u8 **);
+#ifndef M2C_SELF_CMusicKeyboardController_DeletingDtor
+u8 **CMusicKeyboardController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202e128
-s32 func_0202e128(s32);
+#ifndef M2C_SELF_CMusicKeyboardController_GetParams
+s32 CMusicKeyboardController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e2e4
-void func_0202e2e4(s32);
+#ifndef M2C_SELF_CMusicKeyboardController_SetParams
+void CMusicKeyboardController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e354
-s32 func_0202e354(s32);
+#ifndef M2C_SELF_CMusicKeyboardControllerParams_Ctor
+s32 CMusicKeyboardControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202e378
-M2C_UNK **func_0202e378(M2C_UNK **);
+#ifndef M2C_SELF_CSinkController_Dtor
+M2C_UNK **CSinkController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202e3a8
-u8 **func_0202e3a8(u8 **);
+#ifndef M2C_SELF_CSinkController_DeletingDtor
+u8 **CSinkController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202e3e0
-s32 func_0202e3e0(s32);
+#ifndef M2C_SELF_CSinkController_GetParams
+s32 CSinkController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e5bc
-void func_0202e5bc(s32);
+#ifndef M2C_SELF_CSinkController_SetParams
+void CSinkController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e62c
-s32 func_0202e62c(s32);
+#ifndef M2C_SELF_CSinkControllerParams_Ctor
+s32 CSinkControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202e650
-M2C_UNK **func_0202e650(M2C_UNK **);
+#ifndef M2C_SELF_CShowerController_Dtor
+M2C_UNK **CShowerController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202e680
-u8 **func_0202e680(u8 **);
+#ifndef M2C_SELF_CShowerController_DeletingDtor
+u8 **CShowerController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202e6b8
-s32 func_0202e6b8(s32);
+#ifndef M2C_SELF_CShowerController_GetParams
+s32 CShowerController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202e6c0
-void func_0202e6c0(u8 *, s32);
+#ifndef M2C_SELF_CShowerController_StopShower
+void CShowerController_StopShower(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0202eed0
-s32 func_0202eed0(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_CShowerController_OnMessage
+s32 CShowerController_OnMessage(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202ef94
-void func_0202ef94(s32);
+#ifndef M2C_SELF_CShowerController_SetParams
+void CShowerController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202f020
-s32 func_0202f020(s32);
+#ifndef M2C_SELF_CShowerControllerParams_Ctor
+s32 CShowerControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202f044
-M2C_UNK **func_0202f044(M2C_UNK **);
+#ifndef M2C_SELF_CSkyDiveController_Dtor
+M2C_UNK **CSkyDiveController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202f074
-u8 **func_0202f074(u8 **);
+#ifndef M2C_SELF_CSkyDiveController_DeletingDtor
+u8 **CSkyDiveController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202f0ac
-s32 func_0202f0ac(s32);
+#ifndef M2C_SELF_CSkyDiveController_GetParams
+s32 CSkyDiveController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202f0b4
-void func_0202f0b4(u8 *, u8 *);
+#ifndef M2C_SELF_CSkyDiveController_StopRide
+void CSkyDiveController_StopRide(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0202f210
-void func_0202f210(u8 *, s32);
+#ifndef M2C_SELF_CSkyDiveController_StartRide
+void CSkyDiveController_StartRide(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0202f45c
-s32 func_0202f45c(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_CSkyDiveController_OnMessage
+s32 CSkyDiveController_OnMessage(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202f4b0
-void func_0202f4b0(u8 *);
+#ifndef M2C_SELF_CSkyDiveController_Update
+void CSkyDiveController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_0202f5a8
-void func_0202f5a8(s32);
+#ifndef M2C_SELF_CSkyDiveController_SetParams
+void CSkyDiveController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202f620
-s32 func_0202f620(s32);
+#ifndef M2C_SELF_CSkyDiveControllerParams_Ctor
+s32 CSkyDiveControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202f644
-M2C_UNK **func_0202f644(M2C_UNK **);
+#ifndef M2C_SELF_CSlotMachineController_Dtor
+M2C_UNK **CSlotMachineController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202f674
-u8 **func_0202f674(u8 **);
+#ifndef M2C_SELF_CSlotMachineController_DeletingDtor
+u8 **CSlotMachineController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202f6ac
-s32 func_0202f6ac(s32);
+#ifndef M2C_SELF_CSlotMachineController_GetParams
+s32 CSlotMachineController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202fc2c
-void func_0202fc2c(s32);
+#ifndef M2C_SELF_CSlotMachineController_SetParams
+void CSlotMachineController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0202fc9c
-s32 func_0202fc9c(s32);
+#ifndef M2C_SELF_CSlotMachineControllerParams_Ctor
+s32 CSlotMachineControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0202fcc0
-M2C_UNK **func_0202fcc0(M2C_UNK **);
+#ifndef M2C_SELF_CStatPanelController_Dtor
+M2C_UNK **CStatPanelController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0202fcf0
-u8 **func_0202fcf0(u8 **);
+#ifndef M2C_SELF_CStatPanelController_DeletingDtor
+u8 **CStatPanelController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0202fd28
-s32 func_0202fd28(s32);
+#ifndef M2C_SELF_CStatPanelController_GetParams
+s32 CStatPanelController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203002c
-void func_0203002c(s32, s32);
+#ifndef M2C_SELF_CStatPanelController_SetParams
+void CStatPanelController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020300c0
-void *func_020300c0(void *);
+#ifndef M2C_SELF_CStatPanelControllerParams_Ctor
+void *CStatPanelControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020300ec
-M2C_UNK **func_020300ec(M2C_UNK **);
+#ifndef M2C_SELF_CTumbleweedController_Dtor
+M2C_UNK **CTumbleweedController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0203011c
-u8 **func_0203011c(u8 **);
+#ifndef M2C_SELF_CTumbleweedController_DeletingDtor
+u8 **CTumbleweedController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02030154
-s32 func_02030154(s32);
+#ifndef M2C_SELF_CTumbleweedController_GetParams
+s32 CTumbleweedController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203015c
-void func_0203015c(u8 *);
+#ifndef M2C_SELF_CTumbleweedController_OnActivate
+void CTumbleweedController_OnActivate(u8 *);
 #endif
-#ifndef M2C_SELF_func_020301bc
-s32 func_020301bc(void);
+#ifndef M2C_SELF_CTumbleweedController_OnMessage
+s32 CTumbleweedController_OnMessage(void);
 #endif
-#ifndef M2C_SELF_func_020301c8
-void func_020301c8(s32);
+#ifndef M2C_SELF_CTumbleweedController_SetParams
+void CTumbleweedController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02030238
-s32 func_02030238(s32);
+#ifndef M2C_SELF_CTumbleweedControllerParams_Ctor
+s32 CTumbleweedControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0203025c
-M2C_UNK **func_0203025c(M2C_UNK **);
+#ifndef M2C_SELF_CTrashController_Dtor
+M2C_UNK **CTrashController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0203028c
-u8 **func_0203028c(u8 **);
+#ifndef M2C_SELF_CTrashController_DeletingDtor
+u8 **CTrashController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020302c4
-s32 func_020302c4(s32);
+#ifndef M2C_SELF_CTrashController_GetParams
+s32 CTrashController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203038c
-void func_0203038c(s32);
+#ifndef M2C_SELF_CTrashController_SetParams
+void CTrashController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020303fc
-s32 func_020303fc(s32);
+#ifndef M2C_SELF_CTrashControllerParams_Ctor
+s32 CTrashControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02030420
-s32 func_02030420(s32);
+#ifndef M2C_SELF_CTVController_GetParams
+s32 CTVController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02030c84
-void func_02030c84(s32);
+#ifndef M2C_SELF_CTVController_SetParams
+void CTVController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02030d1c
-void *func_02030d1c(void *);
+#ifndef M2C_SELF_CTVController_DeletingDtor
+void *CTVController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02030d6c
-void *func_02030d6c(void *);
+#ifndef M2C_SELF_CTVController_Dtor
+void *CTVController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02030db4
-s32 func_02030db4(s32);
+#ifndef M2C_SELF_CTVControllerParams_Ctor
+s32 CTVControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02030dd8
-M2C_UNK **func_02030dd8(M2C_UNK **);
+#ifndef M2C_SELF_CTreadmillController_Dtor
+M2C_UNK **CTreadmillController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02030e08
-u8 **func_02030e08(u8 **);
+#ifndef M2C_SELF_CTreadmillController_DeletingDtor
+u8 **CTreadmillController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02030e40
-s32 func_02030e40(s32);
+#ifndef M2C_SELF_CTreadmillController_GetParams
+s32 CTreadmillController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02031430
-void func_02031430(s32);
+#ifndef M2C_SELF_CTreadmillController_SetParams
+void CTreadmillController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020314b0
-s32 func_020314b0(s32);
+#ifndef M2C_SELF_CTreadmillControllerParams_Ctor
+s32 CTreadmillControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_020314d4
-M2C_UNK **func_020314d4(M2C_UNK **);
+#ifndef M2C_SELF_CYetiStatueController_Dtor
+M2C_UNK **CYetiStatueController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02031504
-u8 **func_02031504(u8 **);
+#ifndef M2C_SELF_CYetiStatueController_DeletingDtor
+u8 **CYetiStatueController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0203153c
-s32 func_0203153c(s32);
+#ifndef M2C_SELF_CYetiStatueController_GetParams
+s32 CYetiStatueController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02031544
-void func_02031544(u8 *);
+#ifndef M2C_SELF_CYetiStatueController_Update
+void CYetiStatueController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02031628
-void func_02031628(s32);
+#ifndef M2C_SELF_CYetiStatueController_SetParams
+void CYetiStatueController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02031698
-s32 func_02031698(s32);
+#ifndef M2C_SELF_CYetiStatueControllerParams_Ctor
+s32 CYetiStatueControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_020316bc
-M2C_UNK **func_020316bc(M2C_UNK **);
+#ifndef M2C_SELF_CZoltronController_Dtor
+M2C_UNK **CZoltronController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020316ec
-u8 **func_020316ec(u8 **);
+#ifndef M2C_SELF_CZoltronController_DeletingDtor
+u8 **CZoltronController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02031724
-s32 func_02031724(s32);
+#ifndef M2C_SELF_CZoltronController_GetParams
+s32 CZoltronController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02031b28
-void func_02031b28(s32);
+#ifndef M2C_SELF_CZoltronController_SetParams
+void CZoltronController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02031b98
-s32 func_02031b98(s32);
+#ifndef M2C_SELF_CZoltronControllerParams_Ctor
+s32 CZoltronControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02031bbc
-M2C_UNK **func_02031bbc(M2C_UNK **);
+#ifndef M2C_SELF_CBasePlayerController_Dtor
+M2C_UNK **CBasePlayerController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02031bec
-u8 **func_02031bec(u8 **);
+#ifndef M2C_SELF_CBasePlayerController_DeletingDtor
+u8 **CBasePlayerController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02031c24
-s32 func_02031c24(s32);
+#ifndef M2C_SELF_CBasePlayerController_GetParams
+s32 CBasePlayerController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02031eb8
-void func_02031eb8(u8 *, s32, s32, s32);
+#ifndef M2C_SELF_Player_SetWatergunActive
+void Player_SetWatergunActive(u8 *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02031efc
-void func_02031efc(u8 *, s32, s32, s32);
+#ifndef M2C_SELF_Player_SetCameraRelativeMove
+void Player_SetCameraRelativeMove(u8 *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02033a78
-s32 func_02033a78(void *, void *);
+#ifndef M2C_SELF_CBasePlayerController_PickUpTrash
+s32 CBasePlayerController_PickUpTrash(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02033d90
-s32 func_02033d90(u8 *, u8 *);
+#ifndef M2C_SELF_CBasePlayerController_StartSocial
+s32 CBasePlayerController_StartSocial(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02034210
-s32 func_02034210(u8 *, u8 *);
+#ifndef M2C_SELF_CBasePlayerController_PickUpSkillpoint
+s32 CBasePlayerController_PickUpSkillpoint(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0203484c
-void func_0203484c(u8 *, s32);
+#ifndef M2C_SELF_CBasePlayerController_SwitchRatSuit
+void CBasePlayerController_SwitchRatSuit(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020349e0
-void func_020349e0(s32);
+#ifndef M2C_SELF_CBasePlayerController_SetParams
+void CBasePlayerController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02034adc
-s32 func_02034adc(s32);
+#ifndef M2C_SELF_CBasePlayerControllerParams_Ctor
+s32 CBasePlayerControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02034b00
-s32 func_02034b00(s32);
+#ifndef M2C_SELF_CClothingController_GetParams
+s32 CClothingController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02034b08
-void func_02034b08(void *);
+#ifndef M2C_SELF_CClothingController_OnActivate
+void CClothingController_OnActivate(void *);
 #endif
-#ifndef M2C_SELF_func_02034c3c
-void func_02034c3c(u8 *);
+#ifndef M2C_SELF_CClothingController_Update
+void CClothingController_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02034e08
-void func_02034e08(s32, s32);
+#ifndef M2C_SELF_CClothingController_SetParams
+void CClothingController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02034e3c
-void *func_02034e3c(void *);
+#ifndef M2C_SELF_CClothingController_DeletingDtor
+void *CClothingController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02034e88
-void *func_02034e88(void *);
+#ifndef M2C_SELF_CClothingController_Dtor
+void *CClothingController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02034f48
-void *func_02034f48(void *);
+#ifndef M2C_SELF_CClothingControllerParams_Ctor
+void *CClothingControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02034f88
-s32 func_02034f88(s32);
+#ifndef M2C_SELF_CCrimeController_GetParams
+s32 CCrimeController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02036330
-s32 func_02036330(void *, s32, u8 *);
+#ifndef M2C_SELF_CCrimeController_OnMessage
+s32 CCrimeController_OnMessage(void *, s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02036350
-void func_02036350(void *);
+#ifndef M2C_SELF_CCrimeController_Update
+void CCrimeController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02036390
-void func_02036390(s32, s32);
+#ifndef M2C_SELF_CCrimeController_SetParams
+void CCrimeController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020363bc
-u8 **func_020363bc(u8 **);
+#ifndef M2C_SELF_CCrimeController_DeletingDtor
+u8 **CCrimeController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_020363f4
-M2C_UNK **func_020363f4(M2C_UNK **);
+#ifndef M2C_SELF_CCrimeController_Dtor
+M2C_UNK **CCrimeController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020364c0
-void *func_020364c0(void *);
+#ifndef M2C_SELF_CCrimeControllerParams_Ctor
+void *CCrimeControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020364ec
-M2C_UNK **func_020364ec(M2C_UNK **);
+#ifndef M2C_SELF_CDestroySatDishController_Dtor
+M2C_UNK **CDestroySatDishController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0203651c
-u8 **func_0203651c(u8 **);
+#ifndef M2C_SELF_CDestroySatDishController_DeletingDtor
+u8 **CDestroySatDishController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02036554
-s32 func_02036554(s32);
+#ifndef M2C_SELF_CDestroySatDishController_GetParams
+s32 CDestroySatDishController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02036b60
-void func_02036b60(s32, s32);
+#ifndef M2C_SELF_CDestroySatDishController_SetParams
+void CDestroySatDishController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02036bfc
-void *func_02036bfc(void *);
+#ifndef M2C_SELF_CDestroySatDishControllerParams_Ctor
+void *CDestroySatDishControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02036c28
-s32 func_02036c28(s32);
+#ifndef M2C_SELF_CFailureController_GetParams
+s32 CFailureController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02036c30
-void func_02036c30(u8 *);
+#ifndef M2C_SELF_CFailureController_ShowGrimCowboySand
+void CFailureController_ShowGrimCowboySand(u8 *);
 #endif
-#ifndef M2C_SELF_func_02036d80
-void func_02036d80(u8 *);
+#ifndef M2C_SELF_CFailureController_ShowGrimCowboy
+void CFailureController_ShowGrimCowboy(u8 *);
 #endif
-#ifndef M2C_SELF_func_02036f04
-void func_02036f04(void *);
+#ifndef M2C_SELF_CFailureController_StartGoonDefeat
+void CFailureController_StartGoonDefeat(void *);
 #endif
-#ifndef M2C_SELF_func_02037808
-void func_02037808(void *);
+#ifndef M2C_SELF_CFailureController_Update
+void CFailureController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02037898
-void func_02037898(s32, s32);
+#ifndef M2C_SELF_CFailureController_SetParams
+void CFailureController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020378d4
-u8 **func_020378d4(u8 **);
+#ifndef M2C_SELF_CFailureController_DeletingDtor
+u8 **CFailureController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_0203790c
-M2C_UNK **func_0203790c(M2C_UNK **);
+#ifndef M2C_SELF_CFailureController_Dtor
+M2C_UNK **CFailureController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020379ac
-void *func_020379ac(void *);
+#ifndef M2C_SELF_CFailureControllerParams_Ctor
+void *CFailureControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020379e0
-s32 func_020379e0(s32);
+#ifndef M2C_SELF_CWatergunController_GetParams
+s32 CWatergunController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02037e78
-void func_02037e78(void *);
+#ifndef M2C_SELF_CWatergunController_OnActivate
+void CWatergunController_OnActivate(void *);
 #endif
-#ifndef M2C_SELF_func_02038198
-void func_02038198(void *);
+#ifndef M2C_SELF_CWatergunController_Update
+void CWatergunController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_020381d8
-void func_020381d8(s32);
+#ifndef M2C_SELF_CWatergunController_SetParams
+void CWatergunController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020381e8
-void *func_020381e8(void *);
+#ifndef M2C_SELF_CWatergunController_DeletingDtor
+void *CWatergunController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020382bc
-void *func_020382bc(u8 *);
+#ifndef M2C_SELF_CWatergunController_Dtor
+void *CWatergunController_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_02038484
-s32 func_02038484(s32);
+#ifndef M2C_SELF_CWatergunControllerParams_Ctor
+s32 CWatergunControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_020384a8
-M2C_UNK **func_020384a8(M2C_UNK **);
+#ifndef M2C_SELF_CUseFridgeController_Dtor
+M2C_UNK **CUseFridgeController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020384d8
-u8 **func_020384d8(u8 **);
+#ifndef M2C_SELF_CUseFridgeController_DeletingDtor
+u8 **CUseFridgeController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02038510
-s32 func_02038510(s32);
+#ifndef M2C_SELF_CUseFridgeController_GetParams
+s32 CUseFridgeController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_020388f4
-s32 func_020388f4(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_CUseFridgeController_OnMessage
+s32 CUseFridgeController_OnMessage(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020389b8
-void func_020389b8(s32, s32);
+#ifndef M2C_SELF_CUseFridgeController_SetParams
+void CUseFridgeController_SetParams(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02038a5c
-void *func_02038a5c(void *);
+#ifndef M2C_SELF_CUseFridgeControllerParams_Ctor
+void *CUseFridgeControllerParams_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02038a90
-M2C_UNK **func_02038a90(M2C_UNK **);
+#ifndef M2C_SELF_CUseObjectController_Dtor
+M2C_UNK **CUseObjectController_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02038ac0
-u8 **func_02038ac0(u8 **);
+#ifndef M2C_SELF_CUseObjectController_DeletingDtor
+u8 **CUseObjectController_DeletingDtor(u8 **);
 #endif
-#ifndef M2C_SELF_func_02038af8
-s32 func_02038af8(s32);
+#ifndef M2C_SELF_CUseObjectController_GetParams
+s32 CUseObjectController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203963c
-void func_0203963c(s32);
+#ifndef M2C_SELF_CUseObjectController_SetParams
+void CUseObjectController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203993c
-s32 func_0203993c(s32);
+#ifndef M2C_SELF_CMetalDetectorController_GetParams
+s32 CMetalDetectorController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02039944
-void func_02039944(void *);
+#ifndef M2C_SELF_CMetalDetectorController_OnActivate
+void CMetalDetectorController_OnActivate(void *);
 #endif
-#ifndef M2C_SELF_func_02039970
-s32 func_02039970(void *, s32, u8 *);
+#ifndef M2C_SELF_CMetalDetectorController_OnMessage
+s32 CMetalDetectorController_OnMessage(void *, s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_020399f8
-void func_020399f8(void *);
+#ifndef M2C_SELF_CMetalDetectorController_Update
+void CMetalDetectorController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02039ad8
-void func_02039ad8(s32);
+#ifndef M2C_SELF_CMetalDetectorController_SetParams
+void CMetalDetectorController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_02039ae8
-void *func_02039ae8(void *);
+#ifndef M2C_SELF_CMetalDetectorController_DeletingDtor
+void *CMetalDetectorController_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02039bc8
-void *func_02039bc8(void *);
+#ifndef M2C_SELF_CMetalDetectorController_Dtor
+void *CMetalDetectorController_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02039d84
-s32 func_02039d84(s32);
+#ifndef M2C_SELF_CMetalDetectorControllerParams_Ctor
+s32 CMetalDetectorControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_02039da8
-s32 func_02039da8(s32);
+#ifndef M2C_SELF_CVacuumController_GetParams
+s32 CVacuumController_GetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203a2bc
-s32 func_0203a2bc(void *, s32, u8 *);
+#ifndef M2C_SELF_CVacuumController_OnMessage
+s32 CVacuumController_OnMessage(void *, s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0203a3a4
-void func_0203a3a4(void *);
+#ifndef M2C_SELF_CVacuumController_Update
+void CVacuumController_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0203a3e4
-void func_0203a3e4(s32);
+#ifndef M2C_SELF_CVacuumController_SetParams
+void CVacuumController_SetParams(s32);
 #endif
-#ifndef M2C_SELF_func_0203a3f4
-void *func_0203a3f4(u8 *);
+#ifndef M2C_SELF_CVacuumController_DeletingDtor
+void *CVacuumController_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0203a6b0
-s32 func_0203a6b0(s32);
+#ifndef M2C_SELF_CVacuumControllerParams_Ctor
+s32 CVacuumControllerParams_Ctor(s32);
 #endif
-#ifndef M2C_SELF_func_0203a6d4
-void func_0203a6d4(s32, s32, void *);
+#ifndef M2C_SELF_Oam_GetSpriteSize
+void Oam_GetSpriteSize(s32, s32, void *);
 #endif
-#ifndef M2C_SELF_func_0203b3e0
-u8 func_0203b3e0(void);
+#ifndef M2C_SELF_Card_IsLastAccessOk
+u8 Card_IsLastAccessOk(void);
 #endif
-#ifndef M2C_SELF_func_0203b3f0
-void func_0203b3f0(void);
+#ifndef M2C_SELF_Card_OnWriteProbeDone
+void Card_OnWriteProbeDone(void);
 #endif
-#ifndef M2C_SELF_func_0203b6b0
-u8 func_0203b6b0(s32, s32, s32);
+#ifndef M2C_SELF_Card_Write
+u8 Card_Write(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0203b8b4
-s32 func_0203b8b4(void);
+#ifndef M2C_SELF_Card_InitBackup
+s32 Card_InitBackup(void);
 #endif
-#ifndef M2C_SELF_func_0203b9a8
-s32 func_0203b9a8(s32);
+#ifndef M2C_SELF_Bg_GetMapBlockAddress
+s32 Bg_GetMapBlockAddress(s32);
 #endif
-#ifndef M2C_SELF_func_0203b9c4
-s32 func_0203b9c4(s32);
+#ifndef M2C_SELF_Bg_GetTileBlockAddress
+s32 Bg_GetTileBlockAddress(s32);
 #endif
-#ifndef M2C_SELF_func_0203b9e0
-s32 func_0203b9e0(s32, s32);
+#ifndef M2C_SELF_Bg_IsAffineLayer
+s32 Bg_IsAffineLayer(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0203ba20
-s32 func_0203ba20(s32, s32);
+#ifndef M2C_SELF_Bg_IsExtendedLayer
+s32 Bg_IsExtendedLayer(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0203c540
-void func_0203c540(void);
+#ifndef M2C_SELF_Bg_ResetAllLayers
+void Bg_ResetAllLayers(void);
 #endif
-#ifndef M2C_SELF_func_0203c58c
-void func_0203c58c(s32, s32, s32, s16);
+#ifndef M2C_SELF_Bg_ScrollTo
+void Bg_ScrollTo(s32, s32, s32, s16);
 #endif
-#ifndef M2C_SELF_func_0203c8cc
-void func_0203c8cc(s32, u16, u16, M2C_UNK);
+#ifndef M2C_SELF_Bg_CopyTiles
+void Bg_CopyTiles(s32, u16, u16, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203cec4
-void func_0203cec4(u32);
+#ifndef M2C_SELF_Screen_SetDisplayBits
+void Screen_SetDisplayBits(u32);
 #endif
-#ifndef M2C_SELF_func_0203cee8
-void func_0203cee8(s32);
+#ifndef M2C_SELF_Screen_ClearDisplayBits
+void Screen_ClearDisplayBits(s32);
 #endif
-#ifndef M2C_SELF_func_0203cf10
-void func_0203cf10(s32);
+#ifndef M2C_SELF_Screen_SetVisiblePlanes
+void Screen_SetVisiblePlanes(s32);
 #endif
-#ifndef M2C_SELF_func_0203cf38
-s32 func_0203cf38(void);
+#ifndef M2C_SELF_Bg_IsExtPaletteEnabled
+s32 Bg_IsExtPaletteEnabled(void);
 #endif
-#ifndef M2C_SELF_func_0203cf60
-void func_0203cf60(M2C_UNK, s32);
+#ifndef M2C_SELF_Screen_SetVideoMode
+void Screen_SetVideoMode(M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_0203d020
-u16 func_0203d020(void);
+#ifndef M2C_SELF_Screen_GetVideoMode
+u16 Screen_GetVideoMode(void);
 #endif
-#ifndef M2C_SELF_func_0203d048
-s32 func_0203d048(s32);
+#ifndef M2C_SELF_Bg_IsLayerVisible
+s32 Bg_IsLayerVisible(s32);
 #endif
-#ifndef M2C_SELF_func_0203d078
-void func_0203d078(s32);
+#ifndef M2C_SELF_Bg_HideLayer
+void Bg_HideLayer(s32);
 #endif
-#ifndef M2C_SELF_func_0203d0cc
-void func_0203d0cc(s32, s32);
+#ifndef M2C_SELF_Bg_SetPriority
+void Bg_SetPriority(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0203d130
-s16 func_0203d130(s32);
+#ifndef M2C_SELF_Bg_GetControl
+s16 Bg_GetControl(s32);
 #endif
-#ifndef M2C_SELF_func_0203d2e0
-s32 func_0203d2e0(s32);
+#ifndef M2C_SELF_Bg_Is256Colors
+s32 Bg_Is256Colors(s32);
 #endif
-#ifndef M2C_SELF_func_0203d5c4
-void func_0203d5c4(void *);
+#ifndef M2C_SELF_BitStream_Free
+void BitStream_Free(void *);
 #endif
-#ifndef M2C_SELF_func_0203d5f8
-void func_0203d5f8(void *, s32, M2C_UNK);
+#ifndef M2C_SELF_BitStream_Alloc
+void BitStream_Alloc(void *, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d674
-void *func_0203d674(void *);
+#ifndef M2C_SELF_BitStream_Dtor
+void *BitStream_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0203d6ac
-void func_0203d6ac(void *);
+#ifndef M2C_SELF_BitStream_Ctor
+void BitStream_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0203e370
-s32 func_0203e370(void);
+#ifndef M2C_SELF_Card_OnRemoved
+s32 Card_OnRemoved(void);
 #endif
-#ifndef M2C_SELF_func_0203e5fc
-void func_0203e5fc(void);
+#ifndef M2C_SELF_Card_InitRemovalCheck
+void Card_InitRemovalCheck(void);
 #endif
-#ifndef M2C_SELF_func_0203f1b8
-void func_0203f1b8(M2C_UNK, s32, s32);
+#ifndef M2C_SELF_Palette_LoadBgData
+void Palette_LoadBgData(M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0203f514
-void func_0203f514(void);
+#ifndef M2C_SELF_Palette_UpdateAnimations
+void Palette_UpdateAnimations(void);
 #endif
-#ifndef M2C_SELF_func_0203f544
-s32 func_0203f544(s32);
+#ifndef M2C_SELF_Palette_AnimationListCtor
+s32 Palette_AnimationListCtor(s32);
 #endif
-#ifndef M2C_SELF_func_0203f930
-void func_0203f930(void);
+#ifndef M2C_SELF_Palette_AnimationListsDtor
+void Palette_AnimationListsDtor(void);
 #endif
-#ifndef M2C_SELF_func_0203f954
-s32 func_0203f954(s32);
+#ifndef M2C_SELF_Palette_AnimationListDtor
+s32 Palette_AnimationListDtor(s32);
 #endif
-#ifndef M2C_SELF_func_0203fc48
-void func_0203fc48(s32, u8 *);
+#ifndef M2C_SELF_Script_OpRestartMusic
+void Script_OpRestartMusic(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02040554
-void func_02040554(s32, u8 *);
+#ifndef M2C_SELF_Script_OpBuildRoom
+void Script_OpBuildRoom(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02040580
-void func_02040580(s32, u8 *);
+#ifndef M2C_SELF_Script_OpSetState21D8
+void Script_OpSetState21D8(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_020405a8
-void func_020405a8(s32, void *);
+#ifndef M2C_SELF_Script_OpSetRoomBuiltFlag
+void Script_OpSetRoomBuiltFlag(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020405d8
-void func_020405d8(s32, u8 *);
+#ifndef M2C_SELF_Script_OpUnlockRoom
+void Script_OpUnlockRoom(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02040724
-void func_02040724(void);
+#ifndef M2C_SELF_Script_OpSetStateFlag4
+void Script_OpSetStateFlag4(void);
 #endif
-#ifndef M2C_SELF_func_02040740
-void func_02040740(s32, u8 *);
+#ifndef M2C_SELF_Script_OpSetRainOverride
+void Script_OpSetRainOverride(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02040774
-void func_02040774(void *, void *);
+#ifndef M2C_SELF_Script_OpIfNextMissionReady
+void Script_OpIfNextMissionReady(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020407e0
-void func_020407e0(s32, void *);
+#ifndef M2C_SELF_Script_OpSetNpcGiftRequest
+void Script_OpSetNpcGiftRequest(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020408d4
-void func_020408d4(s32, void *);
+#ifndef M2C_SELF_Script_OpSubtractCollectible
+void Script_OpSubtractCollectible(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020408fc
-void func_020408fc(void *, void *);
+#ifndef M2C_SELF_Script_OpIfCollectibleAtLeast
+void Script_OpIfCollectibleAtLeast(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02040964
-void func_02040964(void *, void *);
+#ifndef M2C_SELF_Script_OpSwitchState2F9C
+void Script_OpSwitchState2F9C(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02040a60
-void func_02040a60(s32, u8 *);
+#ifndef M2C_SELF_Script_OpSetNpcFlag1
+void Script_OpSetNpcFlag1(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02040b4c
-void func_02040b4c(s32, u8 *);
+#ifndef M2C_SELF_Script_OpAddRoomFire
+void Script_OpAddRoomFire(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_02040bc4
-void func_02040bc4(void *, void *);
+#ifndef M2C_SELF_Script_OpGivePocketItem
+void Script_OpGivePocketItem(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02040d0c
-void func_02040d0c(s32, void *);
+#ifndef M2C_SELF_Script_OpSetNpcState
+void Script_OpSetNpcState(s32, void *);
 #endif
-#ifndef M2C_SELF_func_02040d34
-void func_02040d34(void);
+#ifndef M2C_SELF_Script_OpResetCounter
+void Script_OpResetCounter(void);
 #endif
-#ifndef M2C_SELF_func_02040d50
-void func_02040d50(void *, void *);
+#ifndef M2C_SELF_Script_OpIfCounterAtLeast
+void Script_OpIfCounterAtLeast(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02040db4
-void func_02040db4(void);
+#ifndef M2C_SELF_Script_OpIncrementCounter
+void Script_OpIncrementCounter(void);
 #endif
-#ifndef M2C_SELF_func_02040e50
-void func_02040e50(void *, void *);
+#ifndef M2C_SELF_Script_OpIfFlagsCombined
+void Script_OpIfFlagsCombined(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02040f10
-void func_02040f10(void *, void *);
+#ifndef M2C_SELF_Script_OpIfGoalActive
+void Script_OpIfGoalActive(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02040fa0
-void func_02040fa0(void *, void *);
+#ifndef M2C_SELF_Script_OpIfGoalCompleted
+void Script_OpIfGoalCompleted(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02041010
-void func_02041010(void *, void *);
+#ifndef M2C_SELF_Script_OpIfGoalUnlocked
+void Script_OpIfGoalUnlocked(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02041080
-void func_02041080(void *, void *);
+#ifndef M2C_SELF_Script_OpIfRoomBuilt
+void Script_OpIfRoomBuilt(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020410e4
-void func_020410e4(void *, void *);
+#ifndef M2C_SELF_Script_OpIfStateByte5BAtLeast
+void Script_OpIfStateByte5BAtLeast(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0204114c
-void func_0204114c(void *, void *);
+#ifndef M2C_SELF_Script_OpIfHotelScoreAtLeast
+void Script_OpIfHotelScoreAtLeast(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020411bc
-void func_020411bc(s32, u8 *);
+#ifndef M2C_SELF_Script_OpQueueConversation
+void Script_OpQueueConversation(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204136c
-void func_0204136c(s32, void *);
+#ifndef M2C_SELF_Script_OpShakeCamera
+void Script_OpShakeCamera(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020413b0
-void func_020413b0(s32, void *);
+#ifndef M2C_SELF_Script_OpSetNpcRequest
+void Script_OpSetNpcRequest(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020414d4
-void func_020414d4(void);
+#ifndef M2C_SELF_Script_OpAddRoomDust
+void Script_OpAddRoomDust(void);
 #endif
-#ifndef M2C_SELF_func_020416c0
-void func_020416c0(s32, void *);
+#ifndef M2C_SELF_Script_OpCompleteGoal
+void Script_OpCompleteGoal(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020416f0
-void func_020416f0(s32, void *);
+#ifndef M2C_SELF_Script_OpUnlockGoal
+void Script_OpUnlockGoal(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020420a4
-void func_020420a4(void *, void *);
+#ifndef M2C_SELF_Script_OpStartGroupAndScript
+void Script_OpStartGroupAndScript(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020420e0
-void func_020420e0(void *, void *);
+#ifndef M2C_SELF_Script_OpIfFlag
+void Script_OpIfFlag(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02042144
-void func_02042144(s32, void *);
+#ifndef M2C_SELF_Script_OpSetFlag
+void Script_OpSetFlag(s32, void *);
 #endif
-#ifndef M2C_SELF_func_0204216c
-void func_0204216c(s32, u8 *);
+#ifndef M2C_SELF_Script_OpSetPlayerControl
+void Script_OpSetPlayerControl(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204231c
-void func_0204231c(void *, u8 *);
+#ifndef M2C_SELF_Script_OpGoToRoom
+void Script_OpGoToRoom(void *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204237c
-void func_0204237c(u8 *, u8 *);
+#ifndef M2C_SELF_Script_OpPlayAnimation
+void Script_OpPlayAnimation(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020426d4
-void func_020426d4(void *, u8 *);
+#ifndef M2C_SELF_Script_OpRemoveGroup
+void Script_OpRemoveGroup(void *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020426f0
-void func_020426f0(s32, void *);
+#ifndef M2C_SELF_Script_OpCreateVarMonitor
+void Script_OpCreateVarMonitor(s32, void *);
 #endif
-#ifndef M2C_SELF_func_0204273c
-void func_0204273c(s32, u8 *);
+#ifndef M2C_SELF_Script_OpSetSoundVolume
+void Script_OpSetSoundVolume(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204274c
-void func_0204274c(s32, u8 *);
+#ifndef M2C_SELF_Script_OpSetMusicVolume
+void Script_OpSetMusicVolume(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204275c
-void func_0204275c(s32, u8 *);
+#ifndef M2C_SELF_Script_OpPlaySound
+void Script_OpPlaySound(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204276c
-void func_0204276c(s32, u8 *);
+#ifndef M2C_SELF_Script_OpPlayMusic
+void Script_OpPlayMusic(s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204277c
-void func_0204277c(void);
+#ifndef M2C_SELF_Script_OpResumeMusic
+void Script_OpResumeMusic(void);
 #endif
-#ifndef M2C_SELF_func_02042788
-void func_02042788(void);
+#ifndef M2C_SELF_Script_OpPauseMusic
+void Script_OpPauseMusic(void);
 #endif
-#ifndef M2C_SELF_func_0204297c
-void func_0204297c(void *, void *);
+#ifndef M2C_SELF_Script_OpRemoveActor
+void Script_OpRemoveActor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0204299c
-void func_0204299c(u32, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_RunCommand
+void Script_RunCommand(u32, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042be4
-s32 func_02042be4(M2C_UNK, s16);
+#ifndef M2C_SELF_RomBin_GetCacheUserValue
+s32 RomBin_GetCacheUserValue(M2C_UNK, s16);
 #endif
-#ifndef M2C_SELF_func_02042c1c
-void func_02042c1c(M2C_UNK, s16, s32);
+#ifndef M2C_SELF_RomBin_SetCacheUserValue
+void RomBin_SetCacheUserValue(M2C_UNK, s16, s32);
 #endif
-#ifndef M2C_SELF_func_02042ecc
-void func_02042ecc(void *, u16, s32, s32, s32);
+#ifndef M2C_SELF_RomBin_AddCacheEntry
+void RomBin_AddCacheEntry(void *, u16, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02042fac
-void *func_02042fac(void *);
+#ifndef M2C_SELF_RomBin_CacheCtor
+void *RomBin_CacheCtor(void *);
 #endif
-#ifndef M2C_SELF_func_020430dc
-s32 func_020430dc(void *);
+#ifndef M2C_SELF_RomBin_TreeGetRoot
+s32 RomBin_TreeGetRoot(void *);
 #endif
-#ifndef M2C_SELF_func_020430e4
-s32 func_020430e4(s32, u16 *, u16 *);
+#ifndef M2C_SELF_RomBin_TreeKeyLess
+s32 RomBin_TreeKeyLess(s32, u16 *, u16 *);
 #endif
-#ifndef M2C_SELF_func_020430fc
-void func_020430fc(u32 **);
+#ifndef M2C_SELF_RomBin_TreeNextForErase
+void RomBin_TreeNextForErase(u32 **);
 #endif
-#ifndef M2C_SELF_func_02043168
-s32 func_02043168(s32);
+#ifndef M2C_SELF_RomBin_TreeGetHeader
+s32 RomBin_TreeGetHeader(s32);
 #endif
-#ifndef M2C_SELF_func_02043174
-void func_02043174(s32, M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeFreeNode
+void RomBin_TreeFreeNode(s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02043188
-s32 func_02043188(s32);
+#ifndef M2C_SELF_RomBin_TreeGetNodeAllocator
+s32 RomBin_TreeGetNodeAllocator(s32);
 #endif
-#ifndef M2C_SELF_func_02043194
-s32 func_02043194(s32);
+#ifndef M2C_SELF_RomBin_TreeGetComparator
+s32 RomBin_TreeGetComparator(s32);
 #endif
-#ifndef M2C_SELF_func_02043230
-void func_02043230(void **, void *, u16 *);
+#ifndef M2C_SELF_RomBin_TreeFind
+void RomBin_TreeFind(void **, void *, u16 *);
 #endif
-#ifndef M2C_SELF_func_0204328c
-void func_0204328c(u32 **);
+#ifndef M2C_SELF_RomBin_TreeNext
+void RomBin_TreeNext(u32 **);
 #endif
-#ifndef M2C_SELF_func_020433b8
-void *func_020433b8(s32, u16 *, void *, void *);
+#ifndef M2C_SELF_RomBin_TreeLowerBound
+void *RomBin_TreeLowerBound(s32, u16 *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_02043c48
-void func_02043c48(void *, void **);
+#ifndef M2C_SELF_RomBin_TreeRotateLeft
+void RomBin_TreeRotateLeft(void *, void **);
 #endif
-#ifndef M2C_SELF_func_02043cc0
-void func_02043cc0(void *, void **);
+#ifndef M2C_SELF_RomBin_TreeRotateRight
+void RomBin_TreeRotateRight(void *, void **);
 #endif
-#ifndef M2C_SELF_func_02043d38
-s32 func_02043d38(s32, s32 *);
+#ifndef M2C_SELF_RomBin_ReadAsync
+s32 RomBin_ReadAsync(s32, s32 *);
 #endif
-#ifndef M2C_SELF_func_02044378
-void func_02044378(s32);
+#ifndef M2C_SELF_RomBin_UpdateCache
+void RomBin_UpdateCache(s32);
 #endif
-#ifndef M2C_SELF_func_0204439c
-s32 func_0204439c(s32);
+#ifndef M2C_SELF_RomBin_GetFileSize
+s32 RomBin_GetFileSize(s32);
 #endif
-#ifndef M2C_SELF_func_02044538
-s32 func_02044538(M2C_UNK);
+#ifndef M2C_SELF_RomBin_GetUnpacked
+s32 RomBin_GetUnpacked(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204456c
-s32 func_0204456c(M2C_UNK);
+#ifndef M2C_SELF_RomBin_Get
+s32 RomBin_Get(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020445a0
-s32 func_020445a0(M2C_UNK);
+#ifndef M2C_SELF_RomBin_LoadUnpacked
+s32 RomBin_LoadUnpacked(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020445d8
-s32 func_020445d8(M2C_UNK);
+#ifndef M2C_SELF_RomBin_Load
+s32 RomBin_Load(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204460c
-void func_0204460c(void);
+#ifndef M2C_SELF_RomBin_Open
+void RomBin_Open(void);
 #endif
-#ifndef M2C_SELF_func_02044690
-s32 func_02044690(u8 *, s32);
+#ifndef M2C_SELF_Collision_LoadTranslateFile
+s32 Collision_LoadTranslateFile(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02044788
-void *func_02044788(void *);
+#ifndef M2C_SELF_Collision_FreeTranslateData
+void *Collision_FreeTranslateData(void *);
 #endif
-#ifndef M2C_SELF_func_020447c8
-void func_020447c8(void *);
+#ifndef M2C_SELF_Collision_TranslateDataCtor
+void Collision_TranslateDataCtor(void *);
 #endif
-#ifndef M2C_SELF_func_020447f8
-void func_020447f8(void *);
+#ifndef M2C_SELF_CCollisionTranslateCylinder_Ctor
+void CCollisionTranslateCylinder_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02044878
-void func_02044878(u8 *);
+#ifndef M2C_SELF_CCollisionTranslateCube_Ctor
+void CCollisionTranslateCube_Ctor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0204499c
-void func_0204499c(u8 *);
+#ifndef M2C_SELF_CCollisionTranslateSphere_Ctor
+void CCollisionTranslateSphere_Ctor(u8 *);
 #endif
-#ifndef M2C_SELF_func_02044a1c
-void *func_02044a1c(u8 *, s32);
+#ifndef M2C_SELF_Collision_GetTranslateShape
+void *Collision_GetTranslateShape(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02044cb0
-s32 *func_02044cb0(s32 *);
+#ifndef M2C_SELF_Collision_TranslateGroupDtor
+s32 *Collision_TranslateGroupDtor(s32 *);
 #endif
-#ifndef M2C_SELF_func_02044cd4
-void func_02044cd4(void *);
+#ifndef M2C_SELF_Collision_TranslateGroupCtor
+void Collision_TranslateGroupCtor(void *);
 #endif
-#ifndef M2C_SELF_func_02045194
-s32 func_02045194(s32 *);
+#ifndef M2C_SELF_Text_SetTextFile
+s32 Text_SetTextFile(s32 *);
 #endif
-#ifndef M2C_SELF_func_020451cc
-void func_020451cc(s32);
+#ifndef M2C_SELF_Input_ClearKeys
+void Input_ClearKeys(s32);
 #endif
-#ifndef M2C_SELF_func_020452a8
-void func_020452a8(void);
+#ifndef M2C_SELF_Screen_EnableVBlankIrq
+void Screen_EnableVBlankIrq(void);
 #endif
-#ifndef M2C_SELF_func_020452fc
-void func_020452fc(void);
+#ifndef M2C_SELF_Screen_InitVBlankState
+void Screen_InitVBlankState(void);
 #endif
-#ifndef M2C_SELF_func_02045314
-void func_02045314(M2C_UNK);
+#ifndef M2C_SELF_Screen_SetMainBrightness
+void Screen_SetMainBrightness(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204532c
-void func_0204532c(M2C_UNK);
+#ifndef M2C_SELF_Screen_SetSubBrightness
+void Screen_SetSubBrightness(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02045344
-u16 func_02045344(void *, void *);
+#ifndef M2C_SELF_CListManager_CountNodes
+u16 CListManager_CountNodes(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0204536c
-s32 func_0204536c(void *, void *);
+#ifndef M2C_SELF_CListManager_InsertIfEmpty
+s32 CListManager_InsertIfEmpty(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020453a4
-void func_020453a4(void *, void *, void *);
+#ifndef M2C_SELF_CListManager_InsertLast
+void CListManager_InsertLast(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_02045438
-s32 func_02045438(void *, s32);
+#ifndef M2C_SELF_CListManager_InitNodeBlock
+s32 CListManager_InitNodeBlock(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02045530
-void func_02045530(void *);
+#ifndef M2C_SELF_CListManager_NodeCtor
+void CListManager_NodeCtor(void *);
 #endif
-#ifndef M2C_SELF_func_02045544
-void func_02045544(void *);
+#ifndef M2C_SELF_CListManager_ResetCounters
+void CListManager_ResetCounters(void *);
 #endif
-#ifndef M2C_SELF_func_020455cc
-s32 func_020455cc(void *, void *, s32);
+#ifndef M2C_SELF_CListManager_GetPrev
+s32 CListManager_GetPrev(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_020455e8
-s32 func_020455e8(void *, void *, s32);
+#ifndef M2C_SELF_CListManager_GetNext
+s32 CListManager_GetNext(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_02045604
-void func_02045604(void *, s8);
+#ifndef M2C_SELF_CListManager_SetBlockSize
+void CListManager_SetBlockSize(void *, s8);
 #endif
-#ifndef M2C_SELF_func_0204560c
-u16 func_0204560c(void *);
+#ifndef M2C_SELF_CListManager_GetCount
+u16 CListManager_GetCount(void *);
 #endif
-#ifndef M2C_SELF_func_02045614
-s32 func_02045614(void *);
+#ifndef M2C_SELF_CListManager_GetTail
+s32 CListManager_GetTail(void *);
 #endif
-#ifndef M2C_SELF_func_0204561c
-s32 func_0204561c(void *);
+#ifndef M2C_SELF_CListManager_GetHead
+s32 CListManager_GetHead(void *);
 #endif
-#ifndef M2C_SELF_func_020456ac
-void func_020456ac(void *, void *);
+#ifndef M2C_SELF_CListManager_UnlinkNode
+void CListManager_UnlinkNode(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020457b8
-void *func_020457b8(void *, s32);
+#ifndef M2C_SELF_CListManager_Find
+void *CListManager_Find(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020459fc
-void func_020459fc(void *, s8);
+#ifndef M2C_SELF_CListManager_CtorWithBlockSize
+void CListManager_CtorWithBlockSize(void *, s8);
 #endif
-#ifndef M2C_SELF_func_02045a3c
-void func_02045a3c(void *);
+#ifndef M2C_SELF_CListManager_CtorStatic
+void CListManager_CtorStatic(void *);
 #endif
-#ifndef M2C_SELF_func_02045a80
-void func_02045a80(void *);
+#ifndef M2C_SELF_CListManager_Ctor
+void CListManager_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02045b10
-void *func_02045b10(s32, void *, u32);
+#ifndef M2C_SELF_CListManagerParallel_GetEndNode
+void *CListManagerParallel_GetEndNode(s32, void *, u32);
 #endif
-#ifndef M2C_SELF_func_02045ba8
-s32 func_02045ba8(void *, void *, s32);
+#ifndef M2C_SELF_CListManagerParallel_GetPrev
+s32 CListManagerParallel_GetPrev(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_02045c04
-s32 func_02045c04(void *, void *, s32);
+#ifndef M2C_SELF_CListManagerParallel_GetNext
+s32 CListManagerParallel_GetNext(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_02045cb4
-void func_02045cb4(void *, void *);
+#ifndef M2C_SELF_CListManagerParallel_UnlinkNode
+void CListManagerParallel_UnlinkNode(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02045ee8
-s32 func_02045ee8(void *, s32);
+#ifndef M2C_SELF_CListManagerParallel_InitNodeBlock
+s32 CListManagerParallel_InitNodeBlock(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02045ff0
-void func_02045ff0(void *);
+#ifndef M2C_SELF_CListManagerParallel_NodeCtor
+void CListManagerParallel_NodeCtor(void *);
 #endif
-#ifndef M2C_SELF_func_0204600c
-void func_0204600c(void);
+#ifndef M2C_SELF_CListManagerParallel_ClearCounters
+void CListManagerParallel_ClearCounters(void);
 #endif
-#ifndef M2C_SELF_func_020460d4
-void func_020460d4(void *, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CListManagerParallel_AddParallel
+void CListManagerParallel_AddParallel(void *, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020460fc
-void func_020460fc(void **, M2C_UNK);
+#ifndef M2C_SELF_CListManagerParallel_Add
+void CListManagerParallel_Add(void **, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020461c4
-M2C_UNK **func_020461c4(M2C_UNK **);
+#ifndef M2C_SELF_CListManagerParallel_Ctor
+M2C_UNK **CListManagerParallel_Ctor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020461e8
-void func_020461e8(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_Mem_DmaFill
+void Mem_DmaFill(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204625c
-void func_0204625c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK, s32);
+#ifndef M2C_SELF_Mem_DmaCopy
+void Mem_DmaCopy(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020462cc
-u8 *func_020462cc(u8 *, u8 *, u32);
+#ifndef M2C_SELF_Mem_Copy
+u8 *Mem_Copy(u8 *, u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_02046454
-s32 func_02046454(s32, M2C_UNK);
+#ifndef M2C_SELF_Mem_Resize
+s32 Mem_Resize(s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046490
-M2C_UNK *func_02046490(void);
+#ifndef M2C_SELF_Mem_GetMainAllocator
+M2C_UNK *Mem_GetMainAllocator(void);
 #endif
-#ifndef M2C_SELF_func_0204649c
-s32 func_0204649c(M2C_UNK);
+#ifndef M2C_SELF_Mem_Free
+s32 Mem_Free(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020464d8
-s32 func_020464d8(M2C_UNK, s32, s32);
+#ifndef M2C_SELF_Mem_Alloc
+s32 Mem_Alloc(M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020465f8
-s32 func_020465f8(s32, s32, s32);
+#ifndef M2C_SELF_Mem_AllocRaw
+s32 Mem_AllocRaw(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204681c
-void func_0204681c(s32);
+#ifndef M2C_SELF_Mem_DeleteArray
+void Mem_DeleteArray(s32);
 #endif
-#ifndef M2C_SELF_func_02046844
-void func_02046844(s32);
+#ifndef M2C_SELF_Mem_Delete
+void Mem_Delete(s32);
 #endif
-#ifndef M2C_SELF_func_0204686c
-void func_0204686c(M2C_UNK);
+#ifndef M2C_SELF_Mem_NewDefault
+void Mem_NewDefault(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046880
-void func_02046880(void);
+#ifndef M2C_SELF_Mem_NewArray
+void Mem_NewArray(void);
 #endif
-#ifndef M2C_SELF_func_0204688c
-void func_0204688c(void);
+#ifndef M2C_SELF_Mem_New
+void Mem_New(void);
 #endif
-#ifndef M2C_SELF_func_020468e8
-void func_020468e8(u8 *, s32, s32);
+#ifndef M2C_SELF_SpriteGroup_CreateAt
+void SpriteGroup_CreateAt(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02046acc
-void *func_02046acc(void *, u16);
+#ifndef M2C_SELF_SpriteGroup_Ctor
+void *SpriteGroup_Ctor(void *, u16);
 #endif
-#ifndef M2C_SELF_func_02046b1c
-void func_02046b1c(void *, s32);
+#ifndef M2C_SELF_SpriteGroup_SetField8
+void SpriteGroup_SetField8(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02046b24
-void func_02046b24(void *, s32, s32, s32, s32);
+#ifndef M2C_SELF_CMenu_Ctor
+void CMenu_Ctor(void *, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02047b98
-void func_02047b98(void *);
+#ifndef M2C_SELF_Vec2_ZeroCtor
+void Vec2_ZeroCtor(void *);
 #endif
-#ifndef M2C_SELF_func_02047ba8
-void func_02047ba8(void *, s32);
+#ifndef M2C_SELF_CArtGallery_CanvasCtor
+void CArtGallery_CanvasCtor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020480c4
-s32 func_020480c4(s32, s32);
+#ifndef M2C_SELF_Game_GetPreviousMenu
+s32 Game_GetPreviousMenu(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020480d0
-s32 func_020480d0(s32, s32);
+#ifndef M2C_SELF_Game_GetPreviousMenuId
+s32 Game_GetPreviousMenuId(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020480dc
-s32 func_020480dc(s32, s32);
+#ifndef M2C_SELF_Game_GetPendingMenuId
+s32 Game_GetPendingMenuId(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020480e8
-s32 func_020480e8(void *);
+#ifndef M2C_SELF_Game_GetFrameCount
+s32 Game_GetFrameCount(void *);
 #endif
-#ifndef M2C_SELF_func_020480f0
-s32 func_020480f0(void *);
+#ifndef M2C_SELF_Game_HasPendingPopup
+s32 Game_HasPendingPopup(void *);
 #endif
-#ifndef M2C_SELF_func_02048108
-void func_02048108(s32, s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_Game_OpenMenu
+void Game_OpenMenu(s32, s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02048128
-void func_02048128(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_Game_OpenMenuOnOtherScreen
+void Game_OpenMenuOnOtherScreen(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204818c
-void func_0204818c(u8 *, s32, s32, s32, s32);
+#ifndef M2C_SELF_Game_OpenMenuOnCurrentScreen
+void Game_OpenMenuOnCurrentScreen(u8 *, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020481c4
-void *func_020481c4(void *);
+#ifndef M2C_SELF_CPopupManager_Ctor
+void *CPopupManager_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0204827c
-M2C_UNK **func_0204827c(M2C_UNK **);
+#ifndef M2C_SELF_CPopupManager_Dtor
+M2C_UNK **CPopupManager_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020482a0
-void func_020482a0(M2C_UNK **);
+#ifndef M2C_SELF_CInvalidMenu_Dtor
+void CInvalidMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020482bc
-M2C_UNK **func_020482bc(M2C_UNK **);
+#ifndef M2C_SELF_CInvalidMenu_DeletingDtor
+M2C_UNK **CInvalidMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020482f8
-void func_020482f8(void *);
+#ifndef M2C_SELF_Bg_StopPerspective
+void Bg_StopPerspective(void *);
 #endif
-#ifndef M2C_SELF_func_02048368
-void func_02048368(void *, M2C_UNK);
+#ifndef M2C_SELF_Bg_StartPerspectiveWithHandler
+void Bg_StartPerspectiveWithHandler(void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020483e8
-void func_020483e8(void *);
+#ifndef M2C_SELF_Bg_StartPerspective
+void Bg_StartPerspective(void *);
 #endif
-#ifndef M2C_SELF_func_020488d8
-void func_020488d8(u8 *, volatile s32, s32, s32);
+#ifndef M2C_SELF_Bg_SetPerspectiveYaw
+void Bg_SetPerspectiveYaw(u8 *, volatile s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204891c
-void func_0204891c(u8 *, volatile s32, s32, s32);
+#ifndef M2C_SELF_Bg_SetPerspectivePitch
+void Bg_SetPerspectivePitch(u8 *, volatile s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02048960
-void func_02048960(void *, volatile s32, s32, s32);
+#ifndef M2C_SELF_Bg_SetPerspectiveDistance
+void Bg_SetPerspectiveDistance(void *, volatile s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020489fc
-void func_020489fc(void);
+#ifndef M2C_SELF_Video_FreeCallback
+void Video_FreeCallback(void);
 #endif
-#ifndef M2C_SELF_func_02048a08
-void func_02048a08(M2C_UNK);
+#ifndef M2C_SELF_Video_AllocCallback
+void Video_AllocCallback(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048bd8
-u8 func_02048bd8(void *);
+#ifndef M2C_SELF_Video_IsFinished
+u8 Video_IsFinished(void *);
 #endif
-#ifndef M2C_SELF_func_02048be0
-u8 func_02048be0(u8 *, s32);
+#ifndef M2C_SELF_Video_Update
+u8 Video_Update(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02048fe4
-void func_02048fe4(void *);
+#ifndef M2C_SELF_Video_Ctor
+void Video_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02049028
-void func_02049028(void *);
+#ifndef M2C_SELF_Video_ParamsCtor
+void Video_ParamsCtor(void *);
 #endif
-#ifndef M2C_SELF_func_02049180
-void func_02049180(s32);
+#ifndef M2C_SELF_Oam_HideEntry
+void Oam_HideEntry(s32);
 #endif
-#ifndef M2C_SELF_func_0204946c
-void func_0204946c(void *, s32);
+#ifndef M2C_SELF_Oam_SetAffineIndex
+void Oam_SetAffineIndex(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02049488
-u16 func_02049488(void *);
+#ifndef M2C_SELF_Oam_GetAffineIndex
+u16 Oam_GetAffineIndex(void *);
 #endif
-#ifndef M2C_SELF_func_020494a0
-s32 func_020494a0(s32, s32 *);
+#ifndef M2C_SELF_Oam_WriteEntry
+s32 Oam_WriteEntry(s32, s32 *);
 #endif
-#ifndef M2C_SELF_func_0204997c
-void func_0204997c(s32);
+#ifndef M2C_SELF_CActorSprite_ReloadPalette
+void CActorSprite_ReloadPalette(s32);
 #endif
-#ifndef M2C_SELF_func_0204a550
-s32 func_0204a550(s32);
+#ifndef M2C_SELF_Particle_EmitterDtor
+s32 Particle_EmitterDtor(s32);
 #endif
-#ifndef M2C_SELF_func_0204ab38
-void func_0204ab38(volatile u32 *, u32 *, u32 *, volatile s32, s32, s32, s32, u8);
+#ifndef M2C_SELF_Particle_Spawn
+void Particle_Spawn(volatile u32 *, u32 *, u32 *, volatile s32, s32, s32, s32, u8);
 #endif
-#ifndef M2C_SELF_func_0204ac54
-void func_0204ac54(s32, s32);
+#ifndef M2C_SELF_Particle_Init
+void Particle_Init(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204b698
-void func_0204b698(u8 *, u8 *, u8 *);
+#ifndef M2C_SELF_Light_SumDirections
+void Light_SumDirections(u8 *, u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0204c054
-void func_0204c054(void);
+#ifndef M2C_SELF_Light_DestroyAll
+void Light_DestroyAll(void);
 #endif
-#ifndef M2C_SELF_func_0204c0bc
-s32 func_0204c0bc(s32);
+#ifndef M2C_SELF_Light_ListDtor
+s32 Light_ListDtor(s32);
 #endif
-#ifndef M2C_SELF_func_0204c4a0
-void func_0204c4a0(void *, s32, void *, void *);
+#ifndef M2C_SELF_Light_AddDirection
+void Light_AddDirection(void *, s32, void *, void *);
 #endif
-#ifndef M2C_SELF_func_0204c564
-s32 func_0204c564(s32);
+#ifndef M2C_SELF_Light_Dtor
+s32 Light_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_0204c9c4
-u32 func_0204c9c4(s32);
+#ifndef M2C_SELF_Random_GetUpToFast
+u32 Random_GetUpToFast(s32);
 #endif
-#ifndef M2C_SELF_func_0204cb08
-s32 func_0204cb08(s32, s32);
+#ifndef M2C_SELF_Random_GetRangeFast
+s32 Random_GetRangeFast(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204cbb4
-s32 func_0204cbb4(s32, s32);
+#ifndef M2C_SELF_Random_GetRange
+s32 Random_GetRange(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204d168
-void func_0204d168(void *, s32, s32);
+#ifndef M2C_SELF_Time_FormatClock
+void Time_FormatClock(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204d1a0
-s32 func_0204d1a0(void *);
+#ifndef M2C_SELF_Time_GetDayPeriod
+s32 Time_GetDayPeriod(void *);
 #endif
-#ifndef M2C_SELF_func_0204d1d8
-void func_0204d1d8(s32, M2C_UNK);
+#ifndef M2C_SELF_Time_ReadRtcAsync
+void Time_ReadRtcAsync(s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204d1f0
-void func_0204d1f0(s32, s32);
+#ifndef M2C_SELF_Time_ReadRtc
+void Time_ReadRtc(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204d254
-void func_0204d254(s32);
+#ifndef M2C_SELF_Time_ReadDateTime
+void Time_ReadDateTime(s32);
 #endif
-#ifndef M2C_SELF_func_0204d268
-s32 func_0204d268(s32);
+#ifndef M2C_SELF_Time_DateTimeCtor
+s32 Time_DateTimeCtor(s32);
 #endif
-#ifndef M2C_SELF_func_0204da58
-void func_0204da58(s32);
+#ifndef M2C_SELF_Card_OnFirstBlockWritten
+void Card_OnFirstBlockWritten(s32);
 #endif
-#ifndef M2C_SELF_func_0204e230
-s32 func_0204e230(s32, s32, s32, s32);
+#ifndef M2C_SELF_Card_HasPage
+s32 Card_HasPage(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204e728
-void *func_0204e728(void *);
+#ifndef M2C_SELF_Card_InitPages
+void *Card_InitPages(void *);
 #endif
-#ifndef M2C_SELF_func_0204eca4
-s32 func_0204eca4(void);
+#ifndef M2C_SELF_Fade_IsAnyActive
+s32 Fade_IsAnyActive(void);
 #endif
-#ifndef M2C_SELF_func_0204ed28
-s32 func_0204ed28(void);
+#ifndef M2C_SELF_Fade_IsActive
+s32 Fade_IsActive(void);
 #endif
-#ifndef M2C_SELF_func_0204ee30
-void func_0204ee30(s32, s32);
+#ifndef M2C_SELF_Fade_SetMode
+void Fade_SetMode(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204ef3c
-void func_0204ef3c(s32, s32);
+#ifndef M2C_SELF_Screen_SetBlendPlanes
+void Screen_SetBlendPlanes(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204ef60
-void func_0204ef60(void);
+#ifndef M2C_SELF_Screen_DisableBlend
+void Screen_DisableBlend(void);
 #endif
-#ifndef M2C_SELF_func_0204ef80
-void func_0204ef80(s32, s32);
+#ifndef M2C_SELF_Fade_SetBrightness
+void Fade_SetBrightness(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204efd8
-M2C_UNK **func_0204efd8(M2C_UNK **);
+#ifndef M2C_SELF_CSimpleScroller_Dtor
+M2C_UNK **CSimpleScroller_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0204effc
-M2C_UNK **func_0204effc(M2C_UNK **);
+#ifndef M2C_SELF_CSimpleScroller_DeletingDtor
+M2C_UNK **CSimpleScroller_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0204fdec
-void func_0204fdec(void);
+#ifndef M2C_SELF_Oam_FlushFreedTiles
+void Oam_FlushFreedTiles(void);
 #endif
-#ifndef M2C_SELF_func_0204ff8c
-void func_0204ff8c(M2C_UNK, u32, s32);
+#ifndef M2C_SELF_Oam_FreeTilesDeferred
+void Oam_FreeTilesDeferred(M2C_UNK, u32, s32);
 #endif
-#ifndef M2C_SELF_func_0204ffc8
-void func_0204ffc8(M2C_UNK, s32, s32);
+#ifndef M2C_SELF_Oam_FreeTiles
+void Oam_FreeTiles(M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0204ffe8
-void func_0204ffe8(void *, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_UnpackTiles
+void CActorSprite_UnpackTiles(void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02050218
-void func_02050218(void);
+#ifndef M2C_SELF_Oam_ResetTiles
+void Oam_ResetTiles(void);
 #endif
-#ifndef M2C_SELF_func_02050270
-void func_02050270(void);
+#ifndef M2C_SELF_Oam_ResetTilesCopy
+void Oam_ResetTilesCopy(void);
 #endif
-#ifndef M2C_SELF_func_020502c8
-void func_020502c8(void);
+#ifndef M2C_SELF_Oam_InitTiles
+void Oam_InitTiles(void);
 #endif
-#ifndef M2C_SELF_func_0205077c
-void func_0205077c(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_Text_LoadInkPalettes
+void Text_LoadInkPalettes(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020509ac
-void func_020509ac(M2C_UNK);
+#ifndef M2C_SELF_Text_SetThirdNumber
+void Text_SetThirdNumber(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020509c0
-void func_020509c0(M2C_UNK);
+#ifndef M2C_SELF_Text_SetSecondNumber
+void Text_SetSecondNumber(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020509d4
-void func_020509d4(M2C_UNK);
+#ifndef M2C_SELF_Text_SetFirstNumber
+void Text_SetFirstNumber(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020509e8
-void func_020509e8(M2C_UNK, s32);
+#ifndef M2C_SELF_Text_SetNumberParam
+void Text_SetNumberParam(M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02050a00
-void func_02050a00(u8 *);
+#ifndef M2C_SELF_Text_SetFourthString
+void Text_SetFourthString(u8 *);
 #endif
-#ifndef M2C_SELF_func_02050a3c
-void func_02050a3c(u8 *);
+#ifndef M2C_SELF_Text_SetThirdString
+void Text_SetThirdString(u8 *);
 #endif
-#ifndef M2C_SELF_func_02050a78
-void func_02050a78(u8 *);
+#ifndef M2C_SELF_Text_SetSecondString
+void Text_SetSecondString(u8 *);
 #endif
-#ifndef M2C_SELF_func_02050ab4
-void func_02050ab4(u8 *);
+#ifndef M2C_SELF_Text_SetFirstString
+void Text_SetFirstString(u8 *);
 #endif
-#ifndef M2C_SELF_func_02050af0
-void func_02050af0(u8 *, s32);
+#ifndef M2C_SELF_Text_SetStringParam
+void Text_SetStringParam(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02050b30
-void func_02050b30(s32, s32, s32);
+#ifndef M2C_SELF_Text_ClearMapRow
+void Text_ClearMapRow(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02050b9c
-void func_02050b9c(s32, s32, s32, M2C_UNK);
+#ifndef M2C_SELF_Text_FillMapRow
+void Text_FillMapRow(s32, s32, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02051338
-void func_02051338(M2C_UNK, s32, s32, u8 *, s32);
+#ifndef M2C_SELF_Text_DrawLine
+void Text_DrawLine(M2C_UNK, s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02051708
-s32 func_02051708(s32, M2C_UNK);
+#ifndef M2C_SELF_Text_CountLines
+s32 Text_CountLines(s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205186c
-u8 func_0205186c(u8 *);
+#ifndef M2C_SELF_Text_GetHeight
+u8 Text_GetHeight(u8 *);
 #endif
-#ifndef M2C_SELF_func_02051980
-s32 func_02051980(u8 *, u8 *);
+#ifndef M2C_SELF_Text_ExpandParams
+s32 Text_ExpandParams(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02051a2c
-void func_02051a2c(s32);
+#ifndef M2C_SELF_Text_SetLineHeight
+void Text_SetLineHeight(s32);
 #endif
-#ifndef M2C_SELF_func_02051b1c
-void func_02051b1c(s32, s32, s32);
+#ifndef M2C_SELF_Text_SetDrawBuffers
+void Text_SetDrawBuffers(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02051c20
-s32 func_02051c20(s32, s32);
+#ifndef M2C_SELF_Font_IsLoaded
+s32 Font_IsLoaded(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02051c4c
-void func_02051c4c(s32, s32);
+#ifndef M2C_SELF_Font_Load
+void Font_Load(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02052258
-M2C_UNK *func_02052258(M2C_UNK);
+#ifndef M2C_SELF_Text_GetString
+M2C_UNK *Text_GetString(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052288
-u8 func_02052288(void);
+#ifndef M2C_SELF_Text_GetLanguage
+u8 Text_GetLanguage(void);
 #endif
-#ifndef M2C_SELF_func_02052374
-void func_02052374(void *);
+#ifndef M2C_SELF_ScriptSet_EntryCtor
+void ScriptSet_EntryCtor(void *);
 #endif
-#ifndef M2C_SELF_func_02052388
-u8 func_02052388(void *);
+#ifndef M2C_SELF_CameraPath_GetPointCount
+u8 CameraPath_GetPointCount(void *);
 #endif
-#ifndef M2C_SELF_func_02052390
-s32 func_02052390(s32 *, s32);
+#ifndef M2C_SELF_CameraPath_GetPoint
+s32 CameraPath_GetPoint(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_020523a4
-void func_020523a4(void *);
+#ifndef M2C_SELF_CameraPath_Ctor
+void CameraPath_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020523b8
-void func_020523b8(void *);
+#ifndef M2C_SELF_ScriptSet_DataEntryCtor
+void ScriptSet_DataEntryCtor(void *);
 #endif
-#ifndef M2C_SELF_func_020523cc
-void func_020523cc(void *);
+#ifndef M2C_SELF_ScriptSet_ScriptCtor
+void ScriptSet_ScriptCtor(void *);
 #endif
-#ifndef M2C_SELF_func_020523dc
-s32 func_020523dc(s32 *, s32);
+#ifndef M2C_SELF_ScriptGroup_GetActor
+s32 ScriptGroup_GetActor(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_020524f8
-void func_020524f8(void *);
+#ifndef M2C_SELF_ScriptGroup_EntryCtor
+void ScriptGroup_EntryCtor(void *);
 #endif
-#ifndef M2C_SELF_func_0205250c
-void func_0205250c(void *);
+#ifndef M2C_SELF_ScriptGroup_Ctor
+void ScriptGroup_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020525a4
-void func_020525a4(u8 *, u32, s32);
+#ifndef M2C_SELF_ScriptSet_RemoveActor
+void ScriptSet_RemoveActor(u8 *, u32, s32);
 #endif
-#ifndef M2C_SELF_func_02052bd0
-void func_02052bd0(void *);
+#ifndef M2C_SELF_ScriptSet_Ctor
+void ScriptSet_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020530ec
-void func_020530ec(s32 *);
+#ifndef M2C_SELF_RoomScripts_EntranceCtor
+void RoomScripts_EntranceCtor(s32 *);
 #endif
-#ifndef M2C_SELF_func_020530f8
-void *func_020530f8(void *);
+#ifndef M2C_SELF_RoomScripts_Dtor
+void *RoomScripts_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02053340
-void func_02053340(void *);
+#ifndef M2C_SELF_IVBlankProcess_SetFrameReady
+void IVBlankProcess_SetFrameReady(void *);
 #endif
-#ifndef M2C_SELF_func_0205334c
-M2C_UNK **func_0205334c(M2C_UNK **);
+#ifndef M2C_SELF_IVBlankProcess_BaseDtor
+M2C_UNK **IVBlankProcess_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02053384
-M2C_UNK **func_02053384(M2C_UNK **);
+#ifndef M2C_SELF_IVBlankProcess_DeletingDtor
+M2C_UNK **IVBlankProcess_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020533c4
-M2C_UNK **func_020533c4(M2C_UNK **);
+#ifndef M2C_SELF_IVBlankProcess_Dtor
+M2C_UNK **IVBlankProcess_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020533fc
-void *func_020533fc(void *, s8, s32);
+#ifndef M2C_SELF_IVBlankProcess_Ctor
+void *IVBlankProcess_Ctor(void *, s8, s32);
 #endif
-#ifndef M2C_SELF_func_02053464
-s32 func_02053464(s32);
+#ifndef M2C_SELF_IVBlankProcess_ListDtor
+s32 IVBlankProcess_ListDtor(s32);
 #endif
-#ifndef M2C_SELF_func_02053cac
-void func_02053cac(u8 *, u32, s32 *);
+#ifndef M2C_SELF_Waypoint_GetPosition
+void Waypoint_GetPosition(u8 *, u32, s32 *);
 #endif
-#ifndef M2C_SELF_func_02053cf0
-void func_02053cf0(s32 *, void *, u32);
+#ifndef M2C_SELF_Waypoint_GetRadius
+void Waypoint_GetRadius(s32 *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_02053f74
-void func_02053f74(u8 *);
+#ifndef M2C_SELF_Waypoint_Clear
+void Waypoint_Clear(u8 *);
 #endif
-#ifndef M2C_SELF_func_02053fc4
-void func_02053fc4(M2C_UNK **);
+#ifndef M2C_SELF_CBGDisplayMenu_Dtor
+void CBGDisplayMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02053fe0
-M2C_UNK **func_02053fe0(M2C_UNK **);
+#ifndef M2C_SELF_CBGDisplayMenu_DeletingDtor
+M2C_UNK **CBGDisplayMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02054a00
-void func_02054a00(M2C_UNK **);
+#ifndef M2C_SELF_CCreditsMenu_Dtor
+void CCreditsMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02054a1c
-M2C_UNK **func_02054a1c(M2C_UNK **);
+#ifndef M2C_SELF_CCreditsMenu_DeletingDtor
+M2C_UNK **CCreditsMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02054a4c
-void func_02054a4c(s32, s32);
+#ifndef M2C_SELF_CCreditsMenu_DrawLine
+void CCreditsMenu_DrawLine(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02054b60
-void func_02054b60(void);
+#ifndef M2C_SELF_CCreditsMenu_Stop
+void CCreditsMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_02055148
-void func_02055148(M2C_UNK **);
+#ifndef M2C_SELF_CCommunicationErrorMenu_Dtor
+void CCommunicationErrorMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02055164
-M2C_UNK **func_02055164(M2C_UNK **);
+#ifndef M2C_SELF_CCommunicationErrorMenu_DeletingDtor
+M2C_UNK **CCommunicationErrorMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02055198
-u32 func_02055198(void);
+#ifndef M2C_SELF_CCommunicationErrorMenu_Update
+u32 CCommunicationErrorMenu_Update(void);
 #endif
-#ifndef M2C_SELF_func_020553fc
-void *func_020553fc(void *, s32, M2C_UNK, s32);
+#ifndef M2C_SELF_CCommunicationErrorMenu_Ctor
+void *CCommunicationErrorMenu_Ctor(void *, s32, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02055448
-M2C_UNK **func_02055448(M2C_UNK **);
+#ifndef M2C_SELF_CArtButton_Dtor
+M2C_UNK **CArtButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0205546c
-void *func_0205546c(void *);
+#ifndef M2C_SELF_COptionPageConcept_Dtor
+void *COptionPageConcept_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020554b0
-void *func_020554b0(void *);
+#ifndef M2C_SELF_COptionPageConcept_DeletingDtor
+void *COptionPageConcept_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020554fc
-void *func_020554fc(void *);
+#ifndef M2C_SELF_COptionPageCredits_Dtor
+void *COptionPageCredits_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02055540
-void *func_02055540(void *);
+#ifndef M2C_SELF_COptionPageCredits_DeletingDtor
+void *COptionPageCredits_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0205558c
-void func_0205558c(M2C_UNK **);
+#ifndef M2C_SELF_COptionsMenu_Dtor
+void COptionsMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020555a8
-M2C_UNK **func_020555a8(M2C_UNK **);
+#ifndef M2C_SELF_COptionsMenu_DeletingDtor
+M2C_UNK **COptionsMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020555d8
-M2C_UNK **func_020555d8(M2C_UNK **);
+#ifndef M2C_SELF_CArtButton_DeletingDtor
+M2C_UNK **CArtButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020559c8
-void func_020559c8(s32, s32);
+#ifndef M2C_SELF_COptionPageCredits_DrawLine
+void COptionPageCredits_DrawLine(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02055f20
-void func_02055f20(void *);
+#ifndef M2C_SELF_COptionPageCredits_Close
+void COptionPageCredits_Close(void *);
 #endif
-#ifndef M2C_SELF_func_0205626c
-void *func_0205626c(void *);
+#ifndef M2C_SELF_IOptionPage_DeletingDtor
+void *IOptionPage_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020562ac
-void *func_020562ac(void *);
+#ifndef M2C_SELF_IOptionPage_Dtor
+void *IOptionPage_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020562e4
-void func_020562e4(void *);
+#ifndef M2C_SELF_IOptionPage_Close
+void IOptionPage_Close(void *);
 #endif
-#ifndef M2C_SELF_func_020562f8
-void func_020562f8(void *);
+#ifndef M2C_SELF_IOptionPage_Open
+void IOptionPage_Open(void *);
 #endif
-#ifndef M2C_SELF_func_020563a0
-M2C_UNK **func_020563a0(M2C_UNK **);
+#ifndef M2C_SELF_CPageButton_DeletingDtor
+M2C_UNK **CPageButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02056bf0
-void *func_02056bf0(void *);
+#ifndef M2C_SELF_COptionPageMusic_Dtor
+void *COptionPageMusic_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02056c34
-void *func_02056c34(void *);
+#ifndef M2C_SELF_COptionPageMusic_DeletingDtor
+void *COptionPageMusic_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02056c80
-void *func_02056c80(void *);
+#ifndef M2C_SELF_COptionPageSFX_Dtor
+void *COptionPageSFX_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02056cc4
-void *func_02056cc4(void *);
+#ifndef M2C_SELF_COptionPageSFX_DeletingDtor
+void *COptionPageSFX_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02056d10
-M2C_UNK **func_02056d10(M2C_UNK **);
+#ifndef M2C_SELF_CPageButton_Dtor
+M2C_UNK **CPageButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02056eac
-void func_02056eac(void *);
+#ifndef M2C_SELF_COptionPageMusic_Close
+void COptionPageMusic_Close(void *);
 #endif
-#ifndef M2C_SELF_func_02056ee4
-M2C_UNK **func_02056ee4(M2C_UNK **);
+#ifndef M2C_SELF_CVolumeSlider_DeletingDtor
+M2C_UNK **CVolumeSlider_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02057088
-void func_02057088(void *);
+#ifndef M2C_SELF_COptionPageSFX_Close
+void COptionPageSFX_Close(void *);
 #endif
-#ifndef M2C_SELF_func_020570c0
-M2C_UNK **func_020570c0(M2C_UNK **);
+#ifndef M2C_SELF_CVolumeSlider_Dtor
+M2C_UNK **CVolumeSlider_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020570e4
-void func_020570e4(void *);
+#ifndef M2C_SELF_CVolumeSlider_OnTouchStart
+void CVolumeSlider_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0205729c
-M2C_UNK **func_0205729c(M2C_UNK **);
+#ifndef M2C_SELF_CPopupManager_DeletingDtor
+M2C_UNK **CPopupManager_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020586fc
-void func_020586fc(void *);
+#ifndef M2C_SELF_CPopupManager_Close
+void CPopupManager_Close(void *);
 #endif
-#ifndef M2C_SELF_func_02058b3c
-void func_02058b3c(u8 *);
+#ifndef M2C_SELF_CPopupManager_LoadGraphics
+void CPopupManager_LoadGraphics(u8 *);
 #endif
-#ifndef M2C_SELF_func_02058d08
-void func_02058d08(u16 *, u16 *);
+#ifndef M2C_SELF_BgControl_Assign
+void BgControl_Assign(u16 *, u16 *);
 #endif
-#ifndef M2C_SELF_func_02058d14
-void func_02058d14(M2C_UNK **);
+#ifndef M2C_SELF_CUnderConstructionMenu_Dtor
+void CUnderConstructionMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02058d30
-M2C_UNK **func_02058d30(M2C_UNK **);
+#ifndef M2C_SELF_CUnderConstructionMenu_DeletingDtor
+M2C_UNK **CUnderConstructionMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02058d60
-void func_02058d60(void);
+#ifndef M2C_SELF_CUnderConstructionMenu_Stop
+void CUnderConstructionMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_02058f24
-void func_02058f24(M2C_UNK **);
+#ifndef M2C_SELF_CVideoScreenMenu_Dtor
+void CVideoScreenMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02058f40
-M2C_UNK **func_02058f40(M2C_UNK **);
+#ifndef M2C_SELF_CVideoScreenMenu_DeletingDtor
+M2C_UNK **CVideoScreenMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02058f70
-void func_02058f70(void);
+#ifndef M2C_SELF_CVideoScreenMenu_Stop
+void CVideoScreenMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_02058fb8
-void func_02058fb8(void *);
+#ifndef M2C_SELF_CVideoScreenMenu_Update
+void CVideoScreenMenu_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02059230
-void func_02059230(M2C_UNK **);
+#ifndef M2C_SELF_CCellphoneMenu_Dtor
+void CCellphoneMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0205924c
-M2C_UNK **func_0205924c(M2C_UNK **);
+#ifndef M2C_SELF_CCellphoneMenu_DeletingDtor
+M2C_UNK **CCellphoneMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0205927c
-void func_0205927c(void);
+#ifndef M2C_SELF_CCellphoneMenu_Stop
+void CCellphoneMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_02059c88
-void func_02059c88(void *);
+#ifndef M2C_SELF_CCellphoneMenu_ReadInput
+void CCellphoneMenu_ReadInput(void *);
 #endif
-#ifndef M2C_SELF_func_0205cc9c
-void func_0205cc9c(u8 *, s32 *);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateRingtones
+void CCellphoneMenu_UpdateRingtones(u8 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0205df0c
-void func_0205df0c(M2C_UNK);
+#ifndef M2C_SELF_Phone_LoadFromSave
+void Phone_LoadFromSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205df1c
-void func_0205df1c(M2C_UNK);
+#ifndef M2C_SELF_Phone_WriteToSave
+void Phone_WriteToSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205e148
-void func_0205e148(u8 *);
+#ifndef M2C_SELF_Phone_AnswerCall
+void Phone_AnswerCall(u8 *);
 #endif
-#ifndef M2C_SELF_func_0205eb50
-void func_0205eb50(M2C_UNK);
+#ifndef M2C_SELF_Clothing_LoadFromSave
+void Clothing_LoadFromSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205eb60
-void func_0205eb60(M2C_UNK);
+#ifndef M2C_SELF_Clothing_WriteToSave
+void Clothing_WriteToSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205eb70
-void func_0205eb70(void *, u8, u8);
+#ifndef M2C_SELF_Clothing_SetCurrentType
+void Clothing_SetCurrentType(void *, u8, u8);
 #endif
-#ifndef M2C_SELF_func_0205ede8
-void *func_0205ede8(void *);
+#ifndef M2C_SELF_Clothing_Ctor
+void *Clothing_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0205ee20
-void func_0205ee20(s32);
+#ifndef M2C_SELF_Dust_LoadFromSave
+void Dust_LoadFromSave(s32);
 #endif
-#ifndef M2C_SELF_func_0205ee54
-void func_0205ee54(s32);
+#ifndef M2C_SELF_Dust_WriteToSave
+void Dust_WriteToSave(s32);
 #endif
-#ifndef M2C_SELF_func_0205f278
-void func_0205f278(s32);
+#ifndef M2C_SELF_Dust_ClearAllRooms
+void Dust_ClearAllRooms(s32);
 #endif
-#ifndef M2C_SELF_func_0205f29c
-u16 func_0205f29c(s32);
+#ifndef M2C_SELF_Dust_CountAll
+u16 Dust_CountAll(s32);
 #endif
-#ifndef M2C_SELF_func_0205f350
-void func_0205f350(u8 *);
+#ifndef M2C_SELF_Dust_RemoveFromCurrentRoom
+void Dust_RemoveFromCurrentRoom(u8 *);
 #endif
-#ifndef M2C_SELF_func_0205f384
-void func_0205f384(void *);
+#ifndef M2C_SELF_Dust_Reset
+void Dust_Reset(void *);
 #endif
-#ifndef M2C_SELF_func_0205f3e8
-void func_0205f3e8(void *);
+#ifndef M2C_SELF_Dust_Ctor
+void Dust_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0205f92c
-void func_0205f92c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerSavedByOtherLoopy
+void GuestEvent_FreezerSavedByOtherLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205f938
-void func_0205f938(void);
+#ifndef M2C_SELF_GuestEvent_FreezerSavedByOtherSad
+void GuestEvent_FreezerSavedByOtherSad(void);
 #endif
-#ifndef M2C_SELF_func_0205f944
-void func_0205f944(void);
+#ifndef M2C_SELF_GuestEvent_FreezerSavedByOtherFlirty
+void GuestEvent_FreezerSavedByOtherFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205f950
-void func_0205f950(void);
+#ifndef M2C_SELF_GuestEvent_FreezerSavedByOtherAngry
+void GuestEvent_FreezerSavedByOtherAngry(void);
 #endif
-#ifndef M2C_SELF_func_0205f95c
-void func_0205f95c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerSavedByOtherHappy
+void GuestEvent_FreezerSavedByOtherHappy(void);
 #endif
-#ifndef M2C_SELF_func_0205f97c
-void func_0205f97c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerFireLoopy
+void GuestEvent_FreezerFireLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205fa1c
-void func_0205fa1c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerFireSad
+void GuestEvent_FreezerFireSad(void);
 #endif
-#ifndef M2C_SELF_func_0205fabc
-void func_0205fabc(void);
+#ifndef M2C_SELF_GuestEvent_FreezerFireFlirty
+void GuestEvent_FreezerFireFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fb5c
-void func_0205fb5c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerFireAngry
+void GuestEvent_FreezerFireAngry(void);
 #endif
-#ifndef M2C_SELF_func_0205fbfc
-void func_0205fbfc(void);
+#ifndef M2C_SELF_GuestEvent_FreezerFireHappy
+void GuestEvent_FreezerFireHappy(void);
 #endif
-#ifndef M2C_SELF_func_0205fcb0
-void func_0205fcb0(void);
+#ifndef M2C_SELF_GuestEvent_GuestItemTheftFlirty
+void GuestEvent_GuestItemTheftFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fcbc
-void func_0205fcbc(void);
+#ifndef M2C_SELF_GuestEvent_BrokenPlumbingFlirty
+void GuestEvent_BrokenPlumbingFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fd64
-void func_0205fd64(void);
+#ifndef M2C_SELF_GuestEvent_SwapRoomFurnitureFlirty
+void GuestEvent_SwapRoomFurnitureFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fd70
-void func_0205fd70(void);
+#ifndef M2C_SELF_GuestEvent_ItemRequestFlirty
+void GuestEvent_ItemRequestFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fd7c
-void func_0205fd7c(void);
+#ifndef M2C_SELF_GuestEvent_VerminFlirty
+void GuestEvent_VerminFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fd8c
-void func_0205fd8c(void);
+#ifndef M2C_SELF_GuestEvent_StackedDeckFlirty
+void GuestEvent_StackedDeckFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fd98
-void func_0205fd98(void);
+#ifndef M2C_SELF_GuestEvent_TumbleweedsFlirty
+void GuestEvent_TumbleweedsFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fda4
-void func_0205fda4(void);
+#ifndef M2C_SELF_GuestEvent_FreezerRescueFlirty
+void GuestEvent_FreezerRescueFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fdb0
-void func_0205fdb0(void);
+#ifndef M2C_SELF_GuestEvent_LostPhoneFlirty
+void GuestEvent_LostPhoneFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fdbc
-void func_0205fdbc(void);
+#ifndef M2C_SELF_GuestEvent_DoublePrizesFlirty
+void GuestEvent_DoublePrizesFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fdc8
-void func_0205fdc8(void);
+#ifndef M2C_SELF_GuestEvent_DancePartyFlirty
+void GuestEvent_DancePartyFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fdd4
-void func_0205fdd4(void);
+#ifndef M2C_SELF_GuestEvent_SpilledBagFlirty
+void GuestEvent_SpilledBagFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fde0
-void func_0205fde0(void);
+#ifndef M2C_SELF_GuestEvent_GhostFlirty
+void GuestEvent_GhostFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fdec
-void func_0205fdec(void);
+#ifndef M2C_SELF_GuestEvent_AlienInvasionFlirty
+void GuestEvent_AlienInvasionFlirty(void);
 #endif
-#ifndef M2C_SELF_func_0205fdf8
-void func_0205fdf8(s32, s32);
+#ifndef M2C_SELF_GuestEvent_RampageFlirty
+void GuestEvent_RampageFlirty(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0205fe2c
-void func_0205fe2c(void);
+#ifndef M2C_SELF_GuestEvent_GuestItemTheftLoopy
+void GuestEvent_GuestItemTheftLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205fe38
-void func_0205fe38(void);
+#ifndef M2C_SELF_GuestEvent_BrokenPlumbingLoopy
+void GuestEvent_BrokenPlumbingLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205fee0
-void func_0205fee0(void);
+#ifndef M2C_SELF_GuestEvent_SwapRoomFurnitureLoopy
+void GuestEvent_SwapRoomFurnitureLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205feec
-void func_0205feec(void);
+#ifndef M2C_SELF_GuestEvent_ItemRequestLoopy
+void GuestEvent_ItemRequestLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205fef8
-void func_0205fef8(void);
+#ifndef M2C_SELF_GuestEvent_VerminLoopy
+void GuestEvent_VerminLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff08
-void func_0205ff08(void);
+#ifndef M2C_SELF_GuestEvent_StackedDeckLoopy
+void GuestEvent_StackedDeckLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff14
-void func_0205ff14(void);
+#ifndef M2C_SELF_GuestEvent_TumbleweedsLoopy
+void GuestEvent_TumbleweedsLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff20
-void func_0205ff20(void);
+#ifndef M2C_SELF_GuestEvent_FreezerRescueLoopy
+void GuestEvent_FreezerRescueLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff2c
-void func_0205ff2c(void);
+#ifndef M2C_SELF_GuestEvent_LostPhoneLoopy
+void GuestEvent_LostPhoneLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff38
-void func_0205ff38(void);
+#ifndef M2C_SELF_GuestEvent_DoublePrizesLoopy
+void GuestEvent_DoublePrizesLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff44
-void func_0205ff44(void);
+#ifndef M2C_SELF_GuestEvent_DancePartyLoopy
+void GuestEvent_DancePartyLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff50
-void func_0205ff50(void);
+#ifndef M2C_SELF_GuestEvent_SpilledBagLoopy
+void GuestEvent_SpilledBagLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff5c
-void func_0205ff5c(void);
+#ifndef M2C_SELF_GuestEvent_GhostLoopy
+void GuestEvent_GhostLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff68
-void func_0205ff68(void);
+#ifndef M2C_SELF_GuestEvent_AlienInvasionLoopy
+void GuestEvent_AlienInvasionLoopy(void);
 #endif
-#ifndef M2C_SELF_func_0205ff74
-void func_0205ff74(s32, s32);
+#ifndef M2C_SELF_GuestEvent_RampageLoopy
+void GuestEvent_RampageLoopy(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0205ffa8
-void func_0205ffa8(void);
+#ifndef M2C_SELF_GuestEvent_GuestItemTheftAngry
+void GuestEvent_GuestItemTheftAngry(void);
 #endif
-#ifndef M2C_SELF_func_0205ffb4
-void func_0205ffb4(void);
+#ifndef M2C_SELF_GuestEvent_BrokenPlumbingAngry
+void GuestEvent_BrokenPlumbingAngry(void);
 #endif
-#ifndef M2C_SELF_func_0206005c
-void func_0206005c(void);
+#ifndef M2C_SELF_GuestEvent_SwapRoomFurnitureAngry
+void GuestEvent_SwapRoomFurnitureAngry(void);
 #endif
-#ifndef M2C_SELF_func_02060068
-void func_02060068(void);
+#ifndef M2C_SELF_GuestEvent_ItemRequestAngry
+void GuestEvent_ItemRequestAngry(void);
 #endif
-#ifndef M2C_SELF_func_02060074
-void func_02060074(void);
+#ifndef M2C_SELF_GuestEvent_VerminAngry
+void GuestEvent_VerminAngry(void);
 #endif
-#ifndef M2C_SELF_func_02060084
-void func_02060084(void);
+#ifndef M2C_SELF_GuestEvent_StackedDeckAngry
+void GuestEvent_StackedDeckAngry(void);
 #endif
-#ifndef M2C_SELF_func_02060090
-void func_02060090(void);
+#ifndef M2C_SELF_GuestEvent_TumbleweedsAngry
+void GuestEvent_TumbleweedsAngry(void);
 #endif
-#ifndef M2C_SELF_func_0206009c
-void func_0206009c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerRescueAngry
+void GuestEvent_FreezerRescueAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600a8
-void func_020600a8(void);
+#ifndef M2C_SELF_GuestEvent_LostPhoneAngry
+void GuestEvent_LostPhoneAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600b4
-void func_020600b4(void);
+#ifndef M2C_SELF_GuestEvent_DoublePrizesAngry
+void GuestEvent_DoublePrizesAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600c0
-void func_020600c0(void);
+#ifndef M2C_SELF_GuestEvent_DancePartyAngry
+void GuestEvent_DancePartyAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600cc
-void func_020600cc(void);
+#ifndef M2C_SELF_GuestEvent_SpilledBagAngry
+void GuestEvent_SpilledBagAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600d8
-void func_020600d8(void);
+#ifndef M2C_SELF_GuestEvent_GhostAngry
+void GuestEvent_GhostAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600e4
-void func_020600e4(void);
+#ifndef M2C_SELF_GuestEvent_AlienInvasionAngry
+void GuestEvent_AlienInvasionAngry(void);
 #endif
-#ifndef M2C_SELF_func_020600f0
-void func_020600f0(s32, s32);
+#ifndef M2C_SELF_GuestEvent_RampageAngry
+void GuestEvent_RampageAngry(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02060124
-void func_02060124(void);
+#ifndef M2C_SELF_GuestEvent_GuestItemTheftSad
+void GuestEvent_GuestItemTheftSad(void);
 #endif
-#ifndef M2C_SELF_func_02060130
-void func_02060130(void);
+#ifndef M2C_SELF_GuestEvent_BrokenPlumbingSad
+void GuestEvent_BrokenPlumbingSad(void);
 #endif
-#ifndef M2C_SELF_func_020601d8
-void func_020601d8(void);
+#ifndef M2C_SELF_GuestEvent_SwapRoomFurnitureSad
+void GuestEvent_SwapRoomFurnitureSad(void);
 #endif
-#ifndef M2C_SELF_func_020601e4
-void func_020601e4(void);
+#ifndef M2C_SELF_GuestEvent_ItemRequestSad
+void GuestEvent_ItemRequestSad(void);
 #endif
-#ifndef M2C_SELF_func_020601f0
-void func_020601f0(void);
+#ifndef M2C_SELF_GuestEvent_VerminSad
+void GuestEvent_VerminSad(void);
 #endif
-#ifndef M2C_SELF_func_02060200
-void func_02060200(void);
+#ifndef M2C_SELF_GuestEvent_StackedDeckSad
+void GuestEvent_StackedDeckSad(void);
 #endif
-#ifndef M2C_SELF_func_0206020c
-void func_0206020c(void);
+#ifndef M2C_SELF_GuestEvent_TumbleweedsSad
+void GuestEvent_TumbleweedsSad(void);
 #endif
-#ifndef M2C_SELF_func_02060218
-void func_02060218(void);
+#ifndef M2C_SELF_GuestEvent_FreezerRescueSad
+void GuestEvent_FreezerRescueSad(void);
 #endif
-#ifndef M2C_SELF_func_02060224
-void func_02060224(void);
+#ifndef M2C_SELF_GuestEvent_LostPhoneSad
+void GuestEvent_LostPhoneSad(void);
 #endif
-#ifndef M2C_SELF_func_02060230
-void func_02060230(void);
+#ifndef M2C_SELF_GuestEvent_DoublePrizesSad
+void GuestEvent_DoublePrizesSad(void);
 #endif
-#ifndef M2C_SELF_func_0206023c
-void func_0206023c(void);
+#ifndef M2C_SELF_GuestEvent_DancePartySad
+void GuestEvent_DancePartySad(void);
 #endif
-#ifndef M2C_SELF_func_02060248
-void func_02060248(void);
+#ifndef M2C_SELF_GuestEvent_SpilledBagSad
+void GuestEvent_SpilledBagSad(void);
 #endif
-#ifndef M2C_SELF_func_02060254
-void func_02060254(void);
+#ifndef M2C_SELF_GuestEvent_GhostSad
+void GuestEvent_GhostSad(void);
 #endif
-#ifndef M2C_SELF_func_02060260
-void func_02060260(void);
+#ifndef M2C_SELF_GuestEvent_AlienInvasionSad
+void GuestEvent_AlienInvasionSad(void);
 #endif
-#ifndef M2C_SELF_func_0206026c
-void func_0206026c(s32, s32);
+#ifndef M2C_SELF_GuestEvent_RampageSad
+void GuestEvent_RampageSad(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0206057c
-void func_0206057c(void);
+#ifndef M2C_SELF_GuestEvent_BrokenPlumbingHappy
+void GuestEvent_BrokenPlumbingHappy(void);
 #endif
-#ifndef M2C_SELF_func_0206145c
-void func_0206145c(void);
+#ifndef M2C_SELF_GuestEvent_FreezerRescueHappy
+void GuestEvent_FreezerRescueHappy(void);
 #endif
-#ifndef M2C_SELF_func_02061834
-void func_02061834(s16);
+#ifndef M2C_SELF_GuestEvent_StartGhost
+void GuestEvent_StartGhost(s16);
 #endif
-#ifndef M2C_SELF_func_02061bac
-void func_02061bac(s32, s32);
+#ifndef M2C_SELF_GuestEvent_RampageHappy
+void GuestEvent_RampageHappy(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02061dec
-void func_02061dec(s32 *, s32 *);
+#ifndef M2C_SELF_Timestamp_Assign
+void Timestamp_Assign(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_02061f28
-void func_02061f28(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LeavesPayingFlirty
+void GuestEvent_LeavesPayingFlirty(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061f54
-void func_02061f54(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsSadFlirty
+void GuestEvent_TurnsSadFlirty(s32);
 #endif
-#ifndef M2C_SELF_func_02061f88
-void func_02061f88(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsAngryFlirty
+void GuestEvent_TurnsAngryFlirty(s32);
 #endif
-#ifndef M2C_SELF_func_020621c4
-void func_020621c4(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_DirtyRoomFlirty
+void GuestEvent_DirtyRoomFlirty(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062284
-void func_02062284(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_RoomFireFlirty
+void GuestEvent_RoomFireFlirty(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062348
-void func_02062348(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsSadLoopy
+void GuestEvent_TurnsSadLoopy(s32);
 #endif
-#ifndef M2C_SELF_func_0206237c
-void func_0206237c(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsAngryLoopy
+void GuestEvent_TurnsAngryLoopy(s32);
 #endif
-#ifndef M2C_SELF_func_020623b0
-void func_020623b0(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LeavesWithoutPayingLoopy
+void GuestEvent_LeavesWithoutPayingLoopy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206250c
-void func_0206250c(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_RoomFireLoopy
+void GuestEvent_RoomFireLoopy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020625c8
-void func_020625c8(void);
+#ifndef M2C_SELF_GuestEvent_EverybodyLoopyLoopy
+void GuestEvent_EverybodyLoopyLoopy(void);
 #endif
-#ifndef M2C_SELF_func_02062768
-void func_02062768(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsSadAngry
+void GuestEvent_TurnsSadAngry(s32);
 #endif
-#ifndef M2C_SELF_func_020628cc
-void func_020628cc(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LeavesWithoutPayingAngry
+void GuestEvent_LeavesWithoutPayingAngry(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020628f8
-void func_020628f8(void);
+#ifndef M2C_SELF_GuestEvent_EverybodyAngryAngry
+void GuestEvent_EverybodyAngryAngry(void);
 #endif
-#ifndef M2C_SELF_func_0206295c
-void func_0206295c(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_SneaksOutAngry
+void GuestEvent_SneaksOutAngry(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062cec
-void func_02062cec(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsInTheMoodSad
+void GuestEvent_TurnsInTheMoodSad(s32);
 #endif
-#ifndef M2C_SELF_func_02062d20
-void func_02062d20(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LostInDesertSad
+void GuestEvent_LostInDesertSad(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062d4c
-void func_02062d4c(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LeavesPayingSad
+void GuestEvent_LeavesPayingSad(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062eac
-void func_02062eac(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_RoomFireSad
+void GuestEvent_RoomFireSad(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062f70
-void func_02062f70(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsLoopySad
+void GuestEvent_TurnsLoopySad(s32);
 #endif
-#ifndef M2C_SELF_func_020630e4
-void func_020630e4(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LeavesPayingHappy
+void GuestEvent_LeavesPayingHappy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02063110
-void func_02063110(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsSadHappy
+void GuestEvent_TurnsSadHappy(s32);
 #endif
-#ifndef M2C_SELF_func_02063144
-void func_02063144(s32);
+#ifndef M2C_SELF_GuestEvent_TurnsAngryHappy
+void GuestEvent_TurnsAngryHappy(s32);
 #endif
-#ifndef M2C_SELF_func_020635e4
-void func_020635e4(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_DirtyRoomHappy
+void GuestEvent_DirtyRoomHappy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020636a4
-void func_020636a4(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_RoomFireHappy
+void GuestEvent_RoomFireHappy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206376c
-void func_0206376c(s32);
+#ifndef M2C_SELF_Fire_LoadFromSave
+void Fire_LoadFromSave(s32);
 #endif
-#ifndef M2C_SELF_func_02063794
-void func_02063794(s32);
+#ifndef M2C_SELF_Fire_WriteToSave
+void Fire_WriteToSave(s32);
 #endif
-#ifndef M2C_SELF_func_02063c68
-void func_02063c68(M2C_UNK, s32);
+#ifndef M2C_SELF_Fire_AddToRoom
+void Fire_AddToRoom(M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02063d3c
-void func_02063d3c(u8 *, s32);
+#ifndef M2C_SELF_Fire_AddFlame
+void Fire_AddFlame(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02063e88
-void func_02063e88(s32 *);
+#ifndef M2C_SELF_Fire_RemoveFlame
+void Fire_RemoveFlame(s32 *);
 #endif
-#ifndef M2C_SELF_func_02063ea8
-u8 func_02063ea8(s32, s32);
+#ifndef M2C_SELF_Fire_GetCount
+u8 Fire_GetCount(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02064180
-void func_02064180(u8 *);
+#ifndef M2C_SELF_State_MarkPauseTime
+void State_MarkPauseTime(u8 *);
 #endif
-#ifndef M2C_SELF_func_020643dc
-void func_020643dc(s32);
+#ifndef M2C_SELF_State_RequestClock
+void State_RequestClock(s32);
 #endif
-#ifndef M2C_SELF_func_0206462c
-void func_0206462c(s32, s32);
+#ifndef M2C_SELF_State_IsRoomBuilt
+void State_IsRoomBuilt(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02064644
-s32 func_02064644(s32, s32);
+#ifndef M2C_SELF_State_GetFlag
+s32 State_GetFlag(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0206466c
-void func_0206466c(s32, s32, s32);
+#ifndef M2C_SELF_State_SetFlag
+void State_SetFlag(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020654dc
-void func_020654dc(u8 *, u8 *);
+#ifndef M2C_SELF_State_SetPlayerLook
+void State_SetPlayerLook(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02065538
-void func_02065538(s32);
+#ifndef M2C_SELF_State_StartUp
+void State_StartUp(s32);
 #endif
-#ifndef M2C_SELF_func_02066258
-s32 func_02066258(void);
+#ifndef M2C_SELF_CToolVacuum_CanUse
+s32 CToolVacuum_CanUse(void);
 #endif
-#ifndef M2C_SELF_func_02066260
-void func_02066260(void);
+#ifndef M2C_SELF_CToolWatergun_Use
+void CToolWatergun_Use(void);
 #endif
-#ifndef M2C_SELF_func_020662b8
-s32 func_020662b8(void);
+#ifndef M2C_SELF_CToolWatergun_CanUse
+s32 CToolWatergun_CanUse(void);
 #endif
-#ifndef M2C_SELF_func_02066728
-s32 func_02066728(u8 *);
+#ifndef M2C_SELF_GPMenu_IsToolOwned
+s32 GPMenu_IsToolOwned(u8 *);
 #endif
-#ifndef M2C_SELF_func_0206675c
-void *func_0206675c(void *);
+#ifndef M2C_SELF_GPMenu_CCore_DeletingDtor
+void *GPMenu_CCore_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020667a4
-void *func_020667a4(void *);
+#ifndef M2C_SELF_GPMenu_CCore_Dtor
+void *GPMenu_CCore_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020668cc
-void func_020668cc(void *);
+#ifndef M2C_SELF_GPMenu_CCore_Resume
+void GPMenu_CCore_Resume(void *);
 #endif
-#ifndef M2C_SELF_func_02066a44
-void func_02066a44(u8 *);
+#ifndef M2C_SELF_GPMenu_CCore_Pause
+void GPMenu_CCore_Pause(u8 *);
 #endif
-#ifndef M2C_SELF_func_02067104
-void func_02067104(s32 *, s32 *);
+#ifndef M2C_SELF_Fx_Negate
+void Fx_Negate(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_02067164
-void func_02067164(s32 *, s32);
+#ifndef M2C_SELF_Fx_SetRaw
+void Fx_SetRaw(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_02067980
-void func_02067980(void *);
+#ifndef M2C_SELF_GPMenu_CCore_RemoveTarget
+void GPMenu_CCore_RemoveTarget(void *);
 #endif
-#ifndef M2C_SELF_func_02067990
-void func_02067990(void *);
+#ifndef M2C_SELF_GPMenu_CCore_RefreshPockets
+void GPMenu_CCore_RefreshPockets(void *);
 #endif
-#ifndef M2C_SELF_func_020679c0
-void func_020679c0(void *);
+#ifndef M2C_SELF_GPMenu_CCore_TriggerFirstAction
+void GPMenu_CCore_TriggerFirstAction(void *);
 #endif
-#ifndef M2C_SELF_func_02067cb0
-M2C_UNK **func_02067cb0(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_IGPTab_DeletingDtor
+M2C_UNK **GPMenu_IGPTab_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068274
-s32 func_02068274(void *);
+#ifndef M2C_SELF_GPMenu_IsSpriteVisible
+s32 GPMenu_IsSpriteVisible(void *);
 #endif
-#ifndef M2C_SELF_func_0206828c
-int func_0206828c(int *, int);
+#ifndef M2C_SELF_GPMenu_TestFlagBit
+int GPMenu_TestFlagBit(int *, int);
 #endif
-#ifndef M2C_SELF_func_020682b0
-void func_020682b0(void *, s32);
+#ifndef M2C_SELF_GPMenu_ClearSpriteFlags
+void GPMenu_ClearSpriteFlags(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020682c4
-void func_020682c4(void *, s32);
+#ifndef M2C_SELF_GPMenu_SetSpriteFlags
+void GPMenu_SetSpriteFlags(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020682d4
-u8 func_020682d4(void *);
+#ifndef M2C_SELF_GPMenu_HasCellPhone
+u8 GPMenu_HasCellPhone(void *);
 #endif
-#ifndef M2C_SELF_func_020682dc
-u8 func_020682dc(u8 *);
+#ifndef M2C_SELF_GPMenu_GetPhoneByte0
+u8 GPMenu_GetPhoneByte0(u8 *);
 #endif
-#ifndef M2C_SELF_func_020682e4
-u8 func_020682e4(void *);
+#ifndef M2C_SELF_GPMenu_HasPendingCall
+u8 GPMenu_HasPendingCall(void *);
 #endif
-#ifndef M2C_SELF_func_02068e14
-M2C_UNK **func_02068e14(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTab_Dtor
+M2C_UNK **GPMenu_CTab_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068e38
-M2C_UNK **func_02068e38(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTab_DeletingDtor
+M2C_UNK **GPMenu_CTab_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068e64
-M2C_UNK **func_02068e64(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CCellPhoneButton_Dtor
+M2C_UNK **GPMenu_CCellPhoneButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068e88
-M2C_UNK **func_02068e88(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CCellPhoneButton_DeletingDtor
+M2C_UNK **GPMenu_CCellPhoneButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068eb4
-M2C_UNK **func_02068eb4(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CRatarangButton_Dtor
+M2C_UNK **GPMenu_CRatarangButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068ed8
-M2C_UNK **func_02068ed8(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CRatarangButton_DeletingDtor
+M2C_UNK **GPMenu_CRatarangButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068f04
-void func_02068f04(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_IGPTab_Dtor
+void GPMenu_IGPTab_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02068f14
-void func_02068f14(void *);
+#ifndef M2C_SELF_GPMenu_CTab_OnClick
+void GPMenu_CTab_OnClick(void *);
 #endif
-#ifndef M2C_SELF_func_02068f4c
-void func_02068f4c(u8 *);
+#ifndef M2C_SELF_GPMenu_CCellPhoneButton_OnTouchStart
+void GPMenu_CCellPhoneButton_OnTouchStart(u8 *);
 #endif
-#ifndef M2C_SELF_func_0206906c
-void func_0206906c(u8 *);
+#ifndef M2C_SELF_GPMenu_CRatarangButton_OnTouchStart
+void GPMenu_CRatarangButton_OnTouchStart(u8 *);
 #endif
-#ifndef M2C_SELF_func_02069168
-M2C_UNK **func_02069168(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabInteract_Dtor
+M2C_UNK **GPMenu_CTabInteract_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020691a4
-M2C_UNK **func_020691a4(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabInteract_DeletingDtor
+M2C_UNK **GPMenu_CTabInteract_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206a448
-void func_0206a448(void *);
+#ifndef M2C_SELF_GPMenu_CTabInteract_DrawTargetName
+void GPMenu_CTabInteract_DrawTargetName(void *);
 #endif
-#ifndef M2C_SELF_func_0206ac5c
-void func_0206ac5c(void *);
+#ifndef M2C_SELF_GPMenu_CInteractSelector_OnClick
+void GPMenu_CInteractSelector_OnClick(void *);
 #endif
-#ifndef M2C_SELF_func_0206ad60
-void func_0206ad60(void *);
+#ifndef M2C_SELF_GPMenu_CInteractSelector_OnTouchEnd
+void GPMenu_CInteractSelector_OnTouchEnd(void *);
 #endif
-#ifndef M2C_SELF_func_0206ae6c
-void func_0206ae6c(void *, s32);
+#ifndef M2C_SELF_GPMenu_CTabInteract_RemoveTarget
+void GPMenu_CTabInteract_RemoveTarget(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0206af80
-void func_0206af80(void *);
+#ifndef M2C_SELF_GPMenu_CTabInteract_TriggerFirstAction
+void GPMenu_CTabInteract_TriggerFirstAction(void *);
 #endif
-#ifndef M2C_SELF_func_0206b368
-void func_0206b368(void *);
+#ifndef M2C_SELF_GPMenu_CTabInteract_Update
+void GPMenu_CTabInteract_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0206b684
-M2C_UNK **func_0206b684(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CInteractSelector_DeletingDtor
+M2C_UNK **GPMenu_CInteractSelector_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206bb88
-M2C_UNK **func_0206bb88(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CInteractSelector_Dtor
+M2C_UNK **GPMenu_CInteractSelector_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206bbac
-void *func_0206bbac(u8 *);
+#ifndef M2C_SELF_GPMenu_CTargetSelector_Dtor
+void *GPMenu_CTargetSelector_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0206bdb0
-void *func_0206bdb0(u8 *);
+#ifndef M2C_SELF_GPMenu_CTargetSelector_DeletingDtor
+void *GPMenu_CTargetSelector_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_0206be10
-void func_0206be10(void *);
+#ifndef M2C_SELF_GPMenu_CInteractSelector_OnTouchStart
+void GPMenu_CInteractSelector_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0206bf98
-void func_0206bf98(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabPockets_Dtor
+void GPMenu_CTabPockets_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206bfb4
-M2C_UNK **func_0206bfb4(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabPockets_DeletingDtor
+M2C_UNK **GPMenu_CTabPockets_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206bfe4
-M2C_UNK **func_0206bfe4(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CPocketButton_Dtor
+M2C_UNK **GPMenu_CPocketButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206c008
-M2C_UNK **func_0206c008(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CActionButton_Dtor
+M2C_UNK **GPMenu_CActionButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206c02c
-M2C_UNK **func_0206c02c(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CActionButton_DeletingDtor
+M2C_UNK **GPMenu_CActionButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206c058
-M2C_UNK **func_0206c058(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CToolButton_Dtor
+M2C_UNK **GPMenu_CToolButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206c07c
-M2C_UNK **func_0206c07c(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CPocketButton_DeletingDtor
+M2C_UNK **GPMenu_CPocketButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206c0a8
-M2C_UNK **func_0206c0a8(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CToolButton_DeletingDtor
+M2C_UNK **GPMenu_CToolButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206c1f0
-void func_0206c1f0(void *);
+#ifndef M2C_SELF_GPMenu_CToolButton_OnTouchEnd
+void GPMenu_CToolButton_OnTouchEnd(void *);
 #endif
-#ifndef M2C_SELF_func_0206c2bc
-void func_0206c2bc(void *);
+#ifndef M2C_SELF_GPMenu_CToolButton_OnTouchStart
+void GPMenu_CToolButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0206c324
-void func_0206c324(void *);
+#ifndef M2C_SELF_GPMenu_CPocketButton_OnTouchEnd
+void GPMenu_CPocketButton_OnTouchEnd(void *);
 #endif
-#ifndef M2C_SELF_func_0206c358
-void func_0206c358(void *);
+#ifndef M2C_SELF_GPMenu_CPocketButton_OnTouchMove
+void GPMenu_CPocketButton_OnTouchMove(void *);
 #endif
-#ifndef M2C_SELF_func_0206c5bc
-void func_0206c5bc(void *);
+#ifndef M2C_SELF_GPMenu_CTabPockets_Refresh
+void GPMenu_CTabPockets_Refresh(void *);
 #endif
-#ifndef M2C_SELF_func_0206c7a4
-void func_0206c7a4(u8 *, s32);
+#ifndef M2C_SELF_GPMenu_CTabPockets_SelectCountable
+void GPMenu_CTabPockets_SelectCountable(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0206d8bc
-void func_0206d8bc(void *);
+#ifndef M2C_SELF_GPMenu_CTabPockets_Update
+void GPMenu_CTabPockets_Update(void *);
 #endif
-#ifndef M2C_SELF_func_0206e2c8
-s32 func_0206e2c8(void *);
+#ifndef M2C_SELF_GPMenu_CActionButton_GetImageIndex
+s32 GPMenu_CActionButton_GetImageIndex(void *);
 #endif
-#ifndef M2C_SELF_func_0206e2d8
-void func_0206e2d8(s32 *, s32 *);
+#ifndef M2C_SELF_Vec2_Copy
+void Vec2_Copy(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0206e2fc
-u16 func_0206e2fc(void *);
+#ifndef M2C_SELF_GPMenu_GetButtonIndex
+u16 GPMenu_GetButtonIndex(void *);
 #endif
-#ifndef M2C_SELF_func_0206e304
-void func_0206e304(void *, s32);
+#ifndef M2C_SELF_GPMenu_SetSpriteVisible
+void GPMenu_SetSpriteVisible(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0206e328
-void func_0206e328(void *);
+#ifndef M2C_SELF_GPMenu_CTabPockets_OnShow
+void GPMenu_CTabPockets_OnShow(void *);
 #endif
-#ifndef M2C_SELF_func_0206e3d0
-M2C_UNK **func_0206e3d0(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CCountableButton_Dtor
+M2C_UNK **GPMenu_CCountableButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206e3f4
-M2C_UNK **func_0206e3f4(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CCountableButton_DeletingDtor
+M2C_UNK **GPMenu_CCountableButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206e420
-void func_0206e420(void *);
+#ifndef M2C_SELF_GPMenu_CCountableButton_OnTouchStart
+void GPMenu_CCountableButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0206e448
-void func_0206e448(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabGoals_Dtor
+void GPMenu_CTabGoals_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206e464
-M2C_UNK **func_0206e464(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabGoals_DeletingDtor
+M2C_UNK **GPMenu_CTabGoals_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206e494
-M2C_UNK **func_0206e494(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CArrowButton_Dtor
+M2C_UNK **GPMenu_CArrowButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206e4b8
-M2C_UNK **func_0206e4b8(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CArrowButton_DeletingDtor
+M2C_UNK **GPMenu_CArrowButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206e4e4
-void func_0206e4e4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CArrowButton_OnTouchEnd
+void GPMenu_CArrowButton_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206e584
-void func_0206e584(void *);
+#ifndef M2C_SELF_GPMenu_CArrowButton_OnTouchStart
+void GPMenu_CArrowButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0206f0f0
-void func_0206f0f0(void *);
+#ifndef M2C_SELF_GPMenu_CTabGoals_CreateHotelScore
+void GPMenu_CTabGoals_CreateHotelScore(void *);
 #endif
-#ifndef M2C_SELF_func_0206f200
-void func_0206f200(s32, s32);
+#ifndef M2C_SELF_GPMenu_CTabGoals_SelectAtY
+void GPMenu_CTabGoals_SelectAtY(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0206f24c
-void func_0206f24c(void *, s32);
+#ifndef M2C_SELF_GPMenu_CTabGoals_MoveSelection
+void GPMenu_CTabGoals_MoveSelection(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0206fa7c
-void func_0206fa7c(void *, s32 *, s32 *);
+#ifndef M2C_SELF_Vec2_SetFromFx
+void Vec2_SetFromFx(void *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0206fa98
-M2C_UNK **func_0206fa98(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CListButton_Dtor
+M2C_UNK **GPMenu_CListButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206fabc
-M2C_UNK **func_0206fabc(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CListButton_DeletingDtor
+M2C_UNK **GPMenu_CListButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206fae8
-void func_0206fae8(void **);
+#ifndef M2C_SELF_GPMenu_CListButton_OnTouchStart
+void GPMenu_CListButton_OnTouchStart(void **);
 #endif
-#ifndef M2C_SELF_func_0206fb5c
-void func_0206fb5c(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabRelations_Dtor
+void GPMenu_CTabRelations_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206fb78
-M2C_UNK **func_0206fb78(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabRelations_DeletingDtor
+M2C_UNK **GPMenu_CTabRelations_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206fba8
-M2C_UNK **func_0206fba8(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CButtonArrow_Dtor
+M2C_UNK **GPMenu_CButtonArrow_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206fbcc
-M2C_UNK **func_0206fbcc(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CButtonArrow_DeletingDtor
+M2C_UNK **GPMenu_CButtonArrow_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0206fbf8
-void func_0206fbf8(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CButtonArrow_OnTouchEnd
+void GPMenu_CButtonArrow_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020701f0
-void func_020701f0(void *);
+#ifndef M2C_SELF_GPMenu_CTabRelations_Close
+void GPMenu_CTabRelations_Close(void *);
 #endif
-#ifndef M2C_SELF_func_020702bc
-M2C_UNK **func_020702bc(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CNPCButton_DeletingDtor
+M2C_UNK **GPMenu_CNPCButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020708e8
-M2C_UNK **func_020708e8(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CNPCButton_Dtor
+M2C_UNK **GPMenu_CNPCButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0207090c
-void func_0207090c(s32);
+#ifndef M2C_SELF_GPMenu_CNPCButton_OnTouchStart
+void GPMenu_CNPCButton_OnTouchStart(s32);
 #endif
-#ifndef M2C_SELF_func_02070968
-void func_02070968(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabOptions_Dtor
+void GPMenu_CTabOptions_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02070984
-M2C_UNK **func_02070984(M2C_UNK **);
+#ifndef M2C_SELF_GPMenu_CTabOptions_DeletingDtor
+M2C_UNK **GPMenu_CTabOptions_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020709b4
-void *func_020709b4(void *);
+#ifndef M2C_SELF_GPMenu_CSoundSlider_Dtor
+void *GPMenu_CSoundSlider_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020709f4
-void *func_020709f4(void *);
+#ifndef M2C_SELF_GPMenu_CSoundSlider_DeletingDtor
+void *GPMenu_CSoundSlider_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02070b54
-void func_02070b54(void *);
+#ifndef M2C_SELF_GPMenu_CSoundSlider_OnTouchStart
+void GPMenu_CSoundSlider_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_02070bac
-void func_02070bac(u8 *);
+#ifndef M2C_SELF_GPMenu_CSoundSlider_Update
+void GPMenu_CSoundSlider_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02070be8
-void func_02070be8(void *, u8);
+#ifndef M2C_SELF_GPMenu_CSoundSlider_SetPressed
+void GPMenu_CSoundSlider_SetPressed(void *, u8);
 #endif
-#ifndef M2C_SELF_func_02070c44
-void func_02070c44(u8 *);
+#ifndef M2C_SELF_GPMenu_CTabOptions_Update
+void GPMenu_CTabOptions_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02070dcc
-void func_02070dcc(void *);
+#ifndef M2C_SELF_GPMenu_CTabOptions_Close
+void GPMenu_CTabOptions_Close(void *);
 #endif
-#ifndef M2C_SELF_func_020714ac
-M2C_UNK **func_020714ac(M2C_UNK **);
+#ifndef M2C_SELF_IHBlankEffect_Dtor
+M2C_UNK **IHBlankEffect_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020714d0
-M2C_UNK **func_020714d0(M2C_UNK **);
+#ifndef M2C_SELF_IHBlankEffect_DeletingDtor
+M2C_UNK **IHBlankEffect_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020714fc
-void func_020714fc(s32);
+#ifndef M2C_SELF_CHBlankHeatWave_OnHBlank
+void CHBlankHeatWave_OnHBlank(s32);
 #endif
-#ifndef M2C_SELF_func_02071520
-void func_02071520(void *);
+#ifndef M2C_SELF_CHBlankHeatWave_OnVBlank
+void CHBlankHeatWave_OnVBlank(void *);
 #endif
-#ifndef M2C_SELF_func_020715f4
-void **func_020715f4(void **);
+#ifndef M2C_SELF_CHBlankHeatWave_DeletingDtor
+void **CHBlankHeatWave_DeletingDtor(void **);
 #endif
-#ifndef M2C_SELF_func_020716a4
-void **func_020716a4(void **);
+#ifndef M2C_SELF_CHBlankHeatWave_Dtor
+void **CHBlankHeatWave_Dtor(void **);
 #endif
-#ifndef M2C_SELF_func_0207174c
-void *func_0207174c(void *);
+#ifndef M2C_SELF_CHBlankHeatWave_Ctor
+void *CHBlankHeatWave_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020718a8
-void func_020718a8(void);
+#ifndef M2C_SELF_HBlank_ClearHandler
+void HBlank_ClearHandler(void);
 #endif
-#ifndef M2C_SELF_func_02071914
-void func_02071914(s32);
+#ifndef M2C_SELF_HBlank_SetHandler
+void HBlank_SetHandler(s32);
 #endif
-#ifndef M2C_SELF_func_02071984
-void func_02071984(u8 *);
+#ifndef M2C_SELF_CNPCMoodMeter_Update
+void CNPCMoodMeter_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_02071d94
-M2C_UNK **func_02071d94(M2C_UNK **);
+#ifndef M2C_SELF_CNPCMoodMeter_BaseDtor
+M2C_UNK **CNPCMoodMeter_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02071ddc
-void func_02071ddc(void *);
+#ifndef M2C_SELF_CNPCMoodMeter_Ctor
+void CNPCMoodMeter_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0207202c
-void func_0207202c(void *);
+#ifndef M2C_SELF_CHudDisplay_HideNotification
+void CHudDisplay_HideNotification(void *);
 #endif
-#ifndef M2C_SELF_func_02072484
-M2C_UNK **func_02072484(M2C_UNK **);
+#ifndef M2C_SELF_CHudDisplay_BaseDtor
+M2C_UNK **CHudDisplay_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020724cc
-void func_020724cc(void *);
+#ifndef M2C_SELF_CHudDisplay_Ctor
+void CHudDisplay_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02072da4
-u16 func_02072da4(s32, s32);
+#ifndef M2C_SELF_Hotel_GetObjectOfMonth
+u16 Hotel_GetObjectOfMonth(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02072db4
-void func_02072db4(s32);
+#ifndef M2C_SELF_Hotel_ReadSave
+void Hotel_ReadSave(s32);
 #endif
-#ifndef M2C_SELF_func_02072ed0
-void func_02072ed0(s32);
+#ifndef M2C_SELF_Hotel_WriteSave
+void Hotel_WriteSave(s32);
 #endif
-#ifndef M2C_SELF_func_020730b4
-s32 func_020730b4(void *);
+#ifndef M2C_SELF_Hotel_IsStatueOfferingActive
+s32 Hotel_IsStatueOfferingActive(void *);
 #endif
-#ifndef M2C_SELF_func_02073334
-void func_02073334(void *);
+#ifndef M2C_SELF_Hotel_StartStatueOffering
+void Hotel_StartStatueOffering(void *);
 #endif
-#ifndef M2C_SELF_func_02073364
-void func_02073364(void *);
+#ifndef M2C_SELF_Hotel_StartFurnace
+void Hotel_StartFurnace(void *);
 #endif
-#ifndef M2C_SELF_func_020733bc
-s32 func_020733bc(void *);
+#ifndef M2C_SELF_Hotel_IsBigfootUpsetRecent
+s32 Hotel_IsBigfootUpsetRecent(void *);
 #endif
-#ifndef M2C_SELF_func_02073444
-void func_02073444(void *, u8, s8);
+#ifndef M2C_SELF_Hotel_SetBuiltTrigger
+void Hotel_SetBuiltTrigger(void *, u8, s8);
 #endif
-#ifndef M2C_SELF_func_0207355c
-s32 func_0207355c(s32, s32);
+#ifndef M2C_SELF_Hotel_IsRoomBuilt
+s32 Hotel_IsRoomBuilt(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02073580
-void func_02073580(s32, s32, s32);
+#ifndef M2C_SELF_Hotel_SetRoomUnlocked
+void Hotel_SetRoomUnlocked(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020735a8
-s32 func_020735a8(s32, s32);
+#ifndef M2C_SELF_Hotel_IsRoomUnlocked
+s32 Hotel_IsRoomUnlocked(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02073674
-s32 func_02073674(void *);
+#ifndef M2C_SELF_Hotel_HasTrashInRoom
+s32 Hotel_HasTrashInRoom(void *);
 #endif
-#ifndef M2C_SELF_func_02073c24
-void func_02073c24(void *, s32);
+#ifndef M2C_SELF_Hotel_RemoveObjectFromCurrentRoom
+void Hotel_RemoveObjectFromCurrentRoom(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02073f6c
-void *func_02073f6c(s32);
+#ifndef M2C_SELF_Hotel_GetRoomInfo
+void *Hotel_GetRoomInfo(s32);
 #endif
-#ifndef M2C_SELF_func_02073f7c
-s32 func_02073f7c(s32);
+#ifndef M2C_SELF_Hotel_GetGuestRoomId
+s32 Hotel_GetGuestRoomId(s32);
 #endif
-#ifndef M2C_SELF_func_02073f8c
-s32 func_02073f8c(s32);
+#ifndef M2C_SELF_Hotel_FindGuestRoom
+s32 Hotel_FindGuestRoom(s32);
 #endif
-#ifndef M2C_SELF_func_02073fbc
-void func_02073fbc(M2C_UNK);
+#ifndef M2C_SELF_Ick_ReadSave
+void Ick_ReadSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02073fcc
-void func_02073fcc(M2C_UNK);
+#ifndef M2C_SELF_Ick_WriteSave
+void Ick_WriteSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074344
-void func_02074344(u8 *);
+#ifndef M2C_SELF_Ick_ClearAll
+void Ick_ClearAll(u8 *);
 #endif
-#ifndef M2C_SELF_func_02074368
-u16 func_02074368(s32);
+#ifndef M2C_SELF_Ick_Count
+u16 Ick_Count(s32);
 #endif
-#ifndef M2C_SELF_func_020745a0
-void func_020745a0(u8 *);
+#ifndef M2C_SELF_Ick_Init
+void Ick_Init(u8 *);
 #endif
-#ifndef M2C_SELF_func_02074684
-void func_02074684(s32);
+#ifndef M2C_SELF_Money_ReadSave
+void Money_ReadSave(s32);
 #endif
-#ifndef M2C_SELF_func_020746ac
-void func_020746ac(s32);
+#ifndef M2C_SELF_Money_WriteSave
+void Money_WriteSave(s32);
 #endif
-#ifndef M2C_SELF_func_020746d4
-void func_020746d4(M2C_UNK);
+#ifndef M2C_SELF_Sanity_ReadSave
+void Sanity_ReadSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020746e4
-void func_020746e4(M2C_UNK);
+#ifndef M2C_SELF_Sanity_WriteSave
+void Sanity_WriteSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020746f4
-void func_020746f4(u8 *);
+#ifndef M2C_SELF_Sanity_StartCollapse
+void Sanity_StartCollapse(u8 *);
 #endif
-#ifndef M2C_SELF_func_020751ac
-void func_020751ac(M2C_UNK **);
+#ifndef M2C_SELF_CInteractObjectMenu_Dtor
+void CInteractObjectMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020751c8
-M2C_UNK **func_020751c8(M2C_UNK **);
+#ifndef M2C_SELF_CInteractObjectMenu_DeletingDtor
+M2C_UNK **CInteractObjectMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020751f8
-void func_020751f8(void *);
+#ifndef M2C_SELF_CInteractObjectMenu_DrawOptions
+void CInteractObjectMenu_DrawOptions(void *);
 #endif
-#ifndef M2C_SELF_func_02075364
-void func_02075364(void);
+#ifndef M2C_SELF_CInteractObjectMenu_Stop
+void CInteractObjectMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_02075638
-void func_02075638(void *);
+#ifndef M2C_SELF_CInteractObjectMenu_Start
+void CInteractObjectMenu_Start(void *);
 #endif
-#ifndef M2C_SELF_func_02075b0c
-void func_02075b0c(M2C_UNK);
+#ifndef M2C_SELF_Bills_ReadSave
+void Bills_ReadSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02075b1c
-void func_02075b1c(M2C_UNK);
+#ifndef M2C_SELF_Bills_WriteSave
+void Bills_WriteSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02075b2c
-void func_02075b2c(void *);
+#ifndef M2C_SELF_Bills_MarkPaid
+void Bills_MarkPaid(void *);
 #endif
-#ifndef M2C_SELF_func_02075d2c
-void func_02075d2c(void *);
+#ifndef M2C_SELF_Bills_Init
+void Bills_Init(void *);
 #endif
-#ifndef M2C_SELF_func_02075d7c
-M2C_UNK **func_02075d7c(M2C_UNK **);
+#ifndef M2C_SELF_CMap_Dtor
+M2C_UNK **CMap_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02075db0
-M2C_UNK **func_02075db0(M2C_UNK **);
+#ifndef M2C_SELF_CMap_DeletingDtor
+M2C_UNK **CMap_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020775f4
-void func_020775f4(M2C_UNK);
+#ifndef M2C_SELF_Goal_ReadSave
+void Goal_ReadSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077604
-void func_02077604(M2C_UNK);
+#ifndef M2C_SELF_Goal_WriteSave
+void Goal_WriteSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077614
-s32 func_02077614(u8 *);
+#ifndef M2C_SELF_Goal_GetPenthouseOccupantNpc
+s32 Goal_GetPenthouseOccupantNpc(u8 *);
 #endif
-#ifndef M2C_SELF_func_02077668
-s32 func_02077668(s32, s32);
+#ifndef M2C_SELF_Goal_GetTextId
+s32 Goal_GetTextId(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02077a2c
-s32 func_02077a2c(s32, s32);
+#ifndef M2C_SELF_Goal_IsCompleted
+s32 Goal_IsCompleted(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02077a48
-s32 func_02077a48(s32, s32);
+#ifndef M2C_SELF_Goal_IsUnlocked
+s32 Goal_IsUnlocked(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02077a64
-void func_02077a64(void *);
+#ifndef M2C_SELF_Goal_Reset
+void Goal_Reset(void *);
 #endif
-#ifndef M2C_SELF_func_02077a94
-void func_02077a94(void *);
+#ifndef M2C_SELF_Goal_Ctor
+void Goal_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02077c88
-s32 func_02077c88(s32);
+#ifndef M2C_SELF_Room_GetBasePrice
+s32 Room_GetBasePrice(s32);
 #endif
-#ifndef M2C_SELF_func_02077db4
-s32 func_02077db4(s32, s32);
+#ifndef M2C_SELF_Npc_FindGuestRoom
+s32 Npc_FindGuestRoom(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02077e08
-s32 func_02077e08(s32, s32);
+#ifndef M2C_SELF_Npc_IsHotelGuest
+s32 Npc_IsHotelGuest(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02077f9c
-void func_02077f9c(void *, s32);
+#ifndef M2C_SELF_Npc_SetNextArrival
+void Npc_SetNextArrival(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02078570
-void func_02078570(u8 *);
+#ifndef M2C_SELF_Npc_WriteSave
+void Npc_WriteSave(u8 *);
 #endif
-#ifndef M2C_SELF_func_02078698
-void func_02078698(void *);
+#ifndef M2C_SELF_Npc_ReadSave
+void Npc_ReadSave(void *);
 #endif
-#ifndef M2C_SELF_func_02079d58
-void func_02079d58(u8 *, u8 *);
+#ifndef M2C_SELF_Npc_AddQuest
+void Npc_AddQuest(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_0207cc64
-void func_0207cc64(u8 *, s32);
+#ifndef M2C_SELF_Npc_CountGoonDefeated
+void Npc_CountGoonDefeated(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0207d100
-void func_0207d100(s32);
+#ifndef M2C_SELF_Npc_CountAlienDefeated
+void Npc_CountAlienDefeated(s32);
 #endif
-#ifndef M2C_SELF_func_0207d194
-void func_0207d194(u8 *, s32);
+#ifndef M2C_SELF_Npc_CheckStolenItemFound
+void Npc_CheckStolenItemFound(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0207fa54
-u8 func_0207fa54(s32, s32);
+#ifndef M2C_SELF_Room_IsPublic
+u8 Room_IsPublic(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02081f00
-void *func_02081f00(u8 *, u32, s32);
+#ifndef M2C_SELF_Npc_FindQuest
+void *Npc_FindQuest(u8 *, u32, s32);
 #endif
-#ifndef M2C_SELF_func_02081f88
-s32 func_02081f88(s32, s32, s32);
+#ifndef M2C_SELF_Npc_HasQuest
+s32 Npc_HasQuest(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02082158
-void func_02082158(s32, s32, s32);
+#ifndef M2C_SELF_Npc_CompleteQuestById
+void Npc_CompleteQuestById(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208220c
-void func_0208220c(s32);
+#ifndef M2C_SELF_Room_GetRandomSpawnPoint
+void Room_GetRandomSpawnPoint(s32);
 #endif
-#ifndef M2C_SELF_func_020825b0
-void *func_020825b0(void *);
+#ifndef M2C_SELF_Npc_TableCtor
+void *Npc_TableCtor(void *);
 #endif
-#ifndef M2C_SELF_func_020826e4
-void func_020826e4(s32 *, void *);
+#ifndef M2C_SELF_Npc_GetStayEndTime
+void Npc_GetStayEndTime(s32 *, void *);
 #endif
-#ifndef M2C_SELF_func_02082810
-void func_02082810(void *);
+#ifndef M2C_SELF_Npc_GetName
+void Npc_GetName(void *);
 #endif
-#ifndef M2C_SELF_func_0208282c
-void func_0208282c(u8 *, s32);
+#ifndef M2C_SELF_Npc_AddFriendship
+void Npc_AddFriendship(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020828ac
-void func_020828ac(void *, u8, s32);
+#ifndef M2C_SELF_Npc_SetMood
+void Npc_SetMood(void *, u8, s32);
 #endif
-#ifndef M2C_SELF_func_02082924
-s32 func_02082924(u8 *, s32, u16 *, u8 *);
+#ifndef M2C_SELF_Npc_GetGiftRequest
+s32 Npc_GetGiftRequest(u8 *, s32, u16 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02082a3c
-s32 func_02082a3c(u8 *, s32, s32 *, u8 *);
+#ifndef M2C_SELF_Npc_GetActionRequest
+s32 Npc_GetActionRequest(u8 *, s32, s32 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02082a94
-void func_02082a94(u8 *, s32, s32, s32);
+#ifndef M2C_SELF_Npc_SetActionRequest
+void Npc_SetActionRequest(u8 *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02082c60
-void func_02082c60(s32);
+#ifndef M2C_SELF_Npc_ReadConversationSave
+void Npc_ReadConversationSave(s32);
 #endif
-#ifndef M2C_SELF_func_02082c90
-void func_02082c90(s32);
+#ifndef M2C_SELF_Npc_WriteConversationSave
+void Npc_WriteConversationSave(s32);
 #endif
-#ifndef M2C_SELF_func_02082cc0
-void func_02082cc0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_ClearConversation
+void Npc_ClearConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082f5c
-s32 func_02082f5c(s32);
+#ifndef M2C_SELF_Npc_ConversationTableCtor
+s32 Npc_ConversationTableCtor(s32);
 #endif
-#ifndef M2C_SELF_func_02082f74
-void func_02082f74(void **, u32 *);
+#ifndef M2C_SELF_Particle_CreateProjectileEffect
+void Particle_CreateProjectileEffect(void **, u32 *);
 #endif
-#ifndef M2C_SELF_func_02083178
-void func_02083178(void);
+#ifndef M2C_SELF_Particle_UpdateProjectileEffect
+void Particle_UpdateProjectileEffect(void);
 #endif
-#ifndef M2C_SELF_func_02083184
-void func_02083184(void);
+#ifndef M2C_SELF_Particle_UpdateDualRisingEffect
+void Particle_UpdateDualRisingEffect(void);
 #endif
-#ifndef M2C_SELF_func_02083190
-void func_02083190(void *);
+#ifndef M2C_SELF_Particle_UpdateFlameEffect
+void Particle_UpdateFlameEffect(void *);
 #endif
-#ifndef M2C_SELF_func_020831b4
-void func_020831b4(void);
+#ifndef M2C_SELF_Particle_UpdateFallingEffect
+void Particle_UpdateFallingEffect(void);
 #endif
-#ifndef M2C_SELF_func_02083348
-u32 func_02083348(s32 *, s32);
+#ifndef M2C_SELF_Particle_FindEffect
+u32 Particle_FindEffect(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_02083380
-void func_02083380(s32);
+#ifndef M2C_SELF_Particle_EffectsCtor
+void Particle_EffectsCtor(s32);
 #endif
-#ifndef M2C_SELF_func_02083498
-void func_02083498(s32);
+#ifndef M2C_SELF_Player_ResetName
+void Player_ResetName(s32);
 #endif
-#ifndef M2C_SELF_func_020835f0
-void func_020835f0(u8 *, u8 *);
+#ifndef M2C_SELF_Player_SavePosition
+void Player_SavePosition(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02083634
-void func_02083634(s32, s32);
+#ifndef M2C_SELF_Player_AddSkillPoint
+void Player_AddSkillPoint(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208365c
-void func_0208365c(s32);
+#ifndef M2C_SELF_Player_ReadSave
+void Player_ReadSave(s32);
 #endif
-#ifndef M2C_SELF_func_0208376c
-void func_0208376c(s32);
+#ifndef M2C_SELF_Player_WriteSave
+void Player_WriteSave(s32);
 #endif
-#ifndef M2C_SELF_func_02083afc
-void func_02083afc(void *);
+#ifndef M2C_SELF_Player_StartPlateCooldown
+void Player_StartPlateCooldown(void *);
 #endif
-#ifndef M2C_SELF_func_02083b20
-s32 func_02083b20(void *);
+#ifndef M2C_SELF_Player_IsPlateReady
+s32 Player_IsPlateReady(void *);
 #endif
-#ifndef M2C_SELF_func_02083b4c
-s32 func_02083b4c(void);
+#ifndef M2C_SELF_Player_GetRoomPlateIndex
+s32 Player_GetRoomPlateIndex(void);
 #endif
-#ifndef M2C_SELF_func_02083b84
-void func_02083b84(s32, s32);
+#ifndef M2C_SELF_Player_AddMoodWin
+void Player_AddMoodWin(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02083ba8
-void func_02083ba8(s32 *, u8 *);
+#ifndef M2C_SELF_Player_GetAspirationProgress
+void Player_GetAspirationProgress(s32 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02083cb4
-void func_02083cb4(void *);
+#ifndef M2C_SELF_Player_CountDustCleaned
+void Player_CountDustCleaned(void *);
 #endif
-#ifndef M2C_SELF_func_02083d1c
-s32 func_02083d1c(u8 *, u32);
+#ifndef M2C_SELF_Pocket_FindItem
+s32 Pocket_FindItem(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_02083dc8
-void func_02083dc8(s32, s32);
+#ifndef M2C_SELF_Pocket_AddItem
+void Pocket_AddItem(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02083efc
-void *func_02083efc(void *);
+#ifndef M2C_SELF_Player_Ctor
+void *Player_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0208484c
-void func_0208484c(void *);
+#ifndef M2C_SELF_CScene_FindEntrance
+void CScene_FindEntrance(void *);
 #endif
-#ifndef M2C_SELF_func_0208485c
-void func_0208485c(void *);
+#ifndef M2C_SELF_CScene_SpawnGroup
+void CScene_SpawnGroup(void *);
 #endif
-#ifndef M2C_SELF_func_02084874
-void func_02084874(void *);
+#ifndef M2C_SELF_CScene_RunScript
+void CScene_RunScript(void *);
 #endif
-#ifndef M2C_SELF_func_0208488c
-s32 func_0208488c(void *);
+#ifndef M2C_SELF_CScene_GetScripts
+s32 CScene_GetScripts(void *);
 #endif
-#ifndef M2C_SELF_func_02084cf8
-void func_02084cf8(u8 *);
+#ifndef M2C_SELF_CScene_PlayMusic
+void CScene_PlayMusic(u8 *);
 #endif
-#ifndef M2C_SELF_func_0208528c
-void func_0208528c(void *);
+#ifndef M2C_SELF_CScene_UpdateWallFades
+void CScene_UpdateWallFades(void *);
 #endif
-#ifndef M2C_SELF_func_02085548
-void *func_02085548(void *, s32);
+#ifndef M2C_SELF_CScene_Ctor
+void *CScene_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02085cf8
-void func_02085cf8(u8 *, u8 *);
+#ifndef M2C_SELF_RoomLight_CopyLight
+void RoomLight_CopyLight(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02085d30
-void func_02085d30(u16 *, u16 *);
+#ifndef M2C_SELF_Palette_CopyColor
+void Palette_CopyColor(u16 *, u16 *);
 #endif
-#ifndef M2C_SELF_func_02085fa0
-void func_02085fa0(s32 *, s32 *);
+#ifndef M2C_SELF_Vec3_Copy
+void Vec3_Copy(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_02085fd0
-s32 func_02085fd0(void);
+#ifndef M2C_SELF_World_IsAnyObjectInUse
+s32 World_IsAnyObjectInUse(void);
 #endif
-#ifndef M2C_SELF_func_02086064
-void func_02086064(s32);
+#ifndef M2C_SELF_World_ApplyRoomLight
+void World_ApplyRoomLight(s32);
 #endif
-#ifndef M2C_SELF_func_02086074
-void func_02086074(void *);
+#ifndef M2C_SELF_World_SendHeroMessage0x11
+void World_SendHeroMessage0x11(void *);
 #endif
-#ifndef M2C_SELF_func_020860b0
-s32 func_020860b0(void);
+#ifndef M2C_SELF_World_CountNpcs
+s32 World_CountNpcs(void);
 #endif
-#ifndef M2C_SELF_func_02087268
-void *func_02087268(s32, s32, s32);
+#ifndef M2C_SELF_World_FindActor
+void *World_FindActor(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02087f18
-void func_02087f18(void *);
+#ifndef M2C_SELF_World_UnloadRoom
+void World_UnloadRoom(void *);
 #endif
-#ifndef M2C_SELF_func_02087fe4
-void func_02087fe4(void *);
+#ifndef M2C_SELF_World_Update
+void World_Update(void *);
 #endif
-#ifndef M2C_SELF_func_02088048
-void func_02088048(void *, s32);
+#ifndef M2C_SELF_World_LoadRoom
+void World_LoadRoom(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02088200
-s32 func_02088200(s32, s32);
+#ifndef M2C_SELF_Room_GetModelDesc
+s32 Room_GetModelDesc(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02088218
-u16 func_02088218(s32);
+#ifndef M2C_SELF_Room_GetNightNodes
+u16 Room_GetNightNodes(s32);
 #endif
-#ifndef M2C_SELF_func_0208822c
-u16 func_0208822c(s32);
+#ifndef M2C_SELF_Room_GetSpecialModelIndex
+u16 Room_GetSpecialModelIndex(s32);
 #endif
-#ifndef M2C_SELF_func_02088240
-u16 func_02088240(s32);
+#ifndef M2C_SELF_Room_GetModelCount
+u16 Room_GetModelCount(s32);
 #endif
-#ifndef M2C_SELF_func_02088254
-u16 func_02088254(s32, s32);
+#ifndef M2C_SELF_Room_GetMusic
+u16 Room_GetMusic(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208826c
-u16 func_0208826c(s32);
+#ifndef M2C_SELF_Room_GetScriptFile
+u16 Room_GetScriptFile(s32);
 #endif
-#ifndef M2C_SELF_func_02088280
-u16 func_02088280(s32);
+#ifndef M2C_SELF_Room_GetCollisionFile
+u16 Room_GetCollisionFile(s32);
 #endif
-#ifndef M2C_SELF_func_0208836c
-void func_0208836c(void *);
+#ifndef M2C_SELF_Bubble_LoadImage
+void Bubble_LoadImage(void *);
 #endif
-#ifndef M2C_SELF_func_02088470
-void func_02088470(void *);
+#ifndef M2C_SELF_Bubble_Hide
+void Bubble_Hide(void *);
 #endif
-#ifndef M2C_SELF_func_020884cc
-void func_020884cc(void *, void *);
+#ifndef M2C_SELF_Bubble_Update
+void Bubble_Update(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02088790
-void *func_02088790(void *);
+#ifndef M2C_SELF_Bubble_Dtor
+void *Bubble_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020887ec
-void func_020887ec(void *);
+#ifndef M2C_SELF_Bubble_Ctor
+void Bubble_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020887fc
-void func_020887fc(M2C_UNK **);
+#ifndef M2C_SELF_CSpamMenu_Dtor
+void CSpamMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02088818
-M2C_UNK **func_02088818(M2C_UNK **);
+#ifndef M2C_SELF_CSpamMenu_DeletingDtor
+M2C_UNK **CSpamMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02088848
-void func_02088848(void);
+#ifndef M2C_SELF_CSpamMenu_Stop
+void CSpamMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_0208910c
-M2C_UNK **func_0208910c(M2C_UNK **);
+#ifndef M2C_SELF_CNPCButton_Dtor
+M2C_UNK **CNPCButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02089130
-M2C_UNK **func_02089130(M2C_UNK **);
+#ifndef M2C_SELF_CNPCButton_DeletingDtor
+M2C_UNK **CNPCButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208915c
-M2C_UNK **func_0208915c(M2C_UNK **);
+#ifndef M2C_SELF_CActionButton_Dtor
+M2C_UNK **CActionButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02089180
-M2C_UNK **func_02089180(M2C_UNK **);
+#ifndef M2C_SELF_CActionButton_DeletingDtor
+M2C_UNK **CActionButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02089234
-void func_02089234(void *);
+#ifndef M2C_SELF_CActionButton_OnTouchStart
+void CActionButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_02089260
-void func_02089260(void *);
+#ifndef M2C_SELF_CActionButton_OnTouchEnd
+void CActionButton_OnTouchEnd(void *);
 #endif
-#ifndef M2C_SELF_func_02089dc0
-void *func_02089dc0(void *);
+#ifndef M2C_SELF_Keyboard_Ctor
+void *Keyboard_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0208af74
-void func_0208af74(void *);
+#ifndef M2C_SELF_Weather_Ctor
+void Weather_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0208afd0
-s32 func_0208afd0(s32);
+#ifndef M2C_SELF_ObjectDef_GetObject
+s32 ObjectDef_GetObject(s32);
 #endif
-#ifndef M2C_SELF_func_0208afe8
-s32 func_0208afe8(s32);
+#ifndef M2C_SELF_ObjectDef_GetNpc
+s32 ObjectDef_GetNpc(s32);
 #endif
-#ifndef M2C_SELF_func_0208b000
-s32 func_0208b000(s32);
+#ifndef M2C_SELF_ObjectDef_GetEntry
+s32 ObjectDef_GetEntry(s32);
 #endif
-#ifndef M2C_SELF_func_0208b148
-s32 func_0208b148(void *, s32);
+#ifndef M2C_SELF_IInteractable_DoAction
+s32 IInteractable_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0208b288
-s32 func_0208b288(u8 *, s32);
+#ifndef M2C_SELF_IInteractable_IsActionEnabled
+s32 IInteractable_IsActionEnabled(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208b338
-void func_0208b338(s32, s32);
+#ifndef M2C_SELF_IInteractable_GetActionText
+void IInteractable_GetActionText(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208b358
-void func_0208b358(void *);
+#ifndef M2C_SELF_IInteractable_RestoreActions
+void IInteractable_RestoreActions(void *);
 #endif
-#ifndef M2C_SELF_func_0208b394
-void func_0208b394(void *);
+#ifndef M2C_SELF_IInteractable_SaveActions
+void IInteractable_SaveActions(void *);
 #endif
-#ifndef M2C_SELF_func_0208b440
-M2C_UNK **func_0208b440(M2C_UNK **);
+#ifndef M2C_SELF_IInteractablePlaceable_Dtor
+M2C_UNK **IInteractablePlaceable_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208b464
-M2C_UNK **func_0208b464(M2C_UNK **);
+#ifndef M2C_SELF_IInteractableMonthly_Dtor
+M2C_UNK **IInteractableMonthly_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208b494
-M2C_UNK **func_0208b494(M2C_UNK **);
+#ifndef M2C_SELF_IInteractablePlaceable_DeletingDtor
+M2C_UNK **IInteractablePlaceable_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208b4c0
-M2C_UNK **func_0208b4c0(M2C_UNK **);
+#ifndef M2C_SELF_IInteractableMonthly_DeletingDtor
+M2C_UNK **IInteractableMonthly_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208b708
-void func_0208b708(void *, s32);
+#ifndef M2C_SELF_IInteractableMonthly_GetActionText
+void IInteractableMonthly_GetActionText(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0208c13c
-void func_0208c13c(M2C_UNK **);
+#ifndef M2C_SELF_IPocketable_Dtor
+void IPocketable_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208c14c
-void func_0208c14c(u8 *, s32);
+#ifndef M2C_SELF_IPocketable_UseFromPocket
+void IPocketable_UseFromPocket(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208c348
-s32 func_0208c348(u8 *);
+#ifndef M2C_SELF_IPocketable_CanUseFromPocket
+s32 IPocketable_CanUseFromPocket(u8 *);
 #endif
-#ifndef M2C_SELF_func_0208d174
-void *func_0208d174(void *);
+#ifndef M2C_SELF_CInteractableChair_DeletingDtor
+void *CInteractableChair_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208d1b8
-void *func_0208d1b8(void *);
+#ifndef M2C_SELF_CInteractableChair_Dtor
+void *CInteractableChair_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208d1f4
-void func_0208d1f4(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableDoNothing_Dtor
+void CPocketableDoNothing_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d210
-M2C_UNK **func_0208d210(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableDoNothing_DeletingDtor
+M2C_UNK **CPocketableDoNothing_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d240
-void func_0208d240(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableLipstick_Dtor
+void CPocketableLipstick_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d25c
-M2C_UNK **func_0208d25c(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableLipstick_DeletingDtor
+M2C_UNK **CPocketableLipstick_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d28c
-void func_0208d28c(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableWrigglingChest_Dtor
+void CPocketableWrigglingChest_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d2a8
-M2C_UNK **func_0208d2a8(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableWrigglingChest_DeletingDtor
+M2C_UNK **CPocketableWrigglingChest_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d2f8
-M2C_UNK **func_0208d2f8(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCountable_Dtor
+M2C_UNK **CInteractableCountable_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d328
-M2C_UNK **func_0208d328(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCountable_DeletingDtor
+M2C_UNK **CInteractableCountable_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d724
-s32 func_0208d724(void *);
+#ifndef M2C_SELF_CInteractableCountable_IsActionEnabled
+s32 CInteractableCountable_IsActionEnabled(void *);
 #endif
-#ifndef M2C_SELF_func_0208d74c
-void func_0208d74c(void *);
+#ifndef M2C_SELF_CInteractableCountable_GetActionText
+void CInteractableCountable_GetActionText(void *);
 #endif
-#ifndef M2C_SELF_func_0208d7a4
-void func_0208d7a4(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableCountable_Ctor
+void CInteractableCountable_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208d848
-M2C_UNK **func_0208d848(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableAlienAutopsy_Dtor
+M2C_UNK **CInteractableAlienAutopsy_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208d86c
-M2C_UNK **func_0208d86c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableAlienAutopsy_DeletingDtor
+M2C_UNK **CInteractableAlienAutopsy_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208dd34
-void *func_0208dd34(void *, void *);
+#ifndef M2C_SELF_CInteractableAlienAutopsy_Ctor
+void *CInteractableAlienAutopsy_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_0208de50
-void *func_0208de50(void *);
+#ifndef M2C_SELF_CInteractableArcade_DeletingDtor
+void *CInteractableArcade_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208deac
-void *func_0208deac(void *);
+#ifndef M2C_SELF_CInteractableArcade_Dtor
+void *CInteractableArcade_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208e13c
-u8 *func_0208e13c(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableArcade_Ctor
+u8 *CInteractableArcade_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208e234
-void *func_0208e234(void *);
+#ifndef M2C_SELF_CInteractableBed_DeletingDtor
+void *CInteractableBed_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208e290
-void *func_0208e290(void *);
+#ifndef M2C_SELF_CInteractableBed_Dtor
+void *CInteractableBed_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208e2e4
-s32 func_0208e2e4(u8 *, u32);
+#ifndef M2C_SELF_CInteractableBed_DoAction
+s32 CInteractableBed_DoAction(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_0208e584
-u8 *func_0208e584(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableBed_Ctor
+u8 *CInteractableBed_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208e6f0
-M2C_UNK **func_0208e6f0(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBills_Dtor
+M2C_UNK **CInteractableBills_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208e714
-M2C_UNK **func_0208e714(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBills_DeletingDtor
+M2C_UNK **CInteractableBills_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208e8b4
-void func_0208e8b4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableBills_GetActionText
+void CInteractableBills_GetActionText(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e8f4
-void func_0208e8f4(u8 *, s32);
+#ifndef M2C_SELF_CInteractableBills_Ctor
+void CInteractableBills_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208e984
-M2C_UNK **func_0208e984(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBlueprints_Dtor
+M2C_UNK **CInteractableBlueprints_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208e9a8
-M2C_UNK **func_0208e9a8(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBlueprints_DeletingDtor
+M2C_UNK **CInteractableBlueprints_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208eb30
-void func_0208eb30(u8 *, s32);
+#ifndef M2C_SELF_CInteractableBlueprints_Ctor
+void CInteractableBlueprints_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208ebc0
-M2C_UNK **func_0208ebc0(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBrandingIron_Dtor
+M2C_UNK **CInteractableBrandingIron_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208ebe4
-M2C_UNK **func_0208ebe4(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBrandingIron_DeletingDtor
+M2C_UNK **CInteractableBrandingIron_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208ed6c
-void func_0208ed6c(u8 *, s32);
+#ifndef M2C_SELF_CInteractableBrandingIron_Ctor
+void CInteractableBrandingIron_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208edfc
-M2C_UNK **func_0208edfc(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBrochureRack_Dtor
+M2C_UNK **CInteractableBrochureRack_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208ee20
-M2C_UNK **func_0208ee20(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableBrochureRack_DeletingDtor
+M2C_UNK **CInteractableBrochureRack_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208ee4c
-void func_0208ee4c(void *, s32);
+#ifndef M2C_SELF_CInteractableBrochureRack_SetStockTexture
+void CInteractableBrochureRack_SetStockTexture(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0208eeb8
-void func_0208eeb8(void *);
+#ifndef M2C_SELF_CInteractableBrochureRack_GetDefinition
+void CInteractableBrochureRack_GetDefinition(void *);
 #endif
-#ifndef M2C_SELF_func_0208eeec
-s32 func_0208eeec(u8 *, s32);
+#ifndef M2C_SELF_CInteractableBrochureRack_DoAction
+s32 CInteractableBrochureRack_DoAction(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208f000
-void func_0208f000(u8 *, s32);
+#ifndef M2C_SELF_CInteractableBrochureRack_Ctor
+void CInteractableBrochureRack_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0208f108
-void *func_0208f108(void *);
+#ifndef M2C_SELF_CInteractableBunyip_DeletingDtor
+void *CInteractableBunyip_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208f158
-void *func_0208f158(void *);
+#ifndef M2C_SELF_CInteractableBunyip_Dtor
+void *CInteractableBunyip_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208f1a0
-s32 func_0208f1a0(void *, s32);
+#ifndef M2C_SELF_CInteractableBunyip_DoAction
+s32 CInteractableBunyip_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0208f238
-u8 *func_0208f238(u8 *, void *, void *);
+#ifndef M2C_SELF_CInteractableBunyip_Ctor
+u8 *CInteractableBunyip_Ctor(u8 *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_0208f324
-void *func_0208f324(void *);
+#ifndef M2C_SELF_CInteractableBubbler_DeletingDtor
+void *CInteractableBubbler_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208f374
-void *func_0208f374(void *);
+#ifndef M2C_SELF_CInteractableBubbler_Dtor
+void *CInteractableBubbler_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208f3bc
-s32 func_0208f3bc(u8 *, u32);
+#ifndef M2C_SELF_CInteractableBubbler_DoAction
+s32 CInteractableBubbler_DoAction(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_0208f5d0
-u8 *func_0208f5d0(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableBubbler_Ctor
+u8 *CInteractableBubbler_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208f6bc
-void *func_0208f6bc(void *);
+#ifndef M2C_SELF_CInteractableCellphone_Dtor
+void *CInteractableCellphone_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208f6f8
-void *func_0208f6f8(void *);
+#ifndef M2C_SELF_CInteractableCellphone_DeletingDtor
+void *CInteractableCellphone_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208f95c
-void *func_0208f95c(void *, s32, s32);
+#ifndef M2C_SELF_CInteractableCellphone_Ctor
+void *CInteractableCellphone_Ctor(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0208fa58
-void *func_0208fa58(void *);
+#ifndef M2C_SELF_CInteractableComputer_DeletingDtor
+void *CInteractableComputer_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208faa8
-void *func_0208faa8(void *);
+#ifndef M2C_SELF_CInteractableComputer_Dtor
+void *CInteractableComputer_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0208faf0
-void *func_0208faf0(void *, M2C_UNK);
+#ifndef M2C_SELF_CInteractableComputer_Ctor
+void *CInteractableComputer_Ctor(void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fd44
-M2C_UNK **func_0208fd44(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableConcierge_Dtor
+M2C_UNK **CInteractableConcierge_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208fd68
-M2C_UNK **func_0208fd68(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableConcierge_DeletingDtor
+M2C_UNK **CInteractableConcierge_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0208fef0
-void *func_0208fef0(u8 *, void *);
+#ifndef M2C_SELF_CInteractableConcierge_Ctor
+void *CInteractableConcierge_Ctor(u8 *, void *);
 #endif
-#ifndef M2C_SELF_func_02090068
-M2C_UNK **func_02090068(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCow_Dtor
+M2C_UNK **CInteractableCow_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209008c
-M2C_UNK **func_0209008c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCow_DeletingDtor
+M2C_UNK **CInteractableCow_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02090514
-u8 *func_02090514(u8 *, u8 *);
+#ifndef M2C_SELF_CInteractableCow_Ctor
+u8 *CInteractableCow_Ctor(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_02090718
-M2C_UNK **func_02090718(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCowthulu_Dtor
+M2C_UNK **CInteractableCowthulu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209073c
-M2C_UNK **func_0209073c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCowthulu_DeletingDtor
+M2C_UNK **CInteractableCowthulu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02090768
-s32 func_02090768(void *);
+#ifndef M2C_SELF_CInteractableCowthulu_DoAction
+s32 CInteractableCowthulu_DoAction(void *);
 #endif
-#ifndef M2C_SELF_func_020907f4
-void *func_020907f4(void *, s32);
+#ifndef M2C_SELF_CInteractableCowthulu_Ctor
+void *CInteractableCowthulu_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020908d8
-void *func_020908d8(void *);
+#ifndef M2C_SELF_CInteractableDanceMachine_DeletingDtor
+void *CInteractableDanceMachine_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02090934
-void *func_02090934(void *);
+#ifndef M2C_SELF_CInteractableDanceMachine_Dtor
+void *CInteractableDanceMachine_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02090d1c
-void *func_02090d1c(void *, s32, s32);
+#ifndef M2C_SELF_CInteractableDanceMachine_Ctor
+void *CInteractableDanceMachine_Ctor(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02090e14
-void *func_02090e14(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableDanishDresser_Ctor
+void *CInteractableDanishDresser_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02090ef8
-void *func_02090ef8(void *);
+#ifndef M2C_SELF_CInteractableDanishDresser_DeletingDtor
+void *CInteractableDanishDresser_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02090f48
-void *func_02090f48(void *);
+#ifndef M2C_SELF_CInteractableDanishDresser_Dtor
+void *CInteractableDanishDresser_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02090fb0
-void *func_02090fb0(void *);
+#ifndef M2C_SELF_CInteractableDecorative_DeletingDtor
+void *CInteractableDecorative_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209100c
-void *func_0209100c(void *);
+#ifndef M2C_SELF_CInteractableDecorative_Dtor
+void *CInteractableDecorative_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02091060
-void func_02091060(s32, s32);
+#ifndef M2C_SELF_CInteractableDecorative_DoAction
+void CInteractableDecorative_DoAction(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02091098
-void *func_02091098(void *, M2C_UNK, s32);
+#ifndef M2C_SELF_CInteractableDecorative_Ctor
+void *CInteractableDecorative_Ctor(void *, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_0209118c
-M2C_UNK **func_0209118c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableEgyptStatue_Dtor
+M2C_UNK **CInteractableEgyptStatue_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020911b0
-M2C_UNK **func_020911b0(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableEgyptStatue_DeletingDtor
+M2C_UNK **CInteractableEgyptStatue_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02091364
-void func_02091364(void *);
+#ifndef M2C_SELF_CInteractableEgyptStatue_GetDefinition
+void CInteractableEgyptStatue_GetDefinition(void *);
 #endif
-#ifndef M2C_SELF_func_02091398
-void func_02091398(u8 *, s32);
+#ifndef M2C_SELF_CInteractableEgyptStatue_Ctor
+void CInteractableEgyptStatue_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020914ec
-M2C_UNK **func_020914ec(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableElevator_Dtor
+M2C_UNK **CInteractableElevator_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02091510
-M2C_UNK **func_02091510(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableElevator_DeletingDtor
+M2C_UNK **CInteractableElevator_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209153c
-void func_0209153c(void *, s32);
+#ifndef M2C_SELF_CInteractableElevator_GoToRoom
+void CInteractableElevator_GoToRoom(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0209170c
-s32 func_0209170c(u8 *, s32);
+#ifndef M2C_SELF_CInteractableElevator_DoAction
+s32 CInteractableElevator_DoAction(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02091fb8
-void func_02091fb8(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableFood_Dtor
+void CPocketableFood_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02091fd4
-M2C_UNK **func_02091fd4(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableFood_DeletingDtor
+M2C_UNK **CPocketableFood_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209232c
-M2C_UNK **func_0209232c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableFreezerMeat_Dtor
+M2C_UNK **CInteractableFreezerMeat_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02092350
-M2C_UNK **func_02092350(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableFreezerMeat_DeletingDtor
+M2C_UNK **CInteractableFreezerMeat_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020926b4
-void func_020926b4(u8 *, s32);
+#ifndef M2C_SELF_CInteractableFreezerMeat_Ctor
+void CInteractableFreezerMeat_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02092744
-void *func_02092744(void *);
+#ifndef M2C_SELF_CInteractableFridge_DeletingDtor
+void *CInteractableFridge_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02092794
-void *func_02092794(void *);
+#ifndef M2C_SELF_CInteractableFridge_Dtor
+void *CInteractableFridge_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020927dc
-s32 func_020927dc(u8 *, s32);
+#ifndef M2C_SELF_CInteractableFridge_DoAction
+s32 CInteractableFridge_DoAction(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020929b8
-void *func_020929b8(void *, void *, s32);
+#ifndef M2C_SELF_CInteractableFridge_Ctor
+void *CInteractableFridge_Ctor(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_02092afc
-M2C_UNK **func_02092afc(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableFurnace_Dtor
+M2C_UNK **CInteractableFurnace_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02092b20
-M2C_UNK **func_02092b20(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableFurnace_DeletingDtor
+M2C_UNK **CInteractableFurnace_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02092f14
-void *func_02092f14(void *, s32);
+#ifndef M2C_SELF_CInteractableFurnace_Ctor
+void *CInteractableFurnace_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02092f60
-M2C_UNK **func_02092f60(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableIck_Dtor
+M2C_UNK **CInteractableIck_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02092f84
-M2C_UNK **func_02092f84(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableIck_DeletingDtor
+M2C_UNK **CInteractableIck_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093200
-void func_02093200(void *, s32);
+#ifndef M2C_SELF_CInteractableIck_Ctor
+void CInteractableIck_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02093290
-M2C_UNK **func_02093290(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableGoon_Dtor
+M2C_UNK **CInteractableGoon_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020932b4
-M2C_UNK **func_020932b4(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableGoon_DeletingDtor
+M2C_UNK **CInteractableGoon_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093588
-void func_02093588(s32, s32);
+#ifndef M2C_SELF_CInteractableGoon_GetActionText
+void CInteractableGoon_GetActionText(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020935c8
-void *func_020935c8(void *, void *);
+#ifndef M2C_SELF_CInteractableGoon_Ctor
+void *CInteractableGoon_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020936dc
-void func_020936dc(void *, s32);
+#ifndef M2C_SELF_CInteractableGhost_Ctor
+void CInteractableGhost_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02093718
-M2C_UNK **func_02093718(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableGhost_Dtor
+M2C_UNK **CInteractableGhost_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209373c
-M2C_UNK **func_0209373c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableGhost_DeletingDtor
+M2C_UNK **CInteractableGhost_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093768
-void func_02093768(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableGrowthPotion_Dtor
+void CPocketableGrowthPotion_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093784
-M2C_UNK **func_02093784(M2C_UNK **);
+#ifndef M2C_SELF_CPocketableGrowthPotion_DeletingDtor
+M2C_UNK **CPocketableGrowthPotion_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020938a0
-s32 func_020938a0(void);
+#ifndef M2C_SELF_CPocketableGrowthPotion_CanUseFromPocket
+s32 CPocketableGrowthPotion_CanUseFromPocket(void);
 #endif
-#ifndef M2C_SELF_func_020938c0
-void *func_020938c0(void *);
+#ifndef M2C_SELF_CPocketableGrowthPotion_Ctor
+void *CPocketableGrowthPotion_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_02093910
-M2C_UNK **func_02093910(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableLottery_Dtor
+M2C_UNK **CInteractableLottery_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093934
-M2C_UNK **func_02093934(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableLottery_DeletingDtor
+M2C_UNK **CInteractableLottery_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093afc
-void func_02093afc(void *, s32);
+#ifndef M2C_SELF_CInteractableLottery_Ctor
+void CInteractableLottery_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02093c3c
-M2C_UNK **func_02093c3c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePainting_Dtor
+M2C_UNK **CInteractablePainting_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093c60
-M2C_UNK **func_02093c60(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePainting_DeletingDtor
+M2C_UNK **CInteractablePainting_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02093ecc
-s32 func_02093ecc(M2C_UNK);
+#ifndef M2C_SELF_CInteractablePainting_OnStylusTap
+s32 CInteractablePainting_OnStylusTap(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02093f2c
-s32 func_02093f2c(void *, s32);
+#ifndef M2C_SELF_CInteractablePainting_DoAction
+s32 CInteractablePainting_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020940dc
-M2C_UNK *func_020940dc(void *);
+#ifndef M2C_SELF_CInteractablePainting_GetDefinition
+M2C_UNK *CInteractablePainting_GetDefinition(void *);
 #endif
-#ifndef M2C_SELF_func_0209410c
-void func_0209410c(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractablePainting_Ctor
+void CInteractablePainting_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02094294
-void *func_02094294(void *);
+#ifndef M2C_SELF_CInteractableCouch_DeletingDtor
+void *CInteractableCouch_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020942e4
-void *func_020942e4(void *);
+#ifndef M2C_SELF_CInteractableCouch_Dtor
+void *CInteractableCouch_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02094578
-void *func_02094578(void *, s32, s32);
+#ifndef M2C_SELF_CInteractableCouch_Ctor
+void *CInteractableCouch_Ctor(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020946dc
-M2C_UNK **func_020946dc(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableLawnChair_Dtor
+M2C_UNK **CInteractableLawnChair_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02094700
-M2C_UNK **func_02094700(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableLawnChair_DeletingDtor
+M2C_UNK **CInteractableLawnChair_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209472c
-s32 func_0209472c(u8 *, s32);
+#ifndef M2C_SELF_CInteractableLawnChair_DoAction
+s32 CInteractableLawnChair_DoAction(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02094940
-void func_02094940(void *, s32);
+#ifndef M2C_SELF_CInteractableLawnChair_Ctor
+void CInteractableLawnChair_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020949d0
-void *func_020949d0(void *);
+#ifndef M2C_SELF_CInteractableModBed_DeletingDtor
+void *CInteractableModBed_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02094a2c
-void *func_02094a2c(void *);
+#ifndef M2C_SELF_CInteractableModBed_Dtor
+void *CInteractableModBed_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02094a80
-s32 func_02094a80(void *, s32);
+#ifndef M2C_SELF_CInteractableModBed_DoAction
+s32 CInteractableModBed_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02094b28
-void *func_02094b28(void *, s32, void *);
+#ifndef M2C_SELF_CInteractableModBed_Ctor
+void *CInteractableModBed_Ctor(void *, s32, void *);
 #endif
-#ifndef M2C_SELF_func_02094c38
-M2C_UNK **func_02094c38(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableMoogooMonkey_Dtor
+M2C_UNK **CInteractableMoogooMonkey_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02094c5c
-M2C_UNK **func_02094c5c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableMoogooMonkey_DeletingDtor
+M2C_UNK **CInteractableMoogooMonkey_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02094ce0
-void func_02094ce0(void *, void *);
+#ifndef M2C_SELF_CInteractableMoogooMonkey_Ctor
+void CInteractableMoogooMonkey_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02094d70
-void *func_02094d70(void *);
+#ifndef M2C_SELF_CInteractableMoneyMachine_DeletingDtor
+void *CInteractableMoneyMachine_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02094db4
-void *func_02094db4(void *);
+#ifndef M2C_SELF_CInteractableMoneyMachine_Dtor
+void *CInteractableMoneyMachine_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02094df0
-s32 func_02094df0(void *, s32);
+#ifndef M2C_SELF_CInteractableMoneyMachine_DoAction
+s32 CInteractableMoneyMachine_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02095118
-M2C_UNK **func_02095118(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableMusicKeyboard_Dtor
+M2C_UNK **CInteractableMusicKeyboard_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209513c
-M2C_UNK **func_0209513c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableMusicKeyboard_DeletingDtor
+M2C_UNK **CInteractableMusicKeyboard_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02095168
-u32 func_02095168(u8 *, u32);
+#ifndef M2C_SELF_CInteractableMusicKeyboard_DoAction
+u32 CInteractableMusicKeyboard_DoAction(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_0209527c
-void *func_0209527c(void *, void *);
+#ifndef M2C_SELF_CInteractableMusicKeyboard_Ctor
+void *CInteractableMusicKeyboard_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02095364
-M2C_UNK **func_02095364(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCommanderNotGoon_Dtor
+M2C_UNK **CInteractableCommanderNotGoon_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02095388
-M2C_UNK **func_02095388(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableCommanderNotGoon_DeletingDtor
+M2C_UNK **CInteractableCommanderNotGoon_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020953b4
-s32 func_020953b4(void *);
+#ifndef M2C_SELF_CInteractableCommanderNotGoon_DoAction
+s32 CInteractableCommanderNotGoon_DoAction(void *);
 #endif
-#ifndef M2C_SELF_func_0209541c
-void *func_0209541c(void *, void *);
+#ifndef M2C_SELF_CInteractableCommanderNotGoon_Ctor
+void *CInteractableCommanderNotGoon_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020954e4
-M2C_UNK **func_020954e4(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableNPC_Dtor
+M2C_UNK **CInteractableNPC_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02095508
-M2C_UNK **func_02095508(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableNPC_DeletingDtor
+M2C_UNK **CInteractableNPC_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02095c94
-void func_02095c94(void *, s32);
+#ifndef M2C_SELF_CInteractableNPC_ResetActions
+void CInteractableNPC_ResetActions(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02096094
-void func_02096094(u8 *, s32);
+#ifndef M2C_SELF_CInteractableNPC_GetActionText
+void CInteractableNPC_GetActionText(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02096308
-M2C_UNK **func_02096308(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePileOfMoney_Dtor
+M2C_UNK **CInteractablePileOfMoney_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209632c
-M2C_UNK **func_0209632c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePileOfMoney_DeletingDtor
+M2C_UNK **CInteractablePileOfMoney_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020965ac
-void func_020965ac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractablePileOfMoney_GetActionText
+void CInteractablePileOfMoney_GetActionText(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020965dc
-void func_020965dc(void *, s32);
+#ifndef M2C_SELF_CInteractablePileOfMoney_Ctor
+void CInteractablePileOfMoney_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0209666c
-M2C_UNK **func_0209666c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePirateGame_Dtor
+M2C_UNK **CInteractablePirateGame_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02096690
-M2C_UNK **func_02096690(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePirateGame_DeletingDtor
+M2C_UNK **CInteractablePirateGame_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02096820
-void func_02096820(u8 *, u32);
+#ifndef M2C_SELF_CInteractablePirateGame_Ctor
+void CInteractablePirateGame_Ctor(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_02096960
-M2C_UNK **func_02096960(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePyramid_Dtor
+M2C_UNK **CInteractablePyramid_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02096984
-M2C_UNK **func_02096984(M2C_UNK **);
+#ifndef M2C_SELF_CInteractablePyramid_DeletingDtor
+M2C_UNK **CInteractablePyramid_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020969b0
-s32 func_020969b0(void *);
+#ifndef M2C_SELF_CInteractablePyramid_DoAction
+s32 CInteractablePyramid_DoAction(void *);
 #endif
-#ifndef M2C_SELF_func_02096a00
-void *func_02096a00(void *, s32);
+#ifndef M2C_SELF_CInteractablePyramid_Ctor
+void *CInteractablePyramid_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02096abc
-M2C_UNK **func_02096abc(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableRatsuit_Dtor
+M2C_UNK **CInteractableRatsuit_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02096ae0
-M2C_UNK **func_02096ae0(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableRatsuit_DeletingDtor
+M2C_UNK **CInteractableRatsuit_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02096d28
-void func_02096d28(u8 *, s32);
+#ifndef M2C_SELF_CInteractableRatsuit_Ctor
+void CInteractableRatsuit_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02096e2c
-void *func_02096e2c(void *);
+#ifndef M2C_SELF_CInteractableSarco_DeletingDtor
+void *CInteractableSarco_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02096e7c
-void *func_02096e7c(void *);
+#ifndef M2C_SELF_CInteractableSarco_Dtor
+void *CInteractableSarco_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02096ec4
-void func_02096ec4(void);
+#ifndef M2C_SELF_CInteractableSarco_DoAction
+void CInteractableSarco_DoAction(void);
 #endif
-#ifndef M2C_SELF_func_02096ed0
-void *func_02096ed0(void *, M2C_UNK, s32);
+#ifndef M2C_SELF_CInteractableSarco_Ctor
+void *CInteractableSarco_Ctor(void *, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02096f64
-void *func_02096f64(void *, void *, void *);
+#ifndef M2C_SELF_CInteractableSink_Ctor
+void *CInteractableSink_Ctor(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_02097030
-void *func_02097030(void *);
+#ifndef M2C_SELF_CInteractableSink_DeletingDtor
+void *CInteractableSink_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02097080
-void *func_02097080(void *);
+#ifndef M2C_SELF_CInteractableSink_Dtor
+void *CInteractableSink_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020970e8
-M2C_UNK **func_020970e8(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableSheriff_Dtor
+M2C_UNK **CInteractableSheriff_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209710c
-M2C_UNK **func_0209710c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableSheriff_DeletingDtor
+M2C_UNK **CInteractableSheriff_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02097554
-void func_02097554(s32, s32);
+#ifndef M2C_SELF_CInteractableSheriff_GetActionText
+void CInteractableSheriff_GetActionText(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02097590
-void *func_02097590(void *, s32);
+#ifndef M2C_SELF_CInteractableSheriff_Ctor
+void *CInteractableSheriff_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02097738
-M2C_UNK **func_02097738(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableShopkeeper_Dtor
+M2C_UNK **CInteractableShopkeeper_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209775c
-M2C_UNK **func_0209775c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableShopkeeper_DeletingDtor
+M2C_UNK **CInteractableShopkeeper_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209865c
-void func_0209865c(void *, void *);
+#ifndef M2C_SELF_CInteractableShopkeeper_Ctor
+void CInteractableShopkeeper_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02098a04
-void *func_02098a04(void *);
+#ifndef M2C_SELF_CInteractableShower_DeletingDtor
+void *CInteractableShower_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02098a54
-void *func_02098a54(void *);
+#ifndef M2C_SELF_CInteractableShower_Dtor
+void *CInteractableShower_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02098a9c
-s32 func_02098a9c(u8 *, u32);
+#ifndef M2C_SELF_CInteractableShower_DoAction
+s32 CInteractableShower_DoAction(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_02098d2c
-u8 *func_02098d2c(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableShower_Ctor
+u8 *CInteractableShower_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02098e8c
-M2C_UNK **func_02098e8c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableSkillpoint_Dtor
+M2C_UNK **CInteractableSkillpoint_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02098eb0
-M2C_UNK **func_02098eb0(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableSkillpoint_DeletingDtor
+M2C_UNK **CInteractableSkillpoint_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02098fa0
-void func_02098fa0(void);
+#ifndef M2C_SELF_CInteractableSkillpoint_GetActionText
+void CInteractableSkillpoint_GetActionText(void);
 #endif
-#ifndef M2C_SELF_func_02098fb4
-void func_02098fb4(void *, s32);
+#ifndef M2C_SELF_CInteractableSkillpoint_Ctor
+void CInteractableSkillpoint_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02099044
-void *func_02099044(void *);
+#ifndef M2C_SELF_CInteractableSkyDive_DeletingDtor
+void *CInteractableSkyDive_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020990a0
-void *func_020990a0(void *);
+#ifndef M2C_SELF_CInteractableSkyDive_Dtor
+void *CInteractableSkyDive_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020992b0
-u8 *func_020992b0(u8 *, s32);
+#ifndef M2C_SELF_CInteractableSkyDive_Ctor
+u8 *CInteractableSkyDive_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209939c
-void *func_0209939c(void *);
+#ifndef M2C_SELF_CInteractableSlotMachine_DeletingDtor
+void *CInteractableSlotMachine_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020993ec
-void *func_020993ec(void *);
+#ifndef M2C_SELF_CInteractableSlotMachine_Dtor
+void *CInteractableSlotMachine_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02099434
-s32 func_02099434(void *, s32);
+#ifndef M2C_SELF_CInteractableSlotMachine_DoAction
+s32 CInteractableSlotMachine_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_02099524
-void *func_02099524(void *, s32, s32);
+#ifndef M2C_SELF_CInteractableSlotMachine_Ctor
+void *CInteractableSlotMachine_Ctor(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02099610
-void func_02099610(u8 *, s32);
+#ifndef M2C_SELF_CInteractableStatPanel_Ctor
+void CInteractableStatPanel_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020996a0
-M2C_UNK **func_020996a0(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableStatPanel_Dtor
+M2C_UNK **CInteractableStatPanel_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020996c4
-M2C_UNK **func_020996c4(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableStatPanel_DeletingDtor
+M2C_UNK **CInteractableStatPanel_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020996f0
-void *func_020996f0(void *);
+#ifndef M2C_SELF_CInteractableToilet_DeletingDtor
+void *CInteractableToilet_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02099740
-void *func_02099740(void *);
+#ifndef M2C_SELF_CInteractableToilet_Dtor
+void *CInteractableToilet_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02099788
-s32 func_02099788(u8 *, u32);
+#ifndef M2C_SELF_CInteractableToilet_DoAction
+s32 CInteractableToilet_DoAction(u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_02099a70
-u8 *func_02099a70(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableToilet_Ctor
+u8 *CInteractableToilet_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02099bd4
-void *func_02099bd4(void *);
+#ifndef M2C_SELF_CInteractableTrash_DeletingDtor
+void *CInteractableTrash_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02099c24
-void *func_02099c24(void *);
+#ifndef M2C_SELF_CInteractableTrash_Dtor
+void *CInteractableTrash_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_02099c6c
-s32 func_02099c6c(void *);
+#ifndef M2C_SELF_CInteractableTrash_DoAction
+s32 CInteractableTrash_DoAction(void *);
 #endif
-#ifndef M2C_SELF_func_02099ce4
-void *func_02099ce4(void *, M2C_UNK, s32);
+#ifndef M2C_SELF_CInteractableTrash_Ctor
+void *CInteractableTrash_Ctor(void *, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02099dd8
-void *func_02099dd8(void *);
+#ifndef M2C_SELF_CInteractableTreadmill_DeletingDtor
+void *CInteractableTreadmill_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_02099e28
-void *func_02099e28(void *);
+#ifndef M2C_SELF_CInteractableTreadmill_Dtor
+void *CInteractableTreadmill_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209a064
-void *func_0209a064(void *, void *, void *);
+#ifndef M2C_SELF_CInteractableTreadmill_Ctor
+void *CInteractableTreadmill_Ctor(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_0209a150
-void *func_0209a150(void *);
+#ifndef M2C_SELF_CInteractableTV_DeletingDtor
+void *CInteractableTV_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209a1a0
-void *func_0209a1a0(void *);
+#ifndef M2C_SELF_CInteractableTV_Dtor
+void *CInteractableTV_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209aa3c
-M2C_UNK **func_0209aa3c(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableVacuum_Dtor
+M2C_UNK **CInteractableVacuum_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209aa60
-M2C_UNK **func_0209aa60(M2C_UNK **);
+#ifndef M2C_SELF_CInteractableVacuum_DeletingDtor
+M2C_UNK **CInteractableVacuum_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209ab10
-void func_0209ab10(u8 *, s32);
+#ifndef M2C_SELF_CInteractableVacuum_Ctor
+void CInteractableVacuum_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209aba0
-void *func_0209aba0(void *);
+#ifndef M2C_SELF_CInteractableXamStereo_DeletingDtor
+void *CInteractableXamStereo_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209abf0
-void *func_0209abf0(void *);
+#ifndef M2C_SELF_CInteractableXamStereo_Dtor
+void *CInteractableXamStereo_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209ade4
-void *func_0209ade4(void *, s32, s32);
+#ifndef M2C_SELF_CInteractableXamStereo_Ctor
+void *CInteractableXamStereo_Ctor(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0209aed0
-void *func_0209aed0(void *);
+#ifndef M2C_SELF_CInteractableZoltron_DeletingDtor
+void *CInteractableZoltron_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209af20
-void *func_0209af20(void *);
+#ifndef M2C_SELF_CInteractableZoltron_Dtor
+void *CInteractableZoltron_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209af68
-s32 func_0209af68(void *, s32);
+#ifndef M2C_SELF_CInteractableZoltron_DoAction
+s32 CInteractableZoltron_DoAction(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0209b000
-void *func_0209b000(u8 *, s32, s32);
+#ifndef M2C_SELF_CInteractableZoltron_Ctor
+void *CInteractableZoltron_Ctor(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0209b190
-void func_0209b190(s32 *, s32 *);
+#ifndef M2C_SELF_Zone_GetRandomPoint
+void Zone_GetRandomPoint(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_0209b2a0
-void func_0209b2a0(void *);
+#ifndef M2C_SELF_Zone_CtorGeneric
+void Zone_CtorGeneric(void *);
 #endif
-#ifndef M2C_SELF_func_0209b2fc
-void func_0209b2fc(void *);
+#ifndef M2C_SELF_Zone_BaseCtor
+void Zone_BaseCtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209b358
-void *func_0209b358(void *);
+#ifndef M2C_SELF_Zone_CtorDust
+void *Zone_CtorDust(void *);
 #endif
-#ifndef M2C_SELF_func_0209b378
-s32 func_0209b378(s32);
+#ifndef M2C_SELF_World_GetTriggerZones
+s32 World_GetTriggerZones(s32);
 #endif
-#ifndef M2C_SELF_func_0209b380
-s32 func_0209b380(s32, s32);
+#ifndef M2C_SELF_World_GetZoneCount
+s32 World_GetZoneCount(s32, s32);
 #endif
-#ifndef M2C_SELF_func_0209b6fc
-void func_0209b6fc(s32);
+#ifndef M2C_SELF_World_ResetZones
+void World_ResetZones(s32);
 #endif
-#ifndef M2C_SELF_func_0209b724
-void *func_0209b724(void *);
+#ifndef M2C_SELF_World_InitZones
+void *World_InitZones(void *);
 #endif
-#ifndef M2C_SELF_func_0209b74c
-void func_0209b74c(u8 *);
+#ifndef M2C_SELF_ZoneTrigger_Run
+void ZoneTrigger_Run(u8 *);
 #endif
-#ifndef M2C_SELF_func_0209b7bc
-void func_0209b7bc(void *, s8, s8, s8);
+#ifndef M2C_SELF_ZoneTrigger_SetScript
+void ZoneTrigger_SetScript(void *, s8, s8, s8);
 #endif
-#ifndef M2C_SELF_func_0209b7cc
-void *func_0209b7cc(void *);
+#ifndef M2C_SELF_ZoneTrigger_Ctor
+void *ZoneTrigger_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0209b9d0
-void func_0209b9d0(void *, s32);
+#ifndef M2C_SELF_ZoneExit_SetDoor
+void ZoneExit_SetDoor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0209b9d8
-void func_0209b9d8(void *, s8, s8);
+#ifndef M2C_SELF_ZoneExit_SetDestination
+void ZoneExit_SetDestination(void *, s8, s8);
 #endif
-#ifndef M2C_SELF_func_0209b9e4
-void *func_0209b9e4(void *);
+#ifndef M2C_SELF_ZoneExit_Ctor
+void *ZoneExit_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_0209ba0c
-void *func_0209ba0c(void *);
+#ifndef M2C_SELF_Zone_CtorWander
+void *Zone_CtorWander(void *);
 #endif
-#ifndef M2C_SELF_func_0209ba2c
-void func_0209ba2c(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadeArmada_DrawSprite8
+void ArcadeArmada_DrawSprite8(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209bac8
-void func_0209bac8(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadeArmada_DrawSprite16
+void ArcadeArmada_DrawSprite16(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209c518
-void func_0209c518(void);
+#ifndef M2C_SELF_ArcadeArmada_Leave
+void ArcadeArmada_Leave(void);
 #endif
-#ifndef M2C_SELF_func_0209cbe0
-void *func_0209cbe0(void *);
+#ifndef M2C_SELF_CArtGallery_DeletingDtor
+void *CArtGallery_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209cc28
-void *func_0209cc28(void *);
+#ifndef M2C_SELF_CArtGallery_Dtor
+void *CArtGallery_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_0209cc68
-void func_0209cc68(void);
+#ifndef M2C_SELF_CArtGallery_UpdatePlayerAnim
+void CArtGallery_UpdatePlayerAnim(void);
 #endif
-#ifndef M2C_SELF_func_0209d3f8
-void func_0209d3f8(u8 *, s32);
+#ifndef M2C_SELF_CArtGallery_SelectTool
+void CArtGallery_SelectTool(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209d5a8
-void func_0209d5a8(u8 *);
+#ifndef M2C_SELF_CArtGallery_OnVBlank
+void CArtGallery_OnVBlank(u8 *);
 #endif
-#ifndef M2C_SELF_func_0209e474
-void func_0209e474(s32);
+#ifndef M2C_SELF_CArtGallery_SetCanvas
+void CArtGallery_SetCanvas(s32);
 #endif
-#ifndef M2C_SELF_func_0209e484
-M2C_UNK **func_0209e484(M2C_UNK **);
+#ifndef M2C_SELF_CToolButton_Dtor
+M2C_UNK **CToolButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209e4a8
-M2C_UNK **func_0209e4a8(M2C_UNK **);
+#ifndef M2C_SELF_CToolButton_DeletingDtor
+M2C_UNK **CToolButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209e4d4
-M2C_UNK **func_0209e4d4(M2C_UNK **);
+#ifndef M2C_SELF_CPaletteButton_Dtor
+M2C_UNK **CPaletteButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209e4f8
-M2C_UNK **func_0209e4f8(M2C_UNK **);
+#ifndef M2C_SELF_CPaletteButton_DeletingDtor
+M2C_UNK **CPaletteButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209e524
-M2C_UNK **func_0209e524(M2C_UNK **);
+#ifndef M2C_SELF_CArrowButton_Dtor
+M2C_UNK **CArrowButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209e548
-M2C_UNK **func_0209e548(M2C_UNK **);
+#ifndef M2C_SELF_CArrowButton_DeletingDtor
+M2C_UNK **CArrowButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209e574
-void func_0209e574(void *);
+#ifndef M2C_SELF_CToolButton_OnTouchStart
+void CToolButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0209e588
-void func_0209e588(void *);
+#ifndef M2C_SELF_CPaletteButton_OnTouchStart
+void CPaletteButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_0209e600
-void func_0209e600(M2C_UNK);
+#ifndef M2C_SELF_CArrowButton_OnTouchStart
+void CArrowButton_OnTouchStart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209e650
-void func_0209e650(M2C_UNK);
+#ifndef M2C_SELF_CArrowButton_OnTouchEnd
+void CArrowButton_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209e660
-void func_0209e660(void *);
+#ifndef M2C_SELF_CArrowButton_OnClick
+void CArrowButton_OnClick(void *);
 #endif
-#ifndef M2C_SELF_func_0209e714
-void func_0209e714(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadeCross_DrawSprite
+void ArcadeCross_DrawSprite(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209e7b0
-void func_0209e7b0(void);
+#ifndef M2C_SELF_ArcadeCross_Leave
+void ArcadeCross_Leave(void);
 #endif
-#ifndef M2C_SELF_func_0209e7fc
-void func_0209e7fc(void);
+#ifndef M2C_SELF_ArcadeCross_Update
+void ArcadeCross_Update(void);
 #endif
-#ifndef M2C_SELF_func_0209e870
-void func_0209e870(s32);
+#ifndef M2C_SELF_ArcadeCross_Enter
+void ArcadeCross_Enter(s32);
 #endif
-#ifndef M2C_SELF_func_0209e910
-void func_0209e910(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadeBustinOut_DrawDigit
+void ArcadeBustinOut_DrawDigit(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209e9ac
-void func_0209e9ac(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadeBustinOut_DrawSprite
+void ArcadeBustinOut_DrawSprite(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_0209efcc
-void func_0209efcc(void);
+#ifndef M2C_SELF_ArcadeBustinOut_DrawBricks
+void ArcadeBustinOut_DrawBricks(void);
 #endif
-#ifndef M2C_SELF_func_0209f1b8
-void func_0209f1b8(void);
+#ifndef M2C_SELF_ArcadeBustinOut_Leave
+void ArcadeBustinOut_Leave(void);
 #endif
-#ifndef M2C_SELF_func_0209f3e4
-void func_0209f3e4(s32, s8);
+#ifndef M2C_SELF_ArcadeBustinOut_Enter
+void ArcadeBustinOut_Enter(s32, s8);
 #endif
-#ifndef M2C_SELF_func_0209f508
-void func_0209f508(M2C_UNK **);
+#ifndef M2C_SELF_CCrimeMGMenu_Dtor
+void CCrimeMGMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209f524
-M2C_UNK **func_0209f524(M2C_UNK **);
+#ifndef M2C_SELF_CCrimeMGMenu_DeletingDtor
+M2C_UNK **CCrimeMGMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0209f554
-void func_0209f554(void);
+#ifndef M2C_SELF_CCrimeMGMenu_Stop
+void CCrimeMGMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_0209f5f0
-void func_0209f5f0(u8 *, s32, u32);
+#ifndef M2C_SELF_CCrimeMGMenu_SetButtonAnim
+void CCrimeMGMenu_SetButtonAnim(u8 *, s32, u32);
 #endif
-#ifndef M2C_SELF_func_0209f8a8
-void func_0209f8a8(void *);
+#ifndef M2C_SELF_CCrimeMGMenu_DrawScareButton
+void CCrimeMGMenu_DrawScareButton(void *);
 #endif
-#ifndef M2C_SELF_func_020a0dd8
-void func_020a0dd8(void);
+#ifndef M2C_SELF_ArcadePool_Update
+void ArcadePool_Update(void);
 #endif
-#ifndef M2C_SELF_func_020a0e90
-void func_020a0e90(u8 *);
+#ifndef M2C_SELF_ArcadePool_Enter
+void ArcadePool_Enter(u8 *);
 #endif
-#ifndef M2C_SELF_func_020a1f30
-void func_020a1f30(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadeBaseball_DrawDigit
+void ArcadeBaseball_DrawDigit(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020a1fcc
-void func_020a1fcc(s32, s32, u16 *, u32);
+#ifndef M2C_SELF_ArcadeBaseball_DrawSprite16
+void ArcadeBaseball_DrawSprite16(s32, s32, u16 *, u32);
 #endif
-#ifndef M2C_SELF_func_020a2068
-void func_020a2068(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadeBaseball_DrawSprite8
+void ArcadeBaseball_DrawSprite8(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_020a29a0
-void func_020a29a0(void);
+#ifndef M2C_SELF_ArcadeBaseball_Leave
+void ArcadeBaseball_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020a2cb4
-void func_020a2cb4(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadePie_DrawDigit
+void ArcadePie_DrawDigit(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020a2d70
-void func_020a2d70(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadePie_DrawSprite
+void ArcadePie_DrawSprite(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_020a35d0
-void func_020a35d0(void);
+#ifndef M2C_SELF_ArcadePie_Leave
+void ArcadePie_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020a3b14
-void func_020a3b14(s32);
+#ifndef M2C_SELF_Treasure_ReadCharge
+void Treasure_ReadCharge(s32);
 #endif
-#ifndef M2C_SELF_func_020a3b30
-void func_020a3b30(s32);
+#ifndef M2C_SELF_Treasure_WriteCharge
+void Treasure_WriteCharge(s32);
 #endif
-#ifndef M2C_SELF_func_020a4484
-void func_020a4484(u8 *);
+#ifndef M2C_SELF_Treasure_Clear
+void Treasure_Clear(u8 *);
 #endif
-#ifndef M2C_SELF_func_020a44d0
-void func_020a44d0(s32, s32, M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_OnPlayerEvent
+void CMusicGame_OnPlayerEvent(s32, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a8688
-void func_020a8688(s32, void *);
+#ifndef M2C_SELF_CMusicGame_OnMicFinished
+void CMusicGame_OnMicFinished(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020a8898
-void func_020a8898(u8 *, s32);
+#ifndef M2C_SELF_MusicSong_InitInstrument
+void MusicSong_InitInstrument(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020a8c3c
-void func_020a8c3c(void *);
+#ifndef M2C_SELF_CMusicGame_UnloadSong
+void CMusicGame_UnloadSong(void *);
 #endif
-#ifndef M2C_SELF_func_020a8d98
-void func_020a8d98(void *);
+#ifndef M2C_SELF_CMusicGame_LoadSong
+void CMusicGame_LoadSong(void *);
 #endif
-#ifndef M2C_SELF_func_020a9184
-void func_020a9184(u8 **, s32 *, u8 *);
+#ifndef M2C_SELF_MusicGame_EmitPreparedTracks
+void MusicGame_EmitPreparedTracks(u8 **, s32 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020ab484
-void func_020ab484(void *);
+#ifndef M2C_SELF_CMusicGame_StopAudio
+void CMusicGame_StopAudio(void *);
 #endif
-#ifndef M2C_SELF_func_020ab4e4
-M2C_UNK **func_020ab4e4(M2C_UNK **);
+#ifndef M2C_SELF_CMusicGame_DeletingDtor
+M2C_UNK **CMusicGame_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020ab514
-void func_020ab514(M2C_UNK **);
+#ifndef M2C_SELF_CMusicGame_Dtor
+void CMusicGame_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020ab530
-void *func_020ab530(void *, M2C_UNK, M2C_UNK, s32);
+#ifndef M2C_SELF_CMusicGame_Ctor
+void *CMusicGame_Ctor(void *, M2C_UNK, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020ab6c0
-void func_020ab6c0(void **, u8, u8, u8, s32, u8, u8);
+#ifndef M2C_SELF_MusicPattern_WriteCell
+void MusicPattern_WriteCell(void **, u8, u8, u8, s32, u8, u8);
 #endif
-#ifndef M2C_SELF_func_020ab950
-void func_020ab950(u8 **, u8 *, u8 *, u8 *, u8 *, u8 *, u8 *);
+#ifndef M2C_SELF_MusicPattern_ReadCell
+void MusicPattern_ReadCell(u8 **, u8 *, u8 *, u8 *, u8 *, u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020abedc
-void func_020abedc(u8 **, s32, s32, s32);
+#ifndef M2C_SELF_MusicSong_DecodeCommandArg
+void MusicSong_DecodeCommandArg(u8 **, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ac034
-s32 func_020ac034(void *);
+#ifndef M2C_SELF_MusicSong_ReadDelay
+s32 MusicSong_ReadDelay(void *);
 #endif
-#ifndef M2C_SELF_func_020ac0fc
-void func_020ac0fc(s32, void *);
+#ifndef M2C_SELF_MusicSong_WriteDelay
+void MusicSong_WriteDelay(s32, void *);
 #endif
-#ifndef M2C_SELF_func_020ac230
-void func_020ac230(u8 *, void *);
+#ifndef M2C_SELF_MusicSong_EncodeCommandArg
+void MusicSong_EncodeCommandArg(u8 *, void *);
 #endif
-#ifndef M2C_SELF_func_020aca7c
-void *func_020aca7c(void *);
+#ifndef M2C_SELF_CMusicSaveMenu_Dtor
+void *CMusicSaveMenu_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020acac4
-void *func_020acac4(void *);
+#ifndef M2C_SELF_CMusicSaveMenu_DeletingDtor
+void *CMusicSaveMenu_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020acd24
-void func_020acd24(void *);
+#ifndef M2C_SELF_CMusicSaveMenu_OnPopupResult
+void CMusicSaveMenu_OnPopupResult(void *);
 #endif
-#ifndef M2C_SELF_func_020acd78
-void func_020acd78(u8 *, u8);
+#ifndef M2C_SELF_CMusicSaveMenu_SaveToSlot
+void CMusicSaveMenu_SaveToSlot(u8 *, u8);
 #endif
-#ifndef M2C_SELF_func_020ad8c4
-void *func_020ad8c4(void *, M2C_UNK, s32, s32);
+#ifndef M2C_SELF_CMusicSaveMenu_Ctor
+void *CMusicSaveMenu_Ctor(void *, M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020adb0c
-void func_020adb0c(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadeBilliards_DrawDigit
+void ArcadeBilliards_DrawDigit(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020adbc8
-void func_020adbc8(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadeBilliards_DrawSprite
+void ArcadeBilliards_DrawSprite(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_020ae128
-void func_020ae128(s32 *);
+#ifndef M2C_SELF_Vec2_SetZero
+void Vec2_SetZero(s32 *);
 #endif
-#ifndef M2C_SELF_func_020ae1e8
-void func_020ae1e8(s32 *, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Fx_FromDouble
+void Fx_FromDouble(s32 *, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020af5d4
-void func_020af5d4(void);
+#ifndef M2C_SELF_ArcadeBilliards_Leave
+void ArcadeBilliards_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020b0700
-void func_020b0700(void *, s32);
+#ifndef M2C_SELF_SocialGame_ResolveChoice
+void SocialGame_ResolveChoice(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020b29cc
-void func_020b29cc(s32 *, s32 *, s32 *);
+#ifndef M2C_SELF_Vec3_Subtract
+void Vec3_Subtract(s32 *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020b2a78
-void func_020b2a78(s32 *, s32 *, s32 *);
+#ifndef M2C_SELF_Vec3_Add
+void Vec3_Add(s32 *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020b2ac8
-void *func_020b2ac8(u8 *, s32, u8 *);
+#ifndef M2C_SELF_SocialGame_Ctor
+void *SocialGame_Ctor(u8 *, s32, u8 *);
 #endif
-#ifndef M2C_SELF_func_020b2bfc
-M2C_UNK **func_020b2bfc(M2C_UNK **);
+#ifndef M2C_SELF_CSocialScreen_Dtor
+M2C_UNK **CSocialScreen_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020b2c30
-M2C_UNK **func_020b2c30(M2C_UNK **);
+#ifndef M2C_SELF_CSocialScreen_DeletingDtor
+M2C_UNK **CSocialScreen_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020b2e88
-void func_020b2e88(void *);
+#ifndef M2C_SELF_CSocialScreen_Stop
+void CSocialScreen_Stop(void *);
 #endif
-#ifndef M2C_SELF_func_020b38ac
-s8 *func_020b38ac(s32, s8 *);
+#ifndef M2C_SELF_Painting_Pack
+s8 *Painting_Pack(s32, s8 *);
 #endif
-#ifndef M2C_SELF_func_020b3b8c
-void func_020b3b8c(u8 *, s32, s32, s32, s32, u8);
+#ifndef M2C_SELF_Painting_DrawRect
+void Painting_DrawRect(u8 *, s32, s32, s32, s32, u8);
 #endif
-#ifndef M2C_SELF_func_020b3d90
-void func_020b3d90(void *);
+#ifndef M2C_SELF_Painting_CtorEmpty
+void Painting_CtorEmpty(void *);
 #endif
-#ifndef M2C_SELF_func_020b3da0
-void func_020b3da0(void);
+#ifndef M2C_SELF_ArcadeCopter_Leave
+void ArcadeCopter_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020b3e30
-void func_020b3e30(void);
+#ifndef M2C_SELF_ArcadeCopter_Update
+void ArcadeCopter_Update(void);
 #endif
-#ifndef M2C_SELF_func_020b63b0
-void func_020b63b0(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadeSisyphus_DrawDigit
+void ArcadeSisyphus_DrawDigit(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020b644c
-void func_020b644c(s32, s32, u16 *, u32);
+#ifndef M2C_SELF_ArcadeSisyphus_DrawSprite
+void ArcadeSisyphus_DrawSprite(s32, s32, u16 *, u32);
 #endif
-#ifndef M2C_SELF_func_020b6c18
-void func_020b6c18(void);
+#ifndef M2C_SELF_ArcadeSisyphus_UpdatePush
+void ArcadeSisyphus_UpdatePush(void);
 #endif
-#ifndef M2C_SELF_func_020b6d9c
-void func_020b6d9c(void);
+#ifndef M2C_SELF_ArcadeSisyphus_Leave
+void ArcadeSisyphus_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020b7090
-void func_020b7090(s32, s8);
+#ifndef M2C_SELF_ArcadeSisyphus_Enter
+void ArcadeSisyphus_Enter(s32, s8);
 #endif
-#ifndef M2C_SELF_func_020b71ec
-void func_020b71ec(s32, s32, u8 *, s32);
+#ifndef M2C_SELF_ArcadeMaze_DrawDigit
+void ArcadeMaze_DrawDigit(s32, s32, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020b72a8
-void func_020b72a8(s32, s32, u16 *, s32);
+#ifndef M2C_SELF_ArcadeMaze_DrawSprite16
+void ArcadeMaze_DrawSprite16(s32, s32, u16 *, s32);
 #endif
-#ifndef M2C_SELF_func_020b7af0
-void func_020b7af0(void);
+#ifndef M2C_SELF_ArcadeMaze_DrawPlayerAndHud
+void ArcadeMaze_DrawPlayerAndHud(void);
 #endif
-#ifndef M2C_SELF_func_020b84e4
-void func_020b84e4(void);
+#ifndef M2C_SELF_ArcadeMaze_Leave
+void ArcadeMaze_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020b8a9c
-s32 func_020b8a9c(void *, s8, s8, s8);
+#ifndef M2C_SELF_CollisionFade_SetSpecialNodes
+s32 CollisionFade_SetSpecialNodes(void *, s8, s8, s8);
 #endif
-#ifndef M2C_SELF_func_020b8c18
-void func_020b8c18(void *);
+#ifndef M2C_SELF_CollisionFade_BuildGroups
+void CollisionFade_BuildGroups(void *);
 #endif
-#ifndef M2C_SELF_func_020b8c9c
-void func_020b8c9c(void *);
+#ifndef M2C_SELF_CollisionFadeGroup_Ctor
+void CollisionFadeGroup_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020b8cb4
-void func_020b8cb4(void *);
+#ifndef M2C_SELF_CollisionFade_Install
+void CollisionFade_Install(void *);
 #endif
-#ifndef M2C_SELF_func_020b8d2c
-void *func_020b8d2c(void *);
+#ifndef M2C_SELF_CollisionFade_Dtor
+void *CollisionFade_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020b8d80
-void func_020b8d80(void *, s32);
+#ifndef M2C_SELF_CollisionFade_Ctor
+void CollisionFade_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020b8e58
-void func_020b8e58(void *);
+#ifndef M2C_SELF_ModelAnimSlot_Release
+void ModelAnimSlot_Release(void *);
 #endif
-#ifndef M2C_SELF_func_020b8e94
-void func_020b8e94(void *, u16, M2C_UNK, s32);
+#ifndef M2C_SELF_ModelAnimSlot_Load
+void ModelAnimSlot_Load(void *, u16, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020b8f1c
-void *func_020b8f1c(void *);
+#ifndef M2C_SELF_ModelAnimSlot_Dtor
+void *ModelAnimSlot_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020b8f58
-void func_020b8f58(void *);
+#ifndef M2C_SELF_ModelAnimSlot_Ctor
+void ModelAnimSlot_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020b8f70
-void func_020b8f70(u8 *);
+#ifndef M2C_SELF_ModelAnim_SetLastFrame
+void ModelAnim_SetLastFrame(u8 *);
 #endif
-#ifndef M2C_SELF_func_020b9030
-u32 func_020b9030(void *);
+#ifndef M2C_SELF_ModelAnim_LoadVisibility
+u32 ModelAnim_LoadVisibility(void *);
 #endif
-#ifndef M2C_SELF_func_020b9338
-void func_020b9338(void *);
+#ifndef M2C_SELF_ModelAnim_Freeze
+void ModelAnim_Freeze(void *);
 #endif
-#ifndef M2C_SELF_func_020b9a24
-void func_020b9a24(void *, s32, s32, s16);
+#ifndef M2C_SELF_ModelAnim_Load
+void ModelAnim_Load(void *, s32, s32, s16);
 #endif
-#ifndef M2C_SELF_func_020b9b84
-void *func_020b9b84(void *);
+#ifndef M2C_SELF_ModelAnim_Ctor
+void *ModelAnim_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020bb378
-u8 *func_020bb378(u8 *, u8 *);
+#ifndef M2C_SELF_View3D_Copy
+u8 *View3D_Copy(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020bb914
-void func_020bb914(void);
+#ifndef M2C_SELF_Camera_Update
+void Camera_Update(void);
 #endif
-#ifndef M2C_SELF_func_020bbb58
-s32 func_020bbb58(s32);
+#ifndef M2C_SELF_Camera_Dtor
+s32 Camera_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_020bbde8
-s32 func_020bbde8(u8 *, s32, s32, s32, u8);
+#ifndef M2C_SELF_ModelRes_LoadTextureData
+s32 ModelRes_LoadTextureData(u8 *, s32, s32, s32, u8);
 #endif
-#ifndef M2C_SELF_func_020bc044
-s32 func_020bc044(void *);
+#ifndef M2C_SELF_CVRAMObject_Load
+s32 CVRAMObject_Load(void *);
 #endif
-#ifndef M2C_SELF_func_020bc054
-s32 func_020bc054(void *);
+#ifndef M2C_SELF_CVRAMObject_Unload
+s32 CVRAMObject_Unload(void *);
 #endif
-#ifndef M2C_SELF_func_020bc064
-s32 func_020bc064(void);
+#ifndef M2C_SELF_CVRAMObject_Reload
+s32 CVRAMObject_Reload(void);
 #endif
-#ifndef M2C_SELF_func_020bc424
-s32 *func_020bc424(s32 *);
+#ifndef M2C_SELF_ModelRes_Dtor
+s32 *ModelRes_Dtor(s32 *);
 #endif
-#ifndef M2C_SELF_func_020bc448
-void func_020bc448(void *);
+#ifndef M2C_SELF_ModelRes_Ctor
+void ModelRes_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020bc46c
-s32 func_020bc46c(void *);
+#ifndef M2C_SELF_CVRAMObject_IsLoaded
+s32 CVRAMObject_IsLoaded(void *);
 #endif
-#ifndef M2C_SELF_func_020bc480
-void func_020bc480(void *);
+#ifndef M2C_SELF_TexPalette_Release
+void TexPalette_Release(void *);
 #endif
-#ifndef M2C_SELF_func_020bc4a0
-void func_020bc4a0(void *, s16);
+#ifndef M2C_SELF_TexPalette_SetSize
+void TexPalette_SetSize(void *, s16);
 #endif
-#ifndef M2C_SELF_func_020bc4a8
-s32 func_020bc4a8(void *, s32, s16);
+#ifndef M2C_SELF_TexPalette_SetData
+s32 TexPalette_SetData(void *, s32, s16);
 #endif
-#ifndef M2C_SELF_func_020bc4b8
-s32 func_020bc4b8(void *, s16);
+#ifndef M2C_SELF_TexPalette_Load
+s32 TexPalette_Load(void *, s16);
 #endif
-#ifndef M2C_SELF_func_020bc508
-void func_020bc508(void *);
+#ifndef M2C_SELF_TexPalette_Dtor
+void TexPalette_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020bc8dc
-void func_020bc8dc(void *);
+#ifndef M2C_SELF_Render3D_EndFrame
+void Render3D_EndFrame(void *);
 #endif
-#ifndef M2C_SELF_func_020bc93c
-u32 func_020bc93c(void *);
+#ifndef M2C_SELF_Render3D_BeginFrame
+u32 Render3D_BeginFrame(void *);
 #endif
-#ifndef M2C_SELF_func_020bc9cc
-void func_020bc9cc(s32);
+#ifndef M2C_SELF_Render3D_ResetVramTransfers
+void Render3D_ResetVramTransfers(s32);
 #endif
-#ifndef M2C_SELF_func_020bc9f8
-void func_020bc9f8(u8 *, u32, s32);
+#ifndef M2C_SELF_Render3D_SetVramMode
+void Render3D_SetVramMode(u8 *, u32, s32);
 #endif
-#ifndef M2C_SELF_func_020bcf74
-s32 func_020bcf74(s32);
+#ifndef M2C_SELF_Render3D_Dtor
+s32 Render3D_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_020bd2b4
-s32 func_020bd2b4(void *);
+#ifndef M2C_SELF_CNNSG3dResTex_Unload
+s32 CNNSG3dResTex_Unload(void *);
 #endif
-#ifndef M2C_SELF_func_020bd354
-void func_020bd354(u8 *);
+#ifndef M2C_SELF_CNNSG3dResTex_QueueUpload
+void CNNSG3dResTex_QueueUpload(u8 *);
 #endif
-#ifndef M2C_SELF_func_020bd608
-void func_020bd608(void *);
+#ifndef M2C_SELF_Model_DrawSingleShape
+void Model_DrawSingleShape(void *);
 #endif
-#ifndef M2C_SELF_func_020bd660
-void func_020bd660(s32);
+#ifndef M2C_SELF_Model_Draw
+void Model_Draw(s32);
 #endif
-#ifndef M2C_SELF_func_020bd700
-void func_020bd700(void *);
+#ifndef M2C_SELF_Model_Load
+void Model_Load(void *);
 #endif
-#ifndef M2C_SELF_func_020bd73c
-void func_020bd73c(s8 *);
+#ifndef M2C_SELF_Model_Unload
+void Model_Unload(s8 *);
 #endif
-#ifndef M2C_SELF_func_020bd75c
-s32 func_020bd75c(s32);
+#ifndef M2C_SELF_Model_Dtor
+s32 Model_Dtor(s32);
 #endif
-#ifndef M2C_SELF_func_020bd778
-void *func_020bd778(void *);
+#ifndef M2C_SELF_Model_Ctor
+void *Model_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020bd7a0
-void func_020bd7a0(void *, s32);
+#ifndef M2C_SELF_TexImage_SetHeightCode
+void TexImage_SetHeightCode(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020bd84c
-void func_020bd84c(void *, s32);
+#ifndef M2C_SELF_TexImage_SetWidthCode
+void TexImage_SetWidthCode(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020bd8f8
-void func_020bd8f8(s32);
+#ifndef M2C_SELF_TexImage_SetPaletteSize
+void TexImage_SetPaletteSize(s32);
 #endif
-#ifndef M2C_SELF_func_020bd908
-s32 func_020bd908(s32 *, M2C_UNK, M2C_UNK, s32, s32);
+#ifndef M2C_SELF_TexImage_LoadRawWithPalette
+s32 TexImage_LoadRawWithPalette(s32 *, M2C_UNK, M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020bd960
-u8 func_020bd960(void *, void *, s32, s32, s32, s32);
+#ifndef M2C_SELF_TexImage_LoadRaw
+u8 TexImage_LoadRaw(void *, void *, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020bda4c
-void func_020bda4c(s32);
+#ifndef M2C_SELF_TexImage_LoadPalette
+void TexImage_LoadPalette(s32);
 #endif
-#ifndef M2C_SELF_func_020bda5c
-s32 func_020bda5c(void *, s16);
+#ifndef M2C_SELF_TexImage_Load
+s32 TexImage_Load(void *, s16);
 #endif
-#ifndef M2C_SELF_func_020bdb24
-void *func_020bdb24(void *);
+#ifndef M2C_SELF_TexImage_Dtor
+void *TexImage_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020bdb84
-void *func_020bdb84(u8 *, s32);
+#ifndef M2C_SELF_TexImage_Ctor
+void *TexImage_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_020bddac
-s32 func_020bddac(void *);
+#ifndef M2C_SELF_Rect_GetHeight
+s32 Rect_GetHeight(void *);
 #endif
-#ifndef M2C_SELF_func_020be0a8
-s32 func_020be0a8(s32);
+#ifndef M2C_SELF_View3D_GetProjectionMtx
+s32 View3D_GetProjectionMtx(s32);
 #endif
-#ifndef M2C_SELF_func_020be1dc
-s32 func_020be1dc(s32);
+#ifndef M2C_SELF_View3D_GetViewMtx
+s32 View3D_GetViewMtx(s32);
 #endif
-#ifndef M2C_SELF_func_020be59c
-M2C_UNK **func_020be59c(M2C_UNK **);
+#ifndef M2C_SELF_CRotateButton_Dtor
+M2C_UNK **CRotateButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be5c0
-M2C_UNK **func_020be5c0(M2C_UNK **);
+#ifndef M2C_SELF_CRotateButton_DeletingDtor
+M2C_UNK **CRotateButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be5ec
-M2C_UNK **func_020be5ec(M2C_UNK **);
+#ifndef M2C_SELF_CBlueprintStylus_Dtor
+M2C_UNK **CBlueprintStylus_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be610
-M2C_UNK **func_020be610(M2C_UNK **);
+#ifndef M2C_SELF_CGridObject_DeletingDtor
+M2C_UNK **CGridObject_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be63c
-void func_020be63c(M2C_UNK **);
+#ifndef M2C_SELF_CPlacementMenu_Dtor
+void CPlacementMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be658
-M2C_UNK **func_020be658(M2C_UNK **);
+#ifndef M2C_SELF_CPlacementMenu_DeletingDtor
+M2C_UNK **CPlacementMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be688
-M2C_UNK **func_020be688(M2C_UNK **);
+#ifndef M2C_SELF_CBlueprintStylus_DeletingDtor
+M2C_UNK **CBlueprintStylus_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be6b4
-M2C_UNK **func_020be6b4(M2C_UNK **);
+#ifndef M2C_SELF_CGridObject_Dtor
+M2C_UNK **CGridObject_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020be6d8
-s32 func_020be6d8(u8 *);
+#ifndef M2C_SELF_CGridObject_DrawOam
+s32 CGridObject_DrawOam(u8 *);
 #endif
-#ifndef M2C_SELF_func_020c0bd8
-void *func_020c0bd8(void *);
+#ifndef M2C_SELF_CObjectButton_DeletingDtor
+void *CObjectButton_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020c0c94
-void *func_020c0c94(void *);
+#ifndef M2C_SELF_CObjectButton_Dtor
+void *CObjectButton_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020c0d48
-void func_020c0d48(u8 *);
+#ifndef M2C_SELF_CBlueprintStylus_OnTouchEnd
+void CBlueprintStylus_OnTouchEnd(u8 *);
 #endif
-#ifndef M2C_SELF_func_020c0ee8
-void func_020c0ee8(void *);
+#ifndef M2C_SELF_CRotateButton_OnTouchStart
+void CRotateButton_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_020c159c
-void func_020c159c(s32 *, s32 *, s32 *);
+#ifndef M2C_SELF_Rot3_Sub
+void Rot3_Sub(s32 *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020c15ec
-void func_020c15ec(s32 *, s32 *);
+#ifndef M2C_SELF_Rot3_Copy
+void Rot3_Copy(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020c161c
-s32 func_020c161c(s32);
+#ifndef M2C_SELF_Camera_GetRotation
+s32 Camera_GetRotation(s32);
 #endif
-#ifndef M2C_SELF_func_020c3fc8
-u16 func_020c3fc8(s32);
+#ifndef M2C_SELF_RoomGrid_GetFileId
+u16 RoomGrid_GetFileId(s32);
 #endif
-#ifndef M2C_SELF_func_020c3fdc
-void func_020c3fdc(void *);
+#ifndef M2C_SELF_WirelessExtra_Ctor
+void WirelessExtra_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020c400c
-void func_020c400c(s32, M2C_UNK);
+#ifndef M2C_SELF_String_Copy
+void String_Copy(s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c4044
-void func_020c4044(s16 *);
+#ifndef M2C_SELF_WirelessChecksum_FromRandom
+void WirelessChecksum_FromRandom(s16 *);
 #endif
-#ifndef M2C_SELF_func_020c4058
-s32 func_020c4058(u16 *, u16 *);
+#ifndef M2C_SELF_WirelessChecksum_Equals
+s32 WirelessChecksum_Equals(u16 *, u16 *);
 #endif
-#ifndef M2C_SELF_func_020c4070
-s32 func_020c4070(void *);
+#ifndef M2C_SELF_WirelessPlayers_GetHighestAid
+s32 WirelessPlayers_GetHighestAid(void *);
 #endif
-#ifndef M2C_SELF_func_020c409c
-void func_020c409c(void *, s32, s16);
+#ifndef M2C_SELF_WirelessPacket_SetCommand
+void WirelessPacket_SetCommand(void *, s32, s16);
 #endif
-#ifndef M2C_SELF_func_020c4330
-int func_020c4330(void *, int);
+#ifndef M2C_SELF_WirelessPlayers_IsConnected
+int WirelessPlayers_IsConnected(void *, int);
 #endif
-#ifndef M2C_SELF_func_020c4348
-s32 func_020c4348(s32, s32);
+#ifndef M2C_SELF_WirelessSession_GetRecord
+s32 WirelessSession_GetRecord(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020c4374
-void func_020c4374(u8 *);
+#ifndef M2C_SELF_WirelessSession_Reset
+void WirelessSession_Reset(u8 *);
 #endif
-#ifndef M2C_SELF_func_020c4410
-void *func_020c4410(void *);
+#ifndef M2C_SELF_WirelessSession_Ctor
+void *WirelessSession_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020c44c4
-s32 func_020c44c4(void);
+#ifndef M2C_SELF_WirelessSession_Update
+s32 WirelessSession_Update(void);
 #endif
-#ifndef M2C_SELF_func_020c45e0
-void func_020c45e0(s32);
+#ifndef M2C_SELF_Wireless_SetTimeout
+void Wireless_SetTimeout(s32);
 #endif
-#ifndef M2C_SELF_func_020c46fc
-void func_020c46fc(u8 *);
+#ifndef M2C_SELF_WH_StateOutEnd
+void WH_StateOutEnd(u8 *);
 #endif
-#ifndef M2C_SELF_func_020c48b8
-s32 func_020c48b8(M2C_UNK);
+#ifndef M2C_SELF_Wireless_CloseEntry
+s32 Wireless_CloseEntry(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c48e4
-u16 func_020c48e4(void);
+#ifndef M2C_SELF_WH_GetCurrentAid
+u16 WH_GetCurrentAid(void);
 #endif
-#ifndef M2C_SELF_func_020c5338
-void func_020c5338(void *);
+#ifndef M2C_SELF_WH_StateOutStartChildKeyShare
+void WH_StateOutStartChildKeyShare(void *);
 #endif
-#ifndef M2C_SELF_func_020c5f00
-void func_020c5f00(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_WHi_MeasureChannel
+void WHi_MeasureChannel(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c6e40
-void func_020c6e40(u8 *);
+#ifndef M2C_SELF_WH_StateOutStartParentKeyShare
+void WH_StateOutStartParentKeyShare(u8 *);
 #endif
-#ifndef M2C_SELF_func_020c70cc
-u16 func_020c70cc(void);
+#ifndef M2C_SELF_WH_GetBitmap
+u16 WH_GetBitmap(void);
 #endif
-#ifndef M2C_SELF_func_020c70dc
-void func_020c70dc(s32);
+#ifndef M2C_SELF_WH_SetError
+void WH_SetError(s32);
 #endif
-#ifndef M2C_SELF_func_020c70fc
-void func_020c70fc(M2C_UNK);
+#ifndef M2C_SELF_WH_GetSharedDataAdr
+void WH_GetSharedDataAdr(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c711c
-s32 func_020c711c(void *);
+#ifndef M2C_SELF_WH_StepDataSharing
+s32 WH_StepDataSharing(void *);
 #endif
-#ifndef M2C_SELF_func_020c71f4
-void func_020c71f4(s32);
+#ifndef M2C_SELF_WH_ChangeSysState
+void WH_ChangeSysState(s32);
 #endif
-#ifndef M2C_SELF_func_020c7244
-s32 func_020c7244(void);
+#ifndef M2C_SELF_WH_GetSystemState
+s32 WH_GetSystemState(void);
 #endif
-#ifndef M2C_SELF_func_020c7848
-s32 func_020c7848(void);
+#ifndef M2C_SELF_WH_StateInEndParent
+s32 WH_StateInEndParent(void);
 #endif
-#ifndef M2C_SELF_func_020c7a80
-void func_020c7a80(void *);
+#ifndef M2C_SELF_WH_StateOutEndParentMP
+void WH_StateOutEndParentMP(void *);
 #endif
-#ifndef M2C_SELF_func_020c7ec4
-void func_020c7ec4(u8 *);
+#ifndef M2C_SELF_WH_StateOutEndChildMP
+void WH_StateOutEndChildMP(u8 *);
 #endif
-#ifndef M2C_SELF_func_020c8490
-void func_020c8490(void);
+#ifndef M2C_SELF_WH_GetLinkLevel
+void WH_GetLinkLevel(void);
 #endif
-#ifndef M2C_SELF_func_020c8a4c
-void func_020c8a4c(void *);
+#ifndef M2C_SELF_WH_StateOutEnable
+void WH_StateOutEnable(void *);
 #endif
-#ifndef M2C_SELF_func_020c8af0
-void func_020c8af0(u32);
+#ifndef M2C_SELF_Wireless_PrintErrorCode
+void Wireless_PrintErrorCode(u32);
 #endif
-#ifndef M2C_SELF_func_020c8cc4
-M2C_UNK *func_020c8cc4(s32);
+#ifndef M2C_SELF_WH_GetWMErrCodeName
+M2C_UNK *WH_GetWMErrCodeName(s32);
 #endif
-#ifndef M2C_SELF_func_020c9080
-void func_020c9080(void);
+#ifndef M2C_SELF_HostList_ThrowLengthError
+void HostList_ThrowLengthError(void);
 #endif
-#ifndef M2C_SELF_func_020c90f8
-void func_020c90f8(void *, u32);
+#ifndef M2C_SELF_HostListBuffer_Allocate
+void HostListBuffer_Allocate(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020c91ac
-void func_020c91ac(M2C_UNK **);
+#ifndef M2C_SELF_CWirelessLobby_Dtor
+void CWirelessLobby_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020c91c8
-M2C_UNK **func_020c91c8(M2C_UNK **);
+#ifndef M2C_SELF_CWirelessLobby_DeletingDtor
+M2C_UNK **CWirelessLobby_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_020c9ec0
-void func_020c9ec0(void);
+#ifndef M2C_SELF_WirelessSession_Close
+void WirelessSession_Close(void);
 #endif
-#ifndef M2C_SELF_func_020ca0f4
-void func_020ca0f4(void *);
+#ifndef M2C_SELF_CWirelessLobby_StartClient
+void CWirelessLobby_StartClient(void *);
 #endif
-#ifndef M2C_SELF_func_020ca5bc
-void func_020ca5bc(void *);
+#ifndef M2C_SELF_CWirelessLobby_StartHostList
+void CWirelessLobby_StartHostList(void *);
 #endif
-#ifndef M2C_SELF_func_020cb7b8
-void func_020cb7b8(void *);
+#ifndef M2C_SELF_CWirelessLobby_OpenSession
+void CWirelessLobby_OpenSession(void *);
 #endif
-#ifndef M2C_SELF_func_020cb8a4
-s32 func_020cb8a4(void);
+#ifndef M2C_SELF_CWirelessLobby_VirtualSlot5
+s32 CWirelessLobby_VirtualSlot5(void);
 #endif
-#ifndef M2C_SELF_func_020cb8ac
-void func_020cb8ac(void);
+#ifndef M2C_SELF_CWirelessLobby_Stop
+void CWirelessLobby_Stop(void);
 #endif
-#ifndef M2C_SELF_func_020cb8d4
-void func_020cb8d4(u8 *);
+#ifndef M2C_SELF_CWirelessLobby_Update
+void CWirelessLobby_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_020cbf30
-void *func_020cbf30(void *, s32, s32, s32);
+#ifndef M2C_SELF_CWirelessLobby_Ctor
+void *CWirelessLobby_Ctor(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020cbfc4
-void func_020cbfc4(s16);
+#ifndef M2C_SELF_Wireless_SetSharedSeed
+void Wireless_SetSharedSeed(s16);
 #endif
-#ifndef M2C_SELF_func_020cbfd4
-s32 func_020cbfd4(void);
+#ifndef M2C_SELF_Wireless_GetLobbyStatus
+s32 Wireless_GetLobbyStatus(void);
 #endif
-#ifndef M2C_SELF_func_020cc000
-s32 func_020cc000(void);
+#ifndef M2C_SELF_WH_IsHost
+s32 WH_IsHost(void);
 #endif
-#ifndef M2C_SELF_func_020cc024
-u16 func_020cc024(void);
+#ifndef M2C_SELF_Wireless_GetSharedSeed
+u16 Wireless_GetSharedSeed(void);
 #endif
-#ifndef M2C_SELF_func_020cc0ac
-void func_020cc0ac(void *);
+#ifndef M2C_SELF_CTradingGame_Dtor
+void CTradingGame_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_020cc0d4
-void *func_020cc0d4(void *);
+#ifndef M2C_SELF_CTradingGame_DeletingDtor
+void *CTradingGame_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_020cc360
-void func_020cc360(void *);
+#ifndef M2C_SELF_CTradingGame_UpdateReceive
+void CTradingGame_UpdateReceive(void *);
 #endif
-#ifndef M2C_SELF_func_020ccab4
-void func_020ccab4(void *);
+#ifndef M2C_SELF_CTradingGame_OnPopupResult
+void CTradingGame_OnPopupResult(void *);
 #endif
-#ifndef M2C_SELF_func_020cd050
-void func_020cd050(void *);
+#ifndef M2C_SELF_CTradingGame_UpdateSendSong
+void CTradingGame_UpdateSendSong(void *);
 #endif
-#ifndef M2C_SELF_func_020d0a1c
-s32 func_020d0a1c(u8 *, s32, u32);
+#ifndef M2C_SELF_Music_ApplyFineSlide
+s32 Music_ApplyFineSlide(u8 *, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020d0a80
-void func_020d0a80(void);
+#ifndef M2C_SELF_Music_CutModuleVoices
+void Music_CutModuleVoices(void);
 #endif
-#ifndef M2C_SELF_func_020d3c5c
-void func_020d3c5c(s32, s8, s8, s8);
+#ifndef M2C_SELF_Music_FadeSlotVolume
+void Music_FadeSlotVolume(s32, s8, s8, s8);
 #endif
-#ifndef M2C_SELF_func_020d3e78
-void func_020d3e78(s32);
+#ifndef M2C_SELF_Music_RefreshSlotVolumes
+void Music_RefreshSlotVolumes(s32);
 #endif
-#ifndef M2C_SELF_func_020d4138
-s32 func_020d4138(void);
+#ifndef M2C_SELF_Music_GetHwDivResult
+s32 Music_GetHwDivResult(void);
 #endif
-#ifndef M2C_SELF_func_020d415c
-void func_020d415c(u32, u32);
+#ifndef M2C_SELF_Music_StartHwDiv
+void Music_StartHwDiv(u32, u32);
 #endif
-#ifndef M2C_SELF_func_020d418c
-fx32 func_020d418c(fx32, fx32);
+#ifndef M2C_SELF_Music_HwDivide
+fx32 Music_HwDivide(fx32, fx32);
 #endif
-#ifndef M2C_SELF_func_020d4710
-void func_020d4710(s32);
+#ifndef M2C_SELF_Music_ResumeSlot
+void Music_ResumeSlot(s32);
 #endif
-#ifndef M2C_SELF_func_020d4884
-void func_020d4884(s32);
+#ifndef M2C_SELF_Music_PauseSlot
+void Music_PauseSlot(s32);
 #endif
-#ifndef M2C_SELF_func_020d4cac
-void func_020d4cac(void);
+#ifndef M2C_SELF_Music_FreeFinishedSlots
+void Music_FreeFinishedSlots(void);
 #endif
-#ifndef M2C_SELF_func_020d4d08
-void func_020d4d08(s32);
+#ifndef M2C_SELF_Music_SetCallback
+void Music_SetCallback(s32);
 #endif
-#ifndef M2C_SELF_func_020d4d18
-void func_020d4d18(void);
+#ifndef M2C_SELF_Music_InitPlayer
+void Music_InitPlayer(void);
 #endif
-#ifndef M2C_SELF_func_020d4d7c
-void func_020d4d7c(s32, s32, s32);
+#ifndef M2C_SELF_Music_OnPlayerEvent
+void Music_OnPlayerEvent(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020d4edc
-void func_020d4edc(M2C_UNK, s32);
+#ifndef M2C_SELF_Sound_SetVolume
+void Sound_SetVolume(M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020d4fdc
-void func_020d4fdc(void);
+#ifndef M2C_SELF_Sound_IsPlaying
+void Sound_IsPlaying(void);
 #endif
-#ifndef M2C_SELF_func_020d4fe8
-s32 func_020d4fe8(void);
+#ifndef M2C_SELF_Music_StopRingtone
+s32 Music_StopRingtone(void);
 #endif
-#ifndef M2C_SELF_func_020d5130
-s32 func_020d5130(void);
+#ifndef M2C_SELF_Music_Resume
+s32 Music_Resume(void);
 #endif
-#ifndef M2C_SELF_func_020d51cc
-s32 func_020d51cc(void);
+#ifndef M2C_SELF_Music_Pause
+s32 Music_Pause(void);
 #endif
-#ifndef M2C_SELF_func_020d5368
-s32 func_020d5368(u32);
+#ifndef M2C_SELF_Music_PlayJingle
+s32 Music_PlayJingle(u32);
 #endif
-#ifndef M2C_SELF_func_020d5570
-void func_020d5570(void);
+#ifndef M2C_SELF_Sound_StopAll
+void Sound_StopAll(void);
 #endif
-#ifndef M2C_SELF_func_020d5604
-void func_020d5604(M2C_UNK);
+#ifndef M2C_SELF_Sound_Stop
+void Sound_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d5bd4
-void func_020d5bd4(void);
+#ifndef M2C_SELF_Sound_ReserveVideoChannels
+void Sound_ReserveVideoChannels(void);
 #endif
-#ifndef M2C_SELF_func_020d5e34
-void func_020d5e34(s32);
+#ifndef M2C_SELF_Sound_SetSoftwareVoiceCount
+void Sound_SetSoftwareVoiceCount(s32);
 #endif
-#ifndef M2C_SELF_func_020d5ea8
-void func_020d5ea8(s32);
+#ifndef M2C_SELF_Music_SelectCallback
+void Music_SelectCallback(s32);
 #endif
-#ifndef M2C_SELF_func_020d5f80
-void func_020d5f80(void *);
+#ifndef M2C_SELF_SoundFilter_MakeNone
+void SoundFilter_MakeNone(void *);
 #endif
-#ifndef M2C_SELF_func_020d5fbc
-void func_020d5fbc(void);
+#ifndef M2C_SELF_Sound_OnVBlank
+void Sound_OnVBlank(void);
 #endif
-#ifndef M2C_SELF_func_020d62a0
-void func_020d62a0(void);
+#ifndef M2C_SELF_Sound_StartOutput
+void Sound_StartOutput(void);
 #endif
-#ifndef M2C_SELF_func_020d62f0
-void func_020d62f0(void);
+#ifndef M2C_SELF_Sound_StopOutput
+void Sound_StopOutput(void);
 #endif
-#ifndef M2C_SELF_func_020d6ed4
-void func_020d6ed4(void);
+#ifndef M2C_SELF_SoundMixer_StartTimers
+void SoundMixer_StartTimers(void);
 #endif
-#ifndef M2C_SELF_func_020d700c
-s32 func_020d700c(s32);
+#ifndef M2C_SELF_SoundVoice_GetHandle
+s32 SoundVoice_GetHandle(s32);
 #endif
-#ifndef M2C_SELF_func_020d761c
-s32 func_020d761c(u32);
+#ifndef M2C_SELF_SoundVoice_IsPlaying
+s32 SoundVoice_IsPlaying(u32);
 #endif
-#ifndef M2C_SELF_func_020d834c
-void func_020d834c(void);
+#ifndef M2C_SELF_SoundMixer_OnCaptureAlarm
+void SoundMixer_OnCaptureAlarm(void);
 #endif
-#ifndef M2C_SELF_func_020d87d4
-void func_020d87d4(s8);
+#ifndef M2C_SELF_SoundMixer_SetMusicVolume
+void SoundMixer_SetMusicVolume(s8);
 #endif
-#ifndef M2C_SELF_func_020d87f0
-void func_020d87f0(s8);
+#ifndef M2C_SELF_SoundMixer_SetSfxVolume
+void SoundMixer_SetSfxVolume(s8);
 #endif
-#ifndef M2C_SELF_func_020d8ff8
-s32 func_020d8ff8(void);
+#ifndef M2C_SELF_SoundMixer_Stop
+s32 SoundMixer_Stop(void);
 #endif
-#ifndef M2C_SELF_func_020d9a4c
-void func_020d9a4c(s32 *, s32 *, s32 *);
+#ifndef M2C_SELF_Box_Translate
+void Box_Translate(s32 *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020d9b00
-void func_020d9b00(s32 *, s32 *, s32 *);
+#ifndef M2C_SELF_Box_FromCenter
+void Box_FromCenter(s32 *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020d9bb4
-void func_020d9bb4(void *, u16);
+#ifndef M2C_SELF_Resource_AcquireRef
+void Resource_AcquireRef(void *, u16);
 #endif
-#ifndef M2C_SELF_func_020d9bd4
-void *func_020d9bd4(void *);
+#ifndef M2C_SELF_Resource_ReleaseRef
+void *Resource_ReleaseRef(void *);
 #endif
-#ifndef M2C_SELF_func_020da00c
-void func_020da00c(s32 *, s32 *);
+#ifndef M2C_SELF_Plane_Copy
+void Plane_Copy(s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020dac18
-u8 func_020dac18(void *);
+#ifndef M2C_SELF_GroundMover_IsOnGround
+u8 GroundMover_IsOnGround(void *);
 #endif
-#ifndef M2C_SELF_func_020dae48
-void func_020dae48(void *, s32);
+#ifndef M2C_SELF_GroundMover_SetBox
+void GroundMover_SetBox(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020dae50
-void func_020dae50(s32 *, s32);
+#ifndef M2C_SELF_GroundMover_SetBody
+void GroundMover_SetBody(s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_020dae58
-void func_020dae58(void *);
+#ifndef M2C_SELF_GroundMover_Ctor
+void GroundMover_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_020daf48
-void func_020daf48(s32 *, s32, u32);
+#ifndef M2C_SELF_radmemset16
+void radmemset16(s32 *, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020dafe8
-s32 func_020dafe8(void *, s32, s32, s32);
+#ifndef M2C_SELF_BinkSound_Open
+s32 BinkSound_Open(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020db0f4
-void func_020db0f4(u8 *);
+#ifndef M2C_SELF_BinkSound_Close
+void BinkSound_Close(u8 *);
 #endif
-#ifndef M2C_SELF_func_020db124
-s32 func_020db124(void *, s32);
+#ifndef M2C_SELF_BinkSound_Pause
+s32 BinkSound_Pause(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020db130
-s32 func_020db130(void *, s32);
+#ifndef M2C_SELF_BinkSound_SetOnOff
+s32 BinkSound_SetOnOff(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020db13c
-void func_020db13c(void *, s32);
+#ifndef M2C_SELF_BinkSound_SetPan
+void BinkSound_SetPan(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020db2c0
-s32 func_020db2c0(void);
+#ifndef M2C_SELF_BinkSound_Unlock
+s32 BinkSound_Unlock(void);
 #endif
-#ifndef M2C_SELF_func_020db2c8
-s32 func_020db2c8(void);
+#ifndef M2C_SELF_BinkSound_Lock
+s32 BinkSound_Lock(void);
 #endif
-#ifndef M2C_SELF_func_020db2d0
-s32 func_020db2d0(void *);
+#ifndef M2C_SELF_BinkSound_Ready
+s32 BinkSound_Ready(void *);
 #endif
-#ifndef M2C_SELF_func_020db4b8
-void func_020db4b8(void *);
+#ifndef M2C_SELF_BinkSound_OnAlarm
+void BinkSound_OnAlarm(void *);
 #endif
-#ifndef M2C_SELF_func_020db788
-void func_020db788(void *);
+#ifndef M2C_SELF_BinkSound_StopChannels
+void BinkSound_StopChannels(void *);
 #endif
-#ifndef M2C_SELF_func_020dba28
-s32 func_020dba28(void *, void *, s32);
+#ifndef M2C_SELF_BinkFile_Open
+s32 BinkFile_Open(void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_020dbb14
-s32 func_020dbb14(void *, s32);
+#ifndef M2C_SELF_BinkFile_BackgroundControl
+s32 BinkFile_BackgroundControl(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020dbd5c
-void func_020dbd5c(void *, s32, s32, s32, s32);
+#ifndef M2C_SELF_BinkFile_SetInfo
+void BinkFile_SetInfo(void *, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020dbd9c
-s32 func_020dbd9c(void *, s32);
+#ifndef M2C_SELF_BinkFile_GetBufferSize
+s32 BinkFile_GetBufferSize(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020dc82c
-void func_020dc82c(void *, s32);
+#ifndef M2C_SELF_Bink_RecordBlitTime
+void Bink_RecordBlitTime(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020dc854
-s32 func_020dc854(void *);
+#ifndef M2C_SELF_BinkShouldSkip
+s32 BinkShouldSkip(void *);
 #endif
-#ifndef M2C_SELF_func_020de414
-void func_020de414(void *);
+#ifndef M2C_SELF_Bink_StartSyncTimer
+void Bink_StartSyncTimer(void *);
 #endif
-#ifndef M2C_SELF_func_020de774
-void func_020de774(s8 *, s16 *, u32);
+#ifndef M2C_SELF_BinkSound_ConvertTo8Bit
+void BinkSound_ConvertTo8Bit(s8 *, s16 *, u32);
 #endif
-#ifndef M2C_SELF_func_020de834
-void func_020de834(u8 *);
+#ifndef M2C_SELF_BinkSetError
+void BinkSetError(u8 *);
 #endif
-#ifndef M2C_SELF_func_020de85c
-void func_020de85c(void *, s32);
+#ifndef M2C_SELF_Bink_AllocBlocks
+void Bink_AllocBlocks(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020de890
-void func_020de890(u8 *);
+#ifndef M2C_SELF_radfree
+void radfree(u8 *);
 #endif
-#ifndef M2C_SELF_func_020de9ac
-void func_020de9ac(void *, void *);
+#ifndef M2C_SELF_BinkYuv_SelectConverter
+void BinkYuv_SelectConverter(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020df558
-void func_020df558(s32);
+#ifndef M2C_SELF_BinkYuv_SetScaleMode
+void BinkYuv_SetScaleMode(s32);
 #endif
-#ifndef M2C_SELF_func_020df6c8
-s32 func_020df6c8(void *, s32, s32, s32);
+#ifndef M2C_SELF_BinkYuv_StoreRowTwice
+s32 BinkYuv_StoreRowTwice(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020df718
-s32 func_020df718(void *, s32, s32, s32);
+#ifndef M2C_SELF_BinkYuv_StoreWideRowTwice
+s32 BinkYuv_StoreWideRowTwice(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020df908
-void func_020df908(u8 *);
+#ifndef M2C_SELF_BinkAudio_Close
+void BinkAudio_Close(u8 *);
 #endif
-#ifndef M2C_SELF_func_020df90c
-void func_020df90c(u8 *, s32 *, s32 *, s32, s32 *);
+#ifndef M2C_SELF_BinkAudio_DecodeBlock
+void BinkAudio_DecodeBlock(u8 *, s32 *, s32 *, s32, s32 *);
 #endif
-#ifndef M2C_SELF_func_020e0380
-s32 func_020e0380(s32);
+#ifndef M2C_SELF_BinkAudio_UnpackFloat
+s32 BinkAudio_UnpackFloat(s32);
 #endif
-#ifndef M2C_SELF_func_020e22c0
-void func_020e22c0(void *, u32);
+#ifndef M2C_SELF_BinkVideo_GetBundleSizes
+void BinkVideo_GetBundleSizes(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020e23ac
-s32 func_020e23ac(s32, u32, u32, s32);
+#ifndef M2C_SELF_BinkVideo_GetBundleSize
+s32 BinkVideo_GetBundleSize(s32, u32, u32, s32);
 #endif
-#ifndef M2C_SELF_func_020e3328
-void func_020e3328(s32, M2C_UNK, void *);
+#ifndef M2C_SELF_BinkVideo_ReadColorTrees
+void BinkVideo_ReadColorTrees(s32, M2C_UNK, void *);
 #endif
-#ifndef M2C_SELF_func_020e3aec
-void func_020e3aec(s32, void *, s32, u32, s32, s32, s32);
+#ifndef M2C_SELF_BinkVideo_InitBundle
+void BinkVideo_InitBundle(s32, void *, s32, u32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e3c4c
-s32 func_020e3c4c(void);
+#ifndef M2C_SELF_Bink_PushMallocGetTotal
+s32 Bink_PushMallocGetTotal(void);
 #endif
-#ifndef M2C_SELF_func_020e41f8
-u8 *func_020e41f8(s32, u8 *, s32, s32);
+#ifndef M2C_SELF_BinkYuv_StoreRow16
+u8 *BinkYuv_StoreRow16(s32, u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e45ec
-u8 *func_020e45ec(s32, u8 *, s32, s32);
+#ifndef M2C_SELF_BinkYuv_StoreRow8
+u8 *BinkYuv_StoreRow8(s32, u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e60f4
-void func_020e60f4(s32, s32, s32, s32);
+#ifndef M2C_SELF_fftsg_cftfx42
+void fftsg_cftfx42(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e6198
-void func_020e6198(s32, s32, s32, s32);
+#ifndef M2C_SELF_fftsg_cftfx41
+void fftsg_cftfx41(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e9288
-void func_020e9288(s32 *);
+#ifndef M2C_SELF_fftsg_bitrv208
+void fftsg_bitrv208(s32 *);
 #endif
-#ifndef M2C_SELF_func_020e9c38
-void func_020e9c38(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_fftsg_cftbsub
+void fftsg_cftbsub(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e9d9c
-void func_020e9d9c(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_fftsg_cftfsub
+void fftsg_cftfsub(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020e9f00
-void func_020e9f00(s32, void *, s32 *);
+#ifndef M2C_SELF_fftsg_makect
+void fftsg_makect(s32, void *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020ea504
-void func_020ea504(s32, s32, void *, void *, s32);
+#ifndef M2C_SELF_fftsg_rdft
+void fftsg_rdft(s32, s32, void *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_020ec4f4
-s32 func_020ec4f4(void *, s32);
+#ifndef M2C_SELF_NNS_FndGetNextListObject
+s32 NNS_FndGetNextListObject(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020ec5b8
-void func_020ec5b8(void *, s16);
+#ifndef M2C_SELF_NNS_FndInitList
+void NNS_FndInitList(void *, s16);
 #endif
-#ifndef M2C_SELF_func_020ec5d0
-void func_020ec5d0(void *, s32, s32, s32, u16);
+#ifndef M2C_SELF_NNSi_FndInitHeapHead
+void NNSi_FndInitHeapHead(void *, s32, s32, s32, u16);
 #endif
-#ifndef M2C_SELF_func_020ec660
-void *func_020ec660(void *);
+#ifndef M2C_SELF_FindListContainHeap
+void *FindListContainHeap(void *);
 #endif
-#ifndef M2C_SELF_func_020ec68c
-void *func_020ec68c(void *, u32);
+#ifndef M2C_SELF_FindContainHeap
+void *FindContainHeap(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020ec6fc
-u16 func_020ec6fc(const void *);
+#ifndef M2C_SELF_NNS_FndGetGroupIDForMBlockExpHeap
+u16 NNS_FndGetGroupIDForMBlockExpHeap(const void *);
 #endif
-#ifndef M2C_SELF_func_020ec710
-s32 func_020ec710(void *);
+#ifndef M2C_SELF_NNS_FndGetSizeForMBlockExpHeap
+s32 NNS_FndGetSizeForMBlockExpHeap(void *);
 #endif
-#ifndef M2C_SELF_func_020ec718
-u16 func_020ec718(u32, u16);
+#ifndef M2C_SELF_NNS_FndSetGroupIDForExpHeap
+u16 NNS_FndSetGroupIDForExpHeap(u32, u16);
 #endif
-#ifndef M2C_SELF_func_020ec920
-void *func_020ec920(void *, u32, int);
+#ifndef M2C_SELF_NNS_FndAllocFromExpHeapEx
+void *NNS_FndAllocFromExpHeapEx(void *, u32, int);
 #endif
-#ifndef M2C_SELF_func_020ec964
-void *func_020ec964(void *, u32, u16);
+#ifndef M2C_SELF_NNS_FndCreateExpHeapEx
+void *NNS_FndCreateExpHeapEx(void *, u32, u16);
 #endif
-#ifndef M2C_SELF_func_020ecaa8
-void *func_020ecaa8(void *, u32, u32);
+#ifndef M2C_SELF_AllocFromTail
+void *AllocFromTail(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020ecb6c
-s32 func_020ecb6c(void *, u32, s32);
+#ifndef M2C_SELF_AllocFromHead
+s32 AllocFromHead(void *, u32, s32);
 #endif
-#ifndef M2C_SELF_func_020ecc34
-void *func_020ecc34(void *, void *, void *, u32, u16);
+#ifndef M2C_SELF_AllocUsedBlockFromFreeBlock
+void *AllocUsedBlockFromFreeBlock(void *, void *, void *, u32, u16);
 #endif
-#ifndef M2C_SELF_func_020ecdc8
-void *func_020ecdc8(void *, void *, u16);
+#ifndef M2C_SELF_InitExpHeap
+void *InitExpHeap(void *, void *, u16);
 #endif
-#ifndef M2C_SELF_func_020ece4c
-void *func_020ece4c(void *, u16);
+#ifndef M2C_SELF_InitMBlock
+void *InitMBlock(void *, u16);
 #endif
-#ifndef M2C_SELF_func_020ece7c
-void *func_020ece7c(void *, void *, void *);
+#ifndef M2C_SELF_InsertMBlock
+void *InsertMBlock(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020eceac
-void *func_020eceac(void *, void *);
+#ifndef M2C_SELF_RemoveMBlock
+void *RemoveMBlock(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020eced4
-void func_020eced4(s32, s32);
+#ifndef M2C_SELF_GetRegionOfMBlock
+void GetRegionOfMBlock(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ecf00
-void func_020ecf00(void *, s32, s32);
+#ifndef M2C_SELF_NNS_FndInitAllocatorForExpHeap
+void NNS_FndInitAllocatorForExpHeap(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ecf20
-void func_020ecf20(void **, s32);
+#ifndef M2C_SELF_NNS_FndFreeToAllocator
+void NNS_FndFreeToAllocator(void **, s32);
 #endif
-#ifndef M2C_SELF_func_020ecf40
-void *func_020ecf40(void *, u32);
+#ifndef M2C_SELF_NNS_FndAllocFromAllocator
+void *NNS_FndAllocFromAllocator(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020ecf60
-void func_020ecf60(void *);
+#ifndef M2C_SELF_AllocatorFreeForExpHeap
+void AllocatorFreeForExpHeap(void *);
 #endif
-#ifndef M2C_SELF_func_020ecf70
-void func_020ecf70(void *, M2C_UNK);
+#ifndef M2C_SELF_AllocatorAllocForExpHeap
+void AllocatorAllocForExpHeap(void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ecf88
-s32 func_020ecf88(void);
+#ifndef M2C_SELF_FreeTexVram_
+s32 FreeTexVram_(void);
 #endif
-#ifndef M2C_SELF_func_020ecf90
-s32 func_020ecf90(void);
+#ifndef M2C_SELF_AllocTexVram_
+s32 AllocTexVram_(void);
 #endif
-#ifndef M2C_SELF_func_020ecf98
-s32 func_020ecf98(void);
+#ifndef M2C_SELF_FreePlttVram_
+s32 FreePlttVram_(void);
 #endif
-#ifndef M2C_SELF_func_020ecfa0
-s32 func_020ecfa0(void);
+#ifndef M2C_SELF_AllocPlttVram_
+s32 AllocPlttVram_(void);
 #endif
-#ifndef M2C_SELF_func_020ed028
-void func_020ed028(void);
+#ifndef M2C_SELF_NNS_GfdDoVramTransfer
+void NNS_GfdDoVramTransfer(void);
 #endif
-#ifndef M2C_SELF_func_020ed094
-void func_020ed094(s32, s32);
+#ifndef M2C_SELF_NNS_GfdInitVramTransferManager
+void NNS_GfdInitVramTransferManager(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ed0b4
-s32 func_020ed0b4(void *);
+#ifndef M2C_SELF_NNSi_GfdPopVramTransferTaskQueue
+s32 NNSi_GfdPopVramTransferTaskQueue(void *);
 #endif
-#ifndef M2C_SELF_func_020ed0f8
-s32 func_020ed0f8(void *);
+#ifndef M2C_SELF_NNSi_GfdGetEndVramTransferTaskQueue
+s32 NNSi_GfdGetEndVramTransferTaskQueue(void *);
 #endif
-#ifndef M2C_SELF_func_020ed108
-s32 func_020ed108(void *);
+#ifndef M2C_SELF_NNSi_GfdGetFrontVramTransferTaskQueue
+s32 NNSi_GfdGetFrontVramTransferTaskQueue(void *);
 #endif
-#ifndef M2C_SELF_func_020ed118
-s32 func_020ed118(void *);
+#ifndef M2C_SELF_NNSi_GfdPushVramTransferTaskQueue
+s32 NNSi_GfdPushVramTransferTaskQueue(void *);
 #endif
-#ifndef M2C_SELF_func_020ed15c
-void func_020ed15c(void *);
+#ifndef M2C_SELF_ResetTaskQueue_
+void ResetTaskQueue_(void *);
 #endif
-#ifndef M2C_SELF_func_020ed178
-void func_020ed178(void *);
+#ifndef M2C_SELF_DoTransfer_
+void DoTransfer_(void *);
 #endif
-#ifndef M2C_SELF_func_020ed1bc
-void func_020ed1bc(void);
+#ifndef M2C_SELF_DoTransfer2dObjCharSub
+void DoTransfer2dObjCharSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed1c8
-void func_020ed1c8(void);
+#ifndef M2C_SELF_DoTransfer2dObjOamSub
+void DoTransfer2dObjOamSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed1d4
-void func_020ed1d4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer2dBGExtPlttSub
+void DoTransfer2dBGExtPlttSub(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed204
-void func_020ed204(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer2dObjExtPlttSub
+void DoTransfer2dObjExtPlttSub(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed234
-void func_020ed234(void);
+#ifndef M2C_SELF_DoTransfer2dBGPlttSub
+void DoTransfer2dBGPlttSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed240
-void func_020ed240(void);
+#ifndef M2C_SELF_DoTransfer2dObjPlttSub
+void DoTransfer2dObjPlttSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed24c
-void func_020ed24c(void);
+#ifndef M2C_SELF_DoTransfer2dBG3BmpSub
+void DoTransfer2dBG3BmpSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed258
-void func_020ed258(void);
+#ifndef M2C_SELF_DoTransfer2dBG2BmpSub
+void DoTransfer2dBG2BmpSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed264
-void func_020ed264(void);
+#ifndef M2C_SELF_DoTransfer2dBG3ScrSub
+void DoTransfer2dBG3ScrSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed270
-void func_020ed270(void);
+#ifndef M2C_SELF_DoTransfer2dBG2ScrSub
+void DoTransfer2dBG2ScrSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed27c
-void func_020ed27c(void);
+#ifndef M2C_SELF_DoTransfer2dBG1ScrSub
+void DoTransfer2dBG1ScrSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed288
-void func_020ed288(void);
+#ifndef M2C_SELF_DoTransfer2dBG0ScrSub
+void DoTransfer2dBG0ScrSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed294
-void func_020ed294(void);
+#ifndef M2C_SELF_DoTransfer2dBG3CharSub
+void DoTransfer2dBG3CharSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed2a0
-void func_020ed2a0(void);
+#ifndef M2C_SELF_DoTransfer2dBG2CharSub
+void DoTransfer2dBG2CharSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed2ac
-void func_020ed2ac(void);
+#ifndef M2C_SELF_DoTransfer2dBG1CharSub
+void DoTransfer2dBG1CharSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed2b8
-void func_020ed2b8(void);
+#ifndef M2C_SELF_DoTransfer2dBG0CharSub
+void DoTransfer2dBG0CharSub(void);
 #endif
-#ifndef M2C_SELF_func_020ed2c4
-void func_020ed2c4(void);
+#ifndef M2C_SELF_DoTransfer2dObjCharMain
+void DoTransfer2dObjCharMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed2d0
-void func_020ed2d0(void);
+#ifndef M2C_SELF_DoTransfer2dObjOamMain
+void DoTransfer2dObjOamMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed2dc
-void func_020ed2dc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer2dBGExtPlttMain
+void DoTransfer2dBGExtPlttMain(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed30c
-void func_020ed30c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer2dObjExtPlttMain
+void DoTransfer2dObjExtPlttMain(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed33c
-void func_020ed33c(void);
+#ifndef M2C_SELF_DoTransfer2dBGPlttMain
+void DoTransfer2dBGPlttMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed348
-void func_020ed348(void);
+#ifndef M2C_SELF_DoTransfer2dObjPlttMain
+void DoTransfer2dObjPlttMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed354
-void func_020ed354(void);
+#ifndef M2C_SELF_DoTransfer2dBG3BmpMain
+void DoTransfer2dBG3BmpMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed360
-void func_020ed360(void);
+#ifndef M2C_SELF_DoTransfer2dBG2BmpMain
+void DoTransfer2dBG2BmpMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed36c
-void func_020ed36c(void);
+#ifndef M2C_SELF_DoTransfer2dBG3ScrMain
+void DoTransfer2dBG3ScrMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed378
-void func_020ed378(void);
+#ifndef M2C_SELF_DoTransfer2dBG2ScrMain
+void DoTransfer2dBG2ScrMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed384
-void func_020ed384(void);
+#ifndef M2C_SELF_DoTransfer2dBG1ScrMain
+void DoTransfer2dBG1ScrMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed390
-void func_020ed390(void);
+#ifndef M2C_SELF_DoTransfer2dBG0ScrMain
+void DoTransfer2dBG0ScrMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed39c
-void func_020ed39c(void);
+#ifndef M2C_SELF_DoTransfer2dBG3CharMain
+void DoTransfer2dBG3CharMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed3a8
-void func_020ed3a8(void);
+#ifndef M2C_SELF_DoTransfer2dBG2CharMain
+void DoTransfer2dBG2CharMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed3b4
-void func_020ed3b4(void);
+#ifndef M2C_SELF_DoTransfer2dBG1CharMain
+void DoTransfer2dBG1CharMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed3c0
-void func_020ed3c0(void);
+#ifndef M2C_SELF_DoTransfer2dBG0CharMain
+void DoTransfer2dBG0CharMain(void);
 #endif
-#ifndef M2C_SELF_func_020ed3cc
-void func_020ed3cc(M2C_UNK, s32, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer3dClearImageDepth
+void DoTransfer3dClearImageDepth(M2C_UNK, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed3fc
-void func_020ed3fc(M2C_UNK, s32, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer3dClearImageColor
+void DoTransfer3dClearImageColor(M2C_UNK, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed42c
-void func_020ed42c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer3dTexPltt
+void DoTransfer3dTexPltt(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed45c
-void func_020ed45c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DoTransfer3dTex
+void DoTransfer3dTex(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed48c
-s32 func_020ed48c(void *);
+#ifndef M2C_SELF_IsVramTransferTaskQueueEmpty_
+s32 IsVramTransferTaskQueueEmpty_(void *);
 #endif
-#ifndef M2C_SELF_func_020ed4a0
-s32 func_020ed4a0(void *);
+#ifndef M2C_SELF_IsVramTransferTaskQueueFull_
+s32 IsVramTransferTaskQueueFull_(void *);
 #endif
-#ifndef M2C_SELF_func_020ed4b8
-u16 func_020ed4b8(void *, u16);
+#ifndef M2C_SELF_GetNextIndex_
+u16 GetNextIndex_(void *, u16);
 #endif
-#ifndef M2C_SELF_func_020ed7a4
-s32 func_020ed7a4(void **, void **, s32, s32);
+#ifndef M2C_SELF_NNSi_GfdAddNewFreeBlock
+s32 NNSi_GfdAddNewFreeBlock(void **, void **, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ed818
-void *func_020ed818(void *, u32);
+#ifndef M2C_SELF_NNSi_GfdInitLnkVramBlockPool
+void *NNSi_GfdInitLnkVramBlockPool(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020ed868
-void func_020ed868(s32 *);
+#ifndef M2C_SELF_NNSi_GfdInitLnkVramMan
+void NNSi_GfdInitLnkVramMan(s32 *);
 #endif
-#ifndef M2C_SELF_func_020eda6c
-int func_020eda6c(u32);
+#ifndef M2C_SELF_NNS_GfdFreeLnkTexVram
+int NNS_GfdFreeLnkTexVram(u32);
 #endif
-#ifndef M2C_SELF_func_020edbb0
-void func_020edbb0(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_NNS_GfdInitLnkTexVramManager
+void NNS_GfdInitLnkTexVramManager(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020edc1c
-void func_020edc1c(void);
+#ifndef M2C_SELF_NNS_GfdResetLnkPlttVramState
+void NNS_GfdResetLnkPlttVramState(void);
 #endif
-#ifndef M2C_SELF_func_020edc70
-int func_020edc70(u32);
+#ifndef M2C_SELF_NNS_GfdFreeLnkPlttVram
+int NNS_GfdFreeLnkPlttVram(u32);
 #endif
-#ifndef M2C_SELF_func_020eddac
-void func_020eddac(s32, s32, s32, s32);
+#ifndef M2C_SELF_NNS_GfdInitLnkPlttVramManager
+void NNS_GfdInitLnkPlttVramManager(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ede08
-void func_020ede08(void *);
+#ifndef M2C_SELF_NNS_G3dReleaseMdlSet
+void NNS_G3dReleaseMdlSet(void *);
 #endif
-#ifndef M2C_SELF_func_020edef4
-void func_020edef4(void *);
+#ifndef M2C_SELF_NNS_G3dReleaseMdlPltt
+void NNS_G3dReleaseMdlPltt(void *);
 #endif
-#ifndef M2C_SELF_func_020edffc
-void func_020edffc(void *, void *, void *, void *);
+#ifndef M2C_SELF_bindMdlPltt_Internal_
+void bindMdlPltt_Internal_(void *, void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee094
-void func_020ee094(void *);
+#ifndef M2C_SELF_NNS_G3dReleaseMdlTex
+void NNS_G3dReleaseMdlTex(void *);
 #endif
-#ifndef M2C_SELF_func_020ee1b4
-void func_020ee1b4(void *, void *);
+#ifndef M2C_SELF_releaseMdlTex_Internal_
+void releaseMdlTex_Internal_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee240
-void func_020ee240(void *, void *, void *, void *);
+#ifndef M2C_SELF_bindMdlTex_Internal_
+void bindMdlTex_Internal_(void *, void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee35c
-s32 func_020ee35c(void *);
+#ifndef M2C_SELF_NNS_G3dPlttReleasePlttKey
+s32 NNS_G3dPlttReleasePlttKey(void *);
 #endif
-#ifndef M2C_SELF_func_020ee3e8
-void func_020ee3e8(void *, s32);
+#ifndef M2C_SELF_NNS_G3dPlttSetPlttKey
+void NNS_G3dPlttSetPlttKey(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020ee3f0
-s32 func_020ee3f0(void *);
+#ifndef M2C_SELF_NNS_G3dPlttGetRequiredSize
+s32 NNS_G3dPlttGetRequiredSize(void *);
 #endif
-#ifndef M2C_SELF_func_020ee3fc
-void func_020ee3fc(void *, s32 *, s32 *);
+#ifndef M2C_SELF_NNS_G3dTexReleaseTexKey
+void NNS_G3dTexReleaseTexKey(void *, s32 *, s32 *);
 #endif
-#ifndef M2C_SELF_func_020ee510
-void func_020ee510(void *, s32, s32);
+#ifndef M2C_SELF_NNS_G3dTexSetTexKey
+void NNS_G3dTexSetTexKey(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ee524
-s32 func_020ee524(void *);
+#ifndef M2C_SELF_NNS_G3dTex4x4GetRequiredSize
+s32 NNS_G3dTex4x4GetRequiredSize(void *);
 #endif
-#ifndef M2C_SELF_func_020ee530
-s32 func_020ee530(void *);
+#ifndef M2C_SELF_NNS_G3dTexGetRequiredSize
+s32 NNS_G3dTexGetRequiredSize(void *);
 #endif
-#ifndef M2C_SELF_func_020ee53c
-void func_020ee53c(void *);
+#ifndef M2C_SELF_NNS_G3dRenderObjResetCallBack
+void NNS_G3dRenderObjResetCallBack(void *);
 #endif
-#ifndef M2C_SELF_func_020ee550
-void func_020ee550(void *, s32, s32, s8, s32);
+#ifndef M2C_SELF_NNS_G3dRenderObjSetCallBack
+void NNS_G3dRenderObjSetCallBack(void *, s32, s32, s8, s32);
 #endif
-#ifndef M2C_SELF_func_020ee564
-void func_020ee564(s32 *, M2C_UNK);
+#ifndef M2C_SELF_NNS_G3dRenderObjRemoveAnmObj
+void NNS_G3dRenderObjRemoveAnmObj(s32 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ee640
-void func_020ee640(s32, s32);
+#ifndef M2C_SELF_NNS_G3dRenderObjAddAnmObj
+void NNS_G3dRenderObjAddAnmObj(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ee6dc
-void func_020ee6dc(u32 *, void *);
+#ifndef M2C_SELF_updateHintVec_
+void updateHintVec_(u32 *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee754
-void func_020ee754(void *, void *);
+#ifndef M2C_SELF_addLink_
+void addLink_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee810
-void func_020ee810(void *, void *);
+#ifndef M2C_SELF_NNS_G3dRenderObjInit
+void NNS_G3dRenderObjInit(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee878
-void func_020ee878(void *, void *, void *, void *);
+#ifndef M2C_SELF_NNS_G3dAnmObjInit
+void NNS_G3dAnmObjInit(void *, void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee924
-s32 func_020ee924(u8 *, void *);
+#ifndef M2C_SELF_NNS_G3dAnmObjCalcSizeRequired
+s32 NNS_G3dAnmObjCalcSizeRequired(u8 *, void *);
 #endif
-#ifndef M2C_SELF_func_020ee974
-M2C_UNK *func_020ee974(void);
+#ifndef M2C_SELF_NNS_G3dGlbGetInvWV
+M2C_UNK *NNS_G3dGlbGetInvWV(void);
 #endif
-#ifndef M2C_SELF_func_020ee9b8
-M2C_UNK *func_020ee9b8(void);
+#ifndef M2C_SELF_NNS_G3dGlbGetWV
+M2C_UNK *NNS_G3dGlbGetWV(void);
 #endif
-#ifndef M2C_SELF_func_020ee9fc
-void func_020ee9fc(void);
+#ifndef M2C_SELF_calcSrtCameraMtx_
+void calcSrtCameraMtx_(void);
 #endif
-#ifndef M2C_SELF_func_020eea60
-M2C_UNK *func_020eea60(void);
+#ifndef M2C_SELF_NNS_G3dGlbGetInvV
+M2C_UNK *NNS_G3dGlbGetInvV(void);
 #endif
-#ifndef M2C_SELF_func_020eeab0
-void func_020eeab0(s32, s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_NNS_G3dGlbPolygonAttr
+void NNS_G3dGlbPolygonAttr(s32, s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020eeadc
-void func_020eeadc(s32, s32, s32);
+#ifndef M2C_SELF_NNS_G3dGlbMaterialColorSpecEmi
+void NNS_G3dGlbMaterialColorSpecEmi(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020eeb00
-void func_020eeb00(s32, s32, s32);
+#ifndef M2C_SELF_NNS_G3dGlbMaterialColorDiffAmb
+void NNS_G3dGlbMaterialColorDiffAmb(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020eeb24
-void func_020eeb24(s32, s32);
+#ifndef M2C_SELF_NNS_G3dGlbLightColor
+void NNS_G3dGlbLightColor(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020eeb38
-void func_020eeb38(s32, s32, s32, s32);
+#ifndef M2C_SELF_NNS_G3dGlbLightVector
+void NNS_G3dGlbLightVector(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020eeb70
-void func_020eeb70(void *);
+#ifndef M2C_SELF_NNS_G3dGlbSetBaseScale
+void NNS_G3dGlbSetBaseScale(void *);
 #endif
-#ifndef M2C_SELF_func_020eeb98
-void func_020eeb98(void *);
+#ifndef M2C_SELF_NNS_G3dGlbSetBaseTrans
+void NNS_G3dGlbSetBaseTrans(void *);
 #endif
-#ifndef M2C_SELF_func_020eebc0
-void func_020eebc0(void);
+#ifndef M2C_SELF_NNS_G3dGlbFlushP
+void NNS_G3dGlbFlushP(void);
 #endif
-#ifndef M2C_SELF_func_020eec00
-void func_020eec00(void);
+#ifndef M2C_SELF_NNS_G3dGlbInit
+void NNS_G3dGlbInit(void);
 #endif
-#ifndef M2C_SELF_func_020ef0e4
-void func_020ef0e4(void *, void *, s32, s32);
+#ifndef M2C_SELF_blendScaleVec_
+void blendScaleVec_(void *, void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ef1b0
-void func_020ef1b0(void *, u32);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_PRJMAP
+void NNSi_G3dFuncSbc_PRJMAP(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020ef544
-void func_020ef544(void *, u32);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_ENVMAP
+void NNSi_G3dFuncSbc_ENVMAP(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020ef868
-void func_020ef868(void *);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_CALLDL
+void NNSi_G3dFuncSbc_CALLDL(void *);
 #endif
-#ifndef M2C_SELF_func_020ef94c
-void func_020ef94c(u32 *);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_NODEMIX
+void NNSi_G3dFuncSbc_NODEMIX(u32 *);
 #endif
-#ifndef M2C_SELF_func_020effc0
-void func_020effc0(void *, u32);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_BBY
+void NNSi_G3dFuncSbc_BBY(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020f0358
-void func_020f0358(void *, u32);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_BB
+void NNSi_G3dFuncSbc_BB(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020f0690
-void func_020f0690(u32 *);
+#ifndef M2C_SELF_NNS_G3dDraw
+void NNS_G3dDraw(u32 *);
 #endif
-#ifndef M2C_SELF_func_020f09a0
-void func_020f09a0(u32, const u32 *, u32);
+#ifndef M2C_SELF_NNS_G3dGeBufferOP_N
+void NNS_G3dGeBufferOP_N(u32, const u32 *, u32);
 #endif
-#ifndef M2C_SELF_func_020f0a9c
-void func_020f0a9c(const void *, u32);
+#ifndef M2C_SELF_NNS_G3dGeSendDL
+void NNS_G3dGeSendDL(const void *, u32);
 #endif
-#ifndef M2C_SELF_func_020f0b68
-void func_020f0b68(s32);
+#ifndef M2C_SELF_NNS_G3dGeUseFastDma
+void NNS_G3dGeUseFastDma(s32);
 #endif
-#ifndef M2C_SELF_func_020f0b78
-void func_020f0b78(s32 *);
+#ifndef M2C_SELF_simpleUnlock_
+void simpleUnlock_(s32 *);
 #endif
-#ifndef M2C_SELF_func_020f0b84
-void func_020f0b84(void);
+#ifndef M2C_SELF_NNS_G3dGeWaitSendDL
+void NNS_G3dGeWaitSendDL(void);
 #endif
-#ifndef M2C_SELF_func_020f0b9c
-void func_020f0b9c(void);
+#ifndef M2C_SELF_NNS_G3dGeFlushBuffer
+void NNS_G3dGeFlushBuffer(void);
 #endif
-#ifndef M2C_SELF_func_020f0c1c
-s32 func_020f0c1c(void);
+#ifndef M2C_SELF_NNS_G3dGeReleaseBuffer
+s32 NNS_G3dGeReleaseBuffer(void);
 #endif
-#ifndef M2C_SELF_func_020f0c48
-void func_020f0c48(s32 *);
+#ifndef M2C_SELF_NNS_G3dGeSetBuffer
+void NNS_G3dGeSetBuffer(s32 *);
 #endif
-#ifndef M2C_SELF_func_020f0c68
-void func_020f0c68(void);
+#ifndef M2C_SELF_NNS_G3dInit
+void NNS_G3dInit(void);
 #endif
-#ifndef M2C_SELF_func_020f0c9c
-void func_020f0c9c(s32, s32);
+#ifndef M2C_SELF_NNS_G3dGetCurrentMtx
+void NNS_G3dGetCurrentMtx(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f0d40
-void func_020f0d40(void);
+#ifndef M2C_SELF_NNS_G3dFreeAnmObj
+void NNS_G3dFreeAnmObj(void);
 #endif
-#ifndef M2C_SELF_func_020f0d4c
-void func_020f0d4c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_NNS_G3dAllocAnmObj
+void NNS_G3dAllocAnmObj(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f0d74
-void func_020f0d74(void *, u32, u32);
+#ifndef M2C_SELF_NNS_G3dMdlSetMdlAlpha
+void NNS_G3dMdlSetMdlAlpha(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f0e9c
-void *func_020f0e9c(void *);
+#ifndef M2C_SELF_NNS_G3dGetTex
+void *NNS_G3dGetTex(void *);
 #endif
-#ifndef M2C_SELF_func_020f0edc
-void *func_020f0edc(void *);
+#ifndef M2C_SELF_NNS_G3dGetMdlSet
+void *NNS_G3dGetMdlSet(void *);
 #endif
-#ifndef M2C_SELF_func_020f0eec
-int func_020f0eec(void *, void *);
+#ifndef M2C_SELF_NNS_G3dGetResDictIdxByName
+int NNS_G3dGetResDictIdxByName(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f104c
-void *func_020f104c(void *, void *);
+#ifndef M2C_SELF_NNS_G3dGetResDataByName
+void *NNS_G3dGetResDataByName(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f11c8
-s32 func_020f11c8(void *, s32);
+#ifndef M2C_SELF_NNSi_G3dGetTexPatAnmDataByIdx
+s32 NNSi_G3dGetTexPatAnmDataByIdx(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020f11e4
-void *func_020f11e4(void *, u32, u32);
+#ifndef M2C_SELF_NNSi_G3dGetTexPatAnmFV
+void *NNSi_G3dGetTexPatAnmFV(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f1264
-void *func_020f1264(void *, s32);
+#ifndef M2C_SELF_NNSi_G3dGetTexPatAnmPlttNameByIdx
+void *NNSi_G3dGetTexPatAnmPlttNameByIdx(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020f1274
-void *func_020f1274(void *, s32);
+#ifndef M2C_SELF_NNSi_G3dGetTexPatAnmTexNameByIdx
+void *NNSi_G3dGetTexPatAnmTexNameByIdx(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020f1284
-s32 func_020f1284(s32, s32);
+#ifndef M2C_SELF_NNS_G3dGetAnmByIdx
+s32 NNS_G3dGetAnmByIdx(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f145c
-void func_020f145c(void *, s32, u32 *, u8 *);
+#ifndef M2C_SELF_getRotDataEx_
+void getRotDataEx_(void *, s32, u32 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020f17a8
-void func_020f17a8(void *, fx32, const u32 *, void *);
+#ifndef M2C_SELF_getRotData_
+void getRotData_(void *, fx32, const u32 *, void *);
 #endif
-#ifndef M2C_SELF_func_020f1bb0
-void func_020f1bb0(fx32 *, fx32, const u32 *, void *);
+#ifndef M2C_SELF_getScaleDataEx_
+void getScaleDataEx_(fx32 *, fx32, const u32 *, void *);
 #endif
-#ifndef M2C_SELF_func_020f1d68
-void func_020f1d68(fx32 *, fx32, const u32 *, void *);
+#ifndef M2C_SELF_getScaleData_
+void getScaleData_(fx32 *, fx32, const u32 *, void *);
 #endif
-#ifndef M2C_SELF_func_020f1f98
-void func_020f1f98(fx32 *, fx32, const u32 *, void *);
+#ifndef M2C_SELF_getTransDataEx_
+void getTransDataEx_(fx32 *, fx32, const u32 *, void *);
 #endif
-#ifndef M2C_SELF_func_020f2114
-void func_020f2114(fx32 *, fx32, const u32 *, void *);
+#ifndef M2C_SELF_getTransData_
+void getTransData_(fx32 *, fx32, const u32 *, void *);
 #endif
-#ifndef M2C_SELF_func_020f22a0
-void func_020f22a0(void *, u32, fx32, void *);
+#ifndef M2C_SELF_getJntSRTAnmResult_
+void getJntSRTAnmResult_(void *, u32, fx32, void *);
 #endif
-#ifndef M2C_SELF_func_020f27e8
-void func_020f27e8(void *);
+#ifndef M2C_SELF_getMdlScale_
+void getMdlScale_(void *);
 #endif
-#ifndef M2C_SELF_func_020f2850
-void func_020f2850(void *);
+#ifndef M2C_SELF_getMdlTrans_
+void getMdlTrans_(void *);
 #endif
-#ifndef M2C_SELF_func_020f28b8
-void func_020f28b8(M2C_UNK, void *, M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dAnmCalcNsBca
+void NNSi_G3dAnmCalcNsBca(M2C_UNK, void *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f2900
-void func_020f2900(void *, void *, void *);
+#ifndef M2C_SELF_NNSi_G3dAnmObjInitNsBca
+void NNSi_G3dAnmObjInitNsBca(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f299c
-void func_020f299c(void *, void *, u32);
+#ifndef M2C_SELF_NNSi_G3dAnmCalcNsBma
+void NNSi_G3dAnmCalcNsBma(void *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_020f2a6c
-void func_020f2a6c(u8 *, u8 *, u8 *);
+#ifndef M2C_SELF_NNSi_G3dAnmObjInitNsBma
+void NNSi_G3dAnmObjInitNsBma(u8 *, u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020f2b28
-u16 func_020f2b28(void *, u32, u32);
+#ifndef M2C_SELF_GetMatColAnmuAlphaValue_
+u16 GetMatColAnmuAlphaValue_(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f2dcc
-void func_020f2dcc(s32, s32, s32);
+#ifndef M2C_SELF_NNSi_G3dAnmCalcNsBta
+void NNSi_G3dAnmCalcNsBta(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f2e1c
-void func_020f2e1c(u8 *, u8 *, u8 *);
+#ifndef M2C_SELF_NNSi_G3dAnmObjInitNsBta
+void NNSi_G3dAnmObjInitNsBta(u8 *, u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_020f2ed8
-void func_020f2ed8(void *, u32, u32, void *);
+#ifndef M2C_SELF_GetTexSRTAnm_
+void GetTexSRTAnm_(void *, u32, u32, void *);
 #endif
-#ifndef M2C_SELF_func_020f2fd8
-u32 func_020f2fd8(void *, u32, u32, u32);
+#ifndef M2C_SELF_GetTexSRTAnmSinCosVal_
+u32 GetTexSRTAnmSinCosVal_(void *, u32, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f30e4
-fx32 func_020f30e4(void *, u32, u32, u32);
+#ifndef M2C_SELF_GetTexSRTAnmVectorVal_
+fx32 GetTexSRTAnmVectorVal_(void *, u32, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f31e0
-void func_020f31e0(s32, s32, s32);
+#ifndef M2C_SELF_NNSi_G3dAnmCalcNsBtp
+void NNSi_G3dAnmCalcNsBtp(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f3268
-void func_020f3268(void *, void *, void *);
+#ifndef M2C_SELF_SetPlttParamaters_
+void SetPlttParamaters_(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f32c0
-void func_020f32c0(void *, void *, void *);
+#ifndef M2C_SELF_SetTexParamaters_
+void SetTexParamaters_(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f33ac
-void func_020f33ac(int, void *, int);
+#ifndef M2C_SELF_NNSi_G3dAnmObjInitNsBtp
+void NNSi_G3dAnmObjInitNsBtp(int, void *, int);
 #endif
-#ifndef M2C_SELF_func_020f346c
-void func_020f346c(s32 *, void *, s32);
+#ifndef M2C_SELF_NNSi_G3dAnmCalcNsBva
+void NNSi_G3dAnmCalcNsBva(s32 *, void *, s32);
 #endif
-#ifndef M2C_SELF_func_020f34b0
-void func_020f34b0(void *, void *, void *);
+#ifndef M2C_SELF_NNSi_G3dAnmObjInitNsBva
+void NNSi_G3dAnmObjInitNsBva(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f34fc
-void func_020f34fc(void *, void *, s32, s32);
+#ifndef M2C_SELF_NNSi_G3dGetJointScaleBasic
+void NNSi_G3dGetJointScaleBasic(void *, void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f3538
-s32 func_020f3538(s32 *);
+#ifndef M2C_SELF_NNSi_G3dSendJointSRTBasic
+s32 NNSi_G3dSendJointSRTBasic(s32 *);
 #endif
-#ifndef M2C_SELF_func_020f35bc
-void func_020f35bc(void *);
+#ifndef M2C_SELF_NNSi_G3dSendTexSRTMaya
+void NNSi_G3dSendTexSRTMaya(void *);
 #endif
-#ifndef M2C_SELF_func_020f3708
-void func_020f3708(void *);
+#ifndef M2C_SELF_texmtxCalc_flagTRS_
+void texmtxCalc_flagTRS_(void *);
 #endif
-#ifndef M2C_SELF_func_020f372c
-void func_020f372c(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flagTR_
+void texmtxCalc_flagTR_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f3770
-void func_020f3770(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flagTS_
+void texmtxCalc_flagTS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f3834
-void func_020f3834(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flagT_
+void texmtxCalc_flagT_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f3920
-void func_020f3920(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flagRS_
+void texmtxCalc_flagRS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f3968
-void func_020f3968(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flagR_
+void texmtxCalc_flagR_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f39e8
-void func_020f39e8(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flagS_
+void texmtxCalc_flagS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f3ac4
-void func_020f3ac4(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_flag_
+void texmtxCalc_flag_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f3d30
-void func_020f3d30(void *);
+#ifndef M2C_SELF_NNSi_G3dSendJointSRTMaya
+void NNSi_G3dSendJointSRTMaya(void *);
 #endif
-#ifndef M2C_SELF_func_020f3e0c
-void func_020f3e0c(void *);
+#ifndef M2C_SELF_NNSi_G3dSendTexSRTSi3d
+void NNSi_G3dSendTexSRTSi3d(void *);
 #endif
-#ifndef M2C_SELF_func_020f420c
-void func_020f420c(void *);
+#ifndef M2C_SELF_NNSi_G3dSendJointSRTSi3d
+void NNSi_G3dSendJointSRTSi3d(void *);
 #endif
-#ifndef M2C_SELF_func_020f4344
-void func_020f4344(void *);
+#ifndef M2C_SELF_NNSi_G3dSendTexSRT3dsMax
+void NNSi_G3dSendTexSRT3dsMax(void *);
 #endif
-#ifndef M2C_SELF_func_020f4490
-void func_020f4490(void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagTRS_
+void texmtxCalc_3dsMax_flagTRS_(void *);
 #endif
-#ifndef M2C_SELF_func_020f44b4
-void func_020f44b4(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagTR_
+void texmtxCalc_3dsMax_flagTR_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4504
-void func_020f4504(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagTS_
+void texmtxCalc_3dsMax_flagTS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f45e8
-void func_020f45e8(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagT_
+void texmtxCalc_3dsMax_flagT_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f46ec
-void func_020f46ec(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagRS_
+void texmtxCalc_3dsMax_flagRS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4734
-void func_020f4734(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagR_
+void texmtxCalc_3dsMax_flagR_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f47bc
-void func_020f47bc(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flagS_
+void texmtxCalc_3dsMax_flagS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f48b4
-void func_020f48b4(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_3dsMax_flag_
+void texmtxCalc_3dsMax_flag_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f49cc
-void func_020f49cc(u32 *);
+#ifndef M2C_SELF_NNSi_G3dSendTexSRTXsi
+void NNSi_G3dSendTexSRTXsi(u32 *);
 #endif
-#ifndef M2C_SELF_func_020f4b5c
-void func_020f4b5c(void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagTRS_
+void texmtxCalc_Xsi_flagTRS_(void *);
 #endif
-#ifndef M2C_SELF_func_020f4b80
-void func_020f4b80(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagTR_
+void texmtxCalc_Xsi_flagTR_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4bc0
-void func_020f4bc0(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagTS_
+void texmtxCalc_Xsi_flagTS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4c70
-void func_020f4c70(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagT_
+void texmtxCalc_Xsi_flagT_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4d48
-void func_020f4d48(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagRS_
+void texmtxCalc_Xsi_flagRS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4da8
-void func_020f4da8(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagR_
+void texmtxCalc_Xsi_flagR_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4e30
-void func_020f4e30(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flagS_
+void texmtxCalc_Xsi_flagS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f4f1c
-void func_020f4f1c(void *, void *);
+#ifndef M2C_SELF_texmtxCalc_Xsi_flag_
+void texmtxCalc_Xsi_flag_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f50a0
-void func_020f50a0(void *, void *, s32, s32, s32);
+#ifndef M2C_SELF_MTX_ScaleApply33
+void MTX_ScaleApply33(void *, void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f51c0
-void func_020f51c0(void *, void *, void *);
+#ifndef M2C_SELF_MTX_Concat43
+void MTX_Concat43(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f53e0
-int func_020f53e0(void *, void *);
+#ifndef M2C_SELF_MTX_Inverse43
+int MTX_Inverse43(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f5774
-void func_020f5774(void *, void *, s32, s32, s32);
+#ifndef M2C_SELF_MTX_ScaleApply43
+void MTX_ScaleApply43(void *, void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f5870
-void func_020f5870(void *, void *, void *);
+#ifndef M2C_SELF_MTX_Concat44
+void MTX_Concat44(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f5b94
-void func_020f5b94(void *, void *, fx32, fx32, fx32);
+#ifndef M2C_SELF_MTX_ScaleApply44
+void MTX_ScaleApply44(void *, void *, fx32, fx32, fx32);
 #endif
-#ifndef M2C_SELF_func_020f5cc0
-fx32 func_020f5cc0(fx32, fx32);
+#ifndef M2C_SELF_FX_ModS32
+fx32 FX_ModS32(fx32, fx32);
 #endif
-#ifndef M2C_SELF_func_020f5d18
-fx32 func_020f5d18(fx32, fx32);
+#ifndef M2C_SELF_FX_DivS32
+fx32 FX_DivS32(fx32, fx32);
 #endif
-#ifndef M2C_SELF_func_020f5d70
-void func_020f5d70(fx32, fx32);
+#ifndef M2C_SELF_FX_DivAsync
+void FX_DivAsync(fx32, fx32);
 #endif
-#ifndef M2C_SELF_func_020f5da8
-fx32 func_020f5da8(void);
+#ifndef M2C_SELF_FX_GetSqrtResult
+fx32 FX_GetSqrtResult(void);
 #endif
-#ifndef M2C_SELF_func_020f5dd4
-void func_020f5dd4(fx32);
+#ifndef M2C_SELF_FX_InvAsync
+void FX_InvAsync(fx32);
 #endif
-#ifndef M2C_SELF_func_020f5e10
-fx32 func_020f5e10(void);
+#ifndef M2C_SELF_FX_GetDivResult
+fx32 FX_GetDivResult(void);
 #endif
-#ifndef M2C_SELF_func_020f5e4c
-s32 func_020f5e4c(s32);
+#ifndef M2C_SELF_FX_Sqrt
+s32 FX_Sqrt(s32);
 #endif
-#ifndef M2C_SELF_func_020f5e9c
-void func_020f5e9c(void);
+#ifndef M2C_SELF_FX_Inv
+void FX_Inv(void);
 #endif
-#ifndef M2C_SELF_func_020f5eb8
-void func_020f5eb8(void);
+#ifndef M2C_SELF_FX_Div
+void FX_Div(void);
 #endif
-#ifndef M2C_SELF_func_020f5ed4
-void func_020f5ed4(void *, void *);
+#ifndef M2C_SELF_VEC_Normalize
+void VEC_Normalize(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f6014
-s32 func_020f6014(void *);
+#ifndef M2C_SELF_VEC_Mag
+s32 VEC_Mag(void *);
 #endif
-#ifndef M2C_SELF_func_020f607c
-void func_020f607c(void *, void *, void *);
+#ifndef M2C_SELF_VEC_CrossProduct
+void VEC_CrossProduct(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_020f63f8
-u32 func_020f63f8(u32);
+#ifndef M2C_SELF_GX_SetDefaultDMA
+u32 GX_SetDefaultDMA(u32);
 #endif
-#ifndef M2C_SELF_func_020f6444
-int func_020f6444(void *);
+#ifndef M2C_SELF_GXx_GetMasterBrightness_
+int GXx_GetMasterBrightness_(void *);
 #endif
-#ifndef M2C_SELF_func_020f6484
-void func_020f6484(s16 *, s32);
+#ifndef M2C_SELF_GXx_SetMasterBrightness_
+void GXx_SetMasterBrightness_(s16 *, s32);
 #endif
-#ifndef M2C_SELF_func_020f64b0
-void func_020f64b0(s32);
+#ifndef M2C_SELF_GXS_SetGraphicsMode
+void GXS_SetGraphicsMode(s32);
 #endif
-#ifndef M2C_SELF_func_020f64cc
-void func_020f64cc(u32, u32, u32);
+#ifndef M2C_SELF_GX_SetGraphicsMode
+void GX_SetGraphicsMode(u32, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f6540
-void func_020f6540(void);
+#ifndef M2C_SELF_GX_DispOn
+void GX_DispOn(void);
 #endif
-#ifndef M2C_SELF_func_020f658c
-void func_020f658c(void);
+#ifndef M2C_SELF_GX_DispOff
+void GX_DispOff(void);
 #endif
-#ifndef M2C_SELF_func_020f6634
-void func_020f6634(void);
+#ifndef M2C_SELF_GX_Init
+void GX_Init(void);
 #endif
-#ifndef M2C_SELF_func_020f67cc
-void func_020f67cc(void);
+#ifndef M2C_SELF_GX_InitGXState
+void GX_InitGXState(void);
 #endif
-#ifndef M2C_SELF_func_020f684c
-void func_020f684c(void);
+#ifndef M2C_SELF_GX_DisableBankForLCDC
+void GX_DisableBankForLCDC(void);
 #endif
-#ifndef M2C_SELF_func_020f6860
-s32 func_020f6860(u16 *);
+#ifndef M2C_SELF_disableBankForX_
+s32 disableBankForX_(u16 *);
 #endif
-#ifndef M2C_SELF_func_020f6944
-void func_020f6944(void);
+#ifndef M2C_SELF_GX_ResetBankForSubOBJExtPltt
+void GX_ResetBankForSubOBJExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f696c
-void func_020f696c(void);
+#ifndef M2C_SELF_GX_ResetBankForSubBGExtPltt
+void GX_ResetBankForSubBGExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f6994
-void func_020f6994(void);
+#ifndef M2C_SELF_GX_ResetBankForClearImage
+void GX_ResetBankForClearImage(void);
 #endif
-#ifndef M2C_SELF_func_020f69a8
-void func_020f69a8(void);
+#ifndef M2C_SELF_GX_ResetBankForTexPltt
+void GX_ResetBankForTexPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f69bc
-void func_020f69bc(void);
+#ifndef M2C_SELF_GX_ResetBankForTex
+void GX_ResetBankForTex(void);
 #endif
-#ifndef M2C_SELF_func_020f69d0
-void func_020f69d0(void);
+#ifndef M2C_SELF_GX_ResetBankForOBJExtPltt
+void GX_ResetBankForOBJExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f69f4
-void func_020f69f4(void);
+#ifndef M2C_SELF_GX_ResetBankForBGExtPltt
+void GX_ResetBankForBGExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f6a18
-u16 func_020f6a18(u16 *);
+#ifndef M2C_SELF_resetBankForX_
+u16 resetBankForX_(u16 *);
 #endif
-#ifndef M2C_SELF_func_020f6a50
-void func_020f6a50(s32);
+#ifndef M2C_SELF_GX_SetBankForSubOBJExtPltt
+void GX_SetBankForSubOBJExtPltt(s32);
 #endif
-#ifndef M2C_SELF_func_020f6adc
-void func_020f6adc(s32);
+#ifndef M2C_SELF_GX_SetBankForSubBGExtPltt
+void GX_SetBankForSubBGExtPltt(s32);
 #endif
-#ifndef M2C_SELF_func_020f6b68
-void func_020f6b68(s32);
+#ifndef M2C_SELF_GX_SetBankForSubOBJ
+void GX_SetBankForSubOBJ(s32);
 #endif
-#ifndef M2C_SELF_func_020f6be4
-void func_020f6be4(s32);
+#ifndef M2C_SELF_GX_SetBankForSubBG
+void GX_SetBankForSubBG(s32);
 #endif
-#ifndef M2C_SELF_func_020f6c90
-void func_020f6c90(s32);
+#ifndef M2C_SELF_GX_SetBankForLCDC
+void GX_SetBankForLCDC(s32);
 #endif
-#ifndef M2C_SELF_func_020f6cb0
-void func_020f6cb0(s32);
+#ifndef M2C_SELF_GX_SetBankForClearImage
+void GX_SetBankForClearImage(s32);
 #endif
-#ifndef M2C_SELF_func_020f6df0
-void func_020f6df0(s32);
+#ifndef M2C_SELF_GX_SetBankForTexPltt
+void GX_SetBankForTexPltt(s32);
 #endif
-#ifndef M2C_SELF_func_020f6ee4
-void func_020f6ee4(s32);
+#ifndef M2C_SELF_GX_SetBankForTex
+void GX_SetBankForTex(s32);
 #endif
-#ifndef M2C_SELF_func_020f70e8
-void func_020f70e8(s32);
+#ifndef M2C_SELF_GX_SetBankForOBJExtPltt
+void GX_SetBankForOBJExtPltt(s32);
 #endif
-#ifndef M2C_SELF_func_020f71a0
-void func_020f71a0(s32);
+#ifndef M2C_SELF_GX_SetBankForBGExtPltt
+void GX_SetBankForBGExtPltt(s32);
 #endif
-#ifndef M2C_SELF_func_020f72b4
-void func_020f72b4(s32);
+#ifndef M2C_SELF_GX_SetBankForOBJ
+void GX_SetBankForOBJ(s32);
 #endif
-#ifndef M2C_SELF_func_020f7420
-void func_020f7420(s32);
+#ifndef M2C_SELF_GX_SetBankForBG
+void GX_SetBankForBG(s32);
 #endif
-#ifndef M2C_SELF_func_020f76d8
-void func_020f76d8(u32);
+#ifndef M2C_SELF_GX_VRAMCNT_SetLCDC_
+void GX_VRAMCNT_SetLCDC_(u32);
 #endif
-#ifndef M2C_SELF_func_020f7790
-void *func_020f7790(void);
+#ifndef M2C_SELF_G2S_GetBG3CharPtr
+void *G2S_GetBG3CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f77e0
-void *func_020f77e0(void);
+#ifndef M2C_SELF_G2_GetBG3CharPtr
+void *G2_GetBG3CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7840
-void *func_020f7840(void);
+#ifndef M2C_SELF_G2S_GetBG2CharPtr
+void *G2S_GetBG2CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7888
-void *func_020f7888(void);
+#ifndef M2C_SELF_G2_GetBG2CharPtr
+void *G2_GetBG2CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f78e0
-s32 func_020f78e0(void);
+#ifndef M2C_SELF_G2S_GetBG1CharPtr
+s32 G2S_GetBG1CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7900
-void *func_020f7900(void);
+#ifndef M2C_SELF_G2_GetBG1CharPtr
+void *G2_GetBG1CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7934
-s32 func_020f7934(void);
+#ifndef M2C_SELF_G2S_GetBG0CharPtr
+s32 G2S_GetBG0CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7954
-void *func_020f7954(void);
+#ifndef M2C_SELF_G2_GetBG0CharPtr
+void *G2_GetBG0CharPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7988
-void *func_020f7988(void);
+#ifndef M2C_SELF_G2S_GetBG3ScrPtr
+void *G2S_GetBG3ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7a08
-void *func_020f7a08(void);
+#ifndef M2C_SELF_G2_GetBG3ScrPtr
+void *G2_GetBG3ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7a94
-void *func_020f7a94(void);
+#ifndef M2C_SELF_G2S_GetBG2ScrPtr
+void *G2S_GetBG2ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7b14
-void *func_020f7b14(void);
+#ifndef M2C_SELF_G2_GetBG2ScrPtr
+void *G2_GetBG2ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7ba0
-s32 func_020f7ba0(void);
+#ifndef M2C_SELF_G2S_GetBG1ScrPtr
+s32 G2S_GetBG1ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7bc0
-void *func_020f7bc0(void);
+#ifndef M2C_SELF_G2_GetBG1ScrPtr
+void *G2_GetBG1ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7bf4
-s32 func_020f7bf4(void);
+#ifndef M2C_SELF_G2S_GetBG0ScrPtr
+s32 G2S_GetBG0ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7c14
-void *func_020f7c14(void);
+#ifndef M2C_SELF_G2_GetBG0ScrPtr
+void *G2_GetBG0ScrPtr(void);
 #endif
-#ifndef M2C_SELF_func_020f7c48
-void func_020f7c48(void *, s32, s32);
+#ifndef M2C_SELF_G2x_SetBlendBrightness_
+void G2x_SetBlendBrightness_(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f7c6c
-void func_020f7c6c(s32);
+#ifndef M2C_SELF_G3_Shininess
+void G3_Shininess(s32);
 #endif
-#ifndef M2C_SELF_func_020f7c88
-void func_020f7c88(s32);
+#ifndef M2C_SELF_G3_MultMtx33
+void G3_MultMtx33(s32);
 #endif
-#ifndef M2C_SELF_func_020f7ca4
-void func_020f7ca4(s32);
+#ifndef M2C_SELF_G3_MultMtx43
+void G3_MultMtx43(s32);
 #endif
-#ifndef M2C_SELF_func_020f7cc0
-void func_020f7cc0(s32);
+#ifndef M2C_SELF_G3_LoadMtx43
+void G3_LoadMtx43(s32);
 #endif
-#ifndef M2C_SELF_func_020f7d70
-s32 func_020f7d70(s32 *);
+#ifndef M2C_SELF_G3X_GetBoxTestResult
+s32 G3X_GetBoxTestResult(s32 *);
 #endif
-#ifndef M2C_SELF_func_020f7d98
-s32 func_020f7d98(s32 *);
+#ifndef M2C_SELF_G3X_GetMtxStackLevelPJ
+s32 G3X_GetMtxStackLevelPJ(s32 *);
 #endif
-#ifndef M2C_SELF_func_020f7dc4
-s32 func_020f7dc4(s32 *);
+#ifndef M2C_SELF_G3X_GetMtxStackLevelPV
+s32 G3X_GetMtxStackLevelPV(s32 *);
 #endif
-#ifndef M2C_SELF_func_020f7df0
-void func_020f7df0(void);
+#ifndef M2C_SELF_G3X_InitTable
+void G3X_InitTable(void);
 #endif
-#ifndef M2C_SELF_func_020f7ea8
-void func_020f7ea8(s32, s32, s16, s32, s32);
+#ifndef M2C_SELF_G3X_SetClearColor
+void G3X_SetClearColor(s32, s32, s16, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f7ed8
-void func_020f7ed8(M2C_UNK);
+#ifndef M2C_SELF_G3X_SetFogTable
+void G3X_SetFogTable(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f7eec
-void func_020f7eec(M2C_UNK);
+#ifndef M2C_SELF_G3X_SetEdgeColorTable
+void G3X_SetEdgeColorTable(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f7f04
-s32 func_020f7f04(s32);
+#ifndef M2C_SELF_G3X_GetVectorMtx
+s32 G3X_GetVectorMtx(s32);
 #endif
-#ifndef M2C_SELF_func_020f7f4c
-s32 func_020f7f4c(s32);
+#ifndef M2C_SELF_G3X_GetClipMtx
+s32 G3X_GetClipMtx(s32);
 #endif
-#ifndef M2C_SELF_func_020f7fe8
-void func_020f7fe8(void);
+#ifndef M2C_SELF_G3X_ResetMtxStack
+void G3X_ResetMtxStack(void);
 #endif
-#ifndef M2C_SELF_func_020f8094
-void func_020f8094(void);
+#ifndef M2C_SELF_G3X_InitMtxStack
+void G3X_InitMtxStack(void);
 #endif
-#ifndef M2C_SELF_func_020f8144
-void func_020f8144(void);
+#ifndef M2C_SELF_G3X_ClearFifo
+void G3X_ClearFifo(void);
 #endif
-#ifndef M2C_SELF_func_020f8178
-void func_020f8178(void);
+#ifndef M2C_SELF_G3X_Reset
+void G3X_Reset(void);
 #endif
-#ifndef M2C_SELF_func_020f8200
-void func_020f8200(void);
+#ifndef M2C_SELF_G3X_Init
+void G3X_Init(void);
 #endif
-#ifndef M2C_SELF_func_020f835c
-void func_020f835c(s32, s32);
+#ifndef M2C_SELF_G3_RotY
+void G3_RotY(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f8398
-void func_020f8398(s32, s32);
+#ifndef M2C_SELF_G3_RotX
+void G3_RotX(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f83d4
-void func_020f83d4(void);
+#ifndef M2C_SELF_GXS_EndLoadOBJExtPltt
+void GXS_EndLoadOBJExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f8420
-void func_020f8420(M2C_UNK, s32, s32);
+#ifndef M2C_SELF_GXS_LoadOBJExtPltt
+void GXS_LoadOBJExtPltt(M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f8494
-void func_020f8494(void);
+#ifndef M2C_SELF_GXS_BeginLoadOBJExtPltt
+void GXS_BeginLoadOBJExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f84b8
-void func_020f84b8(void);
+#ifndef M2C_SELF_GXS_EndLoadBGExtPltt
+void GXS_EndLoadBGExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f8504
-void func_020f8504(M2C_UNK, s32, s32);
+#ifndef M2C_SELF_GXS_LoadBGExtPltt
+void GXS_LoadBGExtPltt(M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f8578
-void func_020f8578(void);
+#ifndef M2C_SELF_GXS_BeginLoadBGExtPltt
+void GXS_BeginLoadBGExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f859c
-void func_020f859c(void);
+#ifndef M2C_SELF_GX_EndLoadOBJExtPltt
+void GX_EndLoadOBJExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f85f4
-void func_020f85f4(void *, u32, u32);
+#ifndef M2C_SELF_GX_LoadOBJExtPltt
+void GX_LoadOBJExtPltt(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8668
-void func_020f8668(void);
+#ifndef M2C_SELF_GX_BeginLoadOBJExtPltt
+void GX_BeginLoadOBJExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f86d8
-void func_020f86d8(void);
+#ifndef M2C_SELF_GX_EndLoadBGExtPltt
+void GX_EndLoadBGExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f873c
-void func_020f873c(void *, u32, u32);
+#ifndef M2C_SELF_GX_LoadBGExtPltt
+void GX_LoadBGExtPltt(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f87bc
-void func_020f87bc(void);
+#ifndef M2C_SELF_GX_BeginLoadBGExtPltt
+void GX_BeginLoadBGExtPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f88c0
-void func_020f88c0(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG3Char
+void GXS_LoadBG3Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8928
-void func_020f8928(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG3Char
+void GX_LoadBG3Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8990
-void func_020f8990(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG2Char
+void GXS_LoadBG2Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f89f8
-void func_020f89f8(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG2Char
+void GX_LoadBG2Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8a60
-void func_020f8a60(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG1Char
+void GXS_LoadBG1Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8ac8
-void func_020f8ac8(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG1Char
+void GX_LoadBG1Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8b30
-void func_020f8b30(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG0Char
+void GXS_LoadBG0Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8b98
-void func_020f8b98(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG0Char
+void GX_LoadBG0Char(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8c00
-void func_020f8c00(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG3Scr
+void GXS_LoadBG3Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8c68
-void func_020f8c68(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG3Scr
+void GX_LoadBG3Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8cd0
-void func_020f8cd0(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG2Scr
+void GXS_LoadBG2Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8d38
-void func_020f8d38(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG2Scr
+void GX_LoadBG2Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8da0
-void func_020f8da0(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG1Scr
+void GXS_LoadBG1Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8e08
-void func_020f8e08(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG1Scr
+void GX_LoadBG1Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8e70
-void func_020f8e70(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GXS_LoadBG0Scr
+void GXS_LoadBG0Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f8ed8
-void func_020f8ed8(M2C_UNK, s32, u32);
+#ifndef M2C_SELF_GX_LoadBG0Scr
+void GX_LoadBG0Scr(M2C_UNK, s32, u32);
 #endif
-#ifndef M2C_SELF_func_020f9000
-void func_020f9000(s32, s32, s32);
+#ifndef M2C_SELF_GXS_LoadOAM
+void GXS_LoadOAM(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f9068
-void func_020f9068(s32, s32, s32);
+#ifndef M2C_SELF_GX_LoadOAM
+void GX_LoadOAM(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f90c4
-void func_020f90c4(s32, s32, s32);
+#ifndef M2C_SELF_GXS_LoadOBJPltt
+void GXS_LoadOBJPltt(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f912c
-void func_020f912c(s32, s32, s32);
+#ifndef M2C_SELF_GX_LoadOBJPltt
+void GX_LoadOBJPltt(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f9194
-void func_020f9194(s32, s32, s32);
+#ifndef M2C_SELF_GXS_LoadBGPltt
+void GXS_LoadBGPltt(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f91fc
-void func_020f91fc(s32, s32, s32);
+#ifndef M2C_SELF_GX_LoadBGPltt
+void GX_LoadBGPltt(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f9258
-void func_020f9258(void);
+#ifndef M2C_SELF_GX_EndLoadClearImage
+void GX_EndLoadClearImage(void);
 #endif
-#ifndef M2C_SELF_func_020f92b0
-void func_020f92b0(void *, u32);
+#ifndef M2C_SELF_GX_LoadClearImageDepth
+void GX_LoadClearImageDepth(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020f9324
-void func_020f9324(u32, u32);
+#ifndef M2C_SELF_GX_LoadClearImageColor
+void GX_LoadClearImageColor(u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f9394
-void func_020f9394(void);
+#ifndef M2C_SELF_GX_BeginLoadClearImage
+void GX_BeginLoadClearImage(void);
 #endif
-#ifndef M2C_SELF_func_020f945c
-void func_020f945c(void);
+#ifndef M2C_SELF_GX_EndLoadTexPltt
+void GX_EndLoadTexPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f94b4
-void func_020f94b4(void *, u32, u32);
+#ifndef M2C_SELF_GX_LoadTexPltt
+void GX_LoadTexPltt(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f9528
-void func_020f9528(void);
+#ifndef M2C_SELF_GX_BeginLoadTexPltt
+void GX_BeginLoadTexPltt(void);
 #endif
-#ifndef M2C_SELF_func_020f9570
-void func_020f9570(void);
+#ifndef M2C_SELF_GX_EndLoadTex
+void GX_EndLoadTex(void);
 #endif
-#ifndef M2C_SELF_func_020f95e0
-void func_020f95e0(void *, u32, u32);
+#ifndef M2C_SELF_GX_LoadTex
+void GX_LoadTex(void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020f9744
-void func_020f9744(void);
+#ifndef M2C_SELF_GX_BeginLoadTex
+void GX_BeginLoadTex(void);
 #endif
-#ifndef M2C_SELF_func_020f9814
-void func_020f9814(void);
+#ifndef M2C_SELF_OSi_IrqTimer3
+void OSi_IrqTimer3(void);
 #endif
-#ifndef M2C_SELF_func_020f9824
-void func_020f9824(void);
+#ifndef M2C_SELF_OSi_IrqTimer2
+void OSi_IrqTimer2(void);
 #endif
-#ifndef M2C_SELF_func_020f9834
-void func_020f9834(void);
+#ifndef M2C_SELF_OSi_IrqTimer1
+void OSi_IrqTimer1(void);
 #endif
-#ifndef M2C_SELF_func_020f9844
-void func_020f9844(void);
+#ifndef M2C_SELF_OSi_IrqTimer0
+void OSi_IrqTimer0(void);
 #endif
-#ifndef M2C_SELF_func_020f9854
-void func_020f9854(void);
+#ifndef M2C_SELF_OSi_IrqDma3
+void OSi_IrqDma3(void);
 #endif
-#ifndef M2C_SELF_func_020f9864
-void func_020f9864(void);
+#ifndef M2C_SELF_OSi_IrqDma2
+void OSi_IrqDma2(void);
 #endif
-#ifndef M2C_SELF_func_020f9874
-void func_020f9874(void);
+#ifndef M2C_SELF_OSi_IrqDma1
+void OSi_IrqDma1(void);
 #endif
-#ifndef M2C_SELF_func_020f9884
-void func_020f9884(void);
+#ifndef M2C_SELF_OSi_IrqDma0
+void OSi_IrqDma0(void);
 #endif
-#ifndef M2C_SELF_func_020f9894
-void func_020f9894(int);
+#ifndef M2C_SELF_OSi_IrqCallback
+void OSi_IrqCallback(int);
 #endif
-#ifndef M2C_SELF_func_020f9934
-u32 func_020f9934(u32);
+#ifndef M2C_SELF_OS_ResetRequestIrqMask
+u32 OS_ResetRequestIrqMask(u32);
 #endif
-#ifndef M2C_SELF_func_020f9968
-u32 func_020f9968(u32);
+#ifndef M2C_SELF_OS_DisableIrqMask
+u32 OS_DisableIrqMask(u32);
 #endif
-#ifndef M2C_SELF_func_020f9bd0
-void func_020f9bd0(void);
+#ifndef M2C_SELF_OS_InitIrqTable
+void OS_InitIrqTable(void);
 #endif
-#ifndef M2C_SELF_func_020f9c78
-void func_020f9c78(void);
+#ifndef M2C_SELF_OSi_WaitByLoop
+void OSi_WaitByLoop(void);
 #endif
-#ifndef M2C_SELF_func_020f9c88
-u16 func_020f9c88(void *);
+#ifndef M2C_SELF_OS_ReadOwnerOfLockWord
+u16 OS_ReadOwnerOfLockWord(void *);
 #endif
-#ifndef M2C_SELF_func_020f9c90
-void func_020f9c90(void);
+#ifndef M2C_SELF_OSi_FreeCardBus
+void OSi_FreeCardBus(void);
 #endif
-#ifndef M2C_SELF_func_020f9ca8
-void func_020f9ca8(void);
+#ifndef M2C_SELF_OSi_AllocateCardBus
+void OSi_AllocateCardBus(void);
 #endif
-#ifndef M2C_SELF_func_020f9cc0
-void func_020f9cc0(M2C_UNK);
+#ifndef M2C_SELF_OS_UnlockCard
+void OS_UnlockCard(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f9cdc
-void func_020f9cdc(M2C_UNK);
+#ifndef M2C_SELF_OS_LockCard
+void OS_LockCard(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f9cf8
-void func_020f9cf8(void);
+#ifndef M2C_SELF_OSi_FreeCartridgeBus
+void OSi_FreeCartridgeBus(void);
 #endif
-#ifndef M2C_SELF_func_020f9d10
-void func_020f9d10(void);
+#ifndef M2C_SELF_OSi_AllocateCartridgeBus
+void OSi_AllocateCartridgeBus(void);
 #endif
-#ifndef M2C_SELF_func_020f9d28
-void func_020f9d28(M2C_UNK);
+#ifndef M2C_SELF_OS_TryLockCartridge
+void OS_TryLockCartridge(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f9d48
-void func_020f9d48(M2C_UNK);
+#ifndef M2C_SELF_OS_UnlockCartridge
+void OS_UnlockCartridge(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f9de8
-void func_020f9de8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_OS_UnlockByWord
+void OS_UnlockByWord(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f9e88
-void func_020f9e88(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_OS_LockByWord
+void OS_LockByWord(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f9e98
-void func_020f9e98(s32, s32, s32, s32);
+#ifndef M2C_SELF_OSi_DoLockByWord
+void OSi_DoLockByWord(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020f9ef0
-void func_020f9ef0(void);
+#ifndef M2C_SELF_OS_InitLock
+void OS_InitLock(void);
 #endif
-#ifndef M2C_SELF_func_020f9fe0
-void func_020f9fe0(void *);
+#ifndef M2C_SELF_OSi_IdleThreadProc
+void OSi_IdleThreadProc(void *);
 #endif
-#ifndef M2C_SELF_func_020fa028
-void func_020fa028(void);
+#ifndef M2C_SELF_OSi_SleepAlarmCallback
+void OSi_SleepAlarmCallback(void);
 #endif
-#ifndef M2C_SELF_func_020fa034
-void func_020fa034(s32);
+#ifndef M2C_SELF_OS_Sleep
+void OS_Sleep(s32);
 #endif
-#ifndef M2C_SELF_func_020fa0a4
-s32 func_020fa0a4(void *);
+#ifndef M2C_SELF_OS_GetThreadPriority
+s32 OS_GetThreadPriority(void *);
 #endif
-#ifndef M2C_SELF_func_020fa160
-void func_020fa160(void);
+#ifndef M2C_SELF_OSi_RescheduleThread
+void OSi_RescheduleThread(void);
 #endif
-#ifndef M2C_SELF_func_020fa240
-void *func_020fa240(void);
+#ifndef M2C_SELF_OS_SelectThread
+void *OS_SelectThread(void);
 #endif
-#ifndef M2C_SELF_func_020fa26c
-void func_020fa26c(void *);
+#ifndef M2C_SELF_OS_WakeupThreadDirect
+void OS_WakeupThreadDirect(void *);
 #endif
-#ifndef M2C_SELF_func_020fa2a0
-void func_020fa2a0(void *);
+#ifndef M2C_SELF_OS_WakeupThread
+void OS_WakeupThread(void *);
 #endif
-#ifndef M2C_SELF_func_020fa314
-void func_020fa314(u16 *);
+#ifndef M2C_SELF_OS_SleepThread
+void OS_SleepThread(u16 *);
 #endif
-#ifndef M2C_SELF_func_020fa37c
-void func_020fa37c(void);
+#ifndef M2C_SELF_OS_ExitThread
+void OS_ExitThread(void);
 #endif
-#ifndef M2C_SELF_func_020fa660
-void func_020fa660(void *);
+#ifndef M2C_SELF_OSi_RemoveThreadFromList
+void OSi_RemoveThreadFromList(void *);
 #endif
-#ifndef M2C_SELF_func_020fa6a8
-void func_020fa6a8(void *);
+#ifndef M2C_SELF_OSi_InsertThreadToList
+void OSi_InsertThreadToList(void *);
 #endif
-#ifndef M2C_SELF_func_020fa710
-int func_020fa710(void);
+#ifndef M2C_SELF_OSi_GetUnusedThreadId
+int OSi_GetUnusedThreadId(void);
 #endif
-#ifndef M2C_SELF_func_020fa834
-s32 func_020fa834(void);
+#ifndef M2C_SELF_OSi_IsRunOnDebugger
+s32 OSi_IsRunOnDebugger(void);
 #endif
-#ifndef M2C_SELF_func_020fa868
-int func_020fa868(void);
+#ifndef M2C_SELF_OSi_GetDeviceType
+int OSi_GetDeviceType(void);
 #endif
-#ifndef M2C_SELF_func_020fa93c
-s32 func_020fa93c(void);
+#ifndef M2C_SELF_OS_GetConsoleType
+s32 OS_GetConsoleType(void);
 #endif
-#ifndef M2C_SELF_func_020fa9b4
-s32 func_020fa9b4(void);
+#ifndef M2C_SELF_OS_IsRunOnEmulator
+s32 OS_IsRunOnEmulator(void);
 #endif
-#ifndef M2C_SELF_func_020fa9bc
-s32 func_020fa9bc(void *, s32, s32);
+#ifndef M2C_SELF_OS_JamMessage
+s32 OS_JamMessage(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020faa70
-int func_020faa70(void *, void **, int);
+#ifndef M2C_SELF_OS_ReceiveMessage
+int OS_ReceiveMessage(void *, void **, int);
 #endif
-#ifndef M2C_SELF_func_020fab1c
-int func_020fab1c(void *, void *, int);
+#ifndef M2C_SELF_OS_SendMessage
+int OS_SendMessage(void *, void *, int);
 #endif
-#ifndef M2C_SELF_func_020fabc4
-void func_020fabc4(void *, s32, s32);
+#ifndef M2C_SELF_OS_InitMessageQueue
+void OS_InitMessageQueue(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fabe4
-void *func_020fabe4(void *);
+#ifndef M2C_SELF_OSi_DequeueHead
+void *OSi_DequeueHead(void *);
 #endif
-#ifndef M2C_SELF_func_020fac0c
-void func_020fac0c(void *, void *);
+#ifndef M2C_SELF_OSi_DequeueItem
+void OSi_DequeueItem(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020fac30
-void func_020fac30(void *, void *);
+#ifndef M2C_SELF_OSi_EnqueueTail
+void OSi_EnqueueTail(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020fac54
-int func_020fac54(void *);
+#ifndef M2C_SELF_OS_TryLockMutex
+int OS_TryLockMutex(void *);
 #endif
-#ifndef M2C_SELF_func_020facc8
-void func_020facc8(void *);
+#ifndef M2C_SELF_OSi_UnlockAllMutex
+void OSi_UnlockAllMutex(void *);
 #endif
-#ifndef M2C_SELF_func_020fad18
-void func_020fad18(void *);
+#ifndef M2C_SELF_OS_UnlockMutex
+void OS_UnlockMutex(void *);
 #endif
-#ifndef M2C_SELF_func_020fad88
-void func_020fad88(void *);
+#ifndef M2C_SELF_OS_LockMutex
+void OS_LockMutex(void *);
 #endif
-#ifndef M2C_SELF_func_020fae14
-void func_020fae14(void *);
+#ifndef M2C_SELF_OS_InitMutex
+void OS_InitMutex(void *);
 #endif
-#ifndef M2C_SELF_func_020faeb8
-void func_020faeb8(void);
+#ifndef M2C_SELF_DC_WaitWriteBufferEmpty
+void DC_WaitWriteBufferEmpty(void);
 #endif
-#ifndef M2C_SELF_func_020faee0
-void func_020faee0(void);
+#ifndef M2C_SELF_OS_Init
+void OS_Init(void);
 #endif
-#ifndef M2C_SELF_func_020faf2c
-void func_020faf2c(s32, s32);
+#ifndef M2C_SELF_OS_SetArenaLo
+void OS_SetArenaLo(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020faf40
-void func_020faf40(s32, s32);
+#ifndef M2C_SELF_OS_SetArenaHi
+void OS_SetArenaHi(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fb168
-s32 func_020fb168(s32);
+#ifndef M2C_SELF_OS_GetArenaLo
+s32 OS_GetArenaLo(s32);
 #endif
-#ifndef M2C_SELF_func_020fb17c
-s32 func_020fb17c(s32);
+#ifndef M2C_SELF_OS_GetArenaHi
+s32 OS_GetArenaHi(s32);
 #endif
-#ifndef M2C_SELF_func_020fb190
-void func_020fb190(void);
+#ifndef M2C_SELF_OS_InitArenaEx
+void OS_InitArenaEx(void);
 #endif
-#ifndef M2C_SELF_func_020fb224
-void func_020fb224(void);
+#ifndef M2C_SELF_OS_InitArena
+void OS_InitArena(void);
 #endif
-#ifndef M2C_SELF_func_020fb33c
-void func_020fb33c(u32, s32, void *);
+#ifndef M2C_SELF_OS_FreeToHeap
+void OS_FreeToHeap(u32, s32, void *);
 #endif
-#ifndef M2C_SELF_func_020fb4dc
-void *func_020fb4dc(void *, void *);
+#ifndef M2C_SELF_DLInsert
+void *DLInsert(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020fb5a4
-void **func_020fb5a4(void **, void *);
+#ifndef M2C_SELF_DLExtract
+void **DLExtract(void **, void *);
 #endif
-#ifndef M2C_SELF_func_020fb5cc
-void *func_020fb5cc(void **, void *);
+#ifndef M2C_SELF_DLAddFront
+void *DLAddFront(void **, void *);
 #endif
-#ifndef M2C_SELF_func_020fb61c
-void func_020fb61c(void);
+#ifndef M2C_SELF_OS_SetProtectionRegion1
+void OS_SetProtectionRegion1(void);
 #endif
-#ifndef M2C_SELF_func_020fb624
-void func_020fb624(void);
+#ifndef M2C_SELF_OS_SetProtectionRegion2
+void OS_SetProtectionRegion2(void);
 #endif
-#ifndef M2C_SELF_func_020fb7b8
-void func_020fb7b8(void);
+#ifndef M2C_SELF_OS_InitException
+void OS_InitException(void);
 #endif
-#ifndef M2C_SELF_func_020fb848
-void func_020fb848(s32);
+#ifndef M2C_SELF_OSi_SetTimerReserved
+void OSi_SetTimerReserved(s32);
 #endif
-#ifndef M2C_SELF_func_020fb864
-u64 func_020fb864(void);
+#ifndef M2C_SELF_OS_GetTick
+u64 OS_GetTick(void);
 #endif
-#ifndef M2C_SELF_func_020fb914
-void func_020fb914(void);
+#ifndef M2C_SELF_OSi_CountUpTick
+void OSi_CountUpTick(void);
 #endif
-#ifndef M2C_SELF_func_020fb99c
-void func_020fb99c(void);
+#ifndef M2C_SELF_OS_InitTick
+void OS_InitTick(void);
 #endif
-#ifndef M2C_SELF_func_020fba48
-void func_020fba48(void);
+#ifndef M2C_SELF_OSi_ArrangeTimer
+void OSi_ArrangeTimer(void);
 #endif
-#ifndef M2C_SELF_func_020fbd18
-void func_020fbd18(void *);
+#ifndef M2C_SELF_OS_CreateAlarm
+void OS_CreateAlarm(void *);
 #endif
-#ifndef M2C_SELF_func_020fbd28
-void func_020fbd28(void);
+#ifndef M2C_SELF_OS_InitAlarm
+void OS_InitAlarm(void);
 #endif
-#ifndef M2C_SELF_func_020fbd80
-void func_020fbd80(void *);
+#ifndef M2C_SELF_OSi_SetTimer
+void OSi_SetTimer(void *);
 #endif
-#ifndef M2C_SELF_func_020fbe1c
-void func_020fbe1c(void);
+#ifndef M2C_SELF_OS_InitVAlarm
+void OS_InitVAlarm(void);
 #endif
-#ifndef M2C_SELF_func_020fbf1c
-void func_020fbf1c(void);
+#ifndef M2C_SELF_OS_Terminate
+void OS_Terminate(void);
 #endif
-#ifndef M2C_SELF_func_020fbf30
-void func_020fbf30(s32, s32);
+#ifndef M2C_SELF_OSi_CommonCallback
+void OSi_CommonCallback(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fbf74
-void func_020fbf74(void);
+#ifndef M2C_SELF_OS_InitReset
+void OS_InitReset(void);
 #endif
-#ifndef M2C_SELF_func_020fbfdc
-s64 func_020fbfdc(void);
+#ifndef M2C_SELF_OS_GetOwnerRtcOffset
+s64 OS_GetOwnerRtcOffset(void);
 #endif
-#ifndef M2C_SELF_func_020fbff0
-void func_020fbff0(void *);
+#ifndef M2C_SELF_OS_GetOwnerInfo
+void OS_GetOwnerInfo(void *);
 #endif
-#ifndef M2C_SELF_func_020fc06c
-void func_020fc06c(M2C_UNK);
+#ifndef M2C_SELF_OS_GetMacAddress
+void OS_GetMacAddress(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fc090
-void func_020fc090(u32, u16);
+#ifndef M2C_SELF_OSi_UnlockVram
+void OSi_UnlockVram(u32, u16);
 #endif
-#ifndef M2C_SELF_func_020fc118
-void func_020fc118(void);
+#ifndef M2C_SELF_OSi_InitVramExclusive
+void OSi_InitVramExclusive(void);
 #endif
-#ifndef M2C_SELF_func_020fc14c
-void func_020fc14c(s8);
+#ifndef M2C_SELF_MI_SetWramBank
+void MI_SetWramBank(s8);
 #endif
-#ifndef M2C_SELF_func_020fc15c
-void func_020fc15c(s32, s32, s32, s32);
+#ifndef M2C_SELF_MIi_CheckDma0SourceAddress
+void MIi_CheckDma0SourceAddress(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fc1cc
-void func_020fc1cc(u32, u32);
+#ifndef M2C_SELF_MIi_CheckAnotherAutoDMA
+void MIi_CheckAnotherAutoDMA(u32, u32);
 #endif
-#ifndef M2C_SELF_func_020fc280
-void func_020fc280(u32);
+#ifndef M2C_SELF_MI_StopDma
+void MI_StopDma(u32);
 #endif
-#ifndef M2C_SELF_func_020fc304
-void func_020fc304(u32);
+#ifndef M2C_SELF_MI_WaitDma
+void MI_WaitDma(u32);
 #endif
-#ifndef M2C_SELF_func_020fc4f4
-void func_020fc4f4(u32, const void *, void *, u32);
+#ifndef M2C_SELF_MI_DmaCopy16
+void MI_DmaCopy16(u32, const void *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_020fc56c
-void func_020fc56c(u32, void *, u16, u32);
+#ifndef M2C_SELF_MI_DmaFill16
+void MI_DmaFill16(u32, void *, u16, u32);
 #endif
-#ifndef M2C_SELF_func_020fc5fc
-void func_020fc5fc(u32, const void *, void *, u32);
+#ifndef M2C_SELF_MI_DmaCopy32
+void MI_DmaCopy32(u32, const void *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_020fc678
-void func_020fc678(u32, void *, u32, u32);
+#ifndef M2C_SELF_MI_DmaFill32
+void MI_DmaFill32(u32, void *, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020fc708
-void func_020fc708(void *);
+#ifndef M2C_SELF_MIi_DMAFastCallback
+void MIi_DMAFastCallback(void *);
 #endif
-#ifndef M2C_SELF_func_020fc808
-void func_020fc808(void *);
+#ifndef M2C_SELF_MIi_DMACallback
+void MIi_DMACallback(void *);
 #endif
-#ifndef M2C_SELF_func_020fc87c
-void func_020fc87c(void);
+#ifndef M2C_SELF_MIi_FIFOCallback
+void MIi_FIFOCallback(void);
 #endif
-#ifndef M2C_SELF_func_020fca58
-void func_020fca58(s16, s32, s32);
+#ifndef M2C_SELF_MIi_CpuClear16
+void MIi_CpuClear16(s16, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fca70
-void func_020fca70(s32, s32, s32);
+#ifndef M2C_SELF_MIi_CpuCopy16
+void MIi_CpuCopy16(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fcfe4
-void func_020fcfe4(void);
+#ifndef M2C_SELF_MIi_UnlockCard
+void MIi_UnlockCard(void);
 #endif
-#ifndef M2C_SELF_func_020fcffc
-void func_020fcffc(void);
+#ifndef M2C_SELF_MIi_LockCard
+void MIi_LockCard(void);
 #endif
-#ifndef M2C_SELF_func_020fd024
-void func_020fd024(void);
+#ifndef M2C_SELF_MIi_InitCard
+void MIi_InitCard(void);
 #endif
-#ifndef M2C_SELF_func_020fd06c
-void func_020fd06c(u32, const void *, void *, u32);
+#ifndef M2C_SELF_MIi_CardDmaCopy32
+void MIi_CardDmaCopy32(u32, const void *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_020fd0f8
-void func_020fd0f8(void);
+#ifndef M2C_SELF_MI_Init
+void MI_Init(void);
 #endif
-#ifndef M2C_SELF_func_020fd11c
-void func_020fd11c(s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_PushCommand_impl
+void PushCommand_impl(s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd174
-void func_020fd174(M2C_UNK, M2C_UNK, M2C_UNK, s32);
+#ifndef M2C_SELF_SND_SetOutputSelector
+void SND_SetOutputSelector(M2C_UNK, M2C_UNK, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020fd1a8
-void func_020fd1a8(M2C_UNK);
+#ifndef M2C_SELF_SND_SetMasterVolume
+void SND_SetMasterVolume(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fd1d4
-void func_020fd1d4(s32, s32, M2C_UNK, s32, s32, s32, s32, s32, s32, s32);
+#ifndef M2C_SELF_SND_SetupChannelPcm
+void SND_SetupChannelPcm(s32, s32, M2C_UNK, s32, s32, s32, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd22c
-void func_020fd22c(s32, s32);
+#ifndef M2C_SELF_SND_SetChannelPan
+void SND_SetChannelPan(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd258
-void func_020fd258(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SND_SetChannelVolume
+void SND_SetChannelVolume(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fd28c
-void func_020fd28c(s32, s32);
+#ifndef M2C_SELF_SND_SetChannelTimer
+void SND_SetChannelTimer(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd2b8
-void func_020fd2b8(s32, s32);
+#ifndef M2C_SELF_SND_UnlockChannel
+void SND_UnlockChannel(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd2e4
-void func_020fd2e4(s32, s32);
+#ifndef M2C_SELF_SND_LockChannel
+void SND_LockChannel(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd310
-void func_020fd310(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK, s32);
+#ifndef M2C_SELF_SND_SetupAlarm
+void SND_SetupAlarm(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020fd354
-void func_020fd354(s32, s32, M2C_UNK, M2C_UNK, s32, s32, s32);
+#ifndef M2C_SELF_SND_SetupCapture
+void SND_SetupCapture(s32, s32, M2C_UNK, M2C_UNK, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fd3a0
-void func_020fd3a0(u32, u32, u32, u32);
+#ifndef M2C_SELF_SND_StopTimer
+void SND_StopTimer(u32, u32, u32, u32);
 #endif
-#ifndef M2C_SELF_func_020fd444
-void func_020fd444(void);
+#ifndef M2C_SELF_SND_Init
+void SND_Init(void);
 #endif
-#ifndef M2C_SELF_func_020fd490
-s32 func_020fd490(void);
+#ifndef M2C_SELF_IsCommandAvailable
+s32 IsCommandAvailable(void);
 #endif
-#ifndef M2C_SELF_func_020fd4d8
-void *func_020fd4d8(void);
+#ifndef M2C_SELF_AllocCommand
+void *AllocCommand(void);
 #endif
-#ifndef M2C_SELF_func_020fd530
-void func_020fd530(void);
+#ifndef M2C_SELF_RequestCommandProc
+void RequestCommandProc(void);
 #endif
-#ifndef M2C_SELF_func_020fd564
-void func_020fd564(void);
+#ifndef M2C_SELF_InitPXI
+void InitPXI(void);
 #endif
-#ifndef M2C_SELF_func_020fd5d0
-void func_020fd5d0(s32, M2C_UNK);
+#ifndef M2C_SELF_PxiFifoCallback
+void PxiFifoCallback(s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fd600
-s32 func_020fd600(void);
+#ifndef M2C_SELF_SND_CountWaitingCommand
+s32 SND_CountWaitingCommand(void);
 #endif
-#ifndef M2C_SELF_func_020fd620
-s32 func_020fd620(void);
+#ifndef M2C_SELF_SND_CountReservedCommand
+s32 SND_CountReservedCommand(void);
 #endif
-#ifndef M2C_SELF_func_020fd660
-s32 func_020fd660(void);
+#ifndef M2C_SELF_SND_CountFreeCommand
+s32 SND_CountFreeCommand(void);
 #endif
-#ifndef M2C_SELF_func_020fd6a0
-s32 func_020fd6a0(s32);
+#ifndef M2C_SELF_SND_IsFinishedCommandTag
+s32 SND_IsFinishedCommandTag(s32);
 #endif
-#ifndef M2C_SELF_func_020fd6f4
-s32 func_020fd6f4(void);
+#ifndef M2C_SELF_SND_GetCurrentCommandTag
+s32 SND_GetCurrentCommandTag(void);
 #endif
-#ifndef M2C_SELF_func_020fd734
-void func_020fd734(s32);
+#ifndef M2C_SELF_SND_WaitForFreeCommand
+void SND_WaitForFreeCommand(s32);
 #endif
-#ifndef M2C_SELF_func_020fd7c4
-void func_020fd7c4(s32);
+#ifndef M2C_SELF_SND_WaitForCommandProc
+void SND_WaitForCommandProc(s32);
 #endif
-#ifndef M2C_SELF_func_020fda14
-void func_020fda14(s32);
+#ifndef M2C_SELF_SND_PushCommand
+void SND_PushCommand(s32);
 #endif
-#ifndef M2C_SELF_func_020fda5c
-s32 func_020fda5c(s32);
+#ifndef M2C_SELF_SND_AllocCommand
+s32 SND_AllocCommand(s32);
 #endif
-#ifndef M2C_SELF_func_020fdaf8
-void *func_020fdaf8(u32);
+#ifndef M2C_SELF_SND_RecvCommandReply
+void *SND_RecvCommandReply(u32);
 #endif
-#ifndef M2C_SELF_func_020fdd44
-void func_020fdd44(s32);
+#ifndef M2C_SELF_SNDi_CallAlarmHandler
+void SNDi_CallAlarmHandler(s32);
 #endif
-#ifndef M2C_SELF_func_020fdda4
-u8 func_020fdda4(s32, s32, s32);
+#ifndef M2C_SELF_SNDi_SetAlarmHandler
+u8 SNDi_SetAlarmHandler(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fddd4
-void func_020fddd4(s32);
+#ifndef M2C_SELF_SNDi_IncAlarmId
+void SNDi_IncAlarmId(s32);
 #endif
-#ifndef M2C_SELF_func_020fddf4
-void func_020fddf4(void);
+#ifndef M2C_SELF_SND_AlarmInit
+void SND_AlarmInit(void);
 #endif
-#ifndef M2C_SELF_func_020fde24
-void func_020fde24(void *);
+#ifndef M2C_SELF_SNDi_InitSharedWork
+void SNDi_InitSharedWork(void *);
 #endif
-#ifndef M2C_SELF_func_020fdea4
-s32 func_020fdea4(void);
+#ifndef M2C_SELF_SNDi_GetFinishedCommandTag
+s32 SNDi_GetFinishedCommandTag(void);
 #endif
-#ifndef M2C_SELF_func_020fded8
-u16 func_020fded8(void);
+#ifndef M2C_SELF_SND_GetChannelStatus
+u16 SND_GetChannelStatus(void);
 #endif
-#ifndef M2C_SELF_func_020fdf0c
-void func_020fdf0c(void);
+#ifndef M2C_SELF_PXI_Init
+void PXI_Init(void);
 #endif
-#ifndef M2C_SELF_func_020fdf18
-void func_020fdf18(void);
+#ifndef M2C_SELF_PXIi_HandlerRecvFifoNotEmpty
+void PXIi_HandlerRecvFifoNotEmpty(void);
 #endif
-#ifndef M2C_SELF_func_020fe0f0
-s32 func_020fe0f0(s32, s32);
+#ifndef M2C_SELF_PXI_IsCallbackReady
+s32 PXI_IsCallbackReady(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fe184
-void func_020fe184(void);
+#ifndef M2C_SELF_PXI_InitFifo
+void PXI_InitFifo(void);
 #endif
-#ifndef M2C_SELF_func_020fe290
-s32 func_020fe290(void);
+#ifndef M2C_SELF_FSi_CloseFileCommand
+s32 FSi_CloseFileCommand(void);
 #endif
-#ifndef M2C_SELF_func_020fe298
-s32 func_020fe298(void *);
+#ifndef M2C_SELF_FSi_OpenFileDirectCommand
+s32 FSi_OpenFileDirectCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020fe2c0
-int func_020fe2c0(void *);
+#ifndef M2C_SELF_FSi_OpenFileFastCommand
+int FSi_OpenFileFastCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020fe33c
-int func_020fe33c(void *);
+#ifndef M2C_SELF_FSi_GetPathCommand
+int FSi_GetPathCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020fe6fc
-int func_020fe6fc(void *);
+#ifndef M2C_SELF_FSi_FindPathCommand
+int FSi_FindPathCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020fe918
-int func_020fe918(void *);
+#ifndef M2C_SELF_FSi_ReadDirCommand
+int FSi_ReadDirCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020fea28
-int func_020fea28(void *);
+#ifndef M2C_SELF_FSi_SeekDirCommand
+int FSi_SeekDirCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020feac0
-int func_020feac0(void *);
+#ifndef M2C_SELF_FSi_WriteFileCommand
+int FSi_WriteFileCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020feaf8
-int func_020feaf8(void *);
+#ifndef M2C_SELF_FSi_ReadFileCommand
+int FSi_ReadFileCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020feb30
-int func_020feb30(const char *, const char *, int);
+#ifndef M2C_SELF_FSi_StrNICmp
+int FSi_StrNICmp(const char *, const char *, int);
 #endif
-#ifndef M2C_SELF_func_020feb94
-void func_020feb94(void *, s16);
+#ifndef M2C_SELF_FSi_SeekDirDirect
+void FSi_SeekDirDirect(void *, s16);
 #endif
-#ifndef M2C_SELF_func_020febc8
-void func_020febc8(void *, void *, u32);
+#ifndef M2C_SELF_FSi_ReadTable
+void FSi_ReadTable(void *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_020fec78
-int func_020fec78(void *, u32);
+#ifndef M2C_SELF_FSi_TranslateCommand
+int FSi_TranslateCommand(void *, u32);
 #endif
-#ifndef M2C_SELF_func_020fee08
-void func_020fee08(void *, s32);
+#ifndef M2C_SELF_FSi_ReleaseCommand
+void FSi_ReleaseCommand(void *, s32);
 #endif
-#ifndef M2C_SELF_func_020fee4c
-void func_020fee4c(void *, s32, s32);
+#ifndef M2C_SELF_FS_SetArchiveProc
+void FS_SetArchiveProc(void *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fee6c
-u32 func_020fee6c(void *, void *, u32);
+#ifndef M2C_SELF_FS_LoadArchiveTables
+u32 FS_LoadArchiveTables(void *, void *, u32);
 #endif
-#ifndef M2C_SELF_func_020fef98
-s32 func_020fef98(void *, s32, s32, s32, s32, s32, M2C_UNK *, M2C_UNK *);
+#ifndef M2C_SELF_FS_LoadArchive
+s32 FS_LoadArchive(void *, s32, s32, s32, s32, s32, M2C_UNK *, M2C_UNK *);
 #endif
-#ifndef M2C_SELF_func_020ff0d0
-void func_020ff0d0(void *);
+#ifndef M2C_SELF_FS_InitArchive
+void FS_InitArchive(void *);
 #endif
-#ifndef M2C_SELF_func_020ff0f8
-void func_020ff0f8(void *, int);
+#ifndef M2C_SELF_FS_NotifyArchiveAsyncEnd
+void FS_NotifyArchiveAsyncEnd(void *, int);
 #endif
-#ifndef M2C_SELF_func_020ff188
-int func_020ff188(void *, int);
+#ifndef M2C_SELF_FSi_SendCommand
+int FSi_SendCommand(void *, int);
 #endif
-#ifndef M2C_SELF_func_020ff318
-s32 func_020ff318(void *);
+#ifndef M2C_SELF_FSi_ExecuteSyncCommand
+s32 FSi_ExecuteSyncCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020ff360
-void func_020ff360(void *);
+#ifndef M2C_SELF_FSi_ExecuteAsyncCommand
+void FSi_ExecuteAsyncCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020ff404
-void *func_020ff404(void *);
+#ifndef M2C_SELF_FSi_NextCommand
+void *FSi_NextCommand(void *);
 #endif
-#ifndef M2C_SELF_func_020ff62c
-void *func_020ff62c(const char *, s32);
+#ifndef M2C_SELF_FS_FindArchive
+void *FS_FindArchive(const char *, s32);
 #endif
-#ifndef M2C_SELF_func_020ff67c
-s32 func_020ff67c(s32, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_FSi_ReadMemoryCore
+s32 FSi_ReadMemoryCore(s32, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ff6a0
-s32 func_020ff6a0(void *, M2C_UNK, s32, M2C_UNK);
+#ifndef M2C_SELF_FSi_WriteMemCallback
+s32 FSi_WriteMemCallback(void *, M2C_UNK, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ff6cc
-s32 func_020ff6cc(void *, M2C_UNK, s32, M2C_UNK);
+#ifndef M2C_SELF_FSi_ReadMemCallback
+s32 FSi_ReadMemCallback(void *, M2C_UNK, s32, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ff6f4
-u32 func_020ff6f4(const char *, s32);
+#ifndef M2C_SELF_FSi_GetPackedName
+u32 FSi_GetPackedName(const char *, s32);
 #endif
-#ifndef M2C_SELF_func_020ff7c4
-void func_020ff7c4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_FS_ReadFile
+void FS_ReadFile(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ff7d4
-void func_020ff7d4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_FS_ReadFileAsync
+void FS_ReadFileAsync(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ff7e4
-s32 func_020ff7e4(s32);
+#ifndef M2C_SELF_FS_WaitAsync
+s32 FS_WaitAsync(s32);
 #endif
-#ifndef M2C_SELF_func_020ff8b4
-s32 func_020ff8b4(void *);
+#ifndef M2C_SELF_FS_CloseFile
+s32 FS_CloseFile(void *);
 #endif
-#ifndef M2C_SELF_func_020ff9c8
-s32 func_020ff9c8(void *, s32, s32, s32, s32);
+#ifndef M2C_SELF_FS_OpenFileDirect
+s32 FS_OpenFileDirect(void *, s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ffa20
-s32 func_020ffa20(s32, s32);
+#ifndef M2C_SELF_FS_ConvertPathToFileID
+s32 FS_ConvertPathToFileID(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020ffc4c
-void func_020ffc4c(void *);
+#ifndef M2C_SELF_FS_InitFile
+void FS_InitFile(void *);
 #endif
-#ifndef M2C_SELF_func_020ffc74
-void func_020ffc74(s32);
+#ifndef M2C_SELF_FS_Init
+void FS_Init(s32);
 #endif
-#ifndef M2C_SELF_func_020ffcb0
-void func_020ffcb0(void *, void *);
+#ifndef M2C_SELF_FSi_AppendToList
+void FSi_AppendToList(void *, void *);
 #endif
-#ifndef M2C_SELF_func_020ffcf8
-void func_020ffcf8(void *);
+#ifndef M2C_SELF_FSi_CutFromList
+void FSi_CutFromList(void *);
 #endif
-#ifndef M2C_SELF_func_020ffd24
-void func_020ffd24(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_FS_TryLoadTable
+void FS_TryLoadTable(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ffee4
-s32 func_020ffee4(void);
+#ifndef M2C_SELF_FSi_EmptyArchiveProc
+s32 FSi_EmptyArchiveProc(void);
 #endif
-#ifndef M2C_SELF_func_020ffeec
-s32 func_020ffeec(void);
+#ifndef M2C_SELF_FSi_ReadDummyCallback
+s32 FSi_ReadDummyCallback(void);
 #endif
-#ifndef M2C_SELF_func_020ffef4
-s32 func_020ffef4(s32, s32);
+#ifndef M2C_SELF_FSi_RomArchiveProc
+s32 FSi_RomArchiveProc(s32, s32);
 #endif
-#ifndef M2C_SELF_func_020fff84
-s32 func_020fff84(void);
+#ifndef M2C_SELF_FSi_WriteDummyCallback
+s32 FSi_WriteDummyCallback(void);
 #endif
-#ifndef M2C_SELF_func_020fff8c
-s32 func_020fff8c(s32, M2C_UNK, M2C_UNK, s32);
+#ifndef M2C_SELF_FSi_ReadRomCallback
+s32 FSi_ReadRomCallback(s32, M2C_UNK, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_020fffd8
-void func_020fffd8(M2C_UNK);
+#ifndef M2C_SELF_FSi_OnRomReadDone
+void FSi_OnRomReadDone(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02100098
-s32 func_02100098(void);
+#ifndef M2C_SELF_FS_UnloadOverlayImage
+s32 FS_UnloadOverlayImage(void);
 #endif
-#ifndef M2C_SELF_func_021000b4
-void func_021000b4(void *);
+#ifndef M2C_SELF_FS_EndOverlay
+void FS_EndOverlay(void *);
 #endif
-#ifndef M2C_SELF_func_0210064c
-void func_0210064c(void *);
+#ifndef M2C_SELF_FS_ClearOverlayImage
+void FS_ClearOverlayImage(void *);
 #endif
-#ifndef M2C_SELF_func_02100690
-u32 func_02100690(void *);
+#ifndef M2C_SELF_FSi_GetOverlayBinarySize
+u32 FSi_GetOverlayBinarySize(void *);
 #endif
-#ifndef M2C_SELF_func_021006ac
-void func_021006ac(void *, void *, int, u8 *, int);
+#ifndef M2C_SELF_DGT_Hash2CalcHmac
+void DGT_Hash2CalcHmac(void *, void *, int, u8 *, int);
 #endif
-#ifndef M2C_SELF_func_02100838
-void func_02100838(void *);
+#ifndef M2C_SELF_DGTi_Hash2PadMessage
+void DGTi_Hash2PadMessage(void *);
 #endif
-#ifndef M2C_SELF_func_02100984
-void func_02100984(void *);
+#ifndef M2C_SELF_DGTi_Hash2ProcessMessageBlock
+void DGTi_Hash2ProcessMessageBlock(void *);
 #endif
-#ifndef M2C_SELF_func_02100c84
-int func_02100c84(void *, const u8 *, u32);
+#ifndef M2C_SELF_DGT_Hash2SetSource
+int DGT_Hash2SetSource(void *, const u8 *, u32);
 #endif
-#ifndef M2C_SELF_func_02100d70
-int func_02100d70(unsigned int *, unsigned char *);
+#ifndef M2C_SELF_DGT_Hash2GetDigest
+int DGT_Hash2GetDigest(unsigned int *, unsigned char *);
 #endif
-#ifndef M2C_SELF_func_02100e2c
-s32 func_02100e2c(void *);
+#ifndef M2C_SELF_DGT_Hash2Reset
+s32 DGT_Hash2Reset(void *);
 #endif
-#ifndef M2C_SELF_func_02100e94
-void func_02100e94(void *);
+#ifndef M2C_SELF_CPi_RestoreContext
+void CPi_RestoreContext(void *);
 #endif
-#ifndef M2C_SELF_func_02100f00
-void func_02100f00(void *);
+#ifndef M2C_SELF_CP_SaveContext
+void CP_SaveContext(void *);
 #endif
-#ifndef M2C_SELF_func_02100f74
-void func_02100f74(s32);
+#ifndef M2C_SELF_TP_WaitBusy
+void TP_WaitBusy(s32);
 #endif
-#ifndef M2C_SELF_func_02100f8c
-void func_02100f8c(void *, void *);
+#ifndef M2C_SELF_TP_GetCalibratedPoint
+void TP_GetCalibratedPoint(void *, void *);
 #endif
-#ifndef M2C_SELF_func_021010bc
-u32 func_021010bc(void *, u16, u16, u16, u16, u16, u16, u16, u16);
+#ifndef M2C_SELF_TP_CalcCalibrateParam
+u32 TP_CalcCalibrateParam(void *, u16, u16, u16, u16, u16, u16, u16, u16);
 #endif
-#ifndef M2C_SELF_func_0210132c
-u16 func_0210132c(void);
+#ifndef M2C_SELF_TP_GetLatestIndexInAuto
+u16 TP_GetLatestIndexInAuto(void);
 #endif
-#ifndef M2C_SELF_func_0210133c
-void func_0210133c(M2C_UNK);
+#ifndef M2C_SELF_TP_WaitCalibratedResult
+void TP_WaitCalibratedResult(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210135c
-u32 func_0210135c(void *);
+#ifndef M2C_SELF_TP_GetCalibratedResult
+u32 TP_GetCalibratedResult(void *);
 #endif
-#ifndef M2C_SELF_func_021013bc
-u32 func_021013bc(void *);
+#ifndef M2C_SELF_TP_WaitRawResult
+u32 TP_WaitRawResult(void *);
 #endif
-#ifndef M2C_SELF_func_02101414
-void func_02101414(void);
+#ifndef M2C_SELF_TP_RequestSamplingAsync
+void TP_RequestSamplingAsync(void);
 #endif
-#ifndef M2C_SELF_func_021014b4
-void func_021014b4(void *);
+#ifndef M2C_SELF_TP_SetCalibrateParam
+void TP_SetCalibrateParam(void *);
 #endif
-#ifndef M2C_SELF_func_021016a8
-void func_021016a8(void);
+#ifndef M2C_SELF_TP_Init
+void TP_Init(void);
 #endif
-#ifndef M2C_SELF_func_02101a10
-void func_02101a10(s32);
+#ifndef M2C_SELF_MicGetResultCallback
+void MicGetResultCallback(s32);
 #endif
-#ifndef M2C_SELF_func_02101a20
-s32 func_02101a20(void);
+#ifndef M2C_SELF_MicStopAutoSampling
+s32 MicStopAutoSampling(void);
 #endif
-#ifndef M2C_SELF_func_02101cc0
-s32 func_02101cc0(void);
+#ifndef M2C_SELF_MIC_StopAutoSampling
+s32 MIC_StopAutoSampling(void);
 #endif
-#ifndef M2C_SELF_func_02101d04
-s32 func_02101d04(s32, s32);
+#ifndef M2C_SELF_MIC_StopAutoSamplingAsync
+s32 MIC_StopAutoSamplingAsync(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02101d74
-s32 func_02101d74(M2C_UNK);
+#ifndef M2C_SELF_MIC_StartAutoSampling
+s32 MIC_StartAutoSampling(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02101f28
-void func_02101f28(void);
+#ifndef M2C_SELF_MIC_Init
+void MIC_Init(void);
 #endif
-#ifndef M2C_SELF_func_02101fb4
-void func_02101fb4(void *);
+#ifndef M2C_SELF_PMi_ExecuteList
+void PMi_ExecuteList(void *);
 #endif
-#ifndef M2C_SELF_func_02101fe4
-s32 func_02101fe4(void);
+#ifndef M2C_SELF_PM_GetLCDPower
+s32 PM_GetLCDPower(void);
 #endif
-#ifndef M2C_SELF_func_021020f0
-void func_021020f0(u32, u16, u16);
+#ifndef M2C_SELF_PM_GoSleepMode
+void PM_GoSleepMode(u32, u16, u16);
 #endif
-#ifndef M2C_SELF_func_02102328
-void func_02102328(M2C_UNK);
+#ifndef M2C_SELF_PMi_SendPxiData
+void PMi_SendPxiData(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02102358
-u32 func_02102358(void *, void *);
+#ifndef M2C_SELF_PM_GetBackLight
+u32 PM_GetBackLight(void *, void *);
 #endif
-#ifndef M2C_SELF_func_021023d0
-void func_021023d0(s32);
+#ifndef M2C_SELF_PM_SetAmpGain
+void PM_SetAmpGain(s32);
 #endif
-#ifndef M2C_SELF_func_021023e8
-void func_021023e8(s32);
+#ifndef M2C_SELF_PM_SetAmp
+void PM_SetAmp(s32);
 #endif
-#ifndef M2C_SELF_func_02102400
-s32 func_02102400(void);
+#ifndef M2C_SELF_PM_ForceToPowerOff
+s32 PM_ForceToPowerOff(void);
 #endif
-#ifndef M2C_SELF_func_0210243c
-void func_0210243c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_PM_ForceToPowerOffAsync
+void PM_ForceToPowerOffAsync(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02102454
-s32 func_02102454(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_PM_SetBackLight
+s32 PM_SetBackLight(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02102520
-s32 func_02102520(M2C_UNK);
+#ifndef M2C_SELF_PMi_SetLED
+s32 PMi_SetLED(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210255c
-s32 func_0210255c(s32);
+#ifndef M2C_SELF_PMi_SetLEDAsync
+s32 PMi_SetLEDAsync(s32);
 #endif
-#ifndef M2C_SELF_func_021025c4
-s32 func_021025c4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_PMi_WriteRegister
+s32 PMi_WriteRegister(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02102680
-s32 func_02102680(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_PMi_ReadRegister
+s32 PMi_ReadRegister(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021027a8
-int func_021027a8(unsigned int, unsigned int);
+#ifndef M2C_SELF_PMi_SendSleepStart
+int PMi_SendSleepStart(unsigned int, unsigned int);
 #endif
-#ifndef M2C_SELF_func_02102860
-void func_02102860(int, unsigned int, int);
+#ifndef M2C_SELF_PMi_CommonCallback
+void PMi_CommonCallback(int, unsigned int, int);
 #endif
-#ifndef M2C_SELF_func_0210294c
-void func_0210294c(void);
+#ifndef M2C_SELF_PM_Init
+void PM_Init(void);
 #endif
-#ifndef M2C_SELF_func_02102a10
-void func_02102a10(u32);
+#ifndef M2C_SELF_PMi_CallCallbackAndUnlock
+void PMi_CallCallbackAndUnlock(u32);
 #endif
-#ifndef M2C_SELF_func_02102a64
-void func_02102a64(s32, s32 *);
+#ifndef M2C_SELF_PMi_DummyCallback
+void PMi_DummyCallback(s32, s32 *);
 #endif
-#ifndef M2C_SELF_func_02102a6c
-void func_02102a6c(void);
+#ifndef M2C_SELF_PMi_WaitBusy
+void PMi_WaitBusy(void);
 #endif
-#ifndef M2C_SELF_func_02102a84
-s32 func_02102a84(void);
+#ifndef M2C_SELF_PMi_Lock
+s32 PMi_Lock(void);
 #endif
-#ifndef M2C_SELF_func_02102aec
-void func_02102aec(s32);
+#ifndef M2C_SELF_RtcGetResultCallback
+void RtcGetResultCallback(s32);
 #endif
-#ifndef M2C_SELF_func_02102afc
-u32 func_02102afc(u32);
+#ifndef M2C_SELF_RtcBCD2HEX
+u32 RtcBCD2HEX(u32);
 #endif
-#ifndef M2C_SELF_func_02102b80
-void func_02102b80(u32, u32, s32);
+#ifndef M2C_SELF_RtcCommonCallback
+void RtcCommonCallback(u32, u32, s32);
 #endif
-#ifndef M2C_SELF_func_02103110
-s32 func_02103110(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RTC_GetDateTime
+s32 RTC_GetDateTime(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02103154
-s32 func_02103154(s32, s32, s32, s32);
+#ifndef M2C_SELF_RTC_GetDateTimeAsync
+s32 RTC_GetDateTimeAsync(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_021031e4
-s32 func_021031e4(M2C_UNK);
+#ifndef M2C_SELF_RTC_GetTime
+s32 RTC_GetTime(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02103228
-s32 func_02103228(s32, s32, s32);
+#ifndef M2C_SELF_RTC_GetTimeAsync
+s32 RTC_GetTimeAsync(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_021032a4
-s32 func_021032a4(M2C_UNK);
+#ifndef M2C_SELF_RTC_GetDate
+s32 RTC_GetDate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021032e8
-s32 func_021032e8(s32, s32, s32);
+#ifndef M2C_SELF_RTC_GetDateAsync
+s32 RTC_GetDateAsync(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02103360
-void func_02103360(void);
+#ifndef M2C_SELF_RTC_Init
+void RTC_Init(void);
 #endif
-#ifndef M2C_SELF_func_021033e8
-s32 func_021033e8(s32);
+#ifndef M2C_SELF_RtcSendPxiCommand
+s32 RtcSendPxiCommand(s32);
 #endif
-#ifndef M2C_SELF_func_0210341c
-void func_0210341c(void);
+#ifndef M2C_SELF_RTCi_WriteRawStatus2Async
+void RTCi_WriteRawStatus2Async(void);
 #endif
-#ifndef M2C_SELF_func_0210342c
-void func_0210342c(void);
+#ifndef M2C_SELF_RTCi_ReadRawTimeAsync
+void RTCi_ReadRawTimeAsync(void);
 #endif
-#ifndef M2C_SELF_func_0210343c
-void func_0210343c(void);
+#ifndef M2C_SELF_RTCi_ReadRawDateAsync
+void RTCi_ReadRawDateAsync(void);
 #endif
-#ifndef M2C_SELF_func_0210344c
-void func_0210344c(void);
+#ifndef M2C_SELF_RTCi_ReadRawDateTimeAsync
+void RTCi_ReadRawDateTimeAsync(void);
 #endif
-#ifndef M2C_SELF_func_0210345c
-void func_0210345c(M2C_UNK);
+#ifndef M2C_SELF_CARD_UnlockBackup
+void CARD_UnlockBackup(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210346c
-void func_0210346c(M2C_UNK);
+#ifndef M2C_SELF_CARD_LockBackup
+void CARD_LockBackup(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210347c
-void func_0210347c(M2C_UNK);
+#ifndef M2C_SELF_CARD_UnlockRom
+void CARD_UnlockRom(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210349c
-void func_0210349c(M2C_UNK);
+#ifndef M2C_SELF_CARD_LockRom
+void CARD_LockRom(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021034bc
-s32 func_021034bc(void);
+#ifndef M2C_SELF_CARD_GetResultCode
+s32 CARD_GetResultCode(void);
 #endif
-#ifndef M2C_SELF_func_021034d0
-int func_021034d0(void);
+#ifndef M2C_SELF_CARDi_WaitAsync
+int CARDi_WaitAsync(void);
 #endif
-#ifndef M2C_SELF_func_0210352c
-void func_0210352c(s32);
+#ifndef M2C_SELF_CARD_Enable
+void CARD_Enable(s32);
 #endif
-#ifndef M2C_SELF_func_0210353c
-void func_0210353c(void);
+#ifndef M2C_SELF_CARD_CheckEnabled
+void CARD_CheckEnabled(void);
 #endif
-#ifndef M2C_SELF_func_02103568
-s32 func_02103568(void);
+#ifndef M2C_SELF_CARD_IsEnabled
+s32 CARD_IsEnabled(void);
 #endif
-#ifndef M2C_SELF_func_02103578
-void func_02103578(void);
+#ifndef M2C_SELF_CARDi_InitCommon
+void CARDi_InitCommon(void);
 #endif
-#ifndef M2C_SELF_func_0210368c
-void func_0210368c(int, int);
+#ifndef M2C_SELF_CARDi_UnlockResource
+void CARDi_UnlockResource(int, int);
 #endif
-#ifndef M2C_SELF_func_02103730
-void func_02103730(int, int);
+#ifndef M2C_SELF_CARDi_LockResource
+void CARDi_LockResource(int, int);
 #endif
-#ifndef M2C_SELF_func_0210385c
-void func_0210385c(void *);
+#ifndef M2C_SELF_CARDi_TaskThread
+void CARDi_TaskThread(void *);
 #endif
-#ifndef M2C_SELF_func_021038b0
-void func_021038b0(int, int, int);
+#ifndef M2C_SELF_CARDi_FifoCallback
+void CARDi_FifoCallback(int, int, int);
 #endif
-#ifndef M2C_SELF_func_02103900
-void func_02103900(int);
+#ifndef M2C_SELF_CARDi_SetBackupSpec
+void CARDi_SetBackupSpec(int);
 #endif
-#ifndef M2C_SELF_func_02103ad8
-int func_02103ad8(int);
+#ifndef M2C_SELF_CARD_IdentifyBackup
+int CARD_IdentifyBackup(int);
 #endif
-#ifndef M2C_SELF_func_02103bc0
-int func_02103bc0(int, int, int, int, int, int);
+#ifndef M2C_SELF_CARD_WriteAndVerifyBackup
+int CARD_WriteAndVerifyBackup(int, int, int, int, int, int);
 #endif
-#ifndef M2C_SELF_func_02103d60
-void func_02103d60(s32);
+#ifndef M2C_SELF_CARDi_WriteAndVerifyBackup
+void CARDi_WriteAndVerifyBackup(s32);
 #endif
-#ifndef M2C_SELF_func_02103e40
-void func_02103e40(s32);
+#ifndef M2C_SELF_CARDi_ReadBackup
+void CARDi_ReadBackup(s32);
 #endif
-#ifndef M2C_SELF_func_02103efc
-void func_02103efc(void *);
+#ifndef M2C_SELF_CARDi_EndBackupTask
+void CARDi_EndBackupTask(void *);
 #endif
-#ifndef M2C_SELF_func_02103f6c
-void func_02103f6c(void);
+#ifndef M2C_SELF_CARD_Init
+void CARD_Init(void);
 #endif
-#ifndef M2C_SELF_func_02103ff4
-void func_02103ff4(void);
+#ifndef M2C_SELF_CARD_WaitRomAsync
+void CARD_WaitRomAsync(void);
 #endif
-#ifndef M2C_SELF_func_02104128
-void func_02104128(void *);
+#ifndef M2C_SELF_CARDi_ReadRomSyncCore
+void CARDi_ReadRomSyncCore(void *);
 #endif
-#ifndef M2C_SELF_func_0210415c
-s32 func_0210415c(void);
+#ifndef M2C_SELF_CARDi_ReadRomID
+s32 CARDi_ReadRomID(void);
 #endif
-#ifndef M2C_SELF_func_021041cc
-u32 func_021041cc(void);
+#ifndef M2C_SELF_CARDi_ReadRomIDCore
+u32 CARDi_ReadRomIDCore(void);
 #endif
-#ifndef M2C_SELF_func_02104230
-int func_02104230(char *);
+#ifndef M2C_SELF_CARDi_ReadCard
+int CARDi_ReadCard(char *);
 #endif
-#ifndef M2C_SELF_func_02104484
-void func_02104484(void);
+#ifndef M2C_SELF_CARDi_OnReadCard
+void CARDi_OnReadCard(void);
 #endif
-#ifndef M2C_SELF_func_021044f8
-void func_021044f8(void);
+#ifndef M2C_SELF_CARDi_SetCardDma
+void CARDi_SetCardDma(void);
 #endif
-#ifndef M2C_SELF_func_02104550
-void func_02104550(u32, u32);
+#ifndef M2C_SELF_CARDi_SetRomOp
+void CARDi_SetRomOp(u32, u32);
 #endif
-#ifndef M2C_SELF_func_021045f0
-void func_021045f0(void);
+#ifndef M2C_SELF_CARDi_EndTask
+void CARDi_EndTask(void);
 #endif
-#ifndef M2C_SELF_func_02104708
-s32 func_02104708(void *, s32 *, s32);
+#ifndef M2C_SELF_CARDi_Request
+s32 CARDi_Request(void *, s32 *, s32);
 #endif
-#ifndef M2C_SELF_func_02104844
-void func_02104844(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CARDi_SendtoPxi
+void CARDi_SendtoPxi(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021048a8
-void func_021048a8(void);
+#ifndef M2C_SELF_CARD_TerminateForPulledOut
+void CARD_TerminateForPulledOut(void);
 #endif
-#ifndef M2C_SELF_func_021048e8
-void func_021048e8(s32);
+#ifndef M2C_SELF_CARD_SetPulledOutCallback
+void CARD_SetPulledOutCallback(s32);
 #endif
-#ifndef M2C_SELF_func_021048f8
-void func_021048f8(s32, s32);
+#ifndef M2C_SELF_CARDi_PulledOutCallback
+void CARDi_PulledOutCallback(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02104964
-void func_02104964(void);
+#ifndef M2C_SELF_CARD_InitPulledOutCallback
+void CARD_InitPulledOutCallback(void);
 #endif
-#ifndef M2C_SELF_func_0210499c
-void func_0210499c(void);
+#ifndef M2C_SELF_WmClearFifoRecvFlag
+void WmClearFifoRecvFlag(void);
 #endif
-#ifndef M2C_SELF_func_02104e00
-s32 func_02104e00(void);
+#ifndef M2C_SELF_WMi_CheckIdle
+s32 WMi_CheckIdle(void);
 #endif
-#ifndef M2C_SELF_func_02104e5c
-s32 func_02104e5c(void);
+#ifndef M2C_SELF_WMi_CheckInitialized
+s32 WMi_CheckInitialized(void);
 #endif
-#ifndef M2C_SELF_func_02104e78
-s32 func_02104e78(void);
+#ifndef M2C_SELF_WMi_GetSystemWork
+s32 WMi_GetSystemWork(void);
 #endif
-#ifndef M2C_SELF_func_02104fdc
-void func_02104fdc(s32, s32);
+#ifndef M2C_SELF_WMi_SetCallbackTable
+void WMi_SetCallbackTable(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02104ff4
-s32 func_02104ff4(void);
+#ifndef M2C_SELF_WM_Finish
+s32 WM_Finish(void);
 #endif
-#ifndef M2C_SELF_func_02105068
-int func_02105068(void *, u16, u32);
+#ifndef M2C_SELF_WmInitCore
+int WmInitCore(void *, u16, u32);
 #endif
-#ifndef M2C_SELF_func_02105250
-int func_02105250(void *, u16);
+#ifndef M2C_SELF_WM_Init
+int WM_Init(void *, u16);
 #endif
-#ifndef M2C_SELF_func_02105284
-u16 func_02105284(void);
+#ifndef M2C_SELF_WM_GetDispersionScanPeriod
+u16 WM_GetDispersionScanPeriod(void);
 #endif
-#ifndef M2C_SELF_func_02105328
-u16 func_02105328(void);
+#ifndef M2C_SELF_WM_GetDispersionBeaconPeriod
+u16 WM_GetDispersionBeaconPeriod(void);
 #endif
-#ifndef M2C_SELF_func_021053cc
-u16 func_021053cc(void);
+#ifndef M2C_SELF_WM_GetLinkLevel
+u16 WM_GetLinkLevel(void);
 #endif
-#ifndef M2C_SELF_func_02105474
-u16 func_02105474(void);
+#ifndef M2C_SELF_WM_GetAllowedChannel
+u16 WM_GetAllowedChannel(void);
 #endif
-#ifndef M2C_SELF_func_021054a0
-s32 func_021054a0(void);
+#ifndef M2C_SELF_WM_GetMPReceiveBufferSize
+s32 WM_GetMPReceiveBufferSize(void);
 #endif
-#ifndef M2C_SELF_func_0210558c
-s32 func_0210558c(void);
+#ifndef M2C_SELF_WM_GetMPSendBufferSize
+s32 WM_GetMPSendBufferSize(void);
 #endif
-#ifndef M2C_SELF_func_0210566c
-int func_0210566c(int, unsigned int);
+#ifndef M2C_SELF_WM_Disconnect
+int WM_Disconnect(int, unsigned int);
 #endif
-#ifndef M2C_SELF_func_02105774
-s32 func_02105774(M2C_UNK, u16 *, s32, s32, u16);
+#ifndef M2C_SELF_WM_StartConnectEx
+s32 WM_StartConnectEx(M2C_UNK, u16 *, s32, s32, u16);
 #endif
-#ifndef M2C_SELF_func_02105844
-s32 func_02105844(M2C_UNK);
+#ifndef M2C_SELF_WM_EndScan
+s32 WM_EndScan(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210588c
-s32 func_0210588c(M2C_UNK, void *);
+#ifndef M2C_SELF_WM_StartScan
+s32 WM_StartScan(M2C_UNK, void *);
 #endif
-#ifndef M2C_SELF_func_02105990
-s32 func_02105990(M2C_UNK);
+#ifndef M2C_SELF_WM_EndParent
+s32 WM_EndParent(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021059d8
-void func_021059d8(M2C_UNK);
+#ifndef M2C_SELF_WM_StartParent
+void WM_StartParent(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021059e8
-s32 func_021059e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_WMi_StartParentEx
+s32 WMi_StartParentEx(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02105a44
-s32 func_02105a44(void *);
+#ifndef M2C_SELF_WmCheckParentParameter
+s32 WmCheckParentParameter(void *);
 #endif
-#ifndef M2C_SELF_func_02105b9c
-s32 func_02105b9c(M2C_UNK);
+#ifndef M2C_SELF_WM_End
+s32 WM_End(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02105be4
-s32 func_02105be4(M2C_UNK);
+#ifndef M2C_SELF_WM_Reset
+s32 WM_Reset(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02105c24
-s32 func_02105c24(M2C_UNK);
+#ifndef M2C_SELF_WM_PowerOn
+s32 WM_PowerOn(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02105c6c
-s32 func_02105c6c(M2C_UNK);
+#ifndef M2C_SELF_WM_Enable
+s32 WM_Enable(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02105cd8
-s32 func_02105cd8(M2C_UNK);
+#ifndef M2C_SELF_WM_EndMP
+s32 WM_EndMP(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02105d64
-s32 func_02105d64(s32, s32, s32, s32, u16, u16, u16);
+#ifndef M2C_SELF_WM_SetMPDataToPortEx
+s32 WM_SetMPDataToPortEx(s32, s32, s32, s32, u16, u16, u16);
 #endif
-#ifndef M2C_SELF_func_02105eec
-s32 func_02105eec(u32, u32, u32, u32, u16, u16, u16, u32, u32, u32, u32);
+#ifndef M2C_SELF_WM_StartMPEx
+s32 WM_StartMPEx(u32, u32, u32, u32, u16, u16, u16, u32, u32, u32, u32);
 #endif
-#ifndef M2C_SELF_func_0210606c
-s32 func_0210606c(void *, s32, s32, s32);
+#ifndef M2C_SELF_WmGetSharedDataAddress
+s32 WmGetSharedDataAddress(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_021060a8
-u16 *func_021060a8(void *, void *, u16);
+#ifndef M2C_SELF_WM_GetSharedDataAddress
+u16 *WM_GetSharedDataAddress(void *, void *, u16);
 #endif
-#ifndef M2C_SELF_func_021062a0
-void func_021062a0(void *, u16, u16 *);
+#ifndef M2C_SELF_WmDataSharingReceiveData
+void WmDataSharingReceiveData(void *, u16, u16 *);
 #endif
-#ifndef M2C_SELF_func_021063ac
-void func_021063ac(void *);
+#ifndef M2C_SELF_WmDataSharingReceiveCallback_Child
+void WmDataSharingReceiveCallback_Child(void *);
 #endif
-#ifndef M2C_SELF_func_021064dc
-void func_021064dc(void *);
+#ifndef M2C_SELF_WmDataSharingReceiveCallback_Parent
+void WmDataSharingReceiveCallback_Parent(void *);
 #endif
-#ifndef M2C_SELF_func_021065f0
-void func_021065f0(void *);
+#ifndef M2C_SELF_WmDataSharingSetDataCallback
+void WmDataSharingSetDataCallback(void *);
 #endif
-#ifndef M2C_SELF_func_021066f8
-int func_021066f8(void *, u16 *, void *);
+#ifndef M2C_SELF_WM_StepDataSharing
+int WM_StepDataSharing(void *, u16 *, void *);
 #endif
-#ifndef M2C_SELF_func_02106abc
-int func_02106abc(void *);
+#ifndef M2C_SELF_WM_EndDataSharing
+int WM_EndDataSharing(void *);
 #endif
-#ifndef M2C_SELF_func_02106f68
-s32 func_02106f68(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_WM_SetEntry
+s32 WM_SetEntry(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02106fc8
-s32 func_02106fc8(M2C_UNK, s16, s16, s16, u16);
+#ifndef M2C_SELF_WM_MeasureChannel
+s32 WM_MeasureChannel(M2C_UNK, s16, s16, s16, u16);
 #endif
-#ifndef M2C_SELF_func_02107040
-void func_02107040(M2C_UNK);
+#ifndef M2C_SELF_CTRDGi_SendtoPxi
+void CTRDGi_SendtoPxi(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021070a4
-void func_021070a4(s32, void *);
+#ifndef M2C_SELF_CTRDGi_UnlockByProcessor
+void CTRDGi_UnlockByProcessor(s32, void *);
 #endif
-#ifndef M2C_SELF_func_021070cc
-void func_021070cc(void *, u32 *);
+#ifndef M2C_SELF_CTRDGi_LockByProcessor
+void CTRDGi_LockByProcessor(void *, u32 *);
 #endif
-#ifndef M2C_SELF_func_0210714c
-void func_0210714c(void *);
+#ifndef M2C_SELF_CTRDGi_RestoreAccessCycle
+void CTRDGi_RestoreAccessCycle(void *);
 #endif
-#ifndef M2C_SELF_func_02107180
-void func_02107180(void *);
+#ifndef M2C_SELF_CTRDGi_ChangeLatestAccessCycle
+void CTRDGi_ChangeLatestAccessCycle(void *);
 #endif
-#ifndef M2C_SELF_func_021072e4
-u32 func_021072e4(void);
+#ifndef M2C_SELF_CTRDGi_GetAgbGameCodeAtInit
+u32 CTRDGi_GetAgbGameCodeAtInit(void);
 #endif
-#ifndef M2C_SELF_func_0210730c
-s32 func_0210730c(void);
+#ifndef M2C_SELF_CTRDG_GetAgbGameCode
+s32 CTRDG_GetAgbGameCode(void);
 #endif
-#ifndef M2C_SELF_func_02107334
-u32 func_02107334(void);
+#ifndef M2C_SELF_CTRDGi_IsAgbCartridgeAtInit
+u32 CTRDGi_IsAgbCartridgeAtInit(void);
 #endif
-#ifndef M2C_SELF_func_0210734c
-s32 func_0210734c(void);
+#ifndef M2C_SELF_CTRDG_IsAgbCartridge
+s32 CTRDG_IsAgbCartridge(void);
 #endif
-#ifndef M2C_SELF_func_02107388
-void func_02107388(void);
+#ifndef M2C_SELF_CTRDGi_InitCommon
+void CTRDGi_InitCommon(void);
 #endif
-#ifndef M2C_SELF_func_021073c8
-void func_021073c8(void);
+#ifndef M2C_SELF_CTRDG_TerminateForPulledOut
+void CTRDG_TerminateForPulledOut(void);
 #endif
-#ifndef M2C_SELF_func_021073e8
-void func_021073e8(s32, s32);
+#ifndef M2C_SELF_CTRDGi_PulledOutCallback
+void CTRDGi_PulledOutCallback(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02107448
-void func_02107448(s32, s32);
+#ifndef M2C_SELF_CTRDGi_CallbackForInitModuleInfo
+void CTRDGi_CallbackForInitModuleInfo(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02107650
-void func_02107650(void);
+#ifndef M2C_SELF_CTRDG_Init
+void CTRDG_Init(void);
 #endif
-#ifndef M2C_SELF_func_021076ec
-u8 func_021076ec(u32);
+#ifndef M2C_SELF_MATH_CountPopulation
+u8 MATH_CountPopulation(u32);
 #endif
-#ifndef M2C_SELF_func_02107730
-void func_02107730(int);
+#ifndef M2C_SELF___exit
+void __exit(int);
 #endif
-#ifndef M2C_SELF_func_02107864
-void func_02107864(M2C_UNK);
+#ifndef M2C_SELF_exit
+void exit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021078b8
-void func_021078b8(void);
+#ifndef M2C_SELF_abort
+void abort(void);
 #endif
-#ifndef M2C_SELF_func_021078e8
-int func_021078e8(void);
+#ifndef M2C_SELF___flush_all
+int __flush_all(void);
 #endif
-#ifndef M2C_SELF_func_02107958
-int func_02107958(void *, u32 *);
+#ifndef M2C_SELF___flush_buffer
+int __flush_buffer(void *, u32 *);
 #endif
-#ifndef M2C_SELF_func_021079f4
-void func_021079f4(void *);
+#ifndef M2C_SELF___prep_buffer
+void __prep_buffer(void *);
 #endif
-#ifndef M2C_SELF_func_02107d04
-s32 func_02107d04(u8 *, s32, s32, s32);
+#ifndef M2C_SELF_fwrite
+s32 fwrite(u8 *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02107e38
-int func_02107e38(void *);
+#ifndef M2C_SELF_fflush
+int fflush(void *);
 #endif
-#ifndef M2C_SELF_func_02107f38
-double func_02107f38(double, int);
+#ifndef M2C_SELF_scalbn
+double scalbn(double, int);
 #endif
-#ifndef M2C_SELF_func_02107f68
-int func_02107f68(char *, void *, unsigned int);
+#ifndef M2C_SELF_wcstombs
+int wcstombs(char *, void *, unsigned int);
 #endif
-#ifndef M2C_SELF_func_02107ffc
-void func_02107ffc(s32, s32);
+#ifndef M2C_SELF_wctomb
+void wctomb(s32, s32);
 #endif
-#ifndef M2C_SELF_func_02108024
-s32 func_02108024(s8 *, s8);
+#ifndef M2C_SELF___wctomb_noconv
+s32 __wctomb_noconv(s8 *, s8);
 #endif
-#ifndef M2C_SELF_func_02108038
-s32 func_02108038(s16 *, u8 *, s32);
+#ifndef M2C_SELF___mbtowc_noconv
+s32 __mbtowc_noconv(s16 *, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_02108070
-int func_02108070(const void *, const void *, int);
+#ifndef M2C_SELF_memcmp
+int memcmp(const void *, const void *, int);
 #endif
-#ifndef M2C_SELF_func_021080b0
-u8 *func_021080b0(s32, s32, s32);
+#ifndef M2C_SELF___memrchr
+u8 *__memrchr(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_021080dc
-void *func_021080dc(const void *, int, int);
+#ifndef M2C_SELF_memchr
+void *memchr(const void *, int, int);
 #endif
-#ifndef M2C_SELF_func_02108108
-s32 func_02108108(s32);
+#ifndef M2C_SELF_memset
+s32 memset(s32);
 #endif
-#ifndef M2C_SELF_func_0210816c
-void *func_0210816c(void *, const void *, u32);
+#ifndef M2C_SELF___copy_mem
+void *__copy_mem(void *, const void *, u32);
 #endif
-#ifndef M2C_SELF_func_0210818c
-void func_0210818c(void *, int, unsigned int);
+#ifndef M2C_SELF___fill_mem
+void __fill_mem(void *, int, unsigned int);
 #endif
-#ifndef M2C_SELF_func_021082e4
-s32 func_021082e4(volatile s32, volatile s32, volatile s32, volatile s32);
+#ifndef M2C_SELF_printf
+s32 printf(volatile s32, volatile s32, volatile s32, volatile s32);
 #endif
-#ifndef M2C_SELF_func_021083f8
-s32 func_021083f8(void *, M2C_UNK, s32);
+#ifndef M2C_SELF___StringWrite
+s32 __StringWrite(void *, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02108448
-s32 func_02108448(s32, M2C_UNK, s32);
+#ifndef M2C_SELF___FileWrite
+s32 __FileWrite(s32, M2C_UNK, s32);
 #endif
-#ifndef M2C_SELF_func_02109358
-void func_02109358(void *, int);
+#ifndef M2C_SELF_round_decimal
+void round_decimal(void *, int);
 #endif
-#ifndef M2C_SELF_func_02109d94
-unsigned char *func_02109d94(unsigned char *, char **, void *);
+#ifndef M2C_SELF_parse_format
+unsigned char *parse_format(unsigned char *, char **, void *);
 #endif
-#ifndef M2C_SELF_func_0210a370
-int func_0210a370(int);
+#ifndef M2C_SELF_raise
+int raise(int);
 #endif
-#ifndef M2C_SELF_func_0210a4c0
-char *func_0210a4c0(const char *, int);
+#ifndef M2C_SELF_strchr
+char *strchr(const char *, int);
 #endif
-#ifndef M2C_SELF_func_0210a4fc
-int func_0210a4fc(const char *, const char *);
+#ifndef M2C_SELF_strcmp
+int strcmp(const char *, const char *);
 #endif
-#ifndef M2C_SELF_func_0210a628
-char *func_0210a628(char *, const char *, unsigned int);
+#ifndef M2C_SELF_strncpy
+char *strncpy(char *, const char *, unsigned int);
 #endif
-#ifndef M2C_SELF_func_0210a774
-s32 func_0210a774(u8 *);
+#ifndef M2C_SELF_strlen
+s32 strlen(u8 *);
 #endif
-#ifndef M2C_SELF_func_0210a790
-s32 func_0210a790(void *, s32);
+#ifndef M2C_SELF_fwide
+s32 fwide(void *, s32);
 #endif
-#ifndef M2C_SELF_func_0210af54
-double func_0210af54(double, double);
+#ifndef M2C_SELF___kernel_cos
+double __kernel_cos(double, double);
 #endif
-#ifndef M2C_SELF_func_0210bef8
-double func_0210bef8(double, double, int);
+#ifndef M2C_SELF___kernel_sin
+double __kernel_sin(double, double, int);
 #endif
-#ifndef M2C_SELF_func_0210c1b4
-double func_0210c1b4(double);
+#ifndef M2C_SELF_cos
+double cos(double);
 #endif
-#ifndef M2C_SELF_func_0210c520
-double func_0210c520(double, int *);
+#ifndef M2C_SELF_frexp
+double frexp(double, int *);
 #endif
-#ifndef M2C_SELF_func_0210c5e0
-double func_0210c5e0(double, int);
+#ifndef M2C_SELF_ldexp
+double ldexp(double, int);
 #endif
-#ifndef M2C_SELF_func_0210c8c4
-double func_0210c8c4(double);
+#ifndef M2C_SELF_sin
+double sin(double);
 #endif
-#ifndef M2C_SELF_func_0210ca38
-void func_0210ca38(void *, double, void *);
+#ifndef M2C_SELF___num2dec
+void __num2dec(void *, double, void *);
 #endif
-#ifndef M2C_SELF_func_0210cb00
-void func_0210cb00(void *, double);
+#ifndef M2C_SELF___num2dec_internal
+void __num2dec_internal(void *, double);
 #endif
-#ifndef M2C_SELF_func_0210d138
-void func_0210d138(void *, unsigned char *, short);
+#ifndef M2C_SELF___str2dec
+void __str2dec(void *, unsigned char *, short);
 #endif
-#ifndef M2C_SELF_func_0210d1fc
-void func_0210d1fc(void *, void *, void *);
+#ifndef M2C_SELF___timesdec
+void __timesdec(void *, void *, void *);
 #endif
-#ifndef M2C_SELF_func_0210d3a4
-void func_0210d3a4(void *, unsigned long long);
+#ifndef M2C_SELF___ull2dec
+void __ull2dec(void *, unsigned long long);
 #endif
-#ifndef M2C_SELF_func_0210d474
-void func_0210d474(void *, int);
+#ifndef M2C_SELF___rounddec
+void __rounddec(void *, int);
 #endif
-#ifndef M2C_SELF_func_0210d528
-int func_0210d528(void *, int);
+#ifndef M2C_SELF___must_round
+int __must_round(void *, int);
 #endif
-#ifndef M2C_SELF_func_0210d598
-int func_0210d598(u32);
+#ifndef M2C_SELF___cnt_trail_zeros
+int __cnt_trail_zeros(u32);
 #endif
-#ifndef M2C_SELF_func_0210e4d0
-s32 func_0210e4d0(void);
+#ifndef M2C_SELF_Float_ReturnMaxInt
+s32 Float_ReturnMaxInt(void);
 #endif
-#ifndef M2C_SELF_func_02110428
-s32 func_02110428(void);
+#ifndef M2C_SELF_Runtime_ReturnZero
+s32 Runtime_ReturnZero(void);
 #endif
-#ifndef M2C_SELF_func_02110430
-s32 func_02110430(void);
+#ifndef M2C_SELF_Runtime_Return0x40000000
+s32 Runtime_Return0x40000000(void);
 #endif
-#ifndef M2C_SELF_func_02110438
-void func_02110438(void);
+#ifndef M2C_SELF__ExitProcess
+void _ExitProcess(void);
 #endif
-#ifndef M2C_SELF_func_021104c0
-void func_021104c0(u8 *);
+#ifndef M2C_SELF__Z16__SkipUnwindInfoPc
+void _Z16__SkipUnwindInfoPc(u8 *);
 #endif
-#ifndef M2C_SELF_func_02110518
-void func_02110518(void *, void *);
+#ifndef M2C_SELF__Z16__SetupFrameInfoP12ThrowContextP13ExceptionInfo
+void _Z16__SetupFrameInfoP12ThrowContextP13ExceptionInfo(void *, void *);
 #endif
-#ifndef M2C_SELF_func_021105c0
-void *func_021105c0(char *);
+#ifndef M2C_SELF__Z15__PopStackFrameP12ThrowContextP13ExceptionInfo
+void *_Z15__PopStackFrameP12ThrowContextP13ExceptionInfo(char *);
 #endif
-#ifndef M2C_SELF_func_0211065c
-s32 func_0211065c(void);
+#ifndef M2C_SELF___close_console
+s32 __close_console(void);
 #endif
-#ifndef M2C_SELF_func_02110850
-void func_02110850(void *);
+#ifndef M2C_SELF___end__catch
+void __end__catch(void *);
 #endif
-#ifndef M2C_SELF_func_02110898
-void func_02110898(void *);
+#ifndef M2C_SELF___ThrowHandler
+void __ThrowHandler(void *);
 #endif
-#ifndef M2C_SELF_func_02110bcc
-void func_02110bcc(char *, void *, char *, int);
+#ifndef M2C_SELF_HandleUnexpected
+void HandleUnexpected(char *, void *, char *, int);
 #endif
-#ifndef M2C_SELF_func_02110c38
-int func_02110c38(void *, void *);
+#ifndef M2C_SELF_IsInSpecification
+int IsInSpecification(void *, void *);
 #endif
-#ifndef M2C_SELF_func_021116a0
-int func_021116a0(char *);
+#ifndef M2C_SELF_NextAction
+int NextAction(char *);
 #endif
-#ifndef M2C_SELF_func_02111a3c
-u8 func_02111a3c(void *);
+#ifndef M2C_SELF_CurrentAction
+u8 CurrentAction(void *);
 #endif
-#ifndef M2C_SELF_func_02111a58
-void func_02111a58(int, void *);
+#ifndef M2C_SELF__Z19FindExceptionRecordPcP13ExceptionInfo
+void _Z19FindExceptionRecordPcP13ExceptionInfo(int, void *);
 #endif
-#ifndef M2C_SELF_func_02111b7c
-void *func_02111b7c(void *, int, unsigned int);
+#ifndef M2C_SELF__Z12BinarySearchP19ExceptionTableIndexmPc
+void *_Z12BinarySearchP19ExceptionTableIndexmPc(void *, int, unsigned int);
 #endif
-#ifndef M2C_SELF_func_02111be8
-void func_02111be8(void);
+#ifndef M2C_SELF___destroy_global_chain
+void __destroy_global_chain(void);
 #endif
-#ifndef M2C_SELF_func_02111c78
-int func_02111c78(unsigned char *, unsigned char *, int *);
+#ifndef M2C_SELF___throw_catch_compare
+int __throw_catch_compare(unsigned char *, unsigned char *, int *);
 #endif
-#ifndef M2C_SELF_func_02111e88
-void func_02111e88(s32, s32, void *);
+#ifndef M2C_SELF___register_global_object
+void __register_global_object(s32, s32, void *);
 #endif
-#ifndef M2C_SELF_func_02111ecc
-void func_02111ecc(void);
+#ifndef M2C_SELF_dthandler
+void dthandler(void);
 #endif
-#ifndef M2C_SELF_func_02111ed8
-void func_02111ed8(void *, M2C_UNK, s32, s32);
+#ifndef M2C_SELF___cxa_vec_delete
+void __cxa_vec_delete(void *, M2C_UNK, s32, s32);
 #endif
-#ifndef M2C_SELF_func_02112244
-s32 func_02112244(u8 *, s32, s32);
+#ifndef M2C_SELF___dynamic_cast
+s32 __dynamic_cast(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_0211262c
-M2C_UNK **func_0211262c(M2C_UNK **);
+#ifndef M2C_SELF_VmiClassTypeInfo_DeletingDtor
+M2C_UNK **VmiClassTypeInfo_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02112658
-M2C_UNK **func_02112658(M2C_UNK **);
+#ifndef M2C_SELF_VmiClassTypeInfo_Dtor
+M2C_UNK **VmiClassTypeInfo_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0211267c
-M2C_UNK **func_0211267c(M2C_UNK **);
+#ifndef M2C_SELF_SiClassTypeInfo_DeletingDtor
+M2C_UNK **SiClassTypeInfo_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_021126a8
-M2C_UNK **func_021126a8(M2C_UNK **);
+#ifndef M2C_SELF_SiClassTypeInfo_Dtor
+M2C_UNK **SiClassTypeInfo_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_021126cc
-M2C_UNK **func_021126cc(M2C_UNK **);
+#ifndef M2C_SELF_ClassTypeInfo_BaseDtor
+M2C_UNK **ClassTypeInfo_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_021126f0
-M2C_UNK **func_021126f0(M2C_UNK **);
+#ifndef M2C_SELF_ClassTypeInfo_DeletingDtor
+M2C_UNK **ClassTypeInfo_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_0211271c
-M2C_UNK **func_0211271c(M2C_UNK **);
+#ifndef M2C_SELF_ClassTypeInfo_Dtor
+M2C_UNK **ClassTypeInfo_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02112740
-s32 func_02112740(void *, void *);
+#ifndef M2C_SELF__ZNKSt9type_infoeqERKS_
+s32 _ZNKSt9type_infoeqERKS_(void *, void *);
 #endif
-#ifndef M2C_SELF_func_02112784
-void func_02112784(M2C_UNK **);
+#ifndef M2C_SELF_StdTypeInfo_BaseDtor
+void StdTypeInfo_BaseDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_02112794
-M2C_UNK **func_02112794(M2C_UNK **);
+#ifndef M2C_SELF_StdTypeInfo_DeletingDtor
+M2C_UNK **StdTypeInfo_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_021127b8
-void func_021127b8(M2C_UNK **);
+#ifndef M2C_SELF_StdTypeInfo_Dtor
+void StdTypeInfo_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov000_0214a2a0
-void func_ov000_0214a2a0(u8 *, s32, s32);
+#ifndef M2C_SELF_CAlienAutopsy_SetButtonState
+void CAlienAutopsy_SetButtonState(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov000_0214a370
-void func_ov000_0214a370(u8 *, s32, s32);
+#ifndef M2C_SELF_CAlienAutopsy_UploadCutTile
+void CAlienAutopsy_UploadCutTile(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov000_0214b978
-void func_ov000_0214b978(u8 *);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateParasites
+void CAlienAutopsy_UpdateParasites(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov000_0214bf9c
-void *func_ov000_0214bf9c(void *);
+#ifndef M2C_SELF_CVBlankMembraneMask_DeletingDtor
+void *CVBlankMembraneMask_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov000_0214c378
-void func_ov000_0214c378(s32);
+#ifndef M2C_SELF_CAlienAutopsy_HBlankSetWindows
+void CAlienAutopsy_HBlankSetWindows(s32);
 #endif
-#ifndef M2C_SELF_func_ov000_0214e804
-void **func_ov000_0214e804(void **);
+#ifndef M2C_SELF_CAlienAutopsy_DeletingDtor
+void **CAlienAutopsy_DeletingDtor(void **);
 #endif
-#ifndef M2C_SELF_func_ov000_0214e834
-void func_ov000_0214e834(M2C_UNK **);
+#ifndef M2C_SELF_CAlienAutopsy_Dtor
+void CAlienAutopsy_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov000_0214e850
-void *func_ov000_0214e850(void *);
+#ifndef M2C_SELF_CAlienAutopsy_Ctor
+void *CAlienAutopsy_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_ov000_0214e8e8
-void *func_ov000_0214e8e8(void *);
+#ifndef M2C_SELF_CVBlankMembraneMask_Dtor
+void *CVBlankMembraneMask_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov000_0214e944
-void func_ov000_0214e944(u8 *);
+#ifndef M2C_SELF_CVBlankMembraneMask_OnVBlank
+void CVBlankMembraneMask_OnVBlank(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov001_02149b40
-void func_ov001_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CBuildMenu_Dtor
+void CBuildMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov001_02149b5c
-u8 *func_ov001_02149b5c(u8 *);
+#ifndef M2C_SELF_CBuildMenu_DeletingDtor
+u8 *CBuildMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov001_0214a320
-void func_ov001_0214a320(u8 *, s32);
+#ifndef M2C_SELF_CBuildMenu_ShowConfirm
+void CBuildMenu_ShowConfirm(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov001_0214ac64
-void func_ov001_0214ac64(void *);
+#ifndef M2C_SELF_CBuildMenu_Update
+void CBuildMenu_Update(void *);
 #endif
-#ifndef M2C_SELF_func_ov001_0214b088
-void *func_ov001_0214b088(void *, s32, s32, s32);
+#ifndef M2C_SELF_CBuildMenu_Ctor
+void *CBuildMenu_Ctor(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov002_02149b40
-void func_ov002_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CBuyMenu_Dtor
+void CBuyMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov002_02149b5c
-u8 *func_ov002_02149b5c(u8 *);
+#ifndef M2C_SELF_CBuyMenu_DeletingDtor
+u8 *CBuyMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov002_02149b8c
-void func_ov002_02149b8c(void);
+#ifndef M2C_SELF_CBuyMenu_Stop
+void CBuyMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov003_02149b40
-void func_ov003_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CCreateASim_Main_Dtor
+void CCreateASim_Main_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov003_02149b5c
-u8 *func_ov003_02149b5c(u8 *);
+#ifndef M2C_SELF_CCreateASim_Main_DeletingDtor
+u8 *CCreateASim_Main_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a244
-M2C_UNK func_ov003_0214a244(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetHairAccessoryColor
+M2C_UNK CCreateASim_SetHairAccessoryColor(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a260
-M2C_UNK func_ov003_0214a260(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetBottomColorC
+M2C_UNK CCreateASim_SetBottomColorC(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a27c
-M2C_UNK func_ov003_0214a27c(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetTopColorB
+M2C_UNK CCreateASim_SetTopColorB(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a298
-M2C_UNK func_ov003_0214a298(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetBottomColorB
+M2C_UNK CCreateASim_SetBottomColorB(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a2b4
-M2C_UNK func_ov003_0214a2b4(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetTopColorA
+M2C_UNK CCreateASim_SetTopColorA(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a2d0
-M2C_UNK func_ov003_0214a2d0(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetTopTexture
+M2C_UNK CCreateASim_SetTopTexture(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a2ec
-void func_ov003_0214a2ec(void *, s32);
+#ifndef M2C_SELF_CCreateASim_SetTopVariant
+void CCreateASim_SetTopVariant(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a32c
-M2C_UNK func_ov003_0214a32c(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetBottomColorA
+M2C_UNK CCreateASim_SetBottomColorA(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a348
-M2C_UNK func_ov003_0214a348(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetBottomTexture
+M2C_UNK CCreateASim_SetBottomTexture(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a364
-void func_ov003_0214a364(void *, s32);
+#ifndef M2C_SELF_CCreateASim_SetBottomVariant
+void CCreateASim_SetBottomVariant(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a3a4
-M2C_UNK func_ov003_0214a3a4(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetFaceTexture
+M2C_UNK CCreateASim_SetFaceTexture(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a3c0
-void func_ov003_0214a3c0(void *, s32);
+#ifndef M2C_SELF_CCreateASim_SetHairStyle
+void CCreateASim_SetHairStyle(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a410
-M2C_UNK func_ov003_0214a410(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetHairColor
+M2C_UNK CCreateASim_SetHairColor(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a42c
-M2C_UNK func_ov003_0214a42c(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetTemporaryTan
+M2C_UNK CCreateASim_SetTemporaryTan(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a448
-M2C_UNK func_ov003_0214a448(u8 *, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SetSkinTone
+M2C_UNK CCreateASim_SetSkinTone(u8 *, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a464
-s32 func_ov003_0214a464(void *, s32);
+#ifndef M2C_SELF_CCreateASim_SetSpecialOutfit
+s32 CCreateASim_SetSpecialOutfit(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a47c
-void func_ov003_0214a47c(void *, u16);
+#ifndef M2C_SELF_CCreateASim_SetGender
+void CCreateASim_SetGender(void *, u16);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a794
-M2C_UNK **func_ov003_0214a794(M2C_UNK **);
+#ifndef M2C_SELF_CCreateASimMenu_DeletingDtor
+M2C_UNK **CCreateASimMenu_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov003_0214b440
-void func_ov003_0214b440(s32);
+#ifndef M2C_SELF_CCreateASimMenu_Close
+void CCreateASimMenu_Close(s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214b9dc
-u8 *func_ov003_0214b9dc(u8 *);
+#ifndef M2C_SELF_CCreateASimMenu_Dtor
+u8 *CCreateASimMenu_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214be1c
-u8 *func_ov003_0214be1c(u8 *);
+#ifndef M2C_SELF_CCreateASim_Confirm_DeletingDtor
+u8 *CCreateASim_Confirm_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214be58
-u8 *func_ov003_0214be58(u8 *);
+#ifndef M2C_SELF_CCreateASim_Confirm_Dtor
+u8 *CCreateASim_Confirm_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214be8c
-void *func_ov003_0214be8c(void *, s32);
+#ifndef M2C_SELF_CCreateASim_Confirm_Ctor
+void *CCreateASim_Confirm_Ctor(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214bf24
-void func_ov003_0214bf24(u8 *);
+#ifndef M2C_SELF_CCreateASim_Face_LoadPalettes
+void CCreateASim_Face_LoadPalettes(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c264
-void func_ov003_0214c264(void *);
+#ifndef M2C_SELF_CCreateASim_Face_Update
+void CCreateASim_Face_Update(void *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c2bc
-u8 *func_ov003_0214c2bc(u8 *);
+#ifndef M2C_SELF_CCreateASim_Face_DeletingDtor
+u8 *CCreateASim_Face_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c2f8
-u8 *func_ov003_0214c2f8(u8 *);
+#ifndef M2C_SELF_CCreateASim_Face_Dtor
+u8 *CCreateASim_Face_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c32c
-void *func_ov003_0214c32c(void *, void *);
+#ifndef M2C_SELF_CCreateASim_Face_Ctor
+void *CCreateASim_Face_Ctor(void *, void *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c3ac
-s32 func_ov003_0214c3ac(void *);
+#ifndef M2C_SELF_CCreateASim_Hair_CheckButtons
+s32 CCreateASim_Hair_CheckButtons(void *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c4b8
-void func_ov003_0214c4b8(u8 *);
+#ifndef M2C_SELF_CCreateASim_Hair_DrawStyles
+void CCreateASim_Hair_DrawStyles(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214cffc
-void func_ov003_0214cffc(u8 *);
+#ifndef M2C_SELF_CCreateASim_Hair_Close
+void CCreateASim_Hair_Close(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d4e4
-s32 func_ov003_0214d4e4(void *);
+#ifndef M2C_SELF_CCreateASim_Name_UpdateGender
+s32 CCreateASim_Name_UpdateGender(void *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d750
-void func_ov003_0214d750(u8 *);
+#ifndef M2C_SELF_CCreateASim_Name_Update
+void CCreateASim_Name_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d8d0
-void *func_ov003_0214d8d0(u8 *);
+#ifndef M2C_SELF_CCreateASim_Name_DeletingDtor
+void *CCreateASim_Name_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d958
-u8 *func_ov003_0214d958(u8 *);
+#ifndef M2C_SELF_CCreateASim_Name_Dtor
+u8 *CCreateASim_Name_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214dad0
-s32 func_ov003_0214dad0(u8 *);
+#ifndef M2C_SELF_CCreateASim_Tan_CheckButtons
+s32 CCreateASim_Tan_CheckButtons(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214dedc
-u8 *func_ov003_0214dedc(u8 *);
+#ifndef M2C_SELF_CCreateASim_Tan_DeletingDtor
+u8 *CCreateASim_Tan_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214df18
-u8 *func_ov003_0214df18(u8 *);
+#ifndef M2C_SELF_CCreateASim_Tan_Dtor
+u8 *CCreateASim_Tan_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214df4c
-u8 *func_ov003_0214df4c(u8 *, u8 *);
+#ifndef M2C_SELF_CCreateASim_Tan_Ctor
+u8 *CCreateASim_Tan_Ctor(u8 *, u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214dff4
-s32 func_ov003_0214dff4(u8 *);
+#ifndef M2C_SELF_CCreateASim_Threads_CheckButtons
+s32 CCreateASim_Threads_CheckButtons(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e100
-void func_ov003_0214e100(void *, s32);
+#ifndef M2C_SELF_CCreateASim_Threads_ApplyOutfit
+void CCreateASim_Threads_ApplyOutfit(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e4ec
-void func_ov003_0214e4ec(void *, u8 *);
+#ifndef M2C_SELF_CCreateASim_Threads_ApplyPiece
+void CCreateASim_Threads_ApplyPiece(void *, u8 *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214f214
-void func_ov003_0214f214(s32, s32, s32, s32);
+#ifndef M2C_SELF_CCreateASim_Threads_GetOutfitLook
+void CCreateASim_Threads_GetOutfitLook(s32, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov003_0214f39c
-void *func_ov003_0214f39c(void *);
+#ifndef M2C_SELF_CCreateASim_Threads_DeletingDtor
+void *CCreateASim_Threads_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov003_0214f448
-void *func_ov003_0214f448(void *);
+#ifndef M2C_SELF_CCreateASim_Threads_Dtor
+void *CCreateASim_Threads_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov004_02149b40
-void func_ov004_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CCheckInMenu_Dtor
+void CCheckInMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov004_02149b5c
-u8 *func_ov004_02149b5c(u8 *);
+#ifndef M2C_SELF_CCheckInMenu_DeletingDtor
+u8 *CCheckInMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov004_02149b8c
-void func_ov004_02149b8c(void *);
+#ifndef M2C_SELF_CCheckInMenu_Stop
+void CCheckInMenu_Stop(void *);
 #endif
-#ifndef M2C_SELF_func_ov005_02149b40
-void func_ov005_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CHotelMusicMenu_Dtor
+void CHotelMusicMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov005_02149b5c
-u8 *func_ov005_02149b5c(u8 *);
+#ifndef M2C_SELF_CHotelMusicMenu_DeletingDtor
+u8 *CHotelMusicMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a180
-void func_ov005_0214a180(void *, s32);
+#ifndef M2C_SELF_CSongButton_SetPressed
+void CSongButton_SetPressed(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a84c
-void *func_ov005_0214a84c(void *, s32, s32, s32);
+#ifndef M2C_SELF_CHotelMusicMenu_Ctor
+void *CHotelMusicMenu_Ctor(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a8a4
-M2C_UNK **func_ov005_0214a8a4(M2C_UNK **);
+#ifndef M2C_SELF_CPushButton_Dtor
+M2C_UNK **CPushButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a8c8
-M2C_UNK **func_ov005_0214a8c8(M2C_UNK **);
+#ifndef M2C_SELF_CPushButton_DeletingDtor
+M2C_UNK **CPushButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a8f4
-M2C_UNK **func_ov005_0214a8f4(M2C_UNK **);
+#ifndef M2C_SELF_CSongButton_Dtor
+M2C_UNK **CSongButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a918
-M2C_UNK **func_ov005_0214a918(M2C_UNK **);
+#ifndef M2C_SELF_CSongButton_DeletingDtor
+M2C_UNK **CSongButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a944
-void func_ov005_0214a944(void **);
+#ifndef M2C_SELF_CPushButton_OnTouchStart
+void CPushButton_OnTouchStart(void **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a968
-void func_ov005_0214a968(void **);
+#ifndef M2C_SELF_CPushButton_OnClick
+void CPushButton_OnClick(void **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a9d4
-void func_ov005_0214a9d4(void *, s32);
+#ifndef M2C_SELF_CPushButton_SetPressed
+void CPushButton_SetPressed(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov005_0214aa30
-void func_ov005_0214aa30(void **);
+#ifndef M2C_SELF_CSongButton_OnTouchStart
+void CSongButton_OnTouchStart(void **);
 #endif
-#ifndef M2C_SELF_func_ov005_0214aa54
-void func_ov005_0214aa54(void *);
+#ifndef M2C_SELF_CSongButton_OnClick
+void CSongButton_OnClick(void *);
 #endif
-#ifndef M2C_SELF_func_ov006_02149b40
-void func_ov006_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CGiveGiftMenu_Dtor
+void CGiveGiftMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov006_02149b5c
-u8 *func_ov006_02149b5c(u8 *);
+#ifndef M2C_SELF_CGiveGiftMenu_DeletingDtor
+u8 *CGiveGiftMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov006_02149f9c
-M2C_UNK **func_ov006_02149f9c(M2C_UNK **);
+#ifndef M2C_SELF_CActorGiftPocket_DeletingDtor
+M2C_UNK **CActorGiftPocket_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov006_0214a9f0
-u8 *func_ov006_0214a9f0(u8 *, s32);
+#ifndef M2C_SELF_CGiveGiftMenu_Ctor
+u8 *CGiveGiftMenu_Ctor(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov006_0214aa5c
-M2C_UNK **func_ov006_0214aa5c(M2C_UNK **);
+#ifndef M2C_SELF_CActorGiftPocket_Dtor
+M2C_UNK **CActorGiftPocket_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov006_0214aa80
-void func_ov006_0214aa80(u8 *);
+#ifndef M2C_SELF_CActorGiftPocket_OnTouchStart
+void CActorGiftPocket_OnTouchStart(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov007_02149b40
-void func_ov007_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CLegalMenu_Dtor
+void CLegalMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov007_02149b5c
-u8 *func_ov007_02149b5c(u8 *);
+#ifndef M2C_SELF_CLegalMenu_DeletingDtor
+u8 *CLegalMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov007_02149b8c
-void func_ov007_02149b8c(void);
+#ifndef M2C_SELF_CLegalMenu_Stop
+void CLegalMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov007_02149be4
-s32 func_ov007_02149be4(void *);
+#ifndef M2C_SELF_CLegalMenu_Update
+s32 CLegalMenu_Update(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149b40
-void *func_ov008_02149b40(void *);
+#ifndef M2C_SELF_CWirelessLoadMenu_Dtor
+void *CWirelessLoadMenu_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149bb0
-void *func_ov008_02149bb0(void *);
+#ifndef M2C_SELF_CWirelessLoadMenu_DeletingDtor
+void *CWirelessLoadMenu_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149c28
-void *func_ov008_02149c28(void *);
+#ifndef M2C_SELF_CLoadMenu_Dtor
+void *CLoadMenu_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149c98
-void *func_ov008_02149c98(void *);
+#ifndef M2C_SELF_CLoadMenu_DeletingDtor
+void *CLoadMenu_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149d10
-void *func_ov008_02149d10(void *);
+#ifndef M2C_SELF_CSaveMenu_Dtor
+void *CSaveMenu_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149d80
-void *func_ov008_02149d80(void *);
+#ifndef M2C_SELF_CSaveMenu_DeletingDtor
+void *CSaveMenu_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149df8
-void *func_ov008_02149df8(void *);
+#ifndef M2C_SELF_ILoadSaveMenu_Dtor
+void *ILoadSaveMenu_Dtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_02149e50
-void *func_ov008_02149e50(void *);
+#ifndef M2C_SELF_ILoadSaveMenu_DeletingDtor
+void *ILoadSaveMenu_DeletingDtor(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a230
-void func_ov008_0214a230(u8 *, s32);
+#ifndef M2C_SELF_CSaveMenu_OnSlotSelected
+void CSaveMenu_OnSlotSelected(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a2ac
-void func_ov008_0214a2ac(u8 *);
+#ifndef M2C_SELF_CSaveMenu_Start
+void CSaveMenu_Start(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a2e4
-void func_ov008_0214a2e4(void *, s32);
+#ifndef M2C_SELF_CWirelessLoadMenu_OnSlotSelected
+void CWirelessLoadMenu_OnSlotSelected(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a34c
-void func_ov008_0214a34c(void);
+#ifndef M2C_SELF_CLoadMenu_StartCardAccess
+void CLoadMenu_StartCardAccess(void);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a398
-void func_ov008_0214a398(s32, s32);
+#ifndef M2C_SELF_CLoadMenu_OnSlotSelected
+void CLoadMenu_OnSlotSelected(s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a428
-void func_ov008_0214a428(void *);
+#ifndef M2C_SELF_ILoadSaveMenu_StartCardAccess
+void ILoadSaveMenu_StartCardAccess(void *);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a634
-void func_ov008_0214a634(u8 *, s32);
+#ifndef M2C_SELF_ILoadSaveMenu_DrawSlot
+void ILoadSaveMenu_DrawSlot(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a824
-void func_ov008_0214a824(void);
+#ifndef M2C_SELF_ILoadSaveMenu_Stop
+void ILoadSaveMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov009_02149b40
-void func_ov009_02149b40(u8 *);
+#ifndef M2C_SELF_MD_Controller_Stop
+void MD_Controller_Stop(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a588
-void *func_ov009_0214a588(void *);
+#ifndef M2C_SELF_MD_Controller_Ctor
+void *MD_Controller_Ctor(void *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a604
-M2C_UNK **func_ov009_0214a604(M2C_UNK **);
+#ifndef M2C_SELF_CButtonPower_Dtor
+M2C_UNK **CButtonPower_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a628
-M2C_UNK **func_ov009_0214a628(M2C_UNK **);
+#ifndef M2C_SELF_CButtonPower_DeletingDtor
+M2C_UNK **CButtonPower_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a654
-M2C_UNK **func_ov009_0214a654(M2C_UNK **);
+#ifndef M2C_SELF_CButtonRetrieve_Dtor
+M2C_UNK **CButtonRetrieve_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a678
-M2C_UNK **func_ov009_0214a678(M2C_UNK **);
+#ifndef M2C_SELF_CButtonRetrieve_DeletingDtor
+M2C_UNK **CButtonRetrieve_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a6a4
-void func_ov009_0214a6a4(void *);
+#ifndef M2C_SELF_CButtonPower_OnClick
+void CButtonPower_OnClick(void *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a704
-u8 *func_ov009_0214a704(u8 *);
+#ifndef M2C_SELF_CSliderDepth_Dtor
+u8 *CSliderDepth_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a748
-void func_ov009_0214a748(u8 *);
+#ifndef M2C_SELF_CSliderDepth_Update
+void CSliderDepth_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a77c
-void func_ov009_0214a77c(u8 *);
+#ifndef M2C_SELF_CSliderDepth_OnTouchStart
+void CSliderDepth_OnTouchStart(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a798
-void func_ov009_0214a798(u8 *);
+#ifndef M2C_SELF_CSliderDepth_OnTouchEnd
+void CSliderDepth_OnTouchEnd(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a7c8
-u8 *func_ov009_0214a7c8(u8 *);
+#ifndef M2C_SELF_CSliderDepth_DeletingDtor
+u8 *CSliderDepth_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a89c
-void func_ov009_0214a89c(u8 *);
+#ifndef M2C_SELF_MetalDetector_SyncSliderShadow
+void MetalDetector_SyncSliderShadow(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a8d0
-void func_ov009_0214a8d0(void);
+#ifndef M2C_SELF_MetalDetector_UpdateGround
+void MetalDetector_UpdateGround(void);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a8e4
-void func_ov009_0214a8e4(u8 *);
+#ifndef M2C_SELF_MetalDetector_HideTarget
+void MetalDetector_HideTarget(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov009_0214ad64
-void func_ov009_0214ad64(void *, s32);
+#ifndef M2C_SELF_MetalDetector_SetDepthGap
+void MetalDetector_SetDepthGap(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov009_0214ad6c
-void func_ov009_0214ad6c(u8 *, s32, s32);
+#ifndef M2C_SELF_MetalDetector_ShowFindResult
+void MetalDetector_ShowFindResult(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov009_0214b90c
-void func_ov009_0214b90c(void);
+#ifndef M2C_SELF_MetalDetector_StopDisplay
+void MetalDetector_StopDisplay(void);
 #endif
-#ifndef M2C_SELF_func_ov010_02149b40
-void func_ov010_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CMooGooMonkey_Dtor
+void CMooGooMonkey_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov010_02149b5c
-u8 *func_ov010_02149b5c(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_DeletingDtor
+u8 *CMooGooMonkey_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_02149d18
-void func_ov010_02149d18(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_OnHandCardTouched
+void CMooGooMonkey_OnHandCardTouched(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214a024
-void func_ov010_0214a024(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_DrawPlayerCountMenu
+void CMooGooMonkey_DrawPlayerCountMenu(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214a300
-void func_ov010_0214a300(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_DrawTurnMessage
+void CMooGooMonkey_DrawTurnMessage(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214a4b0
-void func_ov010_0214a4b0(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_DrawRoundMessage
+void CMooGooMonkey_DrawRoundMessage(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214a938
-void func_ov010_0214a938(u8 *, s32);
+#ifndef M2C_SELF_CMooGooMonkey_DrawTutorialPage
+void CMooGooMonkey_DrawTutorialPage(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b090
-void func_ov010_0214b090(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_RandomizeTopCards
+void CMooGooMonkey_RandomizeTopCards(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b108
-void func_ov010_0214b108(u8 *, s32);
+#ifndef M2C_SELF_CMooGooMonkey_PlayCard
+void CMooGooMonkey_PlayCard(u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b3a4
-void func_ov010_0214b3a4(void *, u8 *, s32);
+#ifndef M2C_SELF_CMooGooMonkey_SetCardSprite
+void CMooGooMonkey_SetCardSprite(void *, u8 *, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_0214c0c0
-void func_ov010_0214c0c0(void *);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateShuffleEffect
+void CMooGooMonkey_UpdateShuffleEffect(void *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214c11c
-void *func_ov010_0214c11c(void *, s32);
+#ifndef M2C_SELF_CMooGooMonkey_CreateShuffleEffect
+void *CMooGooMonkey_CreateShuffleEffect(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_0214c250
-void func_ov010_0214c250(u8 *, s32, s32);
+#ifndef M2C_SELF_CMooGooMonkey_AttachCardToMover
+void CMooGooMonkey_AttachCardToMover(u8 *, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_0214fc34
-void func_ov010_0214fc34(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_BuildDeck
+void CMooGooMonkey_BuildDeck(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_0214ff7c
-void func_ov010_0214ff7c(u8 *);
+#ifndef M2C_SELF_CMooGooMonkey_Stop
+void CMooGooMonkey_Stop(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_02151e28
-void func_ov010_02151e28(void *, s32);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateLinkIcon
+void CMooGooMonkey_UpdateLinkIcon(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_021525f8
-void *func_ov010_021525f8(void *, s32, s32, s32);
+#ifndef M2C_SELF_CMooGooMonkey_Ctor
+void *CMooGooMonkey_Ctor(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_02152660
-M2C_UNK **func_ov010_02152660(M2C_UNK **);
+#ifndef M2C_SELF_CMooGooActor_Dtor
+M2C_UNK **CMooGooActor_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov010_02152684
-M2C_UNK **func_ov010_02152684(M2C_UNK **);
+#ifndef M2C_SELF_CMooGooActor_DeletingDtor
+M2C_UNK **CMooGooActor_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov010_021526b0
-u8 *func_ov010_021526b0(u8 *);
+#ifndef M2C_SELF_CExitButton_Dtor
+u8 *CExitButton_Dtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_021526e0
-M2C_UNK **func_ov010_021526e0(M2C_UNK **);
+#ifndef M2C_SELF_CExitButton_DeletingDtor
+M2C_UNK **CExitButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov010_02152718
-void func_ov010_02152718(u8 *);
+#ifndef M2C_SELF_CMooGooActor_Update
+void CMooGooActor_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_02152740
-void func_ov010_02152740(void *, s32);
+#ifndef M2C_SELF_CExitButton_SetPressed
+void CExitButton_SetPressed(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov010_02152784
-void func_ov010_02152784(M2C_UNK **);
+#ifndef M2C_SELF_CMooGooIntro_Dtor
+void CMooGooIntro_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov010_021527a0
-u8 *func_ov010_021527a0(u8 *);
+#ifndef M2C_SELF_CMooGooIntro_DeletingDtor
+u8 *CMooGooIntro_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_02152808
-void func_ov010_02152808(u8 *);
+#ifndef M2C_SELF_CMooGooIntro_Update
+void CMooGooIntro_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov010_02152ac4
-void *func_ov010_02152ac4(void *, s32, s32, s32);
+#ifndef M2C_SELF_CMooGooIntro_Ctor
+void *CMooGooIntro_Ctor(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov011_02149b40
-void func_ov011_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CNoteMenu_Dtor
+void CNoteMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov011_02149b5c
-u8 *func_ov011_02149b5c(u8 *);
+#ifndef M2C_SELF_CNoteMenu_DeletingDtor
+u8 *CNoteMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov011_02149c34
-void func_ov011_02149c34(u8 *);
+#ifndef M2C_SELF_CNoteMenu_Update
+void CNoteMenu_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov011_02149f94
-void *func_ov011_02149f94(void *, s32, s32, s32);
+#ifndef M2C_SELF_CNoteMenu_Ctor
+void *CNoteMenu_Ctor(void *, s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov012_02149b40
-void func_ov012_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CRoomInfoMenu_Dtor
+void CRoomInfoMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov012_02149b5c
-u8 *func_ov012_02149b5c(u8 *);
+#ifndef M2C_SELF_CRoomInfoMenu_DeletingDtor
+u8 *CRoomInfoMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov012_02149b8c
-void func_ov012_02149b8c(void);
+#ifndef M2C_SELF_CRoomInfoMenu_Stop
+void CRoomInfoMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov013_02149b40
-M2C_UNK **func_ov013_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CActorScratch_Dtor
+M2C_UNK **CActorScratch_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov013_02149b64
-M2C_UNK **func_ov013_02149b64(M2C_UNK **);
+#ifndef M2C_SELF_CActorScratch_DeletingDtor
+M2C_UNK **CActorScratch_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov013_02149b90
-void func_ov013_02149b90(M2C_UNK **);
+#ifndef M2C_SELF_CScratchPlayMenu_Dtor
+void CScratchPlayMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov013_02149bac
-u8 *func_ov013_02149bac(u8 *);
+#ifndef M2C_SELF_CScratchPlayMenu_DeletingDtor
+u8 *CScratchPlayMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a100
-void func_ov013_0214a100(void *);
+#ifndef M2C_SELF_CActorScratch_OnTouchStart
+void CActorScratch_OnTouchStart(void *);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a454
-void func_ov013_0214a454(s32, s32, s32);
+#ifndef M2C_SELF_CScratchPlayMenu_PlaceSymbol
+void CScratchPlayMenu_PlaceSymbol(s32, s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a530
-void func_ov013_0214a530(s32);
+#ifndef M2C_SELF_CScratchPlayMenu_ShuffleSymbols
+void CScratchPlayMenu_ShuffleSymbols(s32);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a758
-void func_ov013_0214a758(u8 *);
+#ifndef M2C_SELF_CScratchPlayMenu_Stop
+void CScratchPlayMenu_Stop(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a7e4
-void func_ov013_0214a7e4(u8 *);
+#ifndef M2C_SELF_CScratchPlayMenu_Update
+void CScratchPlayMenu_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov014_02149b40
-M2C_UNK **func_ov014_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CNavButton_Dtor
+M2C_UNK **CNavButton_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov014_02149b64
-M2C_UNK **func_ov014_02149b64(M2C_UNK **);
+#ifndef M2C_SELF_CNavButton_DeletingDtor
+M2C_UNK **CNavButton_DeletingDtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov014_02149b90
-void func_ov014_02149b90(M2C_UNK **);
+#ifndef M2C_SELF_CStatPanelMenu_Dtor
+void CStatPanelMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov014_02149bac
-u8 *func_ov014_02149bac(u8 *);
+#ifndef M2C_SELF_CStatPanelMenu_DeletingDtor
+u8 *CStatPanelMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov014_02149eec
-s32 func_ov014_02149eec(s32, s32);
+#ifndef M2C_SELF_CScreenSkills_Draw
+s32 CScreenSkills_Draw(s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov014_0214a4b4
-void func_ov014_0214a4b4(void *, s32);
+#ifndef M2C_SELF_CScreenAspirations_Draw
+void CScreenAspirations_Draw(void *, s32);
 #endif
-#ifndef M2C_SELF_func_ov014_0214a850
-void func_ov014_0214a850(s32, s32);
+#ifndef M2C_SELF_CScreenMain_Draw
+void CScreenMain_Draw(s32, s32);
 #endif
-#ifndef M2C_SELF_func_ov014_0214aab4
-void func_ov014_0214aab4(u8 *);
+#ifndef M2C_SELF_CNavButton_OnTouchStart
+void CNavButton_OnTouchStart(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov014_0214ac7c
-void func_ov014_0214ac7c(void);
+#ifndef M2C_SELF_CStatPanelMenu_Stop
+void CStatPanelMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov015_02149b40
-void func_ov015_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CTextConversationMenu_Dtor
+void CTextConversationMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov015_02149b5c
-u8 *func_ov015_02149b5c(u8 *);
+#ifndef M2C_SELF_CTextConversationMenu_DeletingDtor
+u8 *CTextConversationMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov016_02149b40
-void func_ov016_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CTitleSceenMenu_Dtor
+void CTitleSceenMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov016_02149b5c
-u8 *func_ov016_02149b5c(u8 *);
+#ifndef M2C_SELF_CTitleSceenMenu_DeletingDtor
+u8 *CTitleSceenMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov016_02149b8c
-void func_ov016_02149b8c(void *);
+#ifndef M2C_SELF_CTitleSceenMenu_ClearSelection
+void CTitleSceenMenu_ClearSelection(void *);
 #endif
-#ifndef M2C_SELF_func_ov016_0214a4f0
-void func_ov016_0214a4f0(void *);
+#ifndef M2C_SELF_CTitleSceenMenu_WaitForTouch
+void CTitleSceenMenu_WaitForTouch(void *);
 #endif
-#ifndef M2C_SELF_func_ov016_0214a5a4
-void func_ov016_0214a5a4(void);
+#ifndef M2C_SELF_CTitleSceenMenu_Stop
+void CTitleSceenMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov016_0214a630
-void func_ov016_0214a630(u8 *);
+#ifndef M2C_SELF_CTitleSceenMenu_Update
+void CTitleSceenMenu_Update(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov017_02149b40
-void func_ov017_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CVacuumMGMenu_Dtor
+void CVacuumMGMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov017_02149b5c
-u8 *func_ov017_02149b5c(u8 *);
+#ifndef M2C_SELF_CVacuumMGMenu_DeletingDtor
+u8 *CVacuumMGMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov018_02149b40
-void func_ov018_02149b40(M2C_UNK **);
+#ifndef M2C_SELF_CWatergunMGMenu_Dtor
+void CWatergunMGMenu_Dtor(M2C_UNK **);
 #endif
-#ifndef M2C_SELF_func_ov018_02149b5c
-u8 *func_ov018_02149b5c(u8 *);
+#ifndef M2C_SELF_CWatergunMGMenu_DeletingDtor
+u8 *CWatergunMGMenu_DeletingDtor(u8 *);
 #endif
-#ifndef M2C_SELF_func_ov018_02149b8c
-s32 func_ov018_02149b8c(void *);
+#ifndef M2C_SELF_Watergun_IsTargetable
+s32 Watergun_IsTargetable(void *);
 #endif
-#ifndef M2C_SELF_func_ov018_02149bc8
-void func_ov018_02149bc8(void);
+#ifndef M2C_SELF_CWatergunMGMenu_Stop
+void CWatergunMGMenu_Stop(void);
 #endif
-#ifndef M2C_SELF_func_ov018_02149e2c
-void func_ov018_02149e2c(void *);
+#ifndef M2C_SELF_CWatergunMGMenu_UpdateButtons
+void CWatergunMGMenu_UpdateButtons(void *);
 #endif
-#ifndef M2C_SELF_func_ov018_02149f9c
-void func_ov018_02149f9c(void *, u32);
+#ifndef M2C_SELF_CWatergunMGMenu_PressButton
+void CWatergunMGMenu_PressButton(void *, u32);
 #endif
 #ifndef M2C_SELF___FindExceptionTable
 void __FindExceptionTable(M2C_UNK);
@@ -8784,488 +8784,488 @@ M2C_UNK _dsub(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #ifndef M2C_SELF__u32_div_f
 M2C_UNK _u32_div_f(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8000
-void func_01ff8000(M2C_UNK);
+#ifndef M2C_SELF_Mem_UncompressEscapeLz
+void Mem_UncompressEscapeLz(M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_01ff8114
 void func_01ff8114(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8330
-void func_01ff8330(M2C_UNK);
+#ifndef M2C_SELF_Sound_MixVoices
+void Sound_MixVoices(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff870c
-void func_01ff870c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample8Fast
+void Sound_Resample8Fast(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff87d8
-void func_01ff87d8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample8Slow
+void Sound_Resample8Slow(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8880
-void func_01ff8880(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample8Loop
+void Sound_Resample8Loop(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8994
-void func_01ff8994(void);
+#ifndef M2C_SELF_Sound_Resample8OneShot
+void Sound_Resample8OneShot(void);
 #endif
-#ifndef M2C_SELF_func_01ff8a80
-void func_01ff8a80(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample16Fast
+void Sound_Resample16Fast(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8b58
-void func_01ff8b58(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample16Slow
+void Sound_Resample16Slow(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8c00
-void func_01ff8c00(void);
+#ifndef M2C_SELF_Sound_Resample16Loop
+void Sound_Resample16Loop(void);
 #endif
-#ifndef M2C_SELF_func_01ff8d14
-void func_01ff8d14(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample16OneShot
+void Sound_Resample16OneShot(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff8e0c
-M2C_UNK func_01ff8e0c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_CountSubtree
+M2C_UNK CControllerManager_CountSubtree(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff921c
-M2C_UNK func_01ff921c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_FindSibling
+M2C_UNK CControllerManager_FindSibling(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff92a8
-void func_01ff92a8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_UpdateBranch
+void CControllerManager_UpdateBranch(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff9394
-M2C_UNK func_01ff9394(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_ClimbToNext
+M2C_UNK CControllerManager_ClimbToNext(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff9620
-M2C_UNK func_01ff9620(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_NextNode
+M2C_UNK CControllerManager_NextNode(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff96c8
-M2C_UNK func_01ff96c8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_IsDescendant
+M2C_UNK CControllerManager_IsDescendant(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff9860
-void func_01ff9860(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_FindNode
+void CControllerManager_FindNode(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff98c0
-void func_01ff98c0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_PurgeFrom
+void CControllerManager_PurgeFrom(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ff9ad0
-M2C_UNK func_01ff9ad0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_CreateController
+M2C_UNK CControllerManager_CreateController(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffac40
-void func_01ffac40(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_KillChildren
+void CControllerManager_KillChildren(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffae94
-M2C_UNK func_01ffae94(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_FindByType
+M2C_UNK CControllerManager_FindByType(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffaf98
-void func_01ffaf98(void);
+#ifndef M2C_SELF_CControllerManager_GetControllerStatus
+void CControllerManager_GetControllerStatus(void);
 #endif
-#ifndef M2C_SELF_func_01ffb104
-void func_01ffb104(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CollisionAnim_ApplyFrame
+void CollisionAnim_ApplyFrame(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffb234
-void func_01ffb234(void);
+#ifndef M2C_SELF_Game_OnVBlank
+void Game_OnVBlank(void);
 #endif
-#ifndef M2C_SELF_func_01ffb598
-void func_01ffb598(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_PerspectiveUpdateEye
+void Bg_PerspectiveUpdateEye(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffb700
-void func_01ffb700(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_PerspectiveUpdateTarget
+void Bg_PerspectiveUpdateTarget(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffb8d0
-void func_01ffb8d0(void);
+#ifndef M2C_SELF_Bg_PerspectiveHBlank
+void Bg_PerspectiveHBlank(void);
 #endif
-#ifndef M2C_SELF_func_01ffb98c
-void func_01ffb98c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Mtx_TransformPoint44
+void Mtx_TransformPoint44(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffba84
-void func_01ffba84(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Mtx_SetRotation
+void Mtx_SetRotation(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffbe34
-void func_01ffbe34(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec2_Rotate
+void Vec2_Rotate(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffbf5c
-void func_01ffbf5c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_RotateY
+void Vec3_RotateY(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc084
-void func_01ffc084(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_RotateX
+void Vec3_RotateX(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc1ac
-void func_01ffc1ac(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_LengthSqShifted
+void Vec3_LengthSqShifted(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc22c
-void func_01ffc22c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_LengthSq
+void Vec3_LengthSq(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc270
-void func_01ffc270(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_Length
+void Vec3_Length(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc328
-void func_01ffc328(M2C_UNK);
+#ifndef M2C_SELF_Vec3_Normalize
+void Vec3_Normalize(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc4fc
-void func_01ffc4fc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_Dot
+void Vec3_Dot(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffc558
-void func_01ffc558(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_SweepBoxTree
+void Collision_SweepBoxTree(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffcecc
-void func_01ffcecc(M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_POSSCALE
+void NNSi_G3dFuncSbc_POSSCALE(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffcf38
-void func_01ffcf38(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_NODEDESC
+void NNSi_G3dFuncSbc_NODEDESC(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffd380
-void func_01ffd380(M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_SHP
+void NNSi_G3dFuncSbc_SHP(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffd3f8
-void func_01ffd3f8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_SHP_InternalDefault
+void NNSi_G3dFuncSbc_SHP_InternalDefault(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffd4d4
-void func_01ffd4d4(M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_MAT
+void NNSi_G3dFuncSbc_MAT(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffd558
-void func_01ffd558(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_MAT_InternalDefault
+void NNSi_G3dFuncSbc_MAT_InternalDefault(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffd9c0
-void func_01ffd9c0(M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_MTX
+void NNSi_G3dFuncSbc_MTX(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffda98
-void func_01ffda98(M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dFuncSbc_NODE
+void NNSi_G3dFuncSbc_NODE(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffdc7c
-void func_01ffdc7c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_G3d_UpdateHintVecItcm
+void G3d_UpdateHintVecItcm(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffdcf4
-void func_01ffdcf4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_G3dDrawInternal_
+void G3dDrawInternal_(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffded8
-void func_01ffded8(void);
+#ifndef M2C_SELF_OS_IrqHandler
+void OS_IrqHandler(void);
 #endif
-#ifndef M2C_SELF_func_01ffdf30
-void func_01ffdf30(void);
+#ifndef M2C_SELF_OS_IrqHandler_ThreadSwitch
+void OS_IrqHandler_ThreadSwitch(void);
 #endif
-#ifndef M2C_SELF_func_01ffe084
-void func_01ffe084(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MIi_DmaSetParams_wait_noInt
+void MIi_DmaSetParams_wait_noInt(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffe0e4
-void func_01ffe0e4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MIi_DmaSetParams_noInt
+void MIi_DmaSetParams_noInt(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffe11c
-void func_01ffe11c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MIi_DmaSetParams_wait
+void MIi_DmaSetParams_wait(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffe1e0
-void func_01ffe1e0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MI_SendGXCommand
+void MI_SendGXCommand(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_01ffe28c
-void func_01ffe28c(void);
+#ifndef M2C_SELF_Bg_DetectorHBlank
+void Bg_DetectorHBlank(void);
 #endif
-#ifndef M2C_SELF_func_02001194
-void func_02001194(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_Resample8LoopReverse
+void Sound_Resample8LoopReverse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020012a8
-void func_020012a8(void);
+#ifndef M2C_SELF_Sound_Resample8OneShotReverse
+void Sound_Resample8OneShotReverse(void);
 #endif
-#ifndef M2C_SELF_func_02001394
-void func_02001394(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_FirFilter16Entry
+void Sound_FirFilter16Entry(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020013a8
-void func_020013a8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_FirFilter16
+void Sound_FirFilter16(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020015f8
-void func_020015f8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_FirFilter8Entry
+void Sound_FirFilter8Entry(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200160c
-void func_0200160c(M2C_UNK);
+#ifndef M2C_SELF_Sound_FirFilter8
+void Sound_FirFilter8(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020019c0
-void func_020019c0(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_Stop
+void CPirateCards_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02001acc
-void func_02001acc(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateGame
+void CPirateCards_UpdateGame(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02002464
-void func_02002464(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateHud
+void CPirateCards_UpdateHud(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200270c
-void func_0200270c(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateHelpMode
+void CPirateCards_UpdateHelpMode(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02002a14
-void func_02002a14(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ApplyHostCommand
+void CPirateCards_ApplyHostCommand(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02003078
-void func_02003078(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ApplyClientCommand
+void CPirateCards_ApplyClientCommand(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200367c
-void func_0200367c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ShowMessage
+void CPirateCards_ShowMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020038d4
-void func_020038d4(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateMessage
+void CPirateCards_UpdateMessage(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02003b94
-void func_02003b94(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_LoadBackgrounds
+void CPirateCards_LoadBackgrounds(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020044d4
-void func_020044d4(void);
+#ifndef M2C_SELF_CPirateCards_PlankStageWalk
+void CPirateCards_PlankStageWalk(void);
 #endif
-#ifndef M2C_SELF_func_02004694
-void func_02004694(void);
+#ifndef M2C_SELF_CPirateCards_StateFireCannon
+void CPirateCards_StateFireCannon(void);
 #endif
-#ifndef M2C_SELF_func_020048e4
-void func_020048e4(void);
+#ifndef M2C_SELF_CPirateCards_StateDraw
+void CPirateCards_StateDraw(void);
 #endif
-#ifndef M2C_SELF_func_0200498c
-void func_0200498c(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ChooseAiDiscard
+void CPirateCards_ChooseAiDiscard(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02004c18
-void func_02004c18(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateDiscard
+void CPirateCards_UpdateDiscard(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020050d4
-void func_020050d4(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ChooseAiPlay
+void CPirateCards_ChooseAiPlay(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02005198
-void func_02005198(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdatePlay
+void CPirateCards_UpdatePlay(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02005620
-void func_02005620(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateWirelessDraw
+void CPirateCards_UpdateWirelessDraw(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200591c
-void func_0200591c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateDraw
+void CPirateCards_UpdateDraw(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02005b6c
-void func_02005b6c(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdatePlankFall
+void CPirateCards_UpdatePlankFall(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02005e64
-void func_02005e64(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdatePlankPuff
+void CPirateCards_UpdatePlankPuff(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02005fb4
-void func_02005fb4(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdatePlankCards
+void CPirateCards_UpdatePlankCards(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020062a8
-void func_020062a8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_PickCard
+void CPirateCards_PickCard(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02006444
-void func_02006444(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_RemovePirateCards
+void CPirateCards_RemovePirateCards(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200676c
-void func_0200676c(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateCannonball
+void CPirateCards_UpdateCannonball(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020068f4
-void func_020068f4(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateDrawTwo
+void CPirateCards_UpdateDrawTwo(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02006d70
-void func_02006d70(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateDeal
+void CPirateCards_UpdateDeal(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020070b0
-void func_020070b0(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateDrawOne
+void CPirateCards_UpdateDrawOne(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020074e4
-void func_020074e4(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_StartCannon
+void CPirateCards_StartCannon(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020076a4
-void func_020076a4(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_UpdateWalkPlank
+void CPirateCards_UpdateWalkPlank(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02007810
-void func_02007810(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_StartWalkPlank
+void CPirateCards_StartWalkPlank(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02007a50
-M2C_UNK func_02007a50(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_SwapCards
+M2C_UNK CPirateCards_SwapCards(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02007c64
-void func_02007c64(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_PlayCards
+void CPirateCards_PlayCards(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020081f0
-void func_020081f0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_DiscardCard
+void CPirateCards_DiscardCard(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02008458
-void func_02008458(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_SelectCard
+void CPirateCards_SelectCard(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200864c
-M2C_UNK func_0200864c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_FindPlayableCards
+M2C_UNK CPirateCards_FindPlayableCards(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020088e8
-void func_020088e8(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ResetHands
+void CPirateCards_ResetHands(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02008a58
-void func_02008a58(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_RefreshDiscardPile
+void CPirateCards_RefreshDiscardPile(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02008b64
-void func_02008b64(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_SwitchHandSprites
+void CPirateCards_SwitchHandSprites(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02008ca0
-M2C_UNK func_02008ca0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_DrawCard
+M2C_UNK CPirateCards_DrawCard(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02008e9c
-void func_02008e9c(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_StartRound
+void CPirateCards_StartRound(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02009240
-void func_02009240(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_ShuffleDeck
+void CPirateCards_ShuffleDeck(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02009474
-void func_02009474(void);
+#ifndef M2C_SELF_CPirateCards_BuildDeck
+void CPirateCards_BuildDeck(void);
 #endif
-#ifndef M2C_SELF_func_02009874
-void func_02009874(M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_InitGame
+void CPirateCards_InitGame(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200a724
-M2C_UNK func_0200a724(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPirateCards_Ctor
+M2C_UNK CPirateCards_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200ad3c
-void func_0200ad3c(M2C_UNK);
+#ifndef M2C_SELF_CActorCharacter_InitBehaviour
+void CActorCharacter_InitBehaviour(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200b708
-void func_0200b708(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CObjBgCollision_CreateShape
+void CObjBgCollision_CreateShape(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200b828
-M2C_UNK func_0200b828(M2C_UNK);
+#ifndef M2C_SELF_CObjBgCollision_FindShape
+M2C_UNK CObjBgCollision_FindShape(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200b8b4
-void func_0200b8b4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CObjBgCollision_UpdateShape
+void CObjBgCollision_UpdateShape(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200b9d0
-M2C_UNK func_0200b9d0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CObjBgCollision_AddShape
+M2C_UNK CObjBgCollision_AddShape(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200bc10
-void func_0200bc10(M2C_UNK);
+#ifndef M2C_SELF_CObjBgCollision_DeletingDtor
+void CObjBgCollision_DeletingDtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200bee8
-void func_0200bee8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShapeCube_UpdateTransform
+void CShapeCube_UpdateTransform(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c1e8
-void func_0200c1e8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShapeCubeRot_UpdateTransform
+void CShapeCubeRot_UpdateTransform(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c3a0
-void func_0200c3a0(M2C_UNK);
+#ifndef M2C_SELF_CShapeCubeRot_Ctor
+void CShapeCubeRot_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c42c
-void func_0200c42c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShapeSphere_UpdateTransform
+void CShapeSphere_UpdateTransform(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c558
-void func_0200c558(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShapeSphere_CtorAt
+void CShapeSphere_CtorAt(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c660
-void func_0200c660(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_UpdateTransform
+void CShape_UpdateTransform(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c728
-void func_0200c728(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_CalcPushDirection
+void CShape_CalcPushDirection(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c90c
-void func_0200c90c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_PushCylinderCylinder
+void CShape_PushCylinderCylinder(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200c9f4
-void func_0200c9f4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_PushCubeCylinder
+void CShape_PushCubeCylinder(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200cbc8
-void func_0200cbc8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_PushSphereCylinder
+void CShape_PushSphereCylinder(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200ccd8
-void func_0200ccd8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_PushSphereCube
+void CShape_PushSphereCube(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200d014
-M2C_UNK func_0200d014(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShapeCube_IntersectsSegment
+M2C_UNK CShapeCube_IntersectsSegment(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200d2f4
-void func_0200d2f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_TestOverlap
+void CShape_TestOverlap(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200d564
-void func_0200d564(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_OverlapCubeCylinder
+void CShape_OverlapCubeCylinder(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200d800
-void func_0200d800(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_OverlapSphereCylinder
+void CShape_OverlapSphereCylinder(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200d9cc
-void func_0200d9cc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_OverlapSphereCube
+void CShape_OverlapSphereCube(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200db84
-void func_0200db84(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShape_OverlapSphereSphere
+void CShape_OverlapSphereSphere(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200dc20
-void func_0200dc20(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_LoadPartPalette
+void CActorHero_LoadPartPalette(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200df7c
-M2C_UNK func_0200df7c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_GetPartVariant
+M2C_UNK CActorHero_GetPartVariant(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200dfd0
-void func_0200dfd0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_InitDefaultLook
+void CActorHero_InitDefaultLook(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e168
-M2C_UNK func_0200e168(M2C_UNK);
+#ifndef M2C_SELF_CActorHero_GetPartBaseNode
+M2C_UNK CActorHero_GetPartBaseNode(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e1e8
-void func_0200e1e8(M2C_UNK);
+#ifndef M2C_SELF_CActorHero_LoadHairTexture
+void CActorHero_LoadHairTexture(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e440
-void func_0200e440(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_SetHairAccessoryColor
+void CActorHero_SetHairAccessoryColor(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e518
-void func_0200e518(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_SetBottomColorC
+void CActorHero_SetBottomColorC(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e5f0
-void func_0200e5f0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_SetTopColorB
+void CActorHero_SetTopColorB(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e6c8
-void func_0200e6c8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_SetBottomColorB
+void CActorHero_SetBottomColorB(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e7ac
-void func_0200e7ac(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_SetBottomColorA
+void CActorHero_SetBottomColorA(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200e878
-void func_0200e878(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_SetTopColorA
+void CActorHero_SetTopColorA(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200eb18
-void func_0200eb18(M2C_UNK);
+#ifndef M2C_SELF_CActorHero_RefreshLook
+void CActorHero_RefreshLook(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200f1cc
-void func_0200f1cc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_WearSpecialOutfitMale
+void CActorHero_WearSpecialOutfitMale(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200f6b4
-void func_0200f6b4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorHero_WearSpecialOutfitFemale
+void CActorHero_WearSpecialOutfitFemale(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0200fc08
-void func_0200fc08(M2C_UNK);
+#ifndef M2C_SELF_ActorList_DrawShadows
+void ActorList_DrawShadows(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010058
-void func_02010058(void);
+#ifndef M2C_SELF_ActorList_UpdateAttachedObjects
+void ActorList_UpdateAttachedObjects(void);
 #endif
-#ifndef M2C_SELF_func_02010380
-void func_02010380(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ActorList_ResolveMovement
+void ActorList_ResolveMovement(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010650
-void func_02010650(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ActorList_UpdateAndDraw
+void ActorList_UpdateAndDraw(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201084c
-void func_0201084c(void);
+#ifndef M2C_SELF_ActorList_InitAll
+void ActorList_InitAll(void);
 #endif
-#ifndef M2C_SELF_func_020109c4
-void func_020109c4(M2C_UNK);
+#ifndef M2C_SELF_CActorMapExit_PlayStateSound
+void CActorMapExit_PlayStateSound(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010a80
-void func_02010a80(M2C_UNK);
+#ifndef M2C_SELF_CActorMapExit_PlayOpenSound
+void CActorMapExit_PlayOpenSound(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010c28
-void func_02010c28(M2C_UNK);
+#ifndef M2C_SELF_CActorMapExit_Open
+void CActorMapExit_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010cb4
-M2C_UNK func_02010cb4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorMapExit_Ctor
+M2C_UNK CActorMapExit_Ctor(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010d8c
-void func_02010d8c(M2C_UNK);
+#ifndef M2C_SELF_CModelAnimActor_PlayAnimSounds
+void CModelAnimActor_PlayAnimSounds(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02010f18
-void func_02010f18(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Actor_FacePosition
+void Actor_FacePosition(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020110d0
-void func_020110d0(M2C_UNK);
+#ifndef M2C_SELF_CModelAnimActor_Draw
+void CModelAnimActor_Draw(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020112b0
-void func_020112b0(M2C_UNK);
+#ifndef M2C_SELF_CModelAnimActor_UpdateOcclusionFade
+void CModelAnimActor_UpdateOcclusionFade(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02011394
-void func_02011394(M2C_UNK);
+#ifndef M2C_SELF_CActorMapExit_ReadBoxTest
+void CActorMapExit_ReadBoxTest(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020113f8
-void func_020113f8(M2C_UNK);
+#ifndef M2C_SELF_CActorMapExit_StartBoxTest
+void CActorMapExit_StartBoxTest(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201166c
-void func_0201166c(M2C_UNK);
+#ifndef M2C_SELF_CModelAnimActor_UpdateCollision
+void CModelAnimActor_UpdateCollision(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02011cdc
-void func_02011cdc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorObject_SetDirtyVariant
+void CActorObject_SetDirtyVariant(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02011e04
-void func_02011e04(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorObject_InitBehaviour
+void CActorObject_InitBehaviour(M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_0201286c
 void func_0201286c(void);
@@ -9273,4424 +9273,4424 @@ void func_0201286c(void);
 #ifndef M2C_SELF_func_020139d0
 void func_020139d0(void);
 #endif
-#ifndef M2C_SELF_func_02014c30
-M2C_UNK func_02014c30(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorObject_CtorFromId
+M2C_UNK CActorObject_CtorFromId(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02014e3c
-void func_02014e3c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTestPickup_DeletingDtor_Thunk
+void CInteractableTestPickup_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02014e4c
-void func_02014e4c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTestPickup_Dtor_Thunk
+void CInteractableTestPickup_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02014e5c
-void func_02014e5c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorPhysics_SetCollisionAnims
+void CActorPhysics_SetCollisionAnims(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02014eac
-M2C_UNK func_02014eac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Actor_FindNearestUsePoint
+M2C_UNK Actor_FindNearestUsePoint(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020150f4
-void func_020150f4(M2C_UNK);
+#ifndef M2C_SELF_CActorPhysics_Update
+void CActorPhysics_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02015484
-void func_02015484(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_UpdateScaleTween
+void CActorSprite_UpdateScaleTween(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020154e4
-void func_020154e4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_StartScaleTween
+void CActorSprite_StartScaleTween(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02015578
-void func_02015578(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_SetScale
+void CActorSprite_SetScale(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02015980
-void func_02015980(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_DrawOam
+void CActorSprite_DrawOam(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02015f04
-void func_02015f04(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_UpdateTiles
+void CActorSprite_UpdateTiles(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016358
-void func_02016358(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_FreeTiles
+void CActorSprite_FreeTiles(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016468
-M2C_UNK func_02016468(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_GetFrameVramSize
+M2C_UNK CActorSprite_GetFrameVramSize(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020165bc
-void func_020165bc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_SetFrame
+void CActorSprite_SetFrame(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016708
-void func_02016708(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_SetResource
+void CActorSprite_SetResource(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201691c
-void func_0201691c(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_RunAnimScript
+void CActorSprite_RunAnimScript(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016acc
-void func_02016acc(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_UpdateAnim
+void CActorSprite_UpdateAnim(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016c18
-void func_02016c18(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_Update
+void CActorSprite_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016da4
-void func_02016da4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_Setup
+void CActorSprite_Setup(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02016f40
-void func_02016f40(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_Create
+void CActorSprite_Create(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020172bc
-void func_020172bc(M2C_UNK);
+#ifndef M2C_SELF_IActorStylus_SetRegionCircle
+void IActorStylus_SetRegionCircle(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02017380
-void func_02017380(M2C_UNK);
+#ifndef M2C_SELF_IActorStylus_SetRegionBox
+void IActorStylus_SetRegionBox(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02017454
-void func_02017454(M2C_UNK);
+#ifndef M2C_SELF_IActorStylus_Update
+void IActorStylus_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02017844
-void func_02017844(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CRegionBox_Contains
+void CRegionBox_Contains(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020178d4
-void func_020178d4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CRegionCircle_Contains
+void CRegionCircle_Contains(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02017ae8
-void func_02017ae8(M2C_UNK);
+#ifndef M2C_SELF_IActorStylusSlider_Drag
+void IActorStylusSlider_Drag(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02017e68
-void func_02017e68(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_IActorStylusSlider_SetTrack
+void IActorStylusSlider_SetTrack(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02017f6c
-void func_02017f6c(M2C_UNK);
+#ifndef M2C_SELF_IActorStylusSlider_Update
+void IActorStylusSlider_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020181e4
-void func_020181e4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_RenderText
+void CActorSprite_RenderText(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02018888
-void func_02018888(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_PushController
+void CControllerManager_PushController(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02018af8
-void func_02018af8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CControllerManager_SendMessage
+void CControllerManager_SendMessage(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02018c54
-void func_02018c54(M2C_UNK);
+#ifndef M2C_SELF_CFollowController_Update
+void CFollowController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02019100
-void func_02019100(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CFollowController_Ctor
+void CFollowController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02019548
-void func_02019548(M2C_UNK);
+#ifndef M2C_SELF_CKillController_Update
+void CKillController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02019618
-void func_02019618(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CKillController_Ctor
+void CKillController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02019888
-void func_02019888(M2C_UNK);
+#ifndef M2C_SELF_CGradualLookAtController_Update
+void CGradualLookAtController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02019c1c
-void func_02019c1c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGradualLookAtController_Ctor
+void CGradualLookAtController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02019db8
-void func_02019db8(M2C_UNK);
+#ifndef M2C_SELF_CMoveToController_OnActivate
+void CMoveToController_OnActivate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201a050
-void func_0201a050(M2C_UNK);
+#ifndef M2C_SELF_CMoveToController_Update
+void CMoveToController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201a5b4
-void func_0201a5b4(M2C_UNK);
+#ifndef M2C_SELF_CRandomWalkController_Update
+void CRandomWalkController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201aad0
-void func_0201aad0(M2C_UNK);
+#ifndef M2C_SELF_CRandomWalkController_StartWalk
+void CRandomWalkController_StartWalk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201ae8c
-void func_0201ae8c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CRandomWalkController_OnMessage
+void CRandomWalkController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201b038
-void func_0201b038(M2C_UNK);
+#ifndef M2C_SELF_CRandomWalkControllerParams_Ctor
+void CRandomWalkControllerParams_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201b0dc
-void func_0201b0dc(M2C_UNK);
+#ifndef M2C_SELF_CWaypointController_Steer
+void CWaypointController_Steer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201be18
-void func_0201be18(M2C_UNK);
+#ifndef M2C_SELF_CWaypointController_Update
+void CWaypointController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201c78c
-void func_0201c78c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CWaypointController_Ctor
+void CWaypointController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201ca08
-void func_0201ca08(M2C_UNK);
+#ifndef M2C_SELF_CWaypointControllerParams_Ctor
+void CWaypointControllerParams_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201cbc0
-void func_0201cbc0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorFlagController_Ctor
+void CActorFlagController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201cd00
-void func_0201cd00(M2C_UNK);
+#ifndef M2C_SELF_CAnimationController_Update
+void CAnimationController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201d004
-void func_0201d004(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAnimationController_Ctor
+void CAnimationController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201d224
-void func_0201d224(M2C_UNK);
+#ifndef M2C_SELF_CAttachObjectController_Update
+void CAttachObjectController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201d4bc
-void func_0201d4bc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAttachObjectController_Ctor
+void CAttachObjectController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201d56c
-void func_0201d56c(M2C_UNK);
+#ifndef M2C_SELF_CAttachObjectControllerParams_Ctor
+void CAttachObjectControllerParams_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201d640
-void func_0201d640(M2C_UNK);
+#ifndef M2C_SELF_CAttachedObjAnimController_Update
+void CAttachedObjAnimController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201d968
-void func_0201d968(M2C_UNK);
+#ifndef M2C_SELF_CFadeController_Update
+void CFadeController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201dc48
-void func_0201dc48(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CFadeController_Ctor
+void CFadeController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201ddcc
-void func_0201ddcc(M2C_UNK);
+#ifndef M2C_SELF_CScaleController_OnActivate
+void CScaleController_OnActivate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201de14
-void func_0201de14(M2C_UNK);
+#ifndef M2C_SELF_CScaleController_Update
+void CScaleController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201e1d4
-void func_0201e1d4(M2C_UNK);
+#ifndef M2C_SELF_CScaleControllerParams_Ctor
+void CScaleControllerParams_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201e298
-void func_0201e298(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CNPCController_OnMessage
+void CNPCController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201e358
-void func_0201e358(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CNPCController_Ctor
+void CNPCController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201e820
-void func_0201e820(M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_StartReactToMess
+void CGuisseppiController_StartReactToMess(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201e97c
-void func_0201e97c(M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_StartLookAtObject
+void CGuisseppiController_StartLookAtObject(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201ea94
-void func_0201ea94(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_StartVandalize
+void CGuisseppiController_StartVandalize(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201ee38
-void func_0201ee38(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_StartConversation
+void CGuisseppiController_StartConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201f190
-void func_0201f190(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_OnMessage
+void CGuisseppiController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201f768
-void func_0201f768(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_OnReachObject
+void CGuisseppiController_OnReachObject(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0201ff64
-void func_0201ff64(M2C_UNK);
+#ifndef M2C_SELF_CGuisseppiController_Update
+void CGuisseppiController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02021508
-M2C_UNK func_02021508(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGoonController_AddAlert
+M2C_UNK CGoonController_AddAlert(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02021724
-void func_02021724(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_OnDefeated
+void CGoonController_OnDefeated(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02021ac4
-void func_02021ac4(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_OnHit
+void CGoonController_OnHit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02021cfc
-void func_02021cfc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGoonController_OnMessage
+void CGoonController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020223bc
-void func_020223bc(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_EscapeWithCart
+void CGoonController_EscapeWithCart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02022d40
-void func_02022d40(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGoonController_StartHarassNpc
+void CGoonController_StartHarassNpc(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020230f4
-void func_020230f4(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_CatchPlayer
+void CGoonController_CatchPlayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202339c
-void func_0202339c(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_XizzleCatchPlayer
+void CGoonController_XizzleCatchPlayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02023620
-void func_02023620(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_ChaseOrFleePlayer
+void CGoonController_ChaseOrFleePlayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02023d24
-void func_02023d24(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_ShootLaserAtPlayer
+void CGoonController_ShootLaserAtPlayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020241ec
-void func_020241ec(M2C_UNK);
+#ifndef M2C_SELF_CGoonController_UpdatePatrol
+void CGoonController_UpdatePatrol(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020248c4
-void func_020248c4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGoonController_Ctor
+void CGoonController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02024a00
-void func_02024a00(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCowController_RestartWander
+void CCowController_RestartWander(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02024c9c
-void func_02024c9c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCowController_OnMessage
+void CCowController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02024ff8
-void func_02024ff8(M2C_UNK);
+#ifndef M2C_SELF_CCowController_Update
+void CCowController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020250ec
-void func_020250ec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCowController_Ctor
+void CCowController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02025278
-void func_02025278(M2C_UNK);
+#ifndef M2C_SELF_CGhostController_StartGoToFridge
+void CGhostController_StartGoToFridge(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020253f4
-void func_020253f4(M2C_UNK);
+#ifndef M2C_SELF_CGhostController_HauntSocial
+void CGhostController_HauntSocial(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02025c80
-void func_02025c80(M2C_UNK);
+#ifndef M2C_SELF_CNotGoonCommanderController_StartZapNpc
+void CNotGoonCommanderController_StartZapNpc(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02025f04
-void func_02025f04(M2C_UNK);
+#ifndef M2C_SELF_CNotGoonCommanderController_StartVisitObject
+void CNotGoonCommanderController_StartVisitObject(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02026470
-void func_02026470(M2C_UNK);
+#ifndef M2C_SELF_CWaitForController_Update
+void CWaitForController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02026abc
-void func_02026abc(M2C_UNK);
+#ifndef M2C_SELF_CCoreStateController_Update
+void CCoreStateController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02026b78
-void func_02026b78(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCoreStateController_Ctor
+void CCoreStateController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02026d40
-void func_02026d40(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CHighFiveController_OnMessage
+void CHighFiveController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02026edc
-void func_02026edc(M2C_UNK);
+#ifndef M2C_SELF_CCreateController_Update
+void CCreateController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02027278
-void func_02027278(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CSocialController_Ctor
+void CSocialController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02027654
-void func_02027654(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMessageController_Ctor
+void CMessageController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02027e50
-void func_02027e50(M2C_UNK);
+#ifndef M2C_SELF_CScriptController_OnActivate
+void CScriptController_OnActivate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02028028
-void func_02028028(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScriptController_OnMessage
+void CScriptController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02028050
-void func_02028050(M2C_UNK);
+#ifndef M2C_SELF_CScriptController_Update
+void CScriptController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02028168
-void func_02028168(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScriptController_SetParams
+void CScriptController_SetParams(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020283ec
-void func_020283ec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CSetDirtyController_Ctor
+void CSetDirtyController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202873c
-void func_0202873c(M2C_UNK);
+#ifndef M2C_SELF_CSFXControllerParams_Ctor
+void CSFXControllerParams_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02028b30
-void func_02028b30(M2C_UNK);
+#ifndef M2C_SELF_CWeatherController_Update
+void CWeatherController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02028e60
-void func_02028e60(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CChairController_StartLieDown
+void CChairController_StartLieDown(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202941c
-void func_0202941c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CArcadeController_OnMessage
+void CArcadeController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02029974
-void func_02029974(M2C_UNK);
+#ifndef M2C_SELF_CArcadeController_Update
+void CArcadeController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02029d28
-void func_02029d28(M2C_UNK);
+#ifndef M2C_SELF_CArtGalleryPaintingController_UploadTexture
+void CArtGalleryPaintingController_UploadTexture(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02029e10
-void func_02029e10(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CArtGalleryPaintingController_StartPainting
+void CArtGalleryPaintingController_StartPainting(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202a438
-void func_0202a438(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CArtGalleryPaintingController_OnMessage
+void CArtGalleryPaintingController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202a4f8
-void func_0202a4f8(M2C_UNK);
+#ifndef M2C_SELF_CArtGalleryPaintingController_Update
+void CArtGalleryPaintingController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202a798
-void func_0202a798(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CArtGalleryPaintingController_Ctor
+void CArtGalleryPaintingController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202aa40
-void func_0202aa40(M2C_UNK);
+#ifndef M2C_SELF_CBlurController_Update
+void CBlurController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202ae80
-void func_0202ae80(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBubblerController_OnMessage
+void CBubblerController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202b4f4
-void func_0202b4f4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBunyipController_OnMessage
+void CBunyipController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202b74c
-void func_0202b74c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCowthuluController_OnMessage
+void CCowthuluController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202bba8
-void func_0202bba8(M2C_UNK);
+#ifndef M2C_SELF_CFlameController_Update
+void CFlameController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202be84
-void func_0202be84(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CFridgeController_OnMessage
+void CFridgeController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202c0f8
-void func_0202c0f8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CFridgeController_Ctor
+void CFridgeController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202c3d8
-void func_0202c3d8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CDecorativeController_OnMessage
+void CDecorativeController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202c76c
-void func_0202c76c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CDresserController_StartUse
+void CDresserController_StartUse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202cbfc
-void func_0202cbfc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CLetterController_StartReading
+void CLetterController_StartReading(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202cf54
-void func_0202cf54(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CLotteryTicketController_OnMessage
+void CLotteryTicketController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202d2f8
-void func_0202d2f8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CModBedController_StartUse
+void CModBedController_StartUse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202da74
-void func_0202da74(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMoneyMachineController_OnMessage
+void CMoneyMachineController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202df6c
-void func_0202df6c(M2C_UNK);
+#ifndef M2C_SELF_CMoneyMachineController_Update
+void CMoneyMachineController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202e130
-void func_0202e130(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicKeyboardController_OnMessage
+void CMusicKeyboardController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202e3e8
-void func_0202e3e8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CSinkController_OnMessage
+void CSinkController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202e898
-void func_0202e898(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShowerController_StartShower
+void CShowerController_StartShower(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202eb6c
-void func_0202eb6c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CShowerController_StartCleaning
+void CShowerController_StartCleaning(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202f6b4
-void func_0202f6b4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CSlotMachineController_OnMessage
+void CSlotMachineController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202fd30
-void func_0202fd30(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CStatPanelController_StartUse
+void CStatPanelController_StartUse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0202ffa0
-void func_0202ffa0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CStatPanelController_OnMessage
+void CStatPanelController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020302cc
-void func_020302cc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CTrashController_OnMessage
+void CTrashController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02030428
-void func_02030428(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CTVController_OnMessage
+void CTVController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02030b8c
-void func_02030b8c(M2C_UNK);
+#ifndef M2C_SELF_CTVController_Update
+void CTVController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02030c94
-void func_02030c94(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CTVController_Ctor
+void CTVController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02030e48
-void func_02030e48(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CTreadmillController_OnMessage
+void CTreadmillController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203138c
-void func_0203138c(M2C_UNK);
+#ifndef M2C_SELF_CTreadmillController_Update
+void CTreadmillController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203172c
-void func_0203172c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CZoltronController_OnMessage
+void CZoltronController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02031c2c
-void func_02031c2c(M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_UpdateModelSwap
+void CBasePlayerController_UpdateModelSwap(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02031f40
-void func_02031f40(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Player_MoveTankStyle
+void Player_MoveTankStyle(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203274c
-void func_0203274c(M2C_UNK);
+#ifndef M2C_SELF_Player_MoveCameraRelative
+void Player_MoveCameraRelative(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02033370
-void func_02033370(M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_UpdateMovement
+void CBasePlayerController_UpdateMovement(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020338a0
-void func_020338a0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_ScratchLotteryTicket
+void CBasePlayerController_ScratchLotteryTicket(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02033c10
-void func_02033c10(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_StartUseObject
+void CBasePlayerController_StartUseObject(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02033e64
-void func_02033e64(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_StartHighFive
+void CBasePlayerController_StartHighFive(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020340a8
-void func_020340a8(M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_ResumeIdle
+void CBasePlayerController_ResumeIdle(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02034328
-void func_02034328(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_OnMessage
+void CBasePlayerController_OnMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020347e8
-void func_020347e8(M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_Update
+void CBasePlayerController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020349f0
-void func_020349f0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBasePlayerController_Ctor
+void CBasePlayerController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02034b50
-void func_02034b50(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CClothingController_OnMessage
+void CClothingController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02034f90
-void func_02034f90(M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_UpdateCaptureButton
+void CCrimeController_UpdateCaptureButton(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02035138
-void func_02035138(M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_UpdateThrowButton
+void CCrimeController_UpdateThrowButton(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02035314
-void func_02035314(M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_UpdateScareButton
+void CCrimeController_UpdateScareButton(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020354c4
-void func_020354c4(M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_UpdateAim
+void CCrimeController_UpdateAim(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02035938
-void func_02035938(M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_ScareGoons
+void CCrimeController_ScareGoons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02035a98
-void func_02035a98(M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_UpdateActive
+void CCrimeController_UpdateActive(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02036424
-void func_02036424(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCrimeController_Ctor
+void CCrimeController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203655c
-void func_0203655c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CDestroySatDishController_OnMessage
+void CDestroySatDishController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02036630
-void func_02036630(M2C_UNK);
+#ifndef M2C_SELF_CDestroySatDishController_Update
+void CDestroySatDishController_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02036b8c
-void func_02036b8c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CDestroySatDishController_Ctor
+void CDestroySatDishController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02036fb0
-void func_02036fb0(M2C_UNK);
+#ifndef M2C_SELF_CFailureController_StartArrest
+void CFailureController_StartArrest(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02037184
-void func_02037184(M2C_UNK);
+#ifndef M2C_SELF_CFailureController_StartAbduction
+void CFailureController_StartAbduction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203734c
-void func_0203734c(M2C_UNK);
+#ifndef M2C_SELF_CFailureController_PlayFailureAnim
+void CFailureController_PlayFailureAnim(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02037520
-void func_02037520(M2C_UNK);
+#ifndef M2C_SELF_CFailureController_OnActivate
+void CFailureController_OnActivate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020377bc
-void func_020377bc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CFailureController_OnMessage
+void CFailureController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020379e8
-void func_020379e8(M2C_UNK);
+#ifndef M2C_SELF_CWatergunController_UpdateShooting
+void CWatergunController_UpdateShooting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02037ea8
-void func_02037ea8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CWatergunController_ToggleLockOn
+void CWatergunController_ToggleLockOn(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203801c
-void func_0203801c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CWatergunController_OnMessage
+void CWatergunController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02038518
-void func_02038518(M2C_UNK);
+#ifndef M2C_SELF_CUseFridgeController_OnActivate
+void CUseFridgeController_OnActivate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020389ec
-void func_020389ec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CUseFridgeController_Ctor
+void CUseFridgeController_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02038b00
-void func_02038b00(M2C_UNK);
+#ifndef M2C_SELF_CUseObjectController_OnActivate
+void CUseObjectController_OnActivate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02038b98
-void func_02038b98(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CUseObjectController_QueueSequence
+void CUseObjectController_QueueSequence(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02039448
-void func_02039448(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CUseObjectController_OnMessage
+void CUseObjectController_OnMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020396c8
-void func_020396c8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CUseObjectControllerParams_Copy
+void CUseObjectControllerParams_Copy(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02039810
-void func_02039810(M2C_UNK);
+#ifndef M2C_SELF_CUseObjectControllerParams_Ctor
+void CUseObjectControllerParams_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02039db0
-void func_02039db0(M2C_UNK);
+#ifndef M2C_SELF_CVacuumController_UpdateSuction
+void CVacuumController_UpdateSuction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203a4e0
-void func_0203a4e0(M2C_UNK);
+#ifndef M2C_SELF_CVacuumController_Dtor
+void CVacuumController_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203a700
-void func_0203a700(M2C_UNK);
+#ifndef M2C_SELF_World_SpawnFromRecord
+void World_SpawnFromRecord(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203b50c
-void func_0203b50c(void);
+#ifndef M2C_SELF_Card_OnAccessDone
+void Card_OnAccessDone(void);
 #endif
-#ifndef M2C_SELF_func_0203b594
-void func_0203b594(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_WriteAsync
+void Card_WriteAsync(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203b628
-void func_0203b628(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_ReadAsync
+void Card_ReadAsync(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203b7b8
-void func_0203b7b8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_Read
+void Card_Read(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203b980
-M2C_UNK func_0203b980(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_GetTileAddress
+M2C_UNK Bg_GetTileAddress(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203ba60
-void func_0203ba60(M2C_UNK);
+#ifndef M2C_SELF_Bg_ApplyWave
+void Bg_ApplyWave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203bca8
-void func_0203bca8(void);
+#ifndef M2C_SELF_Bg_ApplyRegisters
+void Bg_ApplyRegisters(void);
 #endif
-#ifndef M2C_SELF_func_0203be64
-void func_0203be64(void);
+#ifndef M2C_SELF_Bg_Update
+void Bg_Update(void);
 #endif
-#ifndef M2C_SELF_func_0203c0e8
-void func_0203c0e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScrollSpeedX
+void Bg_SetScrollSpeedX(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c14c
-void func_0203c14c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScrollYPixels
+void Bg_SetScrollYPixels(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c1c0
-void func_0203c1c0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScrollXPixels
+void Bg_SetScrollXPixels(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c234
-void func_0203c234(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScrollPixels
+void Bg_SetScrollPixels(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c2c4
-void func_0203c2c4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScrollY
+void Bg_SetScrollY(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c334
-void func_0203c334(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScrollX
+void Bg_SetScrollX(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c3a4
-void func_0203c3a4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_SetScroll
+void Bg_SetScroll(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c42c
-void func_0203c42c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_GetScroll
+void Bg_GetScroll(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c484
-void func_0203c484(M2C_UNK);
+#ifndef M2C_SELF_Bg_ResetLayer
+void Bg_ResetLayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c5f0
-void func_0203c5f0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_DrawTileFrame
+void Bg_DrawTileFrame(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c744
-void func_0203c744(void);
+#ifndef M2C_SELF_Bg_FillMapRectAt
+void Bg_FillMapRectAt(void);
 #endif
-#ifndef M2C_SELF_func_0203c7b0
-void func_0203c7b0(M2C_UNK);
+#ifndef M2C_SELF_Bg_FillMapRect
+void Bg_FillMapRect(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c844
-void func_0203c844(M2C_UNK);
+#ifndef M2C_SELF_Bg_ClearMapRect
+void Bg_ClearMapRect(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c954
-void func_0203c954(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_FillTileByControl
+void Bg_FillTileByControl(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203c9f4
-void func_0203c9f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_FillTile
+void Bg_FillTile(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203cab0
-void func_0203cab0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_FillLayerWithColor
+void Bg_FillLayerWithColor(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203cc08
-void func_0203cc08(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_ClearLayerWithTile
+void Bg_ClearLayerWithTile(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203cd00
-void func_0203cd00(M2C_UNK);
+#ifndef M2C_SELF_Bg_ClearLayerByControl
+void Bg_ClearLayerByControl(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203cdd4
-void func_0203cdd4(M2C_UNK);
+#ifndef M2C_SELF_Bg_ClearLayer
+void Bg_ClearLayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203cfb0
-void func_0203cfb0(M2C_UNK);
+#ifndef M2C_SELF_Screen_SetVideoModeAndReset
+void Screen_SetVideoModeAndReset(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d0a4
-void func_0203d0a4(M2C_UNK);
+#ifndef M2C_SELF_Bg_ShowLayer
+void Bg_ShowLayer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d15c
-void func_0203d15c(M2C_UNK);
+#ifndef M2C_SELF_Bg_SetControlHidden
+void Bg_SetControlHidden(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d208
-void func_0203d208(M2C_UNK);
+#ifndef M2C_SELF_Bg_SetControl
+void Bg_SetControl(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d31c
-void func_0203d31c(void);
+#ifndef M2C_SELF_Bg_Init
+void Bg_Init(void);
 #endif
-#ifndef M2C_SELF_func_0203d3a4
-void func_0203d3a4(M2C_UNK);
+#ifndef M2C_SELF_Bg_StateCtor
+void Bg_StateCtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d3e0
-M2C_UNK func_0203d3e0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BitStream_ReadBits32
+M2C_UNK BitStream_ReadBits32(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d438
-M2C_UNK func_0203d438(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BitStream_ReadBits8
+M2C_UNK BitStream_ReadBits8(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d484
-M2C_UNK func_0203d484(M2C_UNK);
+#ifndef M2C_SELF_BitStream_ReadBit
+M2C_UNK BitStream_ReadBit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d4a8
-void func_0203d4a8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BitStream_WriteBits32
+void BitStream_WriteBits32(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d514
-void func_0203d514(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BitStream_WriteBits8
+void BitStream_WriteBits8(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d584
-void func_0203d584(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BitStream_WriteBit
+void BitStream_WriteBit(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203d6c0
-void func_0203d6c0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_CopyTextMapRect
+void Bg_CopyTextMapRect(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203da88
-void func_0203da88(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_CopyAffineMapRect
+void Bg_CopyAffineMapRect(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203db78
-void func_0203db78(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_CopyExtendedMapRect
+void Bg_CopyExtendedMapRect(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203dc44
-M2C_UNK func_0203dc44(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_CopyMapRect
+M2C_UNK Bg_CopyMapRect(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203de20
-void func_0203de20(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_CopyFilePalette
+void Bg_CopyFilePalette(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203de9c
-M2C_UNK func_0203de9c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_LoadFileWithControl
+M2C_UNK Bg_LoadFileWithControl(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203e23c
-void func_0203e23c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_LoadFile
+void Bg_LoadFile(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203e3a0
-void func_0203e3a0(void);
+#ifndef M2C_SELF_Card_ShowRemovedScreen
+void Card_ShowRemovedScreen(void);
 #endif
-#ifndef M2C_SELF_func_0203e648
-void func_0203e648(M2C_UNK);
+#ifndef M2C_SELF_Palette_UpdateFade
+void Palette_UpdateFade(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203e8ac
-void func_0203e8ac(void);
+#ifndef M2C_SELF_Palette_AddFade
+void Palette_AddFade(void);
 #endif
-#ifndef M2C_SELF_func_0203e98c
-void func_0203e98c(void);
+#ifndef M2C_SELF_Palette_AddFadeSequence
+void Palette_AddFadeSequence(void);
 #endif
-#ifndef M2C_SELF_func_0203e9e8
-void func_0203e9e8(M2C_UNK);
+#ifndef M2C_SELF_Palette_AddCycles
+void Palette_AddCycles(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203ead4
-void func_0203ead4(void);
+#ifndef M2C_SELF_Palette_FlushObjQueue
+void Palette_FlushObjQueue(void);
 #endif
-#ifndef M2C_SELF_func_0203eb9c
-void func_0203eb9c(void);
+#ifndef M2C_SELF_Palette_UploadEffects
+void Palette_UploadEffects(void);
 #endif
-#ifndef M2C_SELF_func_0203ed6c
-void func_0203ed6c(void);
+#ifndef M2C_SELF_Palette_UpdateEffects
+void Palette_UpdateEffects(void);
 #endif
-#ifndef M2C_SELF_func_0203eed4
-void func_0203eed4(void);
+#ifndef M2C_SELF_Palette_ResetEffects
+void Palette_ResetEffects(void);
 #endif
-#ifndef M2C_SELF_func_0203efec
-void func_0203efec(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_QueueObjFile
+void Palette_QueueObjFile(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f05c
-void func_0203f05c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_LoadObjData
+void Palette_LoadObjData(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f0c8
-void func_0203f0c8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_LoadObjFileAt
+void Palette_LoadObjFileAt(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f144
-void func_0203f144(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_LoadObjFile
+void Palette_LoadObjFile(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f298
-void func_0203f298(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_LoadBgFile
+void Palette_LoadBgFile(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f308
-void func_0203f308(void);
+#ifndef M2C_SELF_Palette_Init
+void Palette_Init(void);
 #endif
-#ifndef M2C_SELF_func_0203f55c
-void func_0203f55c(M2C_UNK);
+#ifndef M2C_SELF_Palette_UpdateAnimation
+void Palette_UpdateAnimation(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f628
-void func_0203f628(M2C_UNK);
+#ifndef M2C_SELF_Palette_SetAnimationTime
+void Palette_SetAnimationTime(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f878
-void func_0203f878(M2C_UNK);
+#ifndef M2C_SELF_Palette_StopAnimation
+void Palette_StopAnimation(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f8b8
-M2C_UNK func_0203f8b8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_StartAnimation
+M2C_UNK Palette_StartAnimation(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203f96c
-void func_0203f96c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetNpcInteractive
+void Script_OpSetNpcInteractive(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203fa50
-void func_0203fa50(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpPlayAttachedObjectSequence
+void Script_OpPlayAttachedObjectSequence(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203fc58
-void func_0203fc58(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSnapActorToObject
+void Script_OpSnapActorToObject(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203fdec
-void func_0203fdec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetActorAttachment
+void Script_OpSetActorAttachment(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203fef8
-void func_0203fef8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpAdvanceActorState211
+void Script_OpAdvanceActorState211(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0203ff50
-void func_0203ff50(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpRunSpecialEvent
+void Script_OpRunSpecialEvent(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040604
-void func_02040604(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpIfHasItem
+void Script_OpIfHasItem(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040698
-void func_02040698(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpShowPopup
+void Script_OpShowPopup(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040820
-void func_02040820(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpQueueEntry47A0
+void Script_OpQueueEntry47A0(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040a94
-void func_02040a94(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpIfTimeBetween
+void Script_OpIfTimeBetween(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040b74
-void func_02040b74(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpRemovePocketItem
+void Script_OpRemovePocketItem(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040c1c
-void func_02040c1c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpPlayCameraPath
+void Script_OpPlayCameraPath(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02040dd4
-void func_02040dd4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpRunRandomScript
+void Script_OpRunRandomScript(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041308
-void func_02041308(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpFocusCameraOnActor
+void Script_OpFocusCameraOnActor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204150c
-void func_0204150c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpActorLookAtActor
+void Script_OpActorLookAtActor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041720
-void func_02041720(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpAddMoney
+void Script_OpAddMoney(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041808
-void func_02041808(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetActorScriptMode3
+void Script_OpSetActorScriptMode3(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020418b4
-void func_020418b4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpReleaseNpc
+void Script_OpReleaseNpc(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204198c
-void func_0204198c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetNpcMood
+void Script_OpSetNpcMood(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041a08
-void func_02041a08(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpMoveActorTo
+void Script_OpMoveActorTo(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041bd8
-void func_02041bd8(void);
+#ifndef M2C_SELF_Script_OpResetCameraBehindPlayer
+void Script_OpResetCameraBehindPlayer(void);
 #endif
-#ifndef M2C_SELF_func_02041db8
-void func_02041db8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpPanCameraToActor
+void Script_OpPanCameraToActor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041e38
-void func_02041e38(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetNpcConversation
+void Script_OpSetNpcConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02041fa4
-void func_02041fa4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpOpenConversation
+void Script_OpOpenConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020422d0
-void func_020422d0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpOpenMenu
+void Script_OpOpenMenu(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204241c
-void func_0204241c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpPlaceActor
+void Script_OpPlaceActor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020425c4
-void func_020425c4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetActorAngle
+void Script_OpSetActorAngle(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042794
-void func_02042794(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetGroupState
+void Script_OpSetGroupState(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042890
-void func_02042890(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_OpSetActorState
+void Script_OpSetActorState(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020429e8
-void func_020429e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_File_Decompress
+void File_Decompress(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042adc
-void func_02042adc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_File_DecompressResource
+void File_DecompressResource(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042c58
-void func_02042c58(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_PurgeCache
+void RomBin_PurgeCache(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042d60
-void func_02042d60(M2C_UNK);
+#ifndef M2C_SELF_RomBin_ReleaseCacheEntry
+void RomBin_ReleaseCacheEntry(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042e24
-M2C_UNK func_02042e24(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_AcquireCacheEntry
+M2C_UNK RomBin_AcquireCacheEntry(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02042fec
-void func_02042fec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeErase
+void RomBin_TreeErase(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204319c
-void func_0204319c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeGetOrInsert
+void RomBin_TreeGetOrInsert(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020432f8
-void func_020432f8(M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeEraseAt
+void RomBin_TreeEraseAt(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020433e8
-M2C_UNK func_020433e8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeFindInsertPosition
+M2C_UNK RomBin_TreeFindInsertPosition(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204345c
-void func_0204345c(M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeEraseRebalance
+void RomBin_TreeEraseRebalance(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02043934
-M2C_UNK func_02043934(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeInsertNode
+M2C_UNK RomBin_TreeInsertNode(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02043a44
-void func_02043a44(M2C_UNK);
+#ifndef M2C_SELF_RomBin_TreeInsertRebalance
+void RomBin_TreeInsertRebalance(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02043ea0
-void func_02043ea0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RomBin_LoadEntry
+void RomBin_LoadEntry(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020444f8
-void func_020444f8(M2C_UNK);
+#ifndef M2C_SELF_RomBin_Unload
+void RomBin_Unload(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02044a8c
-void func_02044a8c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_ParseTranslateShapes
+void Collision_ParseTranslateShapes(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02044cec
-void func_02044cec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCollisionTranslateCylinder_Parse
+void CCollisionTranslateCylinder_Parse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02044e1c
-void func_02044e1c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCollisionTranslateCubeRot_Parse
+void CCollisionTranslateCubeRot_Parse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02044fa4
-void func_02044fa4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCollisionTranslateSphere_Parse
+void CCollisionTranslateSphere_Parse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02045010
-void func_02045010(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCollisionTranslateGeneric_Parse
+void CCollisionTranslateGeneric_Parse(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204505c
-void func_0204505c(void);
+#ifndef M2C_SELF_Text_DecodeString
+void Text_DecodeString(void);
 #endif
-#ifndef M2C_SELF_func_020451e4
-void func_020451e4(M2C_UNK);
+#ifndef M2C_SELF_Input_UpdateKeys
+void Input_UpdateKeys(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02045624
-void func_02045624(M2C_UNK);
+#ifndef M2C_SELF_CListManager_Clear
+void CListManager_Clear(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02045894
-void func_02045894(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CListManager_Add
+void CListManager_Add(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046384
-void func_02046384(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Mem_Set
+void Mem_Set(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046548
-M2C_UNK func_02046548(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Mem_AllocZeroed
+M2C_UNK Mem_AllocZeroed(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046668
-void func_02046668(void);
+#ifndef M2C_SELF_Mem_InitHeaps
+void Mem_InitHeaps(void);
 #endif
-#ifndef M2C_SELF_func_02046898
-void func_02046898(M2C_UNK);
+#ifndef M2C_SELF_SpriteGroup_SetFlag1
+void SpriteGroup_SetFlag1(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046944
-void func_02046944(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SpriteGroup_AddFromTable
+void SpriteGroup_AddFromTable(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046b6c
-void func_02046b6c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Game_LoadMenuOverlay
+void Game_LoadMenuOverlay(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02046c24
-M2C_UNK func_02046c24(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Game_CreateMenu
+M2C_UNK Game_CreateMenu(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02047bf0
-void func_02047bf0(M2C_UNK);
+#ifndef M2C_SELF_Game_Update
+void Game_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048470
-void func_02048470(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bg_UpdatePerspective
+void Bg_UpdatePerspective(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048988
-void func_02048988(M2C_UNK);
+#ifndef M2C_SELF_Bg_SetPerspectivePosition
+void Bg_SetPerspectivePosition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048a1c
-void func_02048a1c(M2C_UNK);
+#ifndef M2C_SELF_Video_CenterRects
+void Video_CenterRects(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048b7c
-void func_02048b7c(M2C_UNK);
+#ifndef M2C_SELF_Video_Close
+void Video_Close(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048d84
-void func_02048d84(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Video_Open
+void Video_Open(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02048f7c
-void func_02048f7c(M2C_UNK);
+#ifndef M2C_SELF_Video_Dtor
+void Video_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020490e4
-void func_020490e4(void);
+#ifndef M2C_SELF_Oam_HideUnusedEntries
+void Oam_HideUnusedEntries(void);
 #endif
-#ifndef M2C_SELF_func_020491bc
-void func_020491bc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Oam_WriteAffineMatrices
+void Oam_WriteAffineMatrices(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020492a0
-void func_020492a0(void);
+#ifndef M2C_SELF_Oam_UpdateAffineMatrices
+void Oam_UpdateAffineMatrices(void);
 #endif
-#ifndef M2C_SELF_func_0204933c
-void func_0204933c(M2C_UNK);
+#ifndef M2C_SELF_Oam_FreeAffineSlot
+void Oam_FreeAffineSlot(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020493d8
-M2C_UNK func_020493d8(void);
+#ifndef M2C_SELF_Oam_AllocAffineSlot
+M2C_UNK Oam_AllocAffineSlot(void);
 #endif
-#ifndef M2C_SELF_func_0204953c
-void func_0204953c(void);
+#ifndef M2C_SELF_Oam_Init
+void Oam_Init(void);
 #endif
-#ifndef M2C_SELF_func_020497b0
-M2C_UNK func_020497b0(void);
+#ifndef M2C_SELF_Oam_FindPaletteSlot
+M2C_UNK Oam_FindPaletteSlot(void);
 #endif
-#ifndef M2C_SELF_func_02049844
-void func_02049844(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_ReleasePalette
+void CActorSprite_ReleasePalette(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020498dc
-void func_020498dc(M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_ReleasePaletteOnUpdate
+void CActorSprite_ReleasePaletteOnUpdate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020499a8
-void func_020499a8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_AssignPalette
+void CActorSprite_AssignPalette(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02049b00
-void func_02049b00(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorSprite_SetPaletteSlot
+void CActorSprite_SetPaletteSlot(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02049c08
-void func_02049c08(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Oam_LoadPaletteSlot
+void Oam_LoadPaletteSlot(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02049c74
-void func_02049c74(void);
+#ifndef M2C_SELF_Oam_ResetPaletteSlots
+void Oam_ResetPaletteSlots(void);
 #endif
-#ifndef M2C_SELF_func_02049cdc
-void func_02049cdc(M2C_UNK);
+#ifndef M2C_SELF_Particle_EmitFalling
+void Particle_EmitFalling(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02049ed4
-void func_02049ed4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_FallingEmitterCtor
+void Particle_FallingEmitterCtor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02049fc0
-void func_02049fc0(M2C_UNK);
+#ifndef M2C_SELF_Particle_EmitProjectiles
+void Particle_EmitProjectiles(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204a1d8
-void func_0204a1d8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_ProjectileEmitterCtor
+void Particle_ProjectileEmitterCtor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204a2c8
-void func_0204a2c8(M2C_UNK);
+#ifndef M2C_SELF_Particle_EmitRising
+void Particle_EmitRising(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204a478
-void func_0204a478(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_RisingEmitterCtor
+void Particle_RisingEmitterCtor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204a588
-void func_0204a588(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_EmitterCtor
+void Particle_EmitterCtor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204a6ec
-void func_0204a6ec(M2C_UNK);
+#ifndef M2C_SELF_Particle_UnregisterEmitter
+void Particle_UnregisterEmitter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204a794
-void func_0204a794(void);
+#ifndef M2C_SELF_Particle_KillByEmitter
+void Particle_KillByEmitter(void);
 #endif
-#ifndef M2C_SELF_func_0204a818
-void func_0204a818(void);
+#ifndef M2C_SELF_Particle_Shutdown
+void Particle_Shutdown(void);
 #endif
-#ifndef M2C_SELF_func_0204a9a4
-void func_0204a9a4(void);
+#ifndef M2C_SELF_Particle_UpdateAndDraw
+void Particle_UpdateAndDraw(void);
 #endif
-#ifndef M2C_SELF_func_0204aaac
-void func_0204aaac(void);
+#ifndef M2C_SELF_Particle_RegisterEmitter
+void Particle_RegisterEmitter(void);
 #endif
-#ifndef M2C_SELF_func_0204ad98
-void func_0204ad98(M2C_UNK);
+#ifndef M2C_SELF_Particle_StepFalling
+void Particle_StepFalling(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204ae38
-void func_0204ae38(M2C_UNK);
+#ifndef M2C_SELF_Particle_StepProjectile
+void Particle_StepProjectile(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204b594
-void func_0204b594(M2C_UNK);
+#ifndef M2C_SELF_Particle_StepRising
+void Particle_StepRising(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204b718
-M2C_UNK func_0204b718(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Light_FindInRange
+M2C_UNK Light_FindInRange(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204b8a8
-void func_0204b8a8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Light_ApplyToActor
+void Light_ApplyToActor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204ba60
-void func_0204ba60(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Light_SetDiscoLight
+void Light_SetDiscoLight(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204bff0
-void func_0204bff0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Light_Create
+void Light_Create(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204c0d4
-void func_0204c0d4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Light_ApplyPointLight
+void Light_ApplyPointLight(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204c5a4
-void func_0204c5a4(M2C_UNK);
+#ifndef M2C_SELF_Light_Ctor
+void Light_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204c76c
-void func_0204c76c(void);
+#ifndef M2C_SELF_Random_Reload
+void Random_Reload(void);
 #endif
-#ifndef M2C_SELF_func_0204c928
-M2C_UNK func_0204c928(M2C_UNK);
+#ifndef M2C_SELF_Random_Chance
+M2C_UNK Random_Chance(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204ca70
-M2C_UNK func_0204ca70(M2C_UNK);
+#ifndef M2C_SELF_Random_GetUpTo
+M2C_UNK Random_GetUpTo(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204cc68
-void func_0204cc68(M2C_UNK);
+#ifndef M2C_SELF_Random_SetSeed
+void Random_SetSeed(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204ccf8
-void func_0204ccf8(void);
+#ifndef M2C_SELF_Random_Init
+void Random_Init(void);
 #endif
-#ifndef M2C_SELF_func_0204ce0c
-void func_0204ce0c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Time_FormatText
+void Time_FormatText(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204d298
-void func_0204d298(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Save_WriteBytes
+void Save_WriteBytes(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204d314
-void func_0204d314(void);
+#ifndef M2C_SELF_Save_ClearBuffer
+void Save_ClearBuffer(void);
 #endif
-#ifndef M2C_SELF_func_0204d3a8
-void func_0204d3a8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Save_ReadBytes
+void Save_ReadBytes(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204d3fc
-void func_0204d3fc(void);
+#ifndef M2C_SELF_Save_RewindBuffer
+void Save_RewindBuffer(void);
 #endif
-#ifndef M2C_SELF_func_0204d44c
-void func_0204d44c(void);
+#ifndef M2C_SELF_Save_Init
+void Save_Init(void);
 #endif
-#ifndef M2C_SELF_func_0204d550
-void func_0204d550(void);
+#ifndef M2C_SELF_Card_CopyPageStep
+void Card_CopyPageStep(void);
 #endif
-#ifndef M2C_SELF_func_0204d7d4
-void func_0204d7d4(M2C_UNK);
+#ifndef M2C_SELF_Card_CopyNextPage
+void Card_CopyNextPage(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204dae8
-M2C_UNK func_0204dae8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_ComputeChecksum
+M2C_UNK Card_ComputeChecksum(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204db94
-void func_0204db94(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_RefreshPageTable
+void Card_RefreshPageTable(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204ddcc
-void func_0204ddcc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_ReadPageHeaders
+void Card_ReadPageHeaders(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204df34
-M2C_UNK func_0204df34(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_IsPageDataUnchanged
+M2C_UNK Card_IsPageDataUnchanged(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204dfcc
-void func_0204dfcc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_CopySlotAsync
+void Card_CopySlotAsync(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e048
-void func_0204e048(M2C_UNK);
+#ifndef M2C_SELF_Card_CleanCorruptPages
+void Card_CleanCorruptPages(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e1fc
-M2C_UNK func_0204e1fc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_GetPageSize
+M2C_UNK Card_GetPageSize(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e278
-void func_0204e278(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_DeletePage
+void Card_DeletePage(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e3dc
-void func_0204e3dc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_WritePage
+void Card_WritePage(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e5ec
-void func_0204e5ec(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_ReadPagePart
+void Card_ReadPagePart(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e688
-void func_0204e688(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Card_ReadPage
+void Card_ReadPage(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204e814
-void func_0204e814(void);
+#ifndef M2C_SELF_Fade_StepToWhite
+void Fade_StepToWhite(void);
 #endif
-#ifndef M2C_SELF_func_0204e938
-void func_0204e938(void);
+#ifndef M2C_SELF_Fade_StepFromWhite
+void Fade_StepFromWhite(void);
 #endif
-#ifndef M2C_SELF_func_0204ea5c
-void func_0204ea5c(void);
+#ifndef M2C_SELF_Fade_StepToBlack
+void Fade_StepToBlack(void);
 #endif
-#ifndef M2C_SELF_func_0204eb80
-void func_0204eb80(void);
+#ifndef M2C_SELF_Fade_StepFromBlack
+void Fade_StepFromBlack(void);
 #endif
-#ifndef M2C_SELF_func_0204ed50
-M2C_UNK func_0204ed50(void);
+#ifndef M2C_SELF_Fade_Update
+M2C_UNK Fade_Update(void);
 #endif
-#ifndef M2C_SELF_func_0204ee58
-void func_0204ee58(void);
+#ifndef M2C_SELF_Fade_StartOut
+void Fade_StartOut(void);
 #endif
-#ifndef M2C_SELF_func_0204eea4
-void func_0204eea4(void);
+#ifndef M2C_SELF_Fade_StartIn
+void Fade_StartIn(void);
 #endif
-#ifndef M2C_SELF_func_0204eef0
-void func_0204eef0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Screen_SetBlendAlpha
+void Screen_SetBlendAlpha(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204efa8
-void func_0204efa8(void);
+#ifndef M2C_SELF_Fade_Init
+void Fade_Init(void);
 #endif
-#ifndef M2C_SELF_func_0204f028
-void func_0204f028(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CSimpleScroller_DrawTiles
+void CSimpleScroller_DrawTiles(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204f1c0
-void func_0204f1c0(M2C_UNK);
+#ifndef M2C_SELF_CSimpleScroller_OnVBlank
+void CSimpleScroller_OnVBlank(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204f4f4
-void func_0204f4f4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CSimpleScroller_Ctor
+void CSimpleScroller_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204f668
-M2C_UNK func_0204f668(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Stylus_IsInRect
+M2C_UNK Stylus_IsInRect(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204f700
-M2C_UNK func_0204f700(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Stylus_FindRect
+M2C_UNK Stylus_FindRect(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204f7bc
-M2C_UNK func_0204f7bc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Stylus_GetGridCell
+M2C_UNK Stylus_GetGridCell(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204f988
-M2C_UNK func_0204f988(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Stylus_GetMovement
+M2C_UNK Stylus_GetMovement(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204fa4c
-void func_0204fa4c(M2C_UNK);
+#ifndef M2C_SELF_Stylus_Update
+void Stylus_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204fcc0
-void func_0204fcc0(M2C_UNK);
+#ifndef M2C_SELF_Stylus_Init
+void Stylus_Init(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204fd48
-M2C_UNK func_0204fd48(void);
+#ifndef M2C_SELF_Oam_FindFreeTiles
+M2C_UNK Oam_FindFreeTiles(void);
 #endif
-#ifndef M2C_SELF_func_0204fe4c
-void func_0204fe4c(M2C_UNK);
+#ifndef M2C_SELF_Oam_MarkTilesFreedLater
+void Oam_MarkTilesFreedLater(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0204feec
-void func_0204feec(M2C_UNK);
+#ifndef M2C_SELF_Oam_MarkTilesFree
+void Oam_MarkTilesFree(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02050014
-M2C_UNK func_02050014(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Oam_AllocTiles
+M2C_UNK Oam_AllocTiles(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02050390
-void func_02050390(void);
+#ifndef M2C_SELF_Text_RestoreFont
+void Text_RestoreFont(void);
 #endif
-#ifndef M2C_SELF_func_02050448
-void func_02050448(void);
+#ifndef M2C_SELF_Text_SaveFont
+void Text_SaveFont(void);
 #endif
-#ifndef M2C_SELF_func_02050500
-void func_02050500(void);
+#ifndef M2C_SELF_Text_RestoreLayer
+void Text_RestoreLayer(void);
 #endif
-#ifndef M2C_SELF_func_02050598
-void func_02050598(void);
+#ifndef M2C_SELF_Text_SaveLayer
+void Text_SaveLayer(void);
 #endif
-#ifndef M2C_SELF_func_02050630
-void func_02050630(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_LoadInkPalette
+void Text_LoadInkPalette(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02050804
-void func_02050804(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_CopyTilesToVram
+void Text_CopyTilesToVram(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020508cc
-void func_020508cc(void);
+#ifndef M2C_SELF_Text_FlipTile
+void Text_FlipTile(void);
 #endif
-#ifndef M2C_SELF_func_02050c08
-M2C_UNK func_02050c08(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_DrawString
+M2C_UNK Text_DrawString(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02051424
-M2C_UNK func_02051424(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_DrawNextLine
+M2C_UNK Text_DrawNextLine(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020515c8
-M2C_UNK func_020515c8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_DrawWrappedAdvance
+M2C_UNK Text_DrawWrappedAdvance(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205166c
-M2C_UNK func_0205166c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_DrawWrapped
+M2C_UNK Text_DrawWrapped(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02051770
-M2C_UNK func_02051770(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_FindLineBreak
+M2C_UNK Text_FindLineBreak(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020518a4
-M2C_UNK func_020518a4(M2C_UNK);
+#ifndef M2C_SELF_Text_MeasureWidth
+M2C_UNK Text_MeasureWidth(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02051a50
-void func_02051a50(M2C_UNK);
+#ifndef M2C_SELF_Text_SetFont
+void Text_SetFont(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02051b80
-void func_02051b80(void);
+#ifndef M2C_SELF_Text_SetLayer
+void Text_SetLayer(void);
 #endif
-#ifndef M2C_SELF_func_02051d18
-void func_02051d18(void);
+#ifndef M2C_SELF_Font_Init
+void Font_Init(void);
 #endif
-#ifndef M2C_SELF_func_02051d90
-M2C_UNK func_02051d90(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_FormatNumber
+M2C_UNK Text_FormatNumber(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052214
-void func_02052214(M2C_UNK);
+#ifndef M2C_SELF_String_Append
+void String_Append(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052298
-void func_02052298(void);
+#ifndef M2C_SELF_Text_LoadLanguage
+void Text_LoadLanguage(void);
 #endif
-#ifndef M2C_SELF_func_020523fc
-void func_020523fc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ScriptGroup_Load
+void ScriptGroup_Load(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205251c
-void func_0205251c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ScriptSet_RemoveGroup
+void ScriptSet_RemoveGroup(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020525f0
-void func_020525f0(M2C_UNK);
+#ifndef M2C_SELF_ScriptSet_SpawnGroup
+void ScriptSet_SpawnGroup(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052720
-void func_02052720(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ScriptSet_LoadScripts
+void ScriptSet_LoadScripts(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052800
-void func_02052800(M2C_UNK);
+#ifndef M2C_SELF_ScriptSet_RunScript
+void ScriptSet_RunScript(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020528c0
-void func_020528c0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ScriptSet_Load
+void ScriptSet_Load(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052c08
-void func_02052c08(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Script_GetAngleFromCode
+void Script_GetAngleFromCode(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052cd0
-M2C_UNK func_02052cd0(M2C_UNK);
+#ifndef M2C_SELF_RoomScripts_FindEntrance
+M2C_UNK RoomScripts_FindEntrance(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052d34
-void func_02052d34(M2C_UNK);
+#ifndef M2C_SELF_RoomScripts_RunStartScripts
+void RoomScripts_RunStartScripts(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02052ea0
-void func_02052ea0(M2C_UNK);
+#ifndef M2C_SELF_RoomScripts_SpawnStartGroups
+void RoomScripts_SpawnStartGroups(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02053128
-M2C_UNK func_02053128(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RoomScripts_Ctor
+M2C_UNK RoomScripts_Ctor(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205347c
-M2C_UNK func_0205347c(M2C_UNK);
+#ifndef M2C_SELF_Waypoint_FindShortestPath
+M2C_UNK Waypoint_FindShortestPath(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020536e4
-M2C_UNK func_020536e4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Waypoint_FindPath
+M2C_UNK Waypoint_FindPath(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02053d14
-void func_02053d14(M2C_UNK);
+#ifndef M2C_SELF_Waypoint_ResolveLinks
+void Waypoint_ResolveLinks(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02053e38
-void func_02053e38(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Waypoint_AddFromRecord
+void Waypoint_AddFromRecord(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02054010
-void func_02054010(M2C_UNK);
+#ifndef M2C_SELF_CBGDisplayMenu_ShowPainting
+void CBGDisplayMenu_ShowPainting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02054178
-void func_02054178(M2C_UNK);
+#ifndef M2C_SELF_CBGDisplayMenu_Update
+void CBGDisplayMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02054564
-void func_02054564(M2C_UNK);
+#ifndef M2C_SELF_CBGDisplayMenu_Start
+void CBGDisplayMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02054ba8
-void func_02054ba8(M2C_UNK);
+#ifndef M2C_SELF_CCreditsMenu_Update
+void CCreditsMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02054f00
-void func_02054f00(M2C_UNK);
+#ifndef M2C_SELF_CCreditsMenu_Start
+void CCreditsMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205522c
-void func_0205522c(M2C_UNK);
+#ifndef M2C_SELF_CCommunicationErrorMenu_Start
+void CCommunicationErrorMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02055608
-void func_02055608(M2C_UNK);
+#ifndef M2C_SELF_CArtButton_OnTouchStart
+void CArtButton_OnTouchStart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02055814
-void func_02055814(M2C_UNK);
+#ifndef M2C_SELF_COptionPageConcept_Open
+void COptionPageConcept_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02055adc
-void func_02055adc(M2C_UNK);
+#ifndef M2C_SELF_COptionPageCredits_Update
+void COptionPageCredits_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02055f7c
-void func_02055f7c(M2C_UNK);
+#ifndef M2C_SELF_COptionPageCredits_Open
+void COptionPageCredits_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02056124
-void func_02056124(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_State_SetSfxVolume
+void State_SetSfxVolume(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02056208
-void func_02056208(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_State_SetMusicVolume
+void State_SetMusicVolume(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020563cc
-void func_020563cc(M2C_UNK);
+#ifndef M2C_SELF_COptionsMenu_Update
+void COptionsMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02056554
-void func_02056554(M2C_UNK);
+#ifndef M2C_SELF_COptionsMenu_Start
+void COptionsMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02056d34
-void func_02056d34(M2C_UNK);
+#ifndef M2C_SELF_COptionPageMusic_Open
+void COptionPageMusic_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02056f10
-void func_02056f10(M2C_UNK);
+#ifndef M2C_SELF_COptionPageSFX_Open
+void COptionPageSFX_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02057108
-void func_02057108(M2C_UNK);
+#ifndef M2C_SELF_CVolumeSlider_OnTouchMove
+void CVolumeSlider_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205718c
-void func_0205718c(M2C_UNK);
+#ifndef M2C_SELF_CVolumeSlider_OnTouchEnd
+void CVolumeSlider_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020572c8
-void func_020572c8(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_UpdateButtons
+void CPopupManager_UpdateButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020577e4
-void func_020577e4(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_CopyTilemap
+void CPopupManager_CopyTilemap(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020578e4
-void func_020578e4(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_DrawButtons
+void CPopupManager_DrawButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02057a14
-void func_02057a14(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_BuildWindow
+void CPopupManager_BuildWindow(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020581d8
-void func_020581d8(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_RestoreScreen
+void CPopupManager_RestoreScreen(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02058388
-void func_02058388(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_OnVBlank
+void CPopupManager_OnVBlank(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205844c
-void func_0205844c(M2C_UNK);
+#ifndef M2C_SELF_CPopupManager_Update
+void CPopupManager_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205871c
-void func_0205871c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Game_ShowPopup
+void Game_ShowPopup(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02058d70
-void func_02058d70(void);
+#ifndef M2C_SELF_CUnderConstructionMenu_Start
+void CUnderConstructionMenu_Start(void);
 #endif
-#ifndef M2C_SELF_func_02059088
-void func_02059088(M2C_UNK);
+#ifndef M2C_SELF_CVideoScreenMenu_Start
+void CVideoScreenMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205934c
-void func_0205934c(M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_Update
+void CCellphoneMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02059fb0
-void func_02059fb0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateIncomingMessage
+void CCellphoneMenu_UpdateIncomingMessage(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205a434
-void func_0205a434(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateMaidReply
+void CCellphoneMenu_UpdateMaidReply(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205a820
-void func_0205a820(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdatePrankReply
+void CCellphoneMenu_UpdatePrankReply(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205ac44
-void func_0205ac44(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateFriendReply
+void CCellphoneMenu_UpdateFriendReply(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205b12c
-void func_0205b12c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateContacts
+void CCellphoneMenu_UpdateContacts(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205b638
-void func_0205b638(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdatePhonebook
+void CCellphoneMenu_UpdatePhonebook(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205bda0
-void func_0205bda0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateMessageList
+void CCellphoneMenu_UpdateMessageList(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205c414
-void func_0205c414(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateMessageView
+void CCellphoneMenu_UpdateMessageView(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205cfec
-void func_0205cfec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_UpdateHome
+void CCellphoneMenu_UpdateHome(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205d35c
-void func_0205d35c(M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_Start
+void CCellphoneMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205ddfc
-M2C_UNK func_0205ddfc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCellphoneMenu_Ctor
+M2C_UNK CCellphoneMenu_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205df2c
-void func_0205df2c(M2C_UNK);
+#ifndef M2C_SELF_Phone_Update
+void Phone_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205e2d8
-void func_0205e2d8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Phone_AddMessage
+void Phone_AddMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205e398
-void func_0205e398(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Phone_ReceiveCall
+void Phone_ReceiveCall(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205e868
-void func_0205e868(M2C_UNK);
+#ifndef M2C_SELF_Phone_Ctor
+void Phone_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205e9ac
-void func_0205e9ac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Phone_DeleteMessage
+void Phone_DeleteMessage(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205ebb0
-void func_0205ebb0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Clothing_ChangeTo
+void Clothing_ChangeTo(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205ee88
-void func_0205ee88(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Dust_EnterRoom
+void Dust_EnterRoom(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f114
-void func_0205f114(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Dust_CatchUp
+void Dust_CatchUp(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f2d0
-void func_0205f2d0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Dust_Add
+void Dust_Add(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f408
-void func_0205f408(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_NpcTask_AddFurnishRoom
+void NpcTask_AddFurnishRoom(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f52c
-void func_0205f52c(M2C_UNK);
+#ifndef M2C_SELF_NpcTask_AddAlienGoons
+void NpcTask_AddAlienGoons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f62c
-void func_0205f62c(M2C_UNK);
+#ifndef M2C_SELF_NpcTask_AddRobotGoons
+void NpcTask_AddRobotGoons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f72c
-void func_0205f72c(M2C_UNK);
+#ifndef M2C_SELF_NpcTask_AddJimmyGoons
+void NpcTask_AddJimmyGoons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0205f82c
-void func_0205f82c(M2C_UNK);
+#ifndef M2C_SELF_NpcTask_AddCrimeSpreeBob
+void NpcTask_AddCrimeSpreeBob(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020602a0
-void func_020602a0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartRoomItemTheft
+void GuestEvent_StartRoomItemTheft(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02060410
-void func_02060410(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartGuestItemTheft
+void GuestEvent_StartGuestItemTheft(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02060624
-void func_02060624(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_SwapFurniture
+void GuestEvent_SwapFurniture(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02060d4c
-void func_02060d4c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartItemRequest
+void GuestEvent_StartItemRequest(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02060ea0
-void func_02060ea0(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartVermin
+void GuestEvent_StartVermin(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061288
-void func_02061288(void);
+#ifndef M2C_SELF_GuestEvent_StartStackedDeck
+void GuestEvent_StartStackedDeck(void);
 #endif
-#ifndef M2C_SELF_func_02061358
-void func_02061358(void);
+#ifndef M2C_SELF_GuestEvent_StartTumbleweeds
+void GuestEvent_StartTumbleweeds(void);
 #endif
-#ifndef M2C_SELF_func_02061468
-void func_02061468(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartLostPhone
+void GuestEvent_StartLostPhone(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020615b0
-void func_020615b0(void);
+#ifndef M2C_SELF_GuestEvent_StartDoublePrizes
+void GuestEvent_StartDoublePrizes(void);
 #endif
-#ifndef M2C_SELF_func_02061680
-void func_02061680(void);
+#ifndef M2C_SELF_GuestEvent_StartDanceParty
+void GuestEvent_StartDanceParty(void);
 #endif
-#ifndef M2C_SELF_func_02061758
-void func_02061758(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartSpilledBag
+void GuestEvent_StartSpilledBag(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061978
-void func_02061978(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartAlienInvasion
+void GuestEvent_StartAlienInvasion(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061aac
-void func_02061aac(M2C_UNK);
+#ifndef M2C_SELF_NpcTask_AddAlienVisitors
+void NpcTask_AddAlienVisitors(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061be0
-void func_02061be0(M2C_UNK);
+#ifndef M2C_SELF_NpcTask_CancelForNpc
+void NpcTask_CancelForNpc(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061d74
-void func_02061d74(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_PhoneMessage_Assign
+void PhoneMessage_Assign(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061df8
-void func_02061df8(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_StartFreezerRescue
+void GuestEvent_StartFreezerRescue(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02061fbc
-void func_02061fbc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LobbyFightFlirty
+void GuestEvent_LobbyFightFlirty(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020623dc
-void func_020623dc(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LostInDesertRescueLoopy
+void GuestEvent_LostInDesertRescueLoopy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062624
-void func_02062624(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_AlienAbductionLoopy
+void GuestEvent_AlienAbductionLoopy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206279c
-void func_0206279c(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_JailedAngry
+void GuestEvent_JailedAngry(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062988
-void func_02062988(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LobbyFightAngry
+void GuestEvent_LobbyFightAngry(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062bf0
-void func_02062bf0(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_BreaksFurnitureAngry
+void GuestEvent_BreaksFurnitureAngry(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062d78
-void func_02062d78(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_KidnappedSad
+void GuestEvent_KidnappedSad(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02062fa4
-void func_02062fa4(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_AlienAbductionSad
+void GuestEvent_AlienAbductionSad(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02063178
-void func_02063178(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_LobbyFightHappy
+void GuestEvent_LobbyFightHappy(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02063370
-void func_02063370(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_HungryHappy
+void GuestEvent_HungryHappy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020634b8
-void func_020634b8(M2C_UNK);
+#ifndef M2C_SELF_GuestEvent_DesertTreasureHappy
+void GuestEvent_DesertTreasureHappy(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020637bc
-void func_020637bc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Fire_EnterRoom
+void Fire_EnterRoom(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02063f64
-void func_02063f64(M2C_UNK);
+#ifndef M2C_SELF_Fire_Reset
+void Fire_Reset(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206403c
-void func_0206403c(M2C_UNK);
+#ifndef M2C_SELF_Fire_Ctor
+void Fire_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02064058
-void func_02064058(M2C_UNK);
+#ifndef M2C_SELF_State_CatchUpClock
+void State_CatchUpClock(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02064198
-M2C_UNK func_02064198(M2C_UNK);
+#ifndef M2C_SELF_State_CanChangeRoom
+M2C_UNK State_CanChangeRoom(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206422c
-void func_0206422c(M2C_UNK);
+#ifndef M2C_SELF_State_CanStartConversation
+void State_CanStartConversation(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206430c
-void func_0206430c(void);
+#ifndef M2C_SELF_State_OnClockRead
+void State_OnClockRead(void);
 #endif
-#ifndef M2C_SELF_func_020643fc
-void func_020643fc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_State_TryEnterExit
+void State_TryEnterExit(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020644b8
-M2C_UNK func_020644b8(M2C_UNK);
+#ifndef M2C_SELF_State_IsRaining
+M2C_UNK State_IsRaining(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020646a4
-void func_020646a4(M2C_UNK);
+#ifndef M2C_SELF_State_Save
+void State_Save(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020648b0
-void func_020648b0(M2C_UNK);
+#ifndef M2C_SELF_State_Load
+void State_Load(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02064d0c
-void func_02064d0c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_State_WriteSaveHeader
+void State_WriteSaveHeader(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02064f18
-void func_02064f18(M2C_UNK);
+#ifndef M2C_SELF_State_Reset
+void State_Reset(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02065560
-void func_02065560(M2C_UNK);
+#ifndef M2C_SELF_State_AdvanceRobotBossFight
+void State_AdvanceRobotBossFight(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020659cc
-void func_020659cc(M2C_UNK);
+#ifndef M2C_SELF_State_Update
+void State_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02065ae0
-void func_02065ae0(M2C_UNK);
+#ifndef M2C_SELF_State_Ctor
+void State_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02065e0c
-void func_02065e0c(void);
+#ifndef M2C_SELF_CToolVacuum_Use
+void CToolVacuum_Use(void);
 #endif
-#ifndef M2C_SELF_func_020662c0
-void func_020662c0(void);
+#ifndef M2C_SELF_CToolDetector_Use
+void CToolDetector_Use(void);
 #endif
-#ifndef M2C_SELF_func_020666d8
-void func_020666d8(void);
+#ifndef M2C_SELF_CToolDetector_CanUse
+void CToolDetector_CanUse(void);
 #endif
-#ifndef M2C_SELF_func_020667e4
-void func_020667e4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_UpdateNearbyAlert
+void GPMenu_CCore_UpdateNearbyAlert(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02066c30
-void func_02066c30(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_OnVBlank
+void GPMenu_CCore_OnVBlank(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02066cac
-void func_02066cac(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_UpdateSpinTouch
+void GPMenu_CCore_UpdateSpinTouch(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206719c
-void func_0206719c(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_UpdateSpin
+void GPMenu_CCore_UpdateSpin(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02067378
-void func_02067378(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_UpdatePortrait
+void GPMenu_CCore_UpdatePortrait(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02067698
-void func_02067698(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_SetPortrait
+void GPMenu_CCore_SetPortrait(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02067a04
-void func_02067a04(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_RefreshTarget
+void GPMenu_CCore_RefreshTarget(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02067cd4
-void func_02067cd4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_Update
+void GPMenu_CCore_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020681d4
-M2C_UNK func_020681d4(void);
+#ifndef M2C_SELF_GPMenu_IsRatarangTargetNear
+M2C_UNK GPMenu_IsRatarangTargetNear(void);
 #endif
-#ifndef M2C_SELF_func_020682ec
-void func_020682ec(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_Start
+void GPMenu_CCore_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069138
-void func_02069138(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_DeletingDtor_Thunk
+void GPMenu_CCore_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069148
-void func_02069148(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_OnVBlank_Thunk
+void GPMenu_CCore_OnVBlank_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069158
-void func_02069158(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CCore_Dtor_Thunk
+void GPMenu_CCore_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020691e8
-void func_020691e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_UpdateTargetIcon
+void GPMenu_CTabInteract_UpdateTargetIcon(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069550
-void func_02069550(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_GetTargetSpacing
+void GPMenu_CTabInteract_GetTargetSpacing(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069654
-void func_02069654(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_UpdateCarousel
+void GPMenu_CTabInteract_UpdateCarousel(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020697bc
-void func_020697bc(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_LayoutTargets
+void GPMenu_CTabInteract_LayoutTargets(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069a28
-void func_02069a28(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_RebuildTargets
+void GPMenu_CTabInteract_RebuildTargets(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02069d28
-void func_02069d28(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_UpdateTargets
+void GPMenu_CTabInteract_UpdateTargets(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206a0b4
-void func_0206a0b4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_UpdateActionButtons
+void GPMenu_CTabInteract_UpdateActionButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206a288
-void func_0206a288(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_ResetActions
+void GPMenu_CTabInteract_ResetActions(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206a564
-void func_0206a564(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_UpdateKeys
+void GPMenu_CTabInteract_UpdateKeys(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206addc
-M2C_UNK func_0206addc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_FindNextTarget
+M2C_UNK GPMenu_CTabInteract_FindNextTarget(M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_0206ae64
 void func_0206ae64(void);
 #endif
-#ifndef M2C_SELF_func_0206b118
-void func_0206b118(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_HandleActionResult
+void GPMenu_CTabInteract_HandleActionResult(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206b534
-void func_0206b534(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_Close
+void GPMenu_CTabInteract_Close(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206b6b0
-void func_0206b6b0(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabInteract_Open
+void GPMenu_CTabInteract_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206bc04
-void func_0206bc04(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTargetSelector_OnTouchStart
+void GPMenu_CTargetSelector_OnTouchStart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206be9c
-void func_0206be9c(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CInteractSelector_OnTouchMove
+void GPMenu_CInteractSelector_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206c0d4
-void func_0206c0d4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CActionButton_OnClick
+void GPMenu_CActionButton_OnClick(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206c234
-void func_0206c234(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CToolButton_OnTouchMove
+void GPMenu_CToolButton_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206c3c4
-void func_0206c3c4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CPocketButton_OnTouchStart
+void GPMenu_CPocketButton_OnTouchStart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206c444
-void func_0206c444(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_LoadItems
+void GPMenu_CTabPockets_LoadItems(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206c73c
-void func_0206c73c(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_DiscardItem
+void GPMenu_CTabPockets_DiscardItem(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206ca24
-void func_0206ca24(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_ReleaseTool
+void GPMenu_CTabPockets_ReleaseTool(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206cbf4
-void func_0206cbf4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_DragTool
+void GPMenu_CTabPockets_DragTool(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206cd70
-void func_0206cd70(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_SelectTool
+void GPMenu_CTabPockets_SelectTool(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206d07c
-void func_0206d07c(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_ReleaseItem
+void GPMenu_CTabPockets_ReleaseItem(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206d438
-void func_0206d438(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_DragItem
+void GPMenu_CTabPockets_DragItem(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206d6e0
-void func_0206d6e0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_SelectItem
+void GPMenu_CTabPockets_SelectItem(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206da38
-void func_0206da38(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabPockets_Open
+void GPMenu_CTabPockets_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206e4f4
-void func_0206e4f4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CArrowButton_OnTouchMove
+void GPMenu_CArrowButton_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206e5b0
-void func_0206e5b0(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_ScrollToSelection
+void GPMenu_CTabGoals_ScrollToSelection(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206e6e4
-void func_0206e6e4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_DrawSelection
+void GPMenu_CTabGoals_DrawSelection(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206e8d4
-void func_0206e8d4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_DrawEntry
+void GPMenu_CTabGoals_DrawEntry(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206eb9c
-void func_0206eb9c(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_RebuildList
+void GPMenu_CTabGoals_RebuildList(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206f2bc
-void func_0206f2bc(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_Update
+void GPMenu_CTabGoals_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206f3dc
-void func_0206f3dc(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_Close
+void GPMenu_CTabGoals_Close(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206f530
-void func_0206f530(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabGoals_Open
+void GPMenu_CTabGoals_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206fb08
-void func_0206fb08(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CListButton_OnTouchMove
+void GPMenu_CListButton_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206fc08
-void func_0206fc08(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CButtonArrow_OnTouchMove
+void GPMenu_CButtonArrow_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206fcf4
-void func_0206fcf4(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CButtonArrow_OnTouchStart
+void GPMenu_CButtonArrow_OnTouchStart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206fd90
-void func_0206fd90(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabRelations_ShowNpc
+void GPMenu_CTabRelations_ShowNpc(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0206ffbc
-void func_0206ffbc(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabRelations_UpdatePortraits
+void GPMenu_CTabRelations_UpdatePortraits(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020700f8
-void func_020700f8(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabRelations_Update
+void GPMenu_CTabRelations_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020702e8
-void func_020702e8(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabRelations_Open
+void GPMenu_CTabRelations_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02070a3c
-void func_02070a3c(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CSoundSlider_OnTouchEnd
+void GPMenu_CSoundSlider_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02070e58
-void func_02070e58(M2C_UNK);
+#ifndef M2C_SELF_GPMenu_CTabOptions_Open
+void GPMenu_CTabOptions_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02071554
-void func_02071554(M2C_UNK);
+#ifndef M2C_SELF_CHBlankHeatWave_UpdateTable
+void CHBlankHeatWave_UpdateTable(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02071858
-void func_02071858(void);
+#ifndef M2C_SELF_HBlank_IrqHandler
+void HBlank_IrqHandler(void);
 #endif
-#ifndef M2C_SELF_func_02071a90
-void func_02071a90(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CNPCMoodMeter_SetNpc
+void CNPCMoodMeter_SetNpc(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02071e44
-void func_02071e44(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CHudDisplay_ShowNotification
+void CHudDisplay_ShowNotification(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02072060
-void func_02072060(M2C_UNK);
+#ifndef M2C_SELF_CHudDisplay_Update
+void CHudDisplay_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02072310
-void func_02072310(M2C_UNK);
+#ifndef M2C_SELF_CHudDisplay_Init
+void CHudDisplay_Init(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02072530
-void func_02072530(M2C_UNK);
+#ifndef M2C_SELF_CMoodMeter_Draw
+void CMoodMeter_Draw(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02072c18
-void func_02072c18(M2C_UNK);
+#ifndef M2C_SELF_CMoodMeter_Update
+void CMoodMeter_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02072d00
-void func_02072d00(M2C_UNK);
+#ifndef M2C_SELF_CMoodMeter_SetRatio
+void CMoodMeter_SetRatio(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02072fec
-void func_02072fec(M2C_UNK);
+#ifndef M2C_SELF_Hotel_CatchUpTimers
+void Hotel_CatchUpTimers(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020730dc
-void func_020730dc(M2C_UNK);
+#ifndef M2C_SELF_Hotel_Update
+void Hotel_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020733f0
-M2C_UNK func_020733f0(M2C_UNK);
+#ifndef M2C_SELF_Hotel_GetScore
+M2C_UNK Hotel_GetScore(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020734a0
-void func_020734a0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Hotel_SetRoomBuilt
+void Hotel_SetRoomBuilt(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020735cc
-M2C_UNK func_020735cc(void);
+#ifndef M2C_SELF_Hotel_IsPenthouseOccupied
+M2C_UNK Hotel_IsPenthouseOccupied(void);
 #endif
-#ifndef M2C_SELF_func_020736bc
-void func_020736bc(M2C_UNK);
+#ifndef M2C_SELF_Hotel_CleanAllRooms
+void Hotel_CleanAllRooms(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020739d4
-M2C_UNK func_020739d4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Hotel_TrashObject
+M2C_UNK Hotel_TrashObject(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02073cd0
-void func_02073cd0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Hotel_AddObjectToCurrentRoom
+void Hotel_AddObjectToCurrentRoom(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02073d48
-void func_02073d48(M2C_UNK);
+#ifndef M2C_SELF_Hotel_InitNewGame
+void Hotel_InitNewGame(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02073fdc
-void func_02073fdc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Ick_SpawnInRoom
+void Ick_SpawnInRoom(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020743a0
-void func_020743a0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Ick_Add
+void Ick_Add(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074538
-void func_02074538(M2C_UNK);
+#ifndef M2C_SELF_Ick_RemoveOneFromCurrentRoom
+void Ick_RemoveOneFromCurrentRoom(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020745c4
-void func_020745c4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Text_FormatGroupedNumber
+void Text_FormatGroupedNumber(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020747f8
-void func_020747f8(M2C_UNK);
+#ifndef M2C_SELF_Sanity_ApplyActivity
+void Sanity_ApplyActivity(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074978
-void func_02074978(M2C_UNK);
+#ifndef M2C_SELF_Sanity_UpdateUrges
+void Sanity_UpdateUrges(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074b58
-void func_02074b58(M2C_UNK);
+#ifndef M2C_SELF_Sanity_ResetAfterCollapse
+void Sanity_ResetAfterCollapse(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074bc0
-void func_02074bc0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sanity_ClearUrge
+void Sanity_ClearUrge(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074bec
-void func_02074bec(M2C_UNK);
+#ifndef M2C_SELF_Sanity_Init
+void Sanity_Init(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02074c98
-void func_02074c98(M2C_UNK);
+#ifndef M2C_SELF_Sanity_Update
+void Sanity_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02075370
-void func_02075370(M2C_UNK);
+#ifndef M2C_SELF_CInteractObjectMenu_Update
+void CInteractObjectMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02075788
-void func_02075788(M2C_UNK);
+#ifndef M2C_SELF_Bills_RepossessObject
+void Bills_RepossessObject(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020759e4
-M2C_UNK func_020759e4(void);
+#ifndef M2C_SELF_Bills_ComputeAmount
+M2C_UNK Bills_ComputeAmount(void);
 #endif
-#ifndef M2C_SELF_func_02075b54
-void func_02075b54(M2C_UNK);
+#ifndef M2C_SELF_Bills_Update
+void Bills_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02075dec
-void func_02075dec(M2C_UNK);
+#ifndef M2C_SELF_CMap_PlayWardrobeExit
+void CMap_PlayWardrobeExit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02076230
-void func_02076230(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMap_UpdateAmbience
+void CMap_UpdateAmbience(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207697c
-void func_0207697c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMap_ResetCamera
+void CMap_ResetCamera(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02076b60
-void func_02076b60(M2C_UNK);
+#ifndef M2C_SELF_Camera_FocusOnTarget
+void Camera_FocusOnTarget(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02076c90
-void func_02076c90(M2C_UNK);
+#ifndef M2C_SELF_CMap_Stop
+void CMap_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02076d00
-void func_02076d00(M2C_UNK);
+#ifndef M2C_SELF_CMap_Update
+void CMap_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02076f00
-void func_02076f00(M2C_UNK);
+#ifndef M2C_SELF_CMap_Start
+void CMap_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077678
-void func_02077678(M2C_UNK);
+#ifndef M2C_SELF_Goal_Complete
+void Goal_Complete(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077824
-void func_02077824(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Goal_Unlock
+void Goal_Unlock(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020778ac
-void func_020778ac(M2C_UNK);
+#ifndef M2C_SELF_Goal_IsNextReady
+void Goal_IsNextReady(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077978
-M2C_UNK func_02077978(M2C_UNK);
+#ifndef M2C_SELF_Goal_IsMissionComplete
+M2C_UNK Goal_IsMissionComplete(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077aac
-void func_02077aac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Room_GetScoreRate
+void Room_GetScoreRate(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077ce4
-M2C_UNK func_02077ce4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Game_DetectSims2GbaCartridge
+M2C_UNK Game_DetectSims2GbaCartridge(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077e4c
-M2C_UNK func_02077e4c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_GetRoomOccupant
+M2C_UNK Npc_GetRoomOccupant(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077ef4
-M2C_UNK func_02077ef4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_IsRoomVacant
+M2C_UNK Npc_IsRoomVacant(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02077fa4
-void func_02077fa4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_SimulateAbsence
+void Npc_SimulateAbsence(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02078420
-void func_02078420(M2C_UNK);
+#ifndef M2C_SELF_Npc_ResetTable
+void Npc_ResetTable(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020787e0
-void func_020787e0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_SendPhoneCall
+void Npc_SendPhoneCall(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02078cb0
-void func_02078cb0(M2C_UNK);
+#ifndef M2C_SELF_Npc_StartGoonRaid
+void Npc_StartGoonRaid(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02078e94
-void func_02078e94(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_MakeRandomCall
+void Npc_MakeRandomCall(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02079e70
-void func_02079e70(M2C_UNK);
+#ifndef M2C_SELF_Npc_UpdateAll
+void Npc_UpdateAll(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207b654
-void func_0207b654(M2C_UNK);
+#ifndef M2C_SELF_Npc_UpdateFurnitureDemands
+void Npc_UpdateFurnitureDemands(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207bb64
-void func_0207bb64(M2C_UNK);
+#ifndef M2C_SELF_Npc_ShowAbsenceNews
+void Npc_ShowAbsenceNews(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207bf4c
-M2C_UNK func_0207bf4c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_PickRandomGuest
+M2C_UNK Npc_PickRandomGuest(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207c038
-M2C_UNK func_0207c038(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_PickRandomCaller
+M2C_UNK Npc_PickRandomCaller(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207c134
-void func_0207c134(M2C_UNK);
+#ifndef M2C_SELF_Npc_CompleteAlienQuest
+void Npc_CompleteAlienQuest(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207c370
-void func_0207c370(M2C_UNK);
+#ifndef M2C_SELF_Npc_CompleteRescueQuest
+void Npc_CompleteRescueQuest(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207c7d4
-void func_0207c7d4(M2C_UNK);
+#ifndef M2C_SELF_Npc_CompleteJailQuest
+void Npc_CompleteJailQuest(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207cdf0
-void func_0207cdf0(M2C_UNK);
+#ifndef M2C_SELF_Npc_CountKidnapperDefeated
+void Npc_CountKidnapperDefeated(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207d2cc
-M2C_UNK func_0207d2cc(M2C_UNK);
+#ifndef M2C_SELF_Npc_DeliverQuestItem
+M2C_UNK Npc_DeliverQuestItem(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207d998
-void func_0207d998(M2C_UNK);
+#ifndef M2C_SELF_Npc_UpdateQuestTimers
+void Npc_UpdateQuestTimers(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207dfc4
-void func_0207dfc4(M2C_UNK);
+#ifndef M2C_SELF_Npc_SpreadMoods
+void Npc_SpreadMoods(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207e390
-void func_0207e390(M2C_UNK);
+#ifndef M2C_SELF_Npc_UpdateRoamers
+void Npc_UpdateRoamers(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207e5f4
-void func_0207e5f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_ChooseDestination
+void Npc_ChooseDestination(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207ea00
-void func_0207ea00(M2C_UNK);
+#ifndef M2C_SELF_Npc_AssignRooms
+void Npc_AssignRooms(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207eb3c
-void func_0207eb3c(M2C_UNK);
+#ifndef M2C_SELF_Npc_SpawnVisitor
+void Npc_SpawnVisitor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207ee48
-void func_0207ee48(M2C_UNK);
+#ifndef M2C_SELF_Npc_UpdateArrivals
+void Npc_UpdateArrivals(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207f2e8
-void func_0207f2e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_CheckIn
+void Npc_CheckIn(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207f63c
-void func_0207f63c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_CheckOut
+void Npc_CheckOut(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207fa64
-void func_0207fa64(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_RemoveGuest
+void Npc_RemoveGuest(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207fcfc
-void func_0207fcfc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_GetRoomBill
+void Npc_GetRoomBill(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207feb4
-void func_0207feb4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_RemoveGuestById
+void Npc_RemoveGuestById(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0207ff00
-void func_0207ff00(M2C_UNK);
+#ifndef M2C_SELF_Npc_UpdateDepartures
+void Npc_UpdateDepartures(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02080300
-void func_02080300(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_SpawnForRoom
+void Npc_SpawnForRoom(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02080674
-void func_02080674(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_SpawnQuestActors
+void Npc_SpawnQuestActors(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02081c00
-void func_02081c00(void);
+#ifndef M2C_SELF_Npc_SpawnExtraRobot
+void Npc_SpawnExtraRobot(void);
 #endif
-#ifndef M2C_SELF_func_02082008
-void func_02082008(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_CountVerminCaught
+void Npc_CountVerminCaught(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082268
-void func_02082268(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Room_FindFreeSpawnPoint
+void Room_FindFreeSpawnPoint(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020824a4
-void func_020824a4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_PlaceAtSpawnPoint
+void Npc_PlaceAtSpawnPoint(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020826f0
-M2C_UNK func_020826f0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_GetSocialVoice
+M2C_UNK Npc_GetSocialVoice(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020827a4
-M2C_UNK func_020827a4(void);
+#ifndef M2C_SELF_Npc_GetVoiceSound
+M2C_UNK Npc_GetVoiceSound(void);
 #endif
-#ifndef M2C_SELF_func_0208297c
-void func_0208297c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_SetGiftRequest
+void Npc_SetGiftRequest(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082b4c
-void func_02082b4c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_StartConversation
+void Npc_StartConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082cf0
-void func_02082cf0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_SetConversation
+void Npc_SetConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082e68
-M2C_UNK func_02082e68(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_IsConversationRepeatable
+M2C_UNK Npc_IsConversationRepeatable(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082ea0
-M2C_UNK func_02082ea0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Npc_GetConversation
+M2C_UNK Npc_GetConversation(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082ed8
-void func_02082ed8(M2C_UNK);
+#ifndef M2C_SELF_Npc_ClearAllConversations
+void Npc_ClearAllConversations(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02082fe4
-void func_02082fe4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_CreateDualRisingEffect
+void Particle_CreateDualRisingEffect(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020830a0
-void func_020830a0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_CreateFlameEffect
+void Particle_CreateFlameEffect(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083118
-void func_02083118(M2C_UNK);
+#ifndef M2C_SELF_Particle_CreateFallingEffect
+void Particle_CreateFallingEffect(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020831c0
-void func_020831c0(M2C_UNK);
+#ifndef M2C_SELF_Particle_DestroyEffects
+void Particle_DestroyEffects(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083218
-void func_02083218(M2C_UNK);
+#ifndef M2C_SELF_Particle_UpdateEffects
+void Particle_UpdateEffects(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083290
-void func_02083290(M2C_UNK);
+#ifndef M2C_SELF_Particle_ResetEffects
+void Particle_ResetEffects(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020832f4
-void func_020832f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Particle_StartEffect
+void Particle_StartEffect(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020833ac
-void func_020833ac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Player_UnlockConceptArt
+void Player_UnlockConceptArt(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020834b0
-void func_020834b0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Player_RestorePosition
+void Player_RestorePosition(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208387c
-void func_0208387c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Player_SpawnRoomPickups
+void Player_SpawnRoomPickups(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083bf0
-void func_02083bf0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Player_AddAspirationPoint
+void Player_AddAspirationPoint(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083d60
-void func_02083d60(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Pocket_RemoveItemAt
+void Pocket_RemoveItemAt(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083e18
-void func_02083e18(M2C_UNK);
+#ifndef M2C_SELF_Player_Reset
+void Player_Reset(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083fa8
-void func_02083fa8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Menu_CenterWindow
+void Menu_CenterWindow(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02083fcc
-void func_02083fcc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Menu_FitWindowToText
+void Menu_FitWindowToText(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020840dc
-void func_020840dc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Menu_DrawWindowFrame
+void Menu_DrawWindowFrame(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020843e8
-void func_020843e8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Menu_SetWindowTiles
+void Menu_SetWindowTiles(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020844c4
-void func_020844c4(M2C_UNK);
+#ifndef M2C_SELF_CScene_UpdateNightNodes
+void CScene_UpdateNightNodes(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020845bc
-void func_020845bc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScene_PlaceAtEntrance
+void CScene_PlaceAtEntrance(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208475c
-M2C_UNK func_0208475c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScene_FindNearestEntrance
+M2C_UNK CScene_FindNearestEntrance(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02084894
-void func_02084894(M2C_UNK);
+#ifndef M2C_SELF_CScene_Load
+void CScene_Load(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02084d8c
-void func_02084d8c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScene_UpdateWallFade
+void CScene_UpdateWallFade(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020852f8
-void func_020852f8(M2C_UNK);
+#ifndef M2C_SELF_CScene_DeletingDtor
+void CScene_DeletingDtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02085424
-void func_02085424(M2C_UNK);
+#ifndef M2C_SELF_CScene_Dtor
+void CScene_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020855b4
-M2C_UNK func_020855b4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Palette_LerpColor
+M2C_UNK Palette_LerpColor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020856f4
-void func_020856f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RoomLight_Apply
+void RoomLight_Apply(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02085954
-void func_02085954(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RoomLight_Interpolate
+void RoomLight_Interpolate(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02085d3c
-void func_02085d3c(M2C_UNK);
+#ifndef M2C_SELF_RoomLight_Update
+void RoomLight_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02085df8
-void func_02085df8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_RoomLight_Load
+void RoomLight_Load(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02085f24
-void func_02085f24(M2C_UNK);
+#ifndef M2C_SELF_RoomLight_Ctor
+void RoomLight_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02086108
-void func_02086108(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_CheckTriggerZones
+void World_CheckTriggerZones(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02086240
-void func_02086240(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_ListTargetsByAngle
+void World_ListTargetsByAngle(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208695c
-void func_0208695c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_ListActorsByDistance
+void World_ListActorsByDistance(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02086bf0
-M2C_UNK func_02086bf0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_IsNearWaterSource
+M2C_UNK World_IsNearWaterSource(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02086e18
-M2C_UNK func_02086e18(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_FindNearestActor
+M2C_UNK World_FindNearestActor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020870dc
-M2C_UNK func_020870dc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_PickRandomActor
+M2C_UNK World_PickRandomActor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020872e4
-void func_020872e4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_SweepBetween
+void World_SweepBetween(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020873e4
-void func_020873e4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_PlaceOnGround
+void World_PlaceOnGround(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020877e4
-void func_020877e4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_MoveActor
+void World_MoveActor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020879c8
-void func_020879c8(void);
+#ifndef M2C_SELF_World_CreatePlayer
+void World_CreatePlayer(void);
 #endif
-#ifndef M2C_SELF_func_02087b10
-M2C_UNK func_02087b10(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_CreateNpc
+M2C_UNK World_CreateNpc(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02087b84
-void func_02087b84(M2C_UNK);
+#ifndef M2C_SELF_World_SpawnMissionRods
+void World_SpawnMissionRods(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02087cdc
-void func_02087cdc(M2C_UNK);
+#ifndef M2C_SELF_World_MarkMissionRodTaken
+void World_MarkMissionRodTaken(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02087df4
-void func_02087df4(M2C_UNK);
+#ifndef M2C_SELF_World_SpawnRoomObjects
+void World_SpawnRoomObjects(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02088180
-void func_02088180(M2C_UNK);
+#ifndef M2C_SELF_World_Ctor
+void World_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02088294
-void func_02088294(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bubble_SetPosition
+void Bubble_SetPosition(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02088610
-void func_02088610(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bubble_Show
+void Bubble_Show(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02088880
-void func_02088880(M2C_UNK);
+#ifndef M2C_SELF_CSpamMenu_Update
+void CSpamMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02088b30
-void func_02088b30(M2C_UNK);
+#ifndef M2C_SELF_CSpamMenu_Start
+void CSpamMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020891ac
-void func_020891ac(M2C_UNK);
+#ifndef M2C_SELF_CNPCButton_OnClick
+void CNPCButton_OnClick(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208928c
-void func_0208928c(M2C_UNK);
+#ifndef M2C_SELF_CActionButton_OnClick
+void CActionButton_OnClick(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208930c
-void func_0208930c(M2C_UNK);
+#ifndef M2C_SELF_Keyboard_TypeChar
+void Keyboard_TypeChar(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02089420
-void func_02089420(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Keyboard_SetText
+void Keyboard_SetText(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020894fc
-M2C_UNK func_020894fc(M2C_UNK);
+#ifndef M2C_SELF_Keyboard_Update
+M2C_UNK Keyboard_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02089a68
-void func_02089a68(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Keyboard_Open
+void Keyboard_Open(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02089dfc
-void func_02089dfc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Weather_SampleTrack
+void Weather_SampleTrack(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208a13c
-void func_0208a13c(M2C_UNK);
+#ifndef M2C_SELF_Weather_Update
+void Weather_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208ab54
-void func_0208ab54(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Weather_Set
+void Weather_Set(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b014
-void func_0208b014(M2C_UNK);
+#ifndef M2C_SELF_IInteractable_BaseDtor
+void IInteractable_BaseDtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b078
-void func_0208b078(M2C_UNK);
+#ifndef M2C_SELF_IInteractable_DeletingDtor
+void IInteractable_DeletingDtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b0e4
-void func_0208b0e4(M2C_UNK);
+#ifndef M2C_SELF_IInteractable_Dtor
+void IInteractable_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b230
-void func_0208b230(M2C_UNK);
+#ifndef M2C_SELF_IInteractable_GetDefinition
+void IInteractable_GetDefinition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b2dc
-void func_0208b2dc(void);
+#ifndef M2C_SELF_IInteractable_RefreshHud
+void IInteractable_RefreshHud(void);
 #endif
-#ifndef M2C_SELF_func_0208b3d4
-void func_0208b3d4(M2C_UNK);
+#ifndef M2C_SELF_IInteractable_RemoveAction
+void IInteractable_RemoveAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b4fc
-void func_0208b4fc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_IInteractableMonthly_DoAction
+void IInteractableMonthly_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208b754
-void func_0208b754(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_IInteractablePlaceable_DoAction
+void IInteractablePlaceable_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208bb98
-void func_0208bb98(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_IInteractablePlaceable_Ctor
+void IInteractablePlaceable_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208c384
-M2C_UNK func_0208c384(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Interactable_Create
+M2C_UNK Interactable_Create(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208d2d8
-void func_0208d2d8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableChair_DeletingDtor_Thunk
+void CInteractableChair_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208d2e8
-void func_0208d2e8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableChair_Dtor_Thunk
+void CInteractableChair_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208d360
-void func_0208d360(M2C_UNK);
+#ifndef M2C_SELF_CInteractableCountable_DoAction
+void CInteractableCountable_DoAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208d898
-void func_0208d898(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableAlienAutopsy_DoAction
+void CInteractableAlienAutopsy_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208dcdc
-void func_0208dcdc(M2C_UNK);
+#ifndef M2C_SELF_CInteractableAlienAutopsy_GetDefinition
+void CInteractableAlienAutopsy_GetDefinition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208df00
-void func_0208df00(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableArcade_DoAction
+void CInteractableArcade_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e214
-void func_0208e214(M2C_UNK);
+#ifndef M2C_SELF_CInteractableArcade_DeletingDtor_Thunk
+void CInteractableArcade_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e224
-void func_0208e224(M2C_UNK);
+#ifndef M2C_SELF_CInteractableArcade_Dtor_Thunk
+void CInteractableArcade_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e6d0
-void func_0208e6d0(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBed_DeletingDtor_Thunk
+void CInteractableBed_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e6e0
-void func_0208e6e0(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBed_Dtor_Thunk
+void CInteractableBed_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e740
-void func_0208e740(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBills_DoAction
+void CInteractableBills_DoAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208e9d4
-void func_0208e9d4(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBlueprints_DoAction
+void CInteractableBlueprints_DoAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208ec10
-void func_0208ec10(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBrandingIron_DoAction
+void CInteractableBrandingIron_DoAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208f304
-void func_0208f304(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBunyip_DeletingDtor_Thunk
+void CInteractableBunyip_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208f314
-void func_0208f314(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBunyip_Dtor_Thunk
+void CInteractableBunyip_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208f69c
-void func_0208f69c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBubbler_DeletingDtor_Thunk
+void CInteractableBubbler_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208f6ac
-void func_0208f6ac(M2C_UNK);
+#ifndef M2C_SELF_CInteractableBubbler_Dtor_Thunk
+void CInteractableBubbler_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208f73c
-void func_0208f73c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableCellphone_DoAction
+void CInteractableCellphone_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fa38
-void func_0208fa38(M2C_UNK);
+#ifndef M2C_SELF_CInteractableCellphone_DeletingDtor_Thunk
+void CInteractableCellphone_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fa48
-void func_0208fa48(M2C_UNK);
+#ifndef M2C_SELF_CInteractableCellphone_Dtor_Thunk
+void CInteractableCellphone_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fbb0
-void func_0208fbb0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableComputer_DoAction
+void CInteractableComputer_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fd24
-void func_0208fd24(M2C_UNK);
+#ifndef M2C_SELF_CInteractableComputer_DeletingDtor_Thunk
+void CInteractableComputer_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fd34
-void func_0208fd34(M2C_UNK);
+#ifndef M2C_SELF_CInteractableComputer_Dtor_Thunk
+void CInteractableComputer_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0208fd94
-void func_0208fd94(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableConcierge_DoAction
+void CInteractableConcierge_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020900b8
-void func_020900b8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableCow_DoAction
+void CInteractableCow_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02090988
-void func_02090988(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableDanceMachine_DoAction
+void CInteractableDanceMachine_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02090df4
-void func_02090df4(M2C_UNK);
+#ifndef M2C_SELF_CInteractableDanceMachine_DeletingDtor_Thunk
+void CInteractableDanceMachine_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02090e04
-void func_02090e04(M2C_UNK);
+#ifndef M2C_SELF_CInteractableDanceMachine_Dtor_Thunk
+void CInteractableDanceMachine_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02090f90
-void func_02090f90(M2C_UNK);
+#ifndef M2C_SELF_CInteractableDanishDresser_DeletingDtor_Thunk
+void CInteractableDanishDresser_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02090fa0
-void func_02090fa0(M2C_UNK);
+#ifndef M2C_SELF_CInteractableDanishDresser_Dtor_Thunk
+void CInteractableDanishDresser_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209116c
-void func_0209116c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableDecorative_DeletingDtor_Thunk
+void CInteractableDecorative_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209117c
-void func_0209117c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableDecorative_Dtor_Thunk
+void CInteractableDecorative_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020911dc
-void func_020911dc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableEgyptStatue_DoAction
+void CInteractableEgyptStatue_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02091834
-void func_02091834(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableElevator_Ctor
+void CInteractableElevator_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02092004
-void func_02092004(M2C_UNK);
+#ifndef M2C_SELF_CPocketableFood_UseFromPocket
+void CPocketableFood_UseFromPocket(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209237c
-void func_0209237c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableFreezerMeat_DoAction
+void CInteractableFreezerMeat_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02092adc
-void func_02092adc(M2C_UNK);
+#ifndef M2C_SELF_CInteractableFridge_DeletingDtor_Thunk
+void CInteractableFridge_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02092aec
-void func_02092aec(M2C_UNK);
+#ifndef M2C_SELF_CInteractableFridge_Dtor_Thunk
+void CInteractableFridge_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02092b4c
-void func_02092b4c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableFurnace_DoAction
+void CInteractableFurnace_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02092c4c
-void func_02092c4c(void);
+#ifndef M2C_SELF_CInteractableFurnace_GetDefinition
+void CInteractableFurnace_GetDefinition(void);
 #endif
-#ifndef M2C_SELF_func_02092c7c
-void func_02092c7c(void);
+#ifndef M2C_SELF_CInteractableFurnace_UpdateActions
+void CInteractableFurnace_UpdateActions(void);
 #endif
-#ifndef M2C_SELF_func_020932e0
-void func_020932e0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableGoon_DoAction
+void CInteractableGoon_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020937b4
-void func_020937b4(void);
+#ifndef M2C_SELF_CPocketableGrowthPotion_UseFromPocket
+void CPocketableGrowthPotion_UseFromPocket(void);
 #endif
-#ifndef M2C_SELF_func_02093960
-void func_02093960(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableLottery_DoAction
+void CInteractableLottery_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02093c8c
-void func_02093c8c(M2C_UNK);
+#ifndef M2C_SELF_CInteractablePainting_KeepAsFavorite
+void CInteractablePainting_KeepAsFavorite(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209432c
-void func_0209432c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableCouch_DoAction
+void CInteractableCouch_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020946bc
-void func_020946bc(M2C_UNK);
+#ifndef M2C_SELF_CInteractableCouch_DeletingDtor_Thunk
+void CInteractableCouch_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020946cc
-void func_020946cc(M2C_UNK);
+#ifndef M2C_SELF_CInteractableCouch_Dtor_Thunk
+void CInteractableCouch_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02094c18
-void func_02094c18(M2C_UNK);
+#ifndef M2C_SELF_CInteractableModBed_DeletingDtor_Thunk
+void CInteractableModBed_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02094c28
-void func_02094c28(M2C_UNK);
+#ifndef M2C_SELF_CInteractableModBed_Dtor_Thunk
+void CInteractableModBed_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02094c88
-void func_02094c88(M2C_UNK);
+#ifndef M2C_SELF_CInteractableMoogooMonkey_DoAction
+void CInteractableMoogooMonkey_DoAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02094f54
-M2C_UNK func_02094f54(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableMoneyMachine_Ctor
+M2C_UNK CInteractableMoneyMachine_Ctor(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020950f8
-void func_020950f8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableMoneyMachine_DeletingDtor_Thunk
+void CInteractableMoneyMachine_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02095108
-void func_02095108(M2C_UNK);
+#ifndef M2C_SELF_CInteractableMoneyMachine_Dtor_Thunk
+void CInteractableMoneyMachine_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02095534
-void func_02095534(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableNPC_DoAction
+void CInteractableNPC_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02095cac
-void func_02095cac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableNPC_BuildActions
+void CInteractableNPC_BuildActions(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02096148
-void func_02096148(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableNPC_Ctor
+void CInteractableNPC_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02096358
-void func_02096358(M2C_UNK);
+#ifndef M2C_SELF_CInteractablePileOfMoney_DoAction
+void CInteractablePileOfMoney_DoAction(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020966bc
-void func_020966bc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractablePirateGame_DoAction
+void CInteractablePirateGame_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02096b0c
-void func_02096b0c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableRatsuit_DoAction
+void CInteractableRatsuit_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02096f44
-void func_02096f44(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSarco_DeletingDtor_Thunk
+void CInteractableSarco_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02096f54
-void func_02096f54(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSarco_Dtor_Thunk
+void CInteractableSarco_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020970c8
-void func_020970c8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSink_DeletingDtor_Thunk
+void CInteractableSink_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020970d8
-void func_020970d8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSink_Dtor_Thunk
+void CInteractableSink_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02097138
-void func_02097138(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableSheriff_DoAction
+void CInteractableSheriff_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02097788
-void func_02097788(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableShopkeeper_DoAction
+void CInteractableShopkeeper_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02098e6c
-void func_02098e6c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableShower_DeletingDtor_Thunk
+void CInteractableShower_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02098e7c
-void func_02098e7c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableShower_Dtor_Thunk
+void CInteractableShower_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02098edc
-void func_02098edc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableSkillpoint_DoAction
+void CInteractableSkillpoint_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020990f4
-void func_020990f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableSkyDive_DoAction
+void CInteractableSkyDive_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209937c
-void func_0209937c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSkyDive_DeletingDtor_Thunk
+void CInteractableSkyDive_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209938c
-void func_0209938c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSkyDive_Dtor_Thunk
+void CInteractableSkyDive_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020995f0
-void func_020995f0(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSlotMachine_DeletingDtor_Thunk
+void CInteractableSlotMachine_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02099600
-void func_02099600(M2C_UNK);
+#ifndef M2C_SELF_CInteractableSlotMachine_Dtor_Thunk
+void CInteractableSlotMachine_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02099bb4
-void func_02099bb4(M2C_UNK);
+#ifndef M2C_SELF_CInteractableToilet_DeletingDtor_Thunk
+void CInteractableToilet_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02099bc4
-void func_02099bc4(M2C_UNK);
+#ifndef M2C_SELF_CInteractableToilet_Dtor_Thunk
+void CInteractableToilet_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02099db8
-void func_02099db8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTrash_DeletingDtor_Thunk
+void CInteractableTrash_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02099dc8
-void func_02099dc8(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTrash_Dtor_Thunk
+void CInteractableTrash_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02099e70
-void func_02099e70(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableTreadmill_DoAction
+void CInteractableTreadmill_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209a130
-void func_0209a130(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTreadmill_DeletingDtor_Thunk
+void CInteractableTreadmill_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209a140
-void func_0209a140(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTreadmill_Dtor_Thunk
+void CInteractableTreadmill_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209a1e8
-void func_0209a1e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableTV_DoAction
+void CInteractableTV_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209a840
-void func_0209a840(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableTV_Ctor
+void CInteractableTV_Ctor(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209aa1c
-void func_0209aa1c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTV_DeletingDtor_Thunk
+void CInteractableTV_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209aa2c
-void func_0209aa2c(M2C_UNK);
+#ifndef M2C_SELF_CInteractableTV_Dtor_Thunk
+void CInteractableTV_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209ac38
-void func_0209ac38(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CInteractableXamStereo_DoAction
+void CInteractableXamStereo_DoAction(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209aeb0
-void func_0209aeb0(M2C_UNK);
+#ifndef M2C_SELF_CInteractableXamStereo_DeletingDtor_Thunk
+void CInteractableXamStereo_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209aec0
-void func_0209aec0(M2C_UNK);
+#ifndef M2C_SELF_CInteractableXamStereo_Dtor_Thunk
+void CInteractableXamStereo_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209b0cc
-void func_0209b0cc(M2C_UNK);
+#ifndef M2C_SELF_CInteractableZoltron_DeletingDtor_Thunk
+void CInteractableZoltron_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209b0dc
-void func_0209b0dc(M2C_UNK);
+#ifndef M2C_SELF_CInteractableZoltron_Dtor_Thunk
+void CInteractableZoltron_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209b0ec
-M2C_UNK func_0209b0ec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Zone_Contains
+M2C_UNK Zone_Contains(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209b3e0
-M2C_UNK func_0209b3e0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_World_GetZone
+M2C_UNK World_GetZone(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209b838
-void func_0209b838(M2C_UNK);
+#ifndef M2C_SELF_ZoneExit_Enter
+void ZoneExit_Enter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209bb64
-void func_0209bb64(void);
+#ifndef M2C_SELF_ArcadeArmada_UpdateEnemyShots
+void ArcadeArmada_UpdateEnemyShots(void);
 #endif
-#ifndef M2C_SELF_func_0209bd04
-void func_0209bd04(void);
+#ifndef M2C_SELF_ArcadeArmada_UpdateInvaders
+void ArcadeArmada_UpdateInvaders(void);
 #endif
-#ifndef M2C_SELF_func_0209c18c
-void func_0209c18c(void);
+#ifndef M2C_SELF_ArcadeArmada_UpdatePlayerShot
+void ArcadeArmada_UpdatePlayerShot(void);
 #endif
-#ifndef M2C_SELF_func_0209c3f4
-void func_0209c3f4(void);
+#ifndef M2C_SELF_ArcadeArmada_StartWave
+void ArcadeArmada_StartWave(void);
 #endif
-#ifndef M2C_SELF_func_0209c564
-void func_0209c564(void);
+#ifndef M2C_SELF_ArcadeArmada_Update
+void ArcadeArmada_Update(void);
 #endif
-#ifndef M2C_SELF_func_0209cae8
-void func_0209cae8(M2C_UNK);
+#ifndef M2C_SELF_ArcadeArmada_Enter
+void ArcadeArmada_Enter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209ce3c
-void func_0209ce3c(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_DrawCanvas
+void CArtGallery_DrawCanvas(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209cf74
-void func_0209cf74(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_BrushStroke
+void CArtGallery_BrushStroke(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209d1ec
-void func_0209d1ec(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_UpdateDrag
+void CArtGallery_UpdateDrag(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209d638
-void func_0209d638(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_Stop
+void CArtGallery_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209d6a0
-void func_0209d6a0(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_Update
+void CArtGallery_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209db54
-void func_0209db54(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_Start
+void CArtGallery_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209e6e4
-void func_0209e6e4(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_DeletingDtor_Thunk
+void CArtGallery_DeletingDtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209e6f4
-void func_0209e6f4(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_OnVBlank_Thunk
+void CArtGallery_OnVBlank_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209e704
-void func_0209e704(M2C_UNK);
+#ifndef M2C_SELF_CArtGallery_Dtor_Thunk
+void CArtGallery_Dtor_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209ea48
-void func_0209ea48(void);
+#ifndef M2C_SELF_ArcadeBustinOut_UpdateBall
+void ArcadeBustinOut_UpdateBall(void);
 #endif
-#ifndef M2C_SELF_func_0209ed6c
-void func_0209ed6c(void);
+#ifndef M2C_SELF_ArcadeBustinOut_UpdatePaddle
+void ArcadeBustinOut_UpdatePaddle(void);
 #endif
-#ifndef M2C_SELF_func_0209f0e8
-void func_0209f0e8(void);
+#ifndef M2C_SELF_ArcadeBustinOut_LoadWall
+void ArcadeBustinOut_LoadWall(void);
 #endif
-#ifndef M2C_SELF_func_0209f204
-void func_0209f204(void);
+#ifndef M2C_SELF_ArcadeBustinOut_Update
+void ArcadeBustinOut_Update(void);
 #endif
-#ifndef M2C_SELF_func_0209f700
-void func_0209f700(M2C_UNK);
+#ifndef M2C_SELF_CCrimeMGMenu_DrawArrestButton
+void CCrimeMGMenu_DrawArrestButton(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0209fa4c
-void func_0209fa4c(M2C_UNK);
+#ifndef M2C_SELF_CCrimeMGMenu_Update
+void CCrimeMGMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a06d0
-void func_020a06d0(M2C_UNK);
+#ifndef M2C_SELF_CCrimeMGMenu_Start
+void CCrimeMGMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a0d1c
-void func_020a0d1c(void);
+#ifndef M2C_SELF_ArcadePool_Leave
+void ArcadePool_Leave(void);
 #endif
-#ifndef M2C_SELF_func_020a0ffc
-void func_020a0ffc(void);
+#ifndef M2C_SELF_ArcadePool_Draw
+void ArcadePool_Draw(void);
 #endif
-#ifndef M2C_SELF_func_020a1b3c
-void func_020a1b3c(void);
+#ifndef M2C_SELF_ArcadePool_UpdateState
+void ArcadePool_UpdateState(void);
 #endif
-#ifndef M2C_SELF_func_020a1c24
-void func_020a1c24(void);
+#ifndef M2C_SELF_ArcadePool_UpdateMovement
+void ArcadePool_UpdateMovement(void);
 #endif
-#ifndef M2C_SELF_func_020a2104
-void func_020a2104(void);
+#ifndef M2C_SELF_ArcadeBaseball_DrawGauge
+void ArcadeBaseball_DrawGauge(void);
 #endif
-#ifndef M2C_SELF_func_020a2280
-void func_020a2280(void);
+#ifndef M2C_SELF_ArcadeBaseball_UpdateGauge
+void ArcadeBaseball_UpdateGauge(void);
 #endif
-#ifndef M2C_SELF_func_020a2428
-void func_020a2428(void);
+#ifndef M2C_SELF_ArcadeBaseball_UpdateBall
+void ArcadeBaseball_UpdateBall(void);
 #endif
-#ifndef M2C_SELF_func_020a27c0
-void func_020a27c0(void);
+#ifndef M2C_SELF_ArcadeBaseball_DrawField
+void ArcadeBaseball_DrawField(void);
 #endif
-#ifndef M2C_SELF_func_020a29ec
-void func_020a29ec(void);
+#ifndef M2C_SELF_ArcadeBaseball_Update
+void ArcadeBaseball_Update(void);
 #endif
-#ifndef M2C_SELF_func_020a2b2c
-void func_020a2b2c(M2C_UNK);
+#ifndef M2C_SELF_ArcadeBaseball_Enter
+void ArcadeBaseball_Enter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a2e2c
-void func_020a2e2c(void);
+#ifndef M2C_SELF_ArcadePie_UpdatePies
+void ArcadePie_UpdatePies(void);
 #endif
-#ifndef M2C_SELF_func_020a33ec
-void func_020a33ec(void);
+#ifndef M2C_SELF_ArcadePie_UpdateCatcher
+void ArcadePie_UpdateCatcher(void);
 #endif
-#ifndef M2C_SELF_func_020a361c
-void func_020a361c(void);
+#ifndef M2C_SELF_ArcadePie_Update
+void ArcadePie_Update(void);
 #endif
-#ifndef M2C_SELF_func_020a39a4
-void func_020a39a4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadePie_Enter
+void ArcadePie_Enter(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a3b4c
-void func_020a3b4c(M2C_UNK);
+#ifndef M2C_SELF_Treasure_CollectCells
+void Treasure_CollectCells(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a3bd4
-void func_020a3bd4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Treasure_PlaceItem
+void Treasure_PlaceItem(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a3dc4
-void func_020a3dc4(M2C_UNK);
+#ifndef M2C_SELF_Treasure_PlaceSarcophagus
+void Treasure_PlaceSarcophagus(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a3f40
-M2C_UNK func_020a3f40(M2C_UNK);
+#ifndef M2C_SELF_Treasure_DigUp
+M2C_UNK Treasure_DigUp(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a4174
-M2C_UNK func_020a4174(M2C_UNK);
+#ifndef M2C_SELF_Treasure_GetTypeAt
+M2C_UNK Treasure_GetTypeAt(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a4214
-M2C_UNK func_020a4214(M2C_UNK);
+#ifndef M2C_SELF_Treasure_FindNear
+M2C_UNK Treasure_FindNear(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a4388
-void func_020a4388(M2C_UNK);
+#ifndef M2C_SELF_Treasure_Scatter
+void Treasure_Scatter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a4528
-void func_020a4528(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_Stop
+void CMusicGame_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a461c
-void func_020a461c(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_Update
+void CMusicGame_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a4824
-void func_020a4824(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_Start
+void CMusicGame_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a4c58
-void func_020a4c58(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_RestoreSession
+void CMusicGame_RestoreSession(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a507c
-void func_020a507c(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_SaveSession
+void CMusicGame_SaveSession(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a54a8
-void func_020a54a8(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_EncodeAndDrawMemory
+void CMusicGame_EncodeAndDrawMemory(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a58c4
-void func_020a58c4(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_UpdatePulseColors
+void CMusicGame_UpdatePulseColors(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a59a8
-void func_020a59a8(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_UpdateSprites
+void CMusicGame_UpdateSprites(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a5e40
-void func_020a5e40(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_UpdateSavePrompt
+void CMusicGame_UpdateSavePrompt(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a639c
-void func_020a639c(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_UpdateInterface
+void CMusicGame_UpdateInterface(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a746c
-void func_020a746c(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_LoadGraphics
+void CMusicGame_LoadGraphics(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a7850
-void func_020a7850(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_OnPlayerEvent
+void MusicSong_OnPlayerEvent(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a7e8c
-void func_020a7e8c(M2C_UNK);
+#ifndef M2C_SELF_MusicSong_PlayRingtone
+void MusicSong_PlayRingtone(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a8068
-void func_020a8068(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_Play
+void MusicSong_Play(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a8698
-void func_020a8698(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_MixerThread
+void CMusicGame_MixerThread(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a8774
-void func_020a8774(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_TrimRecording
+void CMusicGame_TrimRecording(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a89ac
-void func_020a89ac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicGame_ReadInput
+void MusicGame_ReadInput(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a8acc
-void func_020a8acc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_StartPlayback
+void CMusicGame_StartPlayback(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a9278
-void func_020a9278(M2C_UNK);
+#ifndef M2C_SELF_MusicSong_ApplyTrackMask
+void MusicSong_ApplyTrackMask(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a93d8
-void func_020a93d8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_BuildPatterns
+void MusicSong_BuildPatterns(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a9788
-void func_020a9788(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_RunKeyboardCommands
+void MusicSong_RunKeyboardCommands(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a999c
-void func_020a999c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_RunMixerCommands
+void MusicSong_RunMixerCommands(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020a9d30
-void func_020a9d30(M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_PollKeyboard
+void CMusicGame_PollKeyboard(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020aa030
-void func_020aa030(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_PollMixerControls
+void CMusicGame_PollMixerControls(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020aa678
-void func_020aa678(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_Tick
+void CMusicGame_Tick(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020aaab8
-void func_020aaab8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicGame_SetState
+void CMusicGame_SetState(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020abad4
-void func_020abad4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_DecodeKeyboard
+void MusicSong_DecodeKeyboard(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020abc64
-void func_020abc64(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_EncodeKeyboard
+void MusicSong_EncodeKeyboard(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020abe04
-void func_020abe04(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_DecodeTrackCommand
+void MusicSong_DecodeTrackCommand(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ac318
-void func_020ac318(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_DecodeMixer
+void MusicSong_DecodeMixer(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ac6d4
-void func_020ac6d4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MusicSong_EncodeMixer
+void MusicSong_EncodeMixer(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020acb90
-void func_020acb90(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMusicSaveMenu_EncodeImaAdpcm
+void CMusicSaveMenu_EncodeImaAdpcm(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020acfe4
-void func_020acfe4(M2C_UNK);
+#ifndef M2C_SELF_CMusicSaveMenu_Update
+void CMusicSaveMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ad228
-void func_020ad228(M2C_UNK);
+#ifndef M2C_SELF_CMusicSaveMenu_Start
+void CMusicSaveMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ad948
-void func_020ad948(M2C_UNK);
+#ifndef M2C_SELF_CMusicSaveMenu_OnPopupResult_Thunk
+void CMusicSaveMenu_OnPopupResult_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ad958
-void func_020ad958(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeBilliards_DrawLine
+void ArcadeBilliards_DrawLine(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020adc84
-void func_020adc84(M2C_UNK);
+#ifndef M2C_SELF_ArcadeBilliards_ResolveHit
+void ArcadeBilliards_ResolveHit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ae150
-void func_020ae150(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec2_Scale
+void Vec2_Scale(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ae21c
-void func_020ae21c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec2_Length
+void Vec2_Length(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ae294
-M2C_UNK func_020ae294(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeBilliards_TestBalls
+M2C_UNK ArcadeBilliards_TestBalls(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ae688
-void func_020ae688(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeBilliards_TestPocket
+void ArcadeBilliards_TestPocket(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ae738
-void func_020ae738(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeBilliards_TestCushion
+void ArcadeBilliards_TestCushion(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020aeacc
-void func_020aeacc(void);
+#ifndef M2C_SELF_ArcadeBilliards_UpdateBalls
+void ArcadeBilliards_UpdateBalls(void);
 #endif
-#ifndef M2C_SELF_func_020af100
-void func_020af100(void);
+#ifndef M2C_SELF_ArcadeBilliards_UpdateCue
+void ArcadeBilliards_UpdateCue(void);
 #endif
-#ifndef M2C_SELF_func_020af620
-void func_020af620(void);
+#ifndef M2C_SELF_ArcadeBilliards_Update
+void ArcadeBilliards_Update(void);
 #endif
-#ifndef M2C_SELF_func_020af850
-void func_020af850(M2C_UNK);
+#ifndef M2C_SELF_ArcadeBilliards_Enter
+void ArcadeBilliards_Enter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020af9ec
-void func_020af9ec(M2C_UNK);
+#ifndef M2C_SELF_SocialGame_End
+void SocialGame_End(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b04b4
-void func_020b04b4(M2C_UNK);
+#ifndef M2C_SELF_SocialGame_UpdateCamera
+void SocialGame_UpdateCamera(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b0658
-void func_020b0658(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SocialGame_AddMeter
+void SocialGame_AddMeter(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b0780
-void func_020b0780(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SocialGame_SetMode
+void SocialGame_SetMode(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b0c84
-void func_020b0c84(M2C_UNK);
+#ifndef M2C_SELF_SocialGame_Update
+void SocialGame_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b1228
-void func_020b1228(M2C_UNK);
+#ifndef M2C_SELF_SocialGame_Start
+void SocialGame_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b28e8
-M2C_UNK func_020b28e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_NotEqual
+M2C_UNK Vec3_NotEqual(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b2940
-void func_020b2940(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Transform_SetPosition
+void Transform_SetPosition(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b2c6c
-void func_020b2c6c(M2C_UNK);
+#ifndef M2C_SELF_CSocialScreen_UpdateButtonAnims
+void CSocialScreen_UpdateButtonAnims(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b2f08
-void func_020b2f08(M2C_UNK);
+#ifndef M2C_SELF_CSocialScreen_Update
+void CSocialScreen_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b3154
-void func_020b3154(M2C_UNK);
+#ifndef M2C_SELF_CSocialScreen_Start
+void CSocialScreen_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b3854
-void func_020b3854(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Painting_Unpack
+void Painting_Unpack(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b38f8
-M2C_UNK func_020b38f8(M2C_UNK);
+#ifndef M2C_SELF_Painting_FillEdges
+M2C_UNK Painting_FillEdges(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b3a20
-void func_020b3a20(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Painting_FloodFill
+void Painting_FloodFill(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b3cbc
-void func_020b3cbc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Painting_DrawLine
+void Painting_DrawLine(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b3ee8
-void func_020b3ee8(M2C_UNK);
+#ifndef M2C_SELF_ArcadeCopter_Enter
+void ArcadeCopter_Enter(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b4078
-void func_020b4078(void);
+#ifndef M2C_SELF_ArcadeCopter_Draw
+void ArcadeCopter_Draw(void);
 #endif
-#ifndef M2C_SELF_func_020b55b0
-void func_020b55b0(void);
+#ifndef M2C_SELF_ArcadeCopter_UpdateDrop
+void ArcadeCopter_UpdateDrop(void);
 #endif
-#ifndef M2C_SELF_func_020b5cf0
-void func_020b5cf0(void);
+#ifndef M2C_SELF_ArcadeCopter_UpdateHelicopter
+void ArcadeCopter_UpdateHelicopter(void);
 #endif
-#ifndef M2C_SELF_func_020b60d8
-M2C_UNK func_020b60d8(void);
+#ifndef M2C_SELF_ArcadeCopter_IsInCloud
+M2C_UNK ArcadeCopter_IsInCloud(void);
 #endif
-#ifndef M2C_SELF_func_020b6210
-void func_020b6210(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeCopter_DrawTileMasked
+void ArcadeCopter_DrawTileMasked(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b62e8
-void func_020b62e8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeCopter_DrawTile
+void ArcadeCopter_DrawTile(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b64e8
-void func_020b64e8(void);
+#ifndef M2C_SELF_ArcadeSisyphus_DrawFall
+void ArcadeSisyphus_DrawFall(void);
 #endif
-#ifndef M2C_SELF_func_020b6718
-void func_020b6718(void);
+#ifndef M2C_SELF_ArcadeSisyphus_DrawApproach
+void ArcadeSisyphus_DrawApproach(void);
 #endif
-#ifndef M2C_SELF_func_020b6948
-void func_020b6948(void);
+#ifndef M2C_SELF_ArcadeSisyphus_DrawPush
+void ArcadeSisyphus_DrawPush(void);
 #endif
-#ifndef M2C_SELF_func_020b6de8
-void func_020b6de8(void);
+#ifndef M2C_SELF_ArcadeSisyphus_Update
+void ArcadeSisyphus_Update(void);
 #endif
-#ifndef M2C_SELF_func_020b7364
-void func_020b7364(void);
+#ifndef M2C_SELF_ArcadeMaze_UpdateEnemies
+void ArcadeMaze_UpdateEnemies(void);
 #endif
-#ifndef M2C_SELF_func_020b7890
-void func_020b7890(void);
+#ifndef M2C_SELF_ArcadeMaze_SpawnRoomEnemies
+void ArcadeMaze_SpawnRoomEnemies(void);
 #endif
-#ifndef M2C_SELF_func_020b79c0
-void func_020b79c0(void);
+#ifndef M2C_SELF_ArcadeMaze_DrawRoom
+void ArcadeMaze_DrawRoom(void);
 #endif
-#ifndef M2C_SELF_func_020b7d0c
-void func_020b7d0c(void);
+#ifndef M2C_SELF_ArcadeMaze_UpdatePlayer
+void ArcadeMaze_UpdatePlayer(void);
 #endif
-#ifndef M2C_SELF_func_020b8530
-void func_020b8530(void);
+#ifndef M2C_SELF_ArcadeMaze_Update
+void ArcadeMaze_Update(void);
 #endif
-#ifndef M2C_SELF_func_020b8838
-void func_020b8838(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ArcadeMaze_Enter
+void ArcadeMaze_Enter(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b8994
-void func_020b8994(M2C_UNK);
+#ifndef M2C_SELF_CollisionFade_RenderCallback
+void CollisionFade_RenderCallback(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b8ab0
-void func_020b8ab0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CollisionFade_CollectNodes
+void CollisionFade_CollectNodes(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b8da8
-M2C_UNK func_020b8da8(M2C_UNK);
+#ifndef M2C_SELF_ModelAnimSlot_Advance
+M2C_UNK ModelAnimSlot_Advance(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b8fa4
-void func_020b8fa4(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_SetNodeVisible
+void ModelAnim_SetNodeVisible(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b90d8
-void func_020b90d8(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_StopExtras
+void ModelAnim_StopExtras(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9154
-void func_020b9154(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_Stop
+void ModelAnim_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b91f4
-void func_020b91f4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_Queue
+void ModelAnim_Queue(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9278
-M2C_UNK func_020b9278(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_IsAtEnd
+M2C_UNK ModelAnim_IsAtEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9348
-void func_020b9348(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_Play
+void ModelAnim_Play(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b96f8
-void func_020b96f8(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_Update
+void ModelAnim_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b98f4
-void func_020b98f4(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_Unload
+void ModelAnim_Unload(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9a54
-void func_020b9a54(M2C_UNK);
+#ifndef M2C_SELF_ModelAnim_Dtor
+void ModelAnim_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9c24
-void func_020b9c24(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Camera_StartPath
+void Camera_StartPath(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9cf4
-void func_020b9cf4(M2C_UNK);
+#ifndef M2C_SELF_Camera_UpdateShake
+void Camera_UpdateShake(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9e8c
-void func_020b9e8c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Camera_StartShake
+void Camera_StartShake(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020b9edc
-void func_020b9edc(M2C_UNK);
+#ifndef M2C_SELF_Camera_UpdateLookTransition
+void Camera_UpdateLookTransition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ba100
-void func_020ba100(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Camera_StartLookTransition
+void Camera_StartLookTransition(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ba1f0
-void func_020ba1f0(M2C_UNK);
+#ifndef M2C_SELF_Camera_UpdateOrbit
+void Camera_UpdateOrbit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ba598
-void func_020ba598(M2C_UNK);
+#ifndef M2C_SELF_Camera_UpdateReturnToOrbit
+void Camera_UpdateReturnToOrbit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020baa58
-void func_020baa58(M2C_UNK);
+#ifndef M2C_SELF_Camera_UpdateState
+void Camera_UpdateState(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bb50c
-void func_020bb50c(M2C_UNK);
+#ifndef M2C_SELF_Camera_OnStateChange
+void Camera_OnStateChange(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bb704
-void func_020bb704(M2C_UNK);
+#ifndef M2C_SELF_Camera_SyncView
+void Camera_SyncView(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bb920
-void func_020bb920(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Camera_LookAt
+void Camera_LookAt(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bbb74
-void func_020bbb74(M2C_UNK);
+#ifndef M2C_SELF_Camera_Ctor
+void Camera_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bbcf0
-void func_020bbcf0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ModelRes_LoadPaletteData
+void ModelRes_LoadPaletteData(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bc1a8
-void func_020bc1a8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_ModelRes_Load
+void ModelRes_Load(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bc528
-void func_020bc528(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_TexPalette_Ctor
+void TexPalette_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bc598
-void func_020bc598(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Render3D_SetOption
+void Render3D_SetOption(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bc86c
-void func_020bc86c(M2C_UNK);
+#ifndef M2C_SELF_Render3D_ApplyLights
+void Render3D_ApplyLights(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bcd60
-void func_020bcd60(M2C_UNK);
+#ifndef M2C_SELF_Render3D_Init
+void Render3D_Init(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bcf94
-void func_020bcf94(M2C_UNK);
+#ifndef M2C_SELF_Render3D_Ctor
+void Render3D_Ctor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bd468
-void func_020bd468(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CNNSG3dResTex_Load
+void CNNSG3dResTex_Load(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bdbe0
-void func_020bdbe0(M2C_UNK);
+#ifndef M2C_SELF_View3D_UpdateFov
+void View3D_UpdateFov(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bdcf8
-void func_020bdcf8(M2C_UNK);
+#ifndef M2C_SELF_Fx_Tan
+void Fx_Tan(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bddbc
-void func_020bddbc(M2C_UNK);
+#ifndef M2C_SELF_View3D_UpdateProjection
+void View3D_UpdateProjection(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be0c0
-void func_020be0c0(M2C_UNK);
+#ifndef M2C_SELF_View3D_UpdateViewMtx
+void View3D_UpdateViewMtx(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be1f8
-void func_020be1f8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_View3D_Ctor
+void View3D_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be320
-void func_020be320(M2C_UNK);
+#ifndef M2C_SELF_CVRAMImage_Unload
+void CVRAMImage_Unload(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be39c
-void func_020be39c(M2C_UNK);
+#ifndef M2C_SELF_CVRAMImage_Reload
+void CVRAMImage_Reload(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be414
-void func_020be414(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CVRAMImage_Load
+void CVRAMImage_Load(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be7a0
-void func_020be7a0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGridObject_SetSize
+void CGridObject_SetSize(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020be8bc
-void func_020be8bc(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_OnTouchEnd
+void CObjectButton_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bed68
-void func_020bed68(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_OnTouchMove
+void CObjectButton_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bee6c
-void func_020bee6c(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_OnTouchStart
+void CObjectButton_OnTouchStart(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bf178
-void func_020bf178(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_UpdatePosition
+void CObjectButton_UpdatePosition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bf4b4
-void func_020bf4b4(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_Rotate
+void CObjectButton_Rotate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bf658
-void func_020bf658(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_EndTransition
+void CObjectButton_EndTransition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bf818
-void func_020bf818(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_DragIcon
+void CObjectButton_DragIcon(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bf8f0
-void func_020bf8f0(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_DragOnGrid
+void CObjectButton_DragOnGrid(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020bfb1c
-void func_020bfb1c(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_DragOnWall
+void CObjectButton_DragOnWall(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0220
-void func_020c0220(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_SnapToWall
+void CObjectButton_SnapToWall(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c030c
-void func_020c030c(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_AutoScroll
+void CObjectButton_AutoScroll(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0404
-M2C_UNK func_020c0404(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_CanPlaceAt
+M2C_UNK CObjectButton_CanPlaceAt(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0708
-void func_020c0708(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_StartTransition
+void CObjectButton_StartTransition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c07d0
-void func_020c07d0(M2C_UNK);
+#ifndef M2C_SELF_CObjectButton_Init
+void CObjectButton_Init(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0d98
-void func_020c0d98(M2C_UNK);
+#ifndef M2C_SELF_CBlueprintStylus_OnTouchMove
+void CBlueprintStylus_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0df0
-void func_020c0df0(M2C_UNK);
+#ifndef M2C_SELF_CRotateButton_OnTouchEnd
+void CRotateButton_OnTouchEnd(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0e74
-void func_020c0e74(M2C_UNK);
+#ifndef M2C_SELF_CRotateButton_OnTouchMove
+void CRotateButton_OnTouchMove(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c0f38
-void func_020c0f38(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_ApplyCamera
+void CPlacementMenu_ApplyCamera(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c119c
-void func_020c119c(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_FadeActors
+void CPlacementMenu_FadeActors(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c1278
-void func_020c1278(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_LookAtWall
+void CPlacementMenu_LookAtWall(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c1628
-void func_020c1628(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_StartExit
+void CPlacementMenu_StartExit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c1970
-void func_020c1970(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_MoveObject
+void CPlacementMenu_MoveObject(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c1c64
-void func_020c1c64(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_ScrollBy
+void CPlacementMenu_ScrollBy(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c1d80
-void func_020c1d80(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_DragScroll
+void CPlacementMenu_DragScroll(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c1eb4
-void func_020c1eb4(M2C_UNK);
+#ifndef M2C_SELF_RoomGrid_PlaceActor
+void RoomGrid_PlaceActor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c25f4
-void func_020c25f4(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_Stop
+void CPlacementMenu_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c27d0
-void func_020c27d0(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_Update
+void CPlacementMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c2e04
-void func_020c2e04(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_PlanToWorld
+void CPlacementMenu_PlanToWorld(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c2eac
-void func_020c2eac(M2C_UNK);
+#ifndef M2C_SELF_CPlacementMenu_Start
+void CPlacementMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c40a8
-void func_020c40a8(M2C_UNK);
+#ifndef M2C_SELF_WirelessSession_Exchange
+void WirelessSession_Exchange(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c45f4
-M2C_UNK func_020c45f4(void);
+#ifndef M2C_SELF_WH_End
+M2C_UNK WH_End(void);
 #endif
-#ifndef M2C_SELF_func_020c4798
-void func_020c4798(M2C_UNK);
+#ifndef M2C_SELF_HostList_AddOrRefresh
+void HostList_AddOrRefresh(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c48f4
-M2C_UNK func_020c48f4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_WH_ChildConnect
+M2C_UNK WH_ChildConnect(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c4b50
-void func_020c4b50(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutStartChild
+void WH_StateOutStartChild(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c4fe4
-void func_020c4fe4(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutStartChildMP
+void WH_StateOutStartChildMP(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c53dc
-void func_020c53dc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_WH_StartScan
+void WH_StartScan(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c5674
-void func_020c5674(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutStartScan
+void WH_StateOutStartScan(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c5b60
-void func_020c5b60(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutEndScan
+void WH_StateOutEndScan(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c5c50
-void func_020c5c50(void);
+#ifndef M2C_SELF_WH_StartMeasureChannel
+void WH_StartMeasureChannel(void);
 #endif
-#ifndef M2C_SELF_func_020c5f2c
-void func_020c5f2c(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutMeasureChannel
+void WH_StateOutMeasureChannel(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c6268
-M2C_UNK func_020c6268(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_WH_ParentConnect
+M2C_UNK WH_ParentConnect(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c652c
-void func_020c652c(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutSetParentParam
+void WH_StateOutSetParentParam(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c6710
-void func_020c6710(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutStartParent
+void WH_StateOutStartParent(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c6aa0
-void func_020c6aa0(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutStartParentMP
+void WH_StateOutStartParentMP(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c6edc
-M2C_UNK func_020c6edc(void);
+#ifndef M2C_SELF_WH_GetMeasureChannel
+M2C_UNK WH_GetMeasureChannel(void);
 #endif
-#ifndef M2C_SELF_func_020c6f40
-void func_020c6f40(void);
+#ifndef M2C_SELF_WH_EndScan
+void WH_EndScan(void);
 #endif
-#ifndef M2C_SELF_func_020c7254
-void func_020c7254(void);
+#ifndef M2C_SELF_WH_Finalize
+void WH_Finalize(void);
 #endif
-#ifndef M2C_SELF_func_020c7980
-void func_020c7980(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutEndParent
+void WH_StateOutEndParent(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c7b24
-void func_020c7b24(M2C_UNK);
+#ifndef M2C_SELF_Wireless_WaitForStep
+void Wireless_WaitForStep(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c7bb4
-void func_020c7bb4(void);
+#ifndef M2C_SELF_WH_StateInEndChild
+void WH_StateInEndChild(void);
 #endif
-#ifndef M2C_SELF_func_020c7dd0
-void func_020c7dd0(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutEndChild
+void WH_StateOutEndChild(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c7f68
-void func_020c7f68(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutEndParentKeyShare
+void WH_StateOutEndParentKeyShare(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c8164
-void func_020c8164(void);
+#ifndef M2C_SELF_WH_Reset
+void WH_Reset(void);
 #endif
-#ifndef M2C_SELF_func_020c8350
-void func_020c8350(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutReset
+void WH_StateOutReset(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c849c
-void func_020c849c(void);
+#ifndef M2C_SELF_WH_Initialize
+void WH_Initialize(void);
 #endif
-#ifndef M2C_SELF_func_020c86c4
-M2C_UNK func_020c86c4(void);
+#ifndef M2C_SELF_WH_StateInPowerOn
+M2C_UNK WH_StateInPowerOn(void);
 #endif
-#ifndef M2C_SELF_func_020c8808
-void func_020c8808(M2C_UNK);
+#ifndef M2C_SELF_WH_StateOutPowerOn
+void WH_StateOutPowerOn(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c88ec
-M2C_UNK func_020c88ec(void);
+#ifndef M2C_SELF_WH_StateInEnable
+M2C_UNK WH_StateInEnable(void);
 #endif
-#ifndef M2C_SELF_func_020c8d38
-void func_020c8d38(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_HostList_AppendRealloc
+void HostList_AppendRealloc(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c8fa4
-void func_020c8fa4(M2C_UNK);
+#ifndef M2C_SELF_HostList_GetGrowCapacity
+void HostList_GetGrowCapacity(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c90ac
-void func_020c90ac(M2C_UNK);
+#ifndef M2C_SELF_HostListBuffer_Dtor
+void HostListBuffer_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c9164
-void func_020c9164(M2C_UNK);
+#ifndef M2C_SELF_HostList_Dtor
+void HostList_Dtor(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c91f8
-void func_020c91f8(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_CreateClientSprites
+void CWirelessLobby_CreateClientSprites(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c9444
-void func_020c9444(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_CreateHostListSprites
+void CWirelessLobby_CreateHostListSprites(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c9694
-void func_020c9694(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_CreateHostSprites
+void CWirelessLobby_CreateHostSprites(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c99d0
-void func_020c99d0(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_CreateModeSprites
+void CWirelessLobby_CreateModeSprites(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020c9f40
-void func_020c9f40(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_DrawPlayerNames
+void CWirelessLobby_DrawPlayerNames(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ca190
-void func_020ca190(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_UpdateClient
+void CWirelessLobby_UpdateClient(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ca618
-void func_020ca618(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_UpdateHostList
+void CWirelessLobby_UpdateHostList(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cac74
-void func_020cac74(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_UpdateHost
+void CWirelessLobby_UpdateHost(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cb238
-void func_020cb238(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_UpdateModeSelect
+void CWirelessLobby_UpdateModeSelect(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cba00
-void func_020cba00(M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_Start
+void CWirelessLobby_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cc040
-M2C_UNK func_020cc040(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CWirelessLobby_EraseHostEntry
+M2C_UNK CWirelessLobby_EraseHostEntry(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cc110
-void func_020cc110(void);
+#ifndef M2C_SELF_CTradingGame_OnPageWritten
+void CTradingGame_OnPageWritten(void);
 #endif
-#ifndef M2C_SELF_func_020cc1f8
-M2C_UNK func_020cc1f8(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_TransferChunk
+M2C_UNK CTradingGame_TransferChunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cc54c
-void func_020cc54c(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_UpdateSavePainting
+void CTradingGame_UpdateSavePainting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ccb48
-void func_020ccb48(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_UpdateSaveSong
+void CTradingGame_UpdateSaveSong(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cd168
-void func_020cd168(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_UpdateChoosePainting
+void CTradingGame_UpdateChoosePainting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cd510
-void func_020cd510(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_UpdateChooseSong
+void CTradingGame_UpdateChooseSong(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cd814
-void func_020cd814(void);
+#ifndef M2C_SELF_CTradingGame_UpdateChooseType
+void CTradingGame_UpdateChooseType(void);
 #endif
-#ifndef M2C_SELF_func_020cda54
-void func_020cda54(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartWaitForPartner
+void CTradingGame_StartWaitForPartner(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cdc00
-void func_020cdc00(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartReceive
+void CTradingGame_StartReceive(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cddac
-void func_020cddac(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartSendPainting
+void CTradingGame_StartSendPainting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cdfd8
-void func_020cdfd8(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartSendSong
+void CTradingGame_StartSendSong(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ce240
-void func_020ce240(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartSaveSong
+void CTradingGame_StartSaveSong(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ce890
-void func_020ce890(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartChooseSong
+void CTradingGame_StartChooseSong(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ced38
-void func_020ced38(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartSavePainting
+void CTradingGame_StartSavePainting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cf434
-void func_020cf434(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartChoosePainting
+void CTradingGame_StartChoosePainting(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cf958
-void func_020cf958(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_StartChooseType
+void CTradingGame_StartChooseType(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cfcec
-void func_020cfcec(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_Stop
+void CTradingGame_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020cfd7c
-void func_020cfd7c(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_Update
+void CTradingGame_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d00fc
-void func_020d00fc(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_Start
+void CTradingGame_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d04e4
-M2C_UNK func_020d04e4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_Ctor
+M2C_UNK CTradingGame_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d05b8
-void func_020d05b8(M2C_UNK);
+#ifndef M2C_SELF_CTradingGame_OnPopupResult_Thunk
+void CTradingGame_OnPopupResult_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d3b54
-M2C_UNK func_020d3b54(void);
+#ifndef M2C_SELF_SoundMixer_AllocVoice
+M2C_UNK SoundMixer_AllocVoice(void);
 #endif
-#ifndef M2C_SELF_func_020d3cb8
-void func_020d3cb8(M2C_UNK);
+#ifndef M2C_SELF_Music_TickSlot
+void Music_TickSlot(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d3f48
-void func_020d3f48(M2C_UNK);
+#ifndef M2C_SELF_Music_UpdateTickLength
+void Music_UpdateTickLength(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d41e4
-void func_020d41e4(M2C_UNK);
+#ifndef M2C_SELF_Music_SetSlotTempo
+void Music_SetSlotTempo(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d423c
-void func_020d423c(M2C_UNK);
+#ifndef M2C_SELF_Music_SeekSlot
+void Music_SeekSlot(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d43ec
-void func_020d43ec(M2C_UNK);
+#ifndef M2C_SELF_Music_StopSlot
+void Music_StopSlot(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d498c
-void func_020d498c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Music_PlaySlot
+void Music_PlaySlot(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d4e64
-void func_020d4e64(void);
+#ifndef M2C_SELF_Sound_SetPosition
+void Sound_SetPosition(void);
 #endif
-#ifndef M2C_SELF_func_020d4f64
-void func_020d4f64(void);
+#ifndef M2C_SELF_Sound_SetPitch
+void Sound_SetPitch(void);
 #endif
-#ifndef M2C_SELF_func_020d508c
-void func_020d508c(void);
+#ifndef M2C_SELF_Music_StopAll
+void Music_StopAll(void);
 #endif
-#ifndef M2C_SELF_func_020d5268
-void func_020d5268(M2C_UNK);
+#ifndef M2C_SELF_Music_PlayRingtone
+void Music_PlayRingtone(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d544c
-void func_020d544c(M2C_UNK);
+#ifndef M2C_SELF_Music_Play
+void Music_Play(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d5680
-M2C_UNK func_020d5680(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_PlayAt
+M2C_UNK Sound_PlayAt(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d5814
-M2C_UNK func_020d5814(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_PlayIfStopped
+M2C_UNK Sound_PlayIfStopped(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d59bc
-M2C_UNK func_020d59bc(M2C_UNK);
+#ifndef M2C_SELF_Sound_Play
+M2C_UNK Sound_Play(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d5b50
-void func_020d5b50(void);
+#ifndef M2C_SELF_Sound_ReleaseVideoChannels
+void Sound_ReleaseVideoChannels(void);
 #endif
-#ifndef M2C_SELF_func_020d5cb8
-void func_020d5cb8(void);
+#ifndef M2C_SELF_Sound_SetOutputFilter
+void Sound_SetOutputFilter(void);
 #endif
-#ifndef M2C_SELF_func_020d5d44
-void func_020d5d44(void);
+#ifndef M2C_SELF_Music_SetVolume
+void Music_SetVolume(void);
 #endif
-#ifndef M2C_SELF_func_020d5dbc
-void func_020d5dbc(void);
+#ifndef M2C_SELF_Sound_SetMasterVolume
+void Sound_SetMasterVolume(void);
 #endif
-#ifndef M2C_SELF_func_020d5f2c
-void func_020d5f2c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundFilter_MakeParams
+void SoundFilter_MakeParams(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d6048
-void func_020d6048(void);
+#ifndef M2C_SELF_Sound_Update
+void Sound_Update(void);
 #endif
-#ifndef M2C_SELF_func_020d637c
-void func_020d637c(void);
+#ifndef M2C_SELF_Sound_Init
+void Sound_Init(void);
 #endif
-#ifndef M2C_SELF_func_020d64d0
-void func_020d64d0(M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_UpdateVolumePan
+void SoundVoice_UpdateVolumePan(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d67f8
-void func_020d67f8(M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_SetupHwChannel
+void SoundVoice_SetupHwChannel(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d6a00
-M2C_UNK func_020d6a00(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_LoadSample
+M2C_UNK SoundVoice_LoadSample(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d6f28
-void func_020d6f28(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundMixer_ApplyDeclick
+void SoundMixer_ApplyDeclick(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d7028
-void func_020d7028(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Sound_DecodeImaAdpcm
+void Sound_DecodeImaAdpcm(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d712c
-void func_020d712c(M2C_UNK);
+#ifndef M2C_SELF_SoundMixer_CutVoice
+void SoundMixer_CutVoice(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d7204
-void func_020d7204(M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_SetPosition
+void SoundVoice_SetPosition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d72dc
-void func_020d72dc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_SetVolume
+void SoundVoice_SetVolume(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d7388
-void func_020d7388(M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_SetPitch
+void SoundVoice_SetPitch(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d767c
-void func_020d767c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_Stop
+void SoundVoice_Stop(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d7808
-M2C_UNK func_020d7808(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundVoice_Play
+M2C_UNK SoundVoice_Play(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d7afc
-void func_020d7afc(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundFilter_ProcessRing
+void SoundFilter_ProcessRing(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d7f84
-void func_020d7f84(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundFilter_BiquadS8
+void SoundFilter_BiquadS8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d809c
-void func_020d809c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SoundFilter_BiquadS16
+void SoundFilter_BiquadS16(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d81c4
-void func_020d81c4(M2C_UNK);
+#ifndef M2C_SELF_SoundFilter_ComputeCoefs
+void SoundFilter_ComputeCoefs(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d83b0
-void func_020d83b0(void);
+#ifndef M2C_SELF_SoundMixer_StartCapture
+void SoundMixer_StartCapture(void);
 #endif
-#ifndef M2C_SELF_func_020d871c
-void func_020d871c(void);
+#ifndef M2C_SELF_SoundMixer_SetFilter
+void SoundMixer_SetFilter(void);
 #endif
-#ifndef M2C_SELF_func_020d8828
-void func_020d8828(M2C_UNK);
+#ifndef M2C_SELF_SoundMixer_SetVoiceCount
+void SoundMixer_SetVoiceCount(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d8948
-void func_020d8948(M2C_UNK);
+#ifndef M2C_SELF_SoundMixer_SetRate
+void SoundMixer_SetRate(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d8a70
-void func_020d8a70(void);
+#ifndef M2C_SELF_SoundMixer_Mix
+void SoundMixer_Mix(void);
 #endif
-#ifndef M2C_SELF_func_020d8cb4
-void func_020d8cb4(void);
+#ifndef M2C_SELF_SoundVoice_ReleaseFinished
+void SoundVoice_ReleaseFinished(void);
 #endif
-#ifndef M2C_SELF_func_020d8ea0
-void func_020d8ea0(void);
+#ifndef M2C_SELF_SoundMixer_Start
+void SoundMixer_Start(void);
 #endif
-#ifndef M2C_SELF_func_020d907c
-void func_020d907c(void);
+#ifndef M2C_SELF_SoundMixer_Init
+void SoundMixer_Init(void);
 #endif
-#ifndef M2C_SELF_func_020d9320
-void func_020d9320(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Time_FormatDate
+void Time_FormatDate(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d9868
-void func_020d9868(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Time_GetClock
+void Time_GetClock(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d9920
-void func_020d9920(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Time_GetDate
+void Time_GetDate(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d9c08
-void func_020d9c08(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_GetGroundOffset
+void Collision_GetGroundOffset(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020d9d04
-void func_020d9d04(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_MoveOnGround
+void Collision_MoveOnGround(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020da048
-void func_020da048(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_GetPlaneHeightOffset
+void Collision_GetPlaneHeightOffset(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020da1a4
-void func_020da1a4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_SlideMove
+void Collision_SlideMove(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020da758
-void func_020da758(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Vec3_ProjectOnPlane
+void Vec3_ProjectOnPlane(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020da808
-void func_020da808(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_TestActors
+void Collision_TestActors(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020daa24
-void func_020daa24(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Collision_SweepBoxWithActors
+void Collision_SweepBoxWithActors(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dac20
-void func_020dac20(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GroundMover_MoveAirborne
+void GroundMover_MoveAirborne(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dad50
-void func_020dad50(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GroundMover_Move
+void GroundMover_Move(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020daea8
-M2C_UNK func_020daea8(void);
+#ifndef M2C_SELF_RADTimerRead
+M2C_UNK RADTimerRead(void);
 #endif
-#ifndef M2C_SELF_func_020daf90
-M2C_UNK func_020daf90(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_mult64anddiv
+M2C_UNK mult64anddiv(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020db1a4
-void func_020db1a4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkSound_SetVolume
+void BinkSound_SetVolume(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020db2fc
-void func_020db2fc(M2C_UNK);
+#ifndef M2C_SELF_BinkSound_SetupChannels
+void BinkSound_SetupChannels(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020db4d0
-void func_020db4d0(M2C_UNK);
+#ifndef M2C_SELF_BinkSound_FillStereo
+void BinkSound_FillStereo(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020db66c
-void func_020db66c(M2C_UNK);
+#ifndef M2C_SELF_BinkSound_FillMono
+void BinkSound_FillMono(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020db7e0
-void func_020db7e0(M2C_UNK);
+#ifndef M2C_SELF_BinkSound_StartChannels
+void BinkSound_StartChannels(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020db8c4
-void func_020db8c4(M2C_UNK);
+#ifndef M2C_SELF_BinkSound_AllocChannels
+void BinkSound_AllocChannels(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dbb68
-void func_020dbb68(M2C_UNK);
+#ifndef M2C_SELF_BinkFile_Idle
+void BinkFile_Idle(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dbd1c
-void func_020dbd1c(M2C_UNK);
+#ifndef M2C_SELF_BinkFile_Close
+void BinkFile_Close(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dbdb8
-void func_020dbdb8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkFile_ReadFrame
+void BinkFile_ReadFrame(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc090
-void func_020dc090(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkFile_SimulateSpeed
+void BinkFile_SimulateSpeed(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc120
-void func_020dc120(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkFile_ReadHeader
+void BinkFile_ReadHeader(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc1f0
-void func_020dc1f0(void);
+#ifndef M2C_SELF_RADSetMemory
+void RADSetMemory(void);
 #endif
-#ifndef M2C_SELF_func_020dc314
-void func_020dc314(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkPause
+void BinkPause(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc404
-void func_020dc404(M2C_UNK);
+#ifndef M2C_SELF_BinkWait
+void BinkWait(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc614
-void func_020dc614(M2C_UNK);
+#ifndef M2C_SELF_BinkClose
+void BinkClose(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc6e8
-void func_020dc6e8(M2C_UNK);
+#ifndef M2C_SELF_BinkNextFrame
+void BinkNextFrame(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dc8d4
-void func_020dc8d4(M2C_UNK);
+#ifndef M2C_SELF_BinkDoFrame
+void BinkDoFrame(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dcdbc
-void func_020dcdbc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkCopyToBufferRect
+void BinkCopyToBufferRect(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dd15c
-void func_020dd15c(M2C_UNK);
+#ifndef M2C_SELF_BinkCopyToBuffer
+void BinkCopyToBuffer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dd1a4
-M2C_UNK func_020dd1a4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkOpen_FromFileId
+M2C_UNK BinkOpen_FromFileId(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020de184
-void func_020de184(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkGetFrameBuffersInfo
+void BinkGetFrameBuffersInfo(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020de270
-M2C_UNK func_020de270(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bink_GetHighest1SecRate
+M2C_UNK Bink_GetHighest1SecRate(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020de31c
-void func_020de31c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bink_ReadFrameData
+void Bink_ReadFrameData(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020de448
-void func_020de448(M2C_UNK);
+#ifndef M2C_SELF_Bink_ServiceSound
+void Bink_ServiceSound(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020de6a4
-void func_020de6a4(M2C_UNK);
+#ifndef M2C_SELF_BinkSound_PadBuffer
+void BinkSound_PadBuffer(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020de8e4
-M2C_UNK func_020de8e4(M2C_UNK);
+#ifndef M2C_SELF_radmalloc
+M2C_UNK radmalloc(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dea10
-void func_020dea10(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_BlitMasked
+void BinkYuv_BlitMasked(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020def50
-void func_020def50(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_BlitAll
+void BinkYuv_BlitAll(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020df1b0
-void func_020df1b0(M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_InitBlit
+void BinkYuv_InitBlit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020df60c
-void func_020df60c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_ConvertTwice
+void BinkYuv_ConvertTwice(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020df768
-void func_020df768(void);
+#ifndef M2C_SELF_BinkYuv_SetPixelFormat
+void BinkYuv_SetPixelFormat(void);
 #endif
-#ifndef M2C_SELF_func_020df830
-M2C_UNK func_020df830(M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_StorePixelFormat
+M2C_UNK BinkYuv_StorePixelFormat(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dfa1c
-M2C_UNK func_020dfa1c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkAudio_Open
+M2C_UNK BinkAudio_Open(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dfc24
-void func_020dfc24(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkAudio_DecodeTransform
+void BinkAudio_DecodeTransform(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020dff58
-void func_020dff58(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkAudio_ReadCoefs
+void BinkAudio_ReadCoefs(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e01ec
-void func_020e01ec(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkAudio_InterleaveToS16
+void BinkAudio_InterleaveToS16(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e0268
-void func_020e0268(M2C_UNK);
+#ifndef M2C_SELF_BinkAudio_ConvertToS16
+void BinkAudio_ConvertToS16(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e03c8
-M2C_UNK func_020e03c8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_DecodeFrame
+M2C_UNK BinkVideo_DecodeFrame(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e05dc
-void func_020e05dc(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_DecodePlane
+void BinkVideo_DecodePlane(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e23e4
-void func_020e23e4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadDcs
+void BinkVideo_ReadDcs(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e2690
-void func_020e2690(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadMotionValues
+void BinkVideo_ReadMotionValues(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e2898
-void func_020e2898(M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadPatterns
+void BinkVideo_ReadPatterns(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e2a48
-void func_020e2a48(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadRuns
+void BinkVideo_ReadRuns(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e2bf8
-void func_020e2bf8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadColors
+void BinkVideo_ReadColors(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e2e5c
-void func_020e2e5c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadColorsOld
+void BinkVideo_ReadColorsOld(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e30dc
-void func_020e30dc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadBlockTypes
+void BinkVideo_ReadBlockTypes(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e3394
-void func_020e3394(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadBundleTree
+void BinkVideo_ReadBundleTree(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e3a64
-M2C_UNK func_020e3a64(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_MergeSymbols
+M2C_UNK BinkVideo_MergeSymbols(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e3bac
-M2C_UNK func_020e3bac(M2C_UNK);
+#ifndef M2C_SELF_Bink_PushMallocCommit
+M2C_UNK Bink_PushMallocCommit(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e3c5c
-void func_020e3c5c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Bink_PushMallocAdd
+void Bink_PushMallocAdd(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e3d7c
-void func_020e3d7c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_Init5551Alpha
+void BinkYuv_Init5551Alpha(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e3e38
-void func_020e3e38(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_ConvertRow5551Alpha
+void BinkYuv_ConvertRow5551Alpha(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e40b0
-void func_020e40b0(M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_Init555
+void BinkYuv_Init555(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4164
-void func_020e4164(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_StoreRowDouble16
+void BinkYuv_StoreRowDouble16(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4224
-void func_020e4224(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_ConvertRow555
+void BinkYuv_ConvertRow555(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4468
-void func_020e4468(M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_Init332
+void BinkYuv_Init332(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4508
-void func_020e4508(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_StoreRowDouble8
+void BinkYuv_StoreRowDouble8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4618
-void func_020e4618(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkYuv_ConvertRow332
+void BinkYuv_ConvertRow332(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4868
-void func_020e4868(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_dctsub
+void fftsg_dctsub(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4938
-void func_020e4938(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_rftbsub
+void fftsg_rftbsub(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4a48
-void func_020e4a48(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_rftfsub
+void fftsg_rftfsub(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4b58
-void func_020e4b58(M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftx020
+void fftsg_cftx020(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4b98
-void func_020e4b98(M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftb040
+void fftsg_cftb040(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4c28
-void func_020e4c28(M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftf040
+void fftsg_cftf040(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4cb8
-void func_020e4cb8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftf082
+void fftsg_cftf082(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e4fac
-void func_020e4fac(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftf081
+void fftsg_cftf081(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e519c
-void func_020e519c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftf162
+void fftsg_cftf162(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e5b00
-void func_020e5b00(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftf161
+void fftsg_cftf161(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e6238
-void func_020e6238(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftmdl2
+void fftsg_cftmdl2(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e6ab4
-void func_020e6ab4(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftmdl1
+void fftsg_cftmdl1(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e705c
-void func_020e705c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftexp2
+void fftsg_cftexp2(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e72e0
-void func_020e72e0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftexp1
+void fftsg_cftexp1(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e7534
-void func_020e7534(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftrec2
+void fftsg_cftrec2(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e75d4
-void func_020e75d4(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftrec1
+void fftsg_cftrec1(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e7684
-void func_020e7684(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftb1st
+void fftsg_cftb1st(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e844c
-void func_020e844c(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_cftf1st
+void fftsg_cftf1st(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e9200
-void func_020e9200(M2C_UNK);
+#ifndef M2C_SELF_fftsg_bitrv208neg
+void fftsg_bitrv208neg(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e92d0
-void func_020e92d0(M2C_UNK);
+#ifndef M2C_SELF_fftsg_bitrv216neg
+void fftsg_bitrv216neg(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e9458
-void func_020e9458(M2C_UNK);
+#ifndef M2C_SELF_fftsg_bitrv216
+void fftsg_bitrv216(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e9580
-void func_020e9580(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_bitrv2conj
+void fftsg_bitrv2conj(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020e9930
-void func_020e9930(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_bitrv2
+void fftsg_bitrv2(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ea004
-void func_020ea004(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_makewt
+void fftsg_makewt(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ea308
-void func_020ea308(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_fftsg_ddct
+void fftsg_ddct(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ea66c
-void func_020ea66c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_IdctAdd
+void BinkVideo_IdctAdd(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020eaa1c
-void func_020eaa1c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_IdctPutScaled
+void BinkVideo_IdctPutScaled(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020eadd8
-void func_020eadd8(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_IdctPutCore
+void BinkVideo_IdctPutCore(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020eb118
-void func_020eb118(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_AddResidue
+void BinkVideo_AddResidue(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020eb694
-void func_020eb694(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadResidue
+void BinkVideo_ReadResidue(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ebb68
-void func_020ebb68(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_BinkVideo_ReadDctCoefs
+void BinkVideo_ReadDctCoefs(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ec50c
-void func_020ec50c(M2C_UNK);
+#ifndef M2C_SELF_NNS_FndAppendListObject
+void NNS_FndAppendListObject(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ec578
-void func_020ec578(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_SetFirstObject
+void SetFirstObject(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020ed874
-void func_020ed874(void);
+#ifndef M2C_SELF_NNS_GfdResetLnkTexVramState
+void NNS_GfdResetLnkTexVramState(void);
 #endif
-#ifndef M2C_SELF_func_020eede0
-void func_020eede0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_NNSi_G3dAnmBlendJnt
+void NNSi_G3dAnmBlendJnt(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f2688
-void func_020f2688(M2C_UNK);
+#ifndef M2C_SELF_getMdlRot_
+void getMdlRot_(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020f2c1c
-void func_020f2c1c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_GetMatColAnmValue_
+void GetMatColAnmValue_(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fa4e0
-void func_020fa4e0(void);
+#ifndef M2C_SELF_OS_InitThread
+void OS_InitThread(void);
 #endif
-#ifndef M2C_SELF_func_020faf54
-void func_020faf54(M2C_UNK);
+#ifndef M2C_SELF_OS_GetInitArenaLo
+void OS_GetInitArenaLo(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fb03c
-void func_020fb03c(M2C_UNK);
+#ifndef M2C_SELF_OS_GetInitArenaHi
+void OS_GetInitArenaHi(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_020fb62c
-void func_020fb62c(void);
+#ifndef M2C_SELF_OS_GetProtectionRegion2
+void OS_GetProtectionRegion2(void);
 #endif
-#ifndef M2C_SELF_func_020ffd44
-void func_020ffd44(M2C_UNK);
+#ifndef M2C_SELF_FSi_InitRom
+void FSi_InitRom(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021001bc
-void func_021001bc(M2C_UNK);
+#ifndef M2C_SELF_FS_StartOverlay
+void FS_StartOverlay(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02104330
-void func_02104330(M2C_UNK);
+#ifndef M2C_SELF_CARDi_TryReadCardDma
+void CARDi_TryReadCardDma(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02106e40
-M2C_UNK func_02106e40(M2C_UNK);
+#ifndef M2C_SELF_WM_EndKeySharing
+M2C_UNK WM_EndKeySharing(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02106ec0
-M2C_UNK func_02106ec0(M2C_UNK);
+#ifndef M2C_SELF_WM_StartKeySharing
+M2C_UNK WM_StartKeySharing(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02107484
-void func_02107484(void);
+#ifndef M2C_SELF_CTRDGi_InitModuleInfo
+void CTRDGi_InitModuleInfo(void);
 #endif
-#ifndef M2C_SELF_func_02107a2c
-void func_02107a2c(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___fwrite
+void __fwrite(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02108480
-void func_02108480(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___pformatter
+void __pformatter(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02109488
-M2C_UNK func_02109488(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_double2hex
+M2C_UNK double2hex(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210a804
-void func_0210a804(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___ieee754_rem_pio2
+void __ieee754_rem_pio2(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210b290
-M2C_UNK func_0210b290(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___kernel_rem_pio2
+M2C_UNK __kernel_rem_pio2(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210c348
-M2C_UNK func_0210c348(void);
+#ifndef M2C_SELF_floor
+M2C_UNK floor(void);
 #endif
-#ifndef M2C_SELF_func_0210cd58
-void func_0210cd58(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___two_exp
+void __two_exp(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210d4d8
-void func_0210d4d8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___dorounddecup
+void __dorounddecup(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e2b4
-void func_0210e2b4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fadd
+void _fadd(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e4d8
-void func_0210e4d8(M2C_UNK);
+#ifndef M2C_SELF_Float_CompareCode
+void Float_CompareCode(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e520
-void func_0210e520(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Float_CompareCodeNanAlt
+void Float_CompareCodeNanAlt(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e560
-void func_0210e560(M2C_UNK);
+#ifndef M2C_SELF__fneq
+void _fneq(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e59c
-void func_0210e59c(M2C_UNK);
+#ifndef M2C_SELF__feq
+void _feq(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e5d8
-void func_0210e5d8(M2C_UNK);
+#ifndef M2C_SELF__fcmpeq
+void _fcmpeq(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e610
-void func_0210e610(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fls
+void _fls(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e64c
-void func_0210e64c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fleq
+void _fleq(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e688
-void func_0210e688(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fcmple
+void _fcmple(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e6cc
-void func_0210e6cc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fgr
+void _fgr(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e708
-void func_0210e708(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fgeq
+void _fgeq(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e744
-void func_0210e744(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fcmpge
+void _fcmpge(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e780
-void func_0210e780(M2C_UNK);
+#ifndef M2C_SELF_Float_IsUnordered
+void Float_IsUnordered(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e7a4
-void func_0210e7a4(M2C_UNK);
+#ifndef M2C_SELF_Float_IsOrdered
+void Float_IsOrdered(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e7c8
-void func_0210e7c8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Double_CompareCode
+void Double_CompareCode(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e858
-void func_0210e858(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Double_CompareCodeTwin
+void Double_CompareCodeTwin(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e8e8
-void func_0210e8e8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__dneq
+void _dneq(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210e9f8
-void func_0210e9f8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__dcmpeq
+void _dcmpeq(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210ea78
-void func_0210ea78(void);
+#ifndef M2C_SELF_Double_CmpEqEntryAlias
+void Double_CmpEqEntryAlias(void);
 #endif
-#ifndef M2C_SELF_func_0210ea7c
-void func_0210ea7c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__dls
+void _dls(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210eb04
-void func_0210eb04(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__dleq
+void _dleq(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210eb8c
-void func_0210eb8c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__dcmple
+void _dcmple(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210ec20
-void func_0210ec20(void);
+#ifndef M2C_SELF_Double_CmpLeEntryAlias
+void Double_CmpLeEntryAlias(void);
 #endif
-#ifndef M2C_SELF_func_0210ed34
-void func_0210ed34(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__dcmpge
+void _dcmpge(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210edc8
-void func_0210edc8(void);
+#ifndef M2C_SELF_Double_CmpGeEntryAlias
+void Double_CmpGeEntryAlias(void);
 #endif
-#ifndef M2C_SELF_func_0210edcc
-void func_0210edcc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Double_IsUnordered
+void Double_IsUnordered(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210ee1c
-void func_0210ee1c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_Double_IsOrdered
+void Double_IsOrdered(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210ee78
-M2C_UNK func_0210ee78(M2C_UNK);
+#ifndef M2C_SELF__fdiv
+M2C_UNK _fdiv(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210f638
-void func_0210f638(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__fsub
+void _fsub(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_0210fee0
-void func_0210fee0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF__ddiv
+void _ddiv(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_02110474
 void func_02110474(void);
 #endif
-#ifndef M2C_SELF_func_02110cc4
-void func_02110cc4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_FindMostRecentException
+void FindMostRecentException(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02110e18
-void func_02110e18(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_UnwindStack
+void UnwindStack(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_02111694
 void func_02111694(void);
 #endif
-#ifndef M2C_SELF_func_02111c40
-void func_02111c40(void);
+#ifndef M2C_SELF___call_static_initializers
+void __call_static_initializers(void);
 #endif
-#ifndef M2C_SELF_func_02111f20
-void func_02111f20(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___cxa_vec_cleanup
+void __cxa_vec_cleanup(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_02111f7c
 void func_02111f7c(void);
 #endif
-#ifndef M2C_SELF_func_02111f98
-void func_02111f98(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___cxa_vec_dtor
+void __cxa_vec_dtor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_02111ff4
 void func_02111ff4(void);
 #endif
-#ifndef M2C_SELF_func_02112044
-void func_02112044(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___cxa_vec_ctor
+void __cxa_vec_ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_02112110
-M2C_UNK func_02112110(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF___cxa_vec_newinit
+M2C_UNK __cxa_vec_newinit(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_021121d8
-void func_021121d8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DestroyArrayRange
+void DestroyArrayRange(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
 #ifndef M2C_SELF_func_02112228
 void func_02112228(void);
 #endif
-#ifndef M2C_SELF_func_02112330
-void func_02112330(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_DynamicCast_SearchBases
+void DynamicCast_SearchBases(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_02149b40
-void func_ov000_02149b40(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_FloodFillCut
+void CAlienAutopsy_FloodFillCut(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_02149e70
-void func_ov000_02149e70(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_RecolorCut
+void CAlienAutopsy_RecolorCut(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214a114
-M2C_UNK func_ov000_0214a114(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_ComputeOrganValue
+M2C_UNK CAlienAutopsy_ComputeOrganValue(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214a400
-void func_ov000_0214a400(void);
+#ifndef M2C_SELF_CAlienAutopsy_BurnPoint
+void CAlienAutopsy_BurnPoint(void);
 #endif
-#ifndef M2C_SELF_func_ov000_0214a4f0
-void func_ov000_0214a4f0(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_BurnLine
+void CAlienAutopsy_BurnLine(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214a910
-void func_ov000_0214a910(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_LoadOrgans
+void CAlienAutopsy_LoadOrgans(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214aab8
-void func_ov000_0214aab8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_PickParasiteTarget
+void CAlienAutopsy_PickParasiteTarget(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214acdc
-void func_ov000_0214acdc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateParasite
+void CAlienAutopsy_UpdateParasite(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214b72c
-void func_ov000_0214b72c(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_SpawnParasite
+void CAlienAutopsy_SpawnParasite(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214ba40
-void func_ov000_0214ba40(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateOrganDecay
+void CAlienAutopsy_UpdateOrganDecay(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214bb4c
-void func_ov000_0214bb4c(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateTear
+void CAlienAutopsy_UpdateTear(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214c000
-void func_ov000_0214c000(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateTearInput
+void CAlienAutopsy_UpdateTearInput(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214c398
-void func_ov000_0214c398(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateLayerChange
+void CAlienAutopsy_UpdateLayerChange(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214c6cc
-void func_ov000_0214c6cc(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateTweezers
+void CAlienAutopsy_UpdateTweezers(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214cc30
-void func_ov000_0214cc30(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateOrganGrab
+void CAlienAutopsy_UpdateOrganGrab(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214d3d0
-void func_ov000_0214d3d0(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_UpdateLaser
+void CAlienAutopsy_UpdateLaser(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214dba0
-void func_ov000_0214dba0(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_Stop
+void CAlienAutopsy_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214dd74
-void func_ov000_0214dd74(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_Update
+void CAlienAutopsy_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov000_0214e274
-void func_ov000_0214e274(M2C_UNK);
+#ifndef M2C_SELF_CAlienAutopsy_Start
+void CAlienAutopsy_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov001_02149b8c
-void func_ov001_02149b8c(M2C_UNK);
+#ifndef M2C_SELF_CBuildMenu_BuildRoomList
+void CBuildMenu_BuildRoomList(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov001_02149cb8
-void func_ov001_02149cb8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBuildMenu_CreateButtons
+void CBuildMenu_CreateButtons(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov001_02149e3c
-void func_ov001_02149e3c(M2C_UNK);
+#ifndef M2C_SELF_CBuildMenu_UpdateConfirm
+void CBuildMenu_UpdateConfirm(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov001_0214a4ac
-void func_ov001_0214a4ac(M2C_UNK);
+#ifndef M2C_SELF_CBuildMenu_UpdateRoomList
+void CBuildMenu_UpdateRoomList(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov001_0214a980
-void func_ov001_0214a980(M2C_UNK);
+#ifndef M2C_SELF_CBuildMenu_ShowRoomList
+void CBuildMenu_ShowRoomList(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov001_0214acfc
-void func_ov001_0214acfc(M2C_UNK);
+#ifndef M2C_SELF_CBuildMenu_Start
+void CBuildMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov002_02149be0
-void func_ov002_02149be0(M2C_UNK);
+#ifndef M2C_SELF_CBuyMenu_Update
+void CBuyMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov002_0214a8a8
-void func_ov002_0214a8a8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CBuyMenu_DrawText
+void CBuyMenu_DrawText(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov002_0214adfc
-void func_ov002_0214adfc(M2C_UNK);
+#ifndef M2C_SELF_CBuyMenu_FillGeneralStore
+void CBuyMenu_FillGeneralStore(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov002_0214b33c
-void func_ov002_0214b33c(M2C_UNK);
+#ifndef M2C_SELF_CBuyMenu_FillFoodShop
+void CBuyMenu_FillFoodShop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov002_0214b6f8
-void func_ov002_0214b6f8(M2C_UNK);
+#ifndef M2C_SELF_CBuyMenu_Start
+void CBuyMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_02149b8c
-void func_ov003_02149b8c(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_UpdateIdleAnim
+void CCreateASim_UpdateIdleAnim(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_02149cb8
-void func_ov003_02149cb8(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_UpdateCameraZoom
+void CCreateASim_UpdateCameraZoom(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_02149fa8
-void func_ov003_02149fa8(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_SaveLook
+void CCreateASim_SaveLook(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a50c
-M2C_UNK func_ov003_0214a50c(void);
+#ifndef M2C_SELF_CCreateASim_HitTest
+M2C_UNK CCreateASim_HitTest(void);
 #endif
-#ifndef M2C_SELF_func_ov003_0214a7c4
-void func_ov003_0214a7c4(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_LoadPageBackgrounds
+void CCreateASim_LoadPageBackgrounds(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214ab4c
-void func_ov003_0214ab4c(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_CreateModels
+void CCreateASim_CreateModels(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214b100
-void func_ov003_0214b100(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Update
+void CCreateASim_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214b454
-void func_ov003_0214b454(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Start
+void CCreateASim_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214b878
-M2C_UNK func_ov003_0214b878(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Ctor
+M2C_UNK CCreateASim_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214ba04
-void func_ov003_0214ba04(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Confirm_CheckButtons
+void CCreateASim_Confirm_CheckButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214bb34
-void func_ov003_0214bb34(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Confirm_Update
+void CCreateASim_Confirm_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c0d0
-void func_ov003_0214c0d0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Face_UpdateSelection
+void CCreateASim_Face_UpdateSelection(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c6f8
-void func_ov003_0214c6f8(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Hair_CreateIcons
+void CCreateASim_Hair_CreateIcons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214c868
-M2C_UNK func_ov003_0214c868(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Hair_UpdateArrows
+M2C_UNK CCreateASim_Hair_UpdateArrows(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214ca6c
-M2C_UNK func_ov003_0214ca6c(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Hair_UpdateSelection
+M2C_UNK CCreateASim_Hair_UpdateSelection(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214cd2c
-void func_ov003_0214cd2c(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Hair_Update
+void CCreateASim_Hair_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d114
-void func_ov003_0214d114(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Hair_Ctor
+void CCreateASim_Hair_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d5e4
-void func_ov003_0214d5e4(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Name_UpdateSkinTone
+void CCreateASim_Name_UpdateSkinTone(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214d9d8
-void func_ov003_0214d9d8(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Name_Ctor
+void CCreateASim_Name_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214dbd8
-void func_ov003_0214dbd8(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Tan_Update
+void CCreateASim_Tan_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e1c4
-void func_ov003_0214e1c4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_ApplyBottom
+void CCreateASim_Threads_ApplyBottom(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e34c
-void func_ov003_0214e34c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_ApplyTop
+void CCreateASim_Threads_ApplyTop(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e538
-void func_ov003_0214e538(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_DrawIcons
+void CCreateASim_Threads_DrawIcons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e648
-void func_ov003_0214e648(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_UpdateArrows
+void CCreateASim_Threads_UpdateArrows(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214e824
-M2C_UNK func_ov003_0214e824(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_UpdateCursor
+M2C_UNK CCreateASim_Threads_UpdateCursor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214ea68
-void func_ov003_0214ea68(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_ApplyItem
+void CCreateASim_Threads_ApplyItem(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214eb1c
-void func_ov003_0214eb1c(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_UpdateSelection
+void CCreateASim_Threads_UpdateSelection(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214ebdc
-M2C_UNK func_ov003_0214ebdc(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_UpdateCategory
+M2C_UNK CCreateASim_Threads_UpdateCategory(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214ee54
-void func_ov003_0214ee54(M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_Update
+void CCreateASim_Threads_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214f040
-void func_ov003_0214f040(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_DecodePiece
+void CCreateASim_Threads_DecodePiece(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov003_0214f4ec
-void func_ov003_0214f4ec(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCreateASim_Threads_Ctor
+void CCreateASim_Threads_Ctor(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov004_02149c54
-void func_ov004_02149c54(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CCheckInMenu_DrawText
+void CCheckInMenu_DrawText(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov004_02149f3c
-void func_ov004_02149f3c(M2C_UNK);
+#ifndef M2C_SELF_CCheckInMenu_Update
+void CCheckInMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov004_0214a318
-void func_ov004_0214a318(M2C_UNK);
+#ifndef M2C_SELF_CCheckInMenu_Start
+void CCheckInMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov005_02149c50
-void func_ov005_02149c50(M2C_UNK);
+#ifndef M2C_SELF_CHotelMusicMenu_Update
+void CHotelMusicMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov005_0214a1cc
-void func_ov005_0214a1cc(M2C_UNK);
+#ifndef M2C_SELF_CHotelMusicMenu_Start
+void CHotelMusicMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov006_02149b8c
-void func_ov006_02149b8c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CGiveGiftMenu_SelectPocket
+void CGiveGiftMenu_SelectPocket(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov006_02149fc8
-void func_ov006_02149fc8(M2C_UNK);
+#ifndef M2C_SELF_CGiveGiftMenu_Update
+void CGiveGiftMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov006_0214a370
-void func_ov006_0214a370(M2C_UNK);
+#ifndef M2C_SELF_CGiveGiftMenu_Start
+void CGiveGiftMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov007_02149c7c
-void func_ov007_02149c7c(M2C_UNK);
+#ifndef M2C_SELF_CLegalMenu_Start
+void CLegalMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov008_02149eb0
-void func_ov008_02149eb0(void);
+#ifndef M2C_SELF_ILoadSaveMenu_WriteNextPage
+void ILoadSaveMenu_WriteNextPage(void);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a0d4
-void func_ov008_0214a0d4(void);
+#ifndef M2C_SELF_CLoadMenu_ReadNextPage
+void CLoadMenu_ReadNextPage(void);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a478
-void func_ov008_0214a478(M2C_UNK);
+#ifndef M2C_SELF_ILoadSaveMenu_BeginSave
+void ILoadSaveMenu_BeginSave(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov008_0214a830
-void func_ov008_0214a830(M2C_UNK);
+#ifndef M2C_SELF_ILoadSaveMenu_Update
+void ILoadSaveMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov008_0214ab6c
-void func_ov008_0214ab6c(M2C_UNK);
+#ifndef M2C_SELF_ILoadSaveMenu_Start
+void ILoadSaveMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov008_0214af98
-void func_ov008_0214af98(M2C_UNK);
+#ifndef M2C_SELF_CLoadMenu_StartCardAccess_Thunk
+void CLoadMenu_StartCardAccess_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov008_0214afa8
-void func_ov008_0214afa8(M2C_UNK);
+#ifndef M2C_SELF_ILoadSaveMenu_StartCardAccess_Thunk
+void ILoadSaveMenu_StartCardAccess_Thunk(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_02149b70
-void func_ov009_02149b70(M2C_UNK);
+#ifndef M2C_SELF_MD_Controller_UpdatePosition
+void MD_Controller_UpdatePosition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_02149d40
-void func_ov009_02149d40(M2C_UNK);
+#ifndef M2C_SELF_MD_Controller_Update
+void MD_Controller_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a104
-void func_ov009_0214a104(M2C_UNK);
+#ifndef M2C_SELF_MD_Controller_Start
+void MD_Controller_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a814
-void func_ov009_0214a814(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_SetNeedleTarget
+void MetalDetector_SetNeedleTarget(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214a958
-void func_ov009_0214a958(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_ShowTarget
+void MetalDetector_ShowTarget(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214af70
-void func_ov009_0214af70(M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_UpdateNeedle
+void MetalDetector_UpdateNeedle(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214b100
-void func_ov009_0214b100(M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_UpdateDistortion
+void MetalDetector_UpdateDistortion(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214b494
-void func_ov009_0214b494(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_SetDisplayState
+void MetalDetector_SetDisplayState(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214b600
-M2C_UNK func_ov009_0214b600(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_UpdateDisplayState
+M2C_UNK MetalDetector_UpdateDisplayState(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214b85c
-void func_ov009_0214b85c(M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_SetGroundPosition
+void MetalDetector_SetGroundPosition(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214b964
-void func_ov009_0214b964(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_AddSprite
+void MetalDetector_AddSprite(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov009_0214badc
-void func_ov009_0214badc(M2C_UNK);
+#ifndef M2C_SELF_MetalDetector_InitDisplay
+void MetalDetector_InitDisplay(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_02149b8c
-void func_ov010_02149b8c(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_OnMonkeyCardTouched
+void CMooGooMonkey_OnMonkeyCardTouched(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_02149e7c
-void func_ov010_02149e7c(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_OnMonkeyTouched
+void CMooGooMonkey_OnMonkeyTouched(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214a1bc
-void func_ov010_0214a1bc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateTurnFruit
+void CMooGooMonkey_CreateTurnFruit(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214a600
-void func_ov010_0214a600(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_DrawFirstBetMessage
+void CMooGooMonkey_DrawFirstBetMessage(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214aae0
-void func_ov010_0214aae0(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_DrawResults
+void CMooGooMonkey_DrawResults(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214ae2c
-void func_ov010_0214ae2c(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ComputeResults
+void CMooGooMonkey_ComputeResults(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b244
-void func_ov010_0214b244(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_PlaceBet
+void CMooGooMonkey_PlaceBet(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b508
-M2C_UNK func_ov010_0214b508(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateHandCard
+M2C_UNK CMooGooMonkey_CreateHandCard(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b754
-M2C_UNK func_ov010_0214b754(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateMonkeyCard
+M2C_UNK CMooGooMonkey_CreateMonkeyCard(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214b9a0
-M2C_UNK func_ov010_0214b9a0(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateBetFruit
+M2C_UNK CMooGooMonkey_CreateBetFruit(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214baf0
-M2C_UNK func_ov010_0214baf0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateMonkey
+M2C_UNK CMooGooMonkey_CreateMonkey(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214bc84
-void func_ov010_0214bc84(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateTurnMarker
+void CMooGooMonkey_UpdateTurnMarker(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214bd4c
-M2C_UNK func_ov010_0214bd4c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateTurnMarker
+M2C_UNK CMooGooMonkey_CreateTurnMarker(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214beb4
-M2C_UNK func_ov010_0214beb4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateEliminationEffect
+M2C_UNK CMooGooMonkey_CreateEliminationEffect(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214c35c
-void func_ov010_0214c35c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_MoveCardMover
+void CMooGooMonkey_MoveCardMover(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214c4a4
-void func_ov010_0214c4a4(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateCardMover
+void CMooGooMonkey_UpdateCardMover(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214d044
-M2C_UNK func_ov010_0214d044(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateCardMover
+M2C_UNK CMooGooMonkey_CreateCardMover(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214d18c
-void func_ov010_0214d18c(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateDeck
+void CMooGooMonkey_UpdateDeck(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214d854
-M2C_UNK func_ov010_0214d854(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_CreateDeck
+M2C_UNK CMooGooMonkey_CreateDeck(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214da54
-M2C_UNK func_ov010_0214da54(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_FindLowestMonkey
+M2C_UNK CMooGooMonkey_FindLowestMonkey(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214dbcc
-void func_ov010_0214dbcc(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateHumanTurn
+void CMooGooMonkey_UpdateHumanTurn(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214e6ec
-M2C_UNK func_ov010_0214e6ec(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_FindGorillaTarget
+M2C_UNK CMooGooMonkey_FindGorillaTarget(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214e7c4
-M2C_UNK func_ov010_0214e7c4(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_FindBonkoTarget
+M2C_UNK CMooGooMonkey_FindBonkoTarget(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214e8a0
-M2C_UNK func_ov010_0214e8a0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_IsCardUseful
+M2C_UNK CMooGooMonkey_IsCardUseful(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214e994
-void func_ov010_0214e994(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ChooseUsefulCard
+void CMooGooMonkey_ChooseUsefulCard(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214eb8c
-M2C_UNK func_ov010_0214eb8c(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ChooseProtectiveCard
+M2C_UNK CMooGooMonkey_ChooseProtectiveCard(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214ecfc
-M2C_UNK func_ov010_0214ecfc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_FindAttackCard
+M2C_UNK CMooGooMonkey_FindAttackCard(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214ee58
-M2C_UNK func_ov010_0214ee58(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ChooseAttackCard
+M2C_UNK CMooGooMonkey_ChooseAttackCard(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214ef60
-M2C_UNK func_ov010_0214ef60(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ChooseBetMonkey
+M2C_UNK CMooGooMonkey_ChooseBetMonkey(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214f084
-void func_ov010_0214f084(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_UpdateCpuTurn
+void CMooGooMonkey_UpdateCpuTurn(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214f618
-void func_ov010_0214f618(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_DispatchTouch
+void CMooGooMonkey_DispatchTouch(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214fac4
-void func_ov010_0214fac4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ReplaceMonkeyCards
+void CMooGooMonkey_ReplaceMonkeyCards(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214fd38
-void func_ov010_0214fd38(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_ClearTable
+void CMooGooMonkey_ClearTable(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_0214fdec
-void func_ov010_0214fdec(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_SetupBoard
+void CMooGooMonkey_SetupBoard(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_02150110
-void func_ov010_02150110(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_Update
+void CMooGooMonkey_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_02151eb4
-void func_ov010_02151eb4(M2C_UNK);
+#ifndef M2C_SELF_CMooGooMonkey_Start
+void CMooGooMonkey_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov010_02152884
-void func_ov010_02152884(M2C_UNK);
+#ifndef M2C_SELF_CMooGooIntro_Start
+void CMooGooIntro_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov011_02149cac
-void func_ov011_02149cac(M2C_UNK);
+#ifndef M2C_SELF_CNoteMenu_Start
+void CNoteMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov012_02149bc4
-void func_ov012_02149bc4(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CRoomInfoMenu_ShowHelp
+void CRoomInfoMenu_ShowHelp(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov012_02149d74
-void func_ov012_02149d74(M2C_UNK);
+#ifndef M2C_SELF_CRoomInfoMenu_DrawInfo
+void CRoomInfoMenu_DrawInfo(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov012_0214a2a8
-void func_ov012_0214a2a8(M2C_UNK);
+#ifndef M2C_SELF_CRoomInfoMenu_Update
+void CRoomInfoMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov012_0214a684
-void func_ov012_0214a684(M2C_UNK);
+#ifndef M2C_SELF_CRoomInfoMenu_Start
+void CRoomInfoMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov013_02149bdc
-void func_ov013_02149bdc(M2C_UNK);
+#ifndef M2C_SELF_CActorScratch_Update
+void CActorScratch_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov013_02149d70
-void func_ov013_02149d70(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CActorScratch_ErasePixels
+void CActorScratch_ErasePixels(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov013_02149f1c
-void func_ov013_02149f1c(M2C_UNK);
+#ifndef M2C_SELF_CActorScratch_EraseStroke
+void CActorScratch_EraseStroke(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a1a4
-void func_ov013_0214a1a4(M2C_UNK);
+#ifndef M2C_SELF_CScratchPlayMenu_CreateBoxes
+void CScratchPlayMenu_CreateBoxes(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a5ec
-void func_ov013_0214a5ec(M2C_UNK);
+#ifndef M2C_SELF_CScratchPlayMenu_CheckResult
+void CScratchPlayMenu_CheckResult(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov013_0214a9f0
-void func_ov013_0214a9f0(M2C_UNK);
+#ifndef M2C_SELF_CScratchPlayMenu_Start
+void CScratchPlayMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_02149bdc
-void func_ov014_02149bdc(M2C_UNK);
+#ifndef M2C_SELF_CScreenStats_Open
+void CScreenStats_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_02149cb0
-void func_ov014_02149cb0(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScreenStats_Draw
+void CScreenStats_Draw(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_02149d78
-void func_ov014_02149d78(M2C_UNK);
+#ifndef M2C_SELF_CScreenSkills_Open
+void CScreenSkills_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_02149f6c
-void func_ov014_02149f6c(M2C_UNK);
+#ifndef M2C_SELF_CScreenHotel_Open
+void CScreenHotel_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214a02c
-void func_ov014_0214a02c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CScreenHotel_Draw
+void CScreenHotel_Draw(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214a254
-void func_ov014_0214a254(M2C_UNK);
+#ifndef M2C_SELF_CScreenAspirations_Open
+void CScreenAspirations_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214a590
-void func_ov014_0214a590(M2C_UNK);
+#ifndef M2C_SELF_CScreenMain_Open
+void CScreenMain_Open(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214a924
-void func_ov014_0214a924(M2C_UNK);
+#ifndef M2C_SELF_IStatScreen_OpenWithBackButton
+void IStatScreen_OpenWithBackButton(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214aadc
-void func_ov014_0214aadc(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CStatPanelMenu_GoToScreen
+void CStatPanelMenu_GoToScreen(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214acb4
-void func_ov014_0214acb4(M2C_UNK);
+#ifndef M2C_SELF_CStatPanelMenu_Update
+void CStatPanelMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov014_0214ae8c
-void func_ov014_0214ae8c(M2C_UNK);
+#ifndef M2C_SELF_CStatPanelMenu_Start
+void CStatPanelMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov015_02149b8c
-void func_ov015_02149b8c(M2C_UNK);
+#ifndef M2C_SELF_CTextConversationMenu_TakeMetalBars
+void CTextConversationMenu_TakeMetalBars(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov015_02149cd0
-M2C_UNK func_ov015_02149cd0(M2C_UNK);
+#ifndef M2C_SELF_CTextConversationMenu_ShowNextLine
+M2C_UNK CTextConversationMenu_ShowNextLine(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov015_0214a1d8
-void func_ov015_0214a1d8(M2C_UNK);
+#ifndef M2C_SELF_CTextConversationMenu_Update
+void CTextConversationMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov015_0214a3c4
-void func_ov015_0214a3c4(M2C_UNK);
+#ifndef M2C_SELF_CTextConversationMenu_Start
+void CTextConversationMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov015_0214a694
-M2C_UNK func_ov015_0214a694(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CTextConversationMenu_Ctor
+M2C_UNK CTextConversationMenu_Ctor(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov016_02149b98
-void func_ov016_02149b98(M2C_UNK);
+#ifndef M2C_SELF_CTitleSceenMenu_UpdateButtons
+void CTitleSceenMenu_UpdateButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov016_02149ed4
-void func_ov016_02149ed4(M2C_UNK);
+#ifndef M2C_SELF_CTitleSceenMenu_FadeInButtons
+void CTitleSceenMenu_FadeInButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov016_0214a15c
-void func_ov016_0214a15c(M2C_UNK);
+#ifndef M2C_SELF_CTitleSceenMenu_CreateButtons
+void CTitleSceenMenu_CreateButtons(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov016_0214a658
-void func_ov016_0214a658(M2C_UNK);
+#ifndef M2C_SELF_CTitleSceenMenu_Start
+void CTitleSceenMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_02149b8c
-void func_ov017_02149b8c(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_Stop
+void CVacuumMGMenu_Stop(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_02149d10
-void func_ov017_02149d10(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_CollectObject
+void CVacuumMGMenu_CollectObject(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_02149f7c
-void func_ov017_02149f7c(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_UpdateCollect
+void CVacuumMGMenu_UpdateCollect(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214a354
-void func_ov017_0214a354(M2C_UNK, M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_UpdateObjects
+void CVacuumMGMenu_UpdateObjects(M2C_UNK, M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214a7f0
-void func_ov017_0214a7f0(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_AddDust
+void CVacuumMGMenu_AddDust(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214a934
-void func_ov017_0214a934(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_ReleaseObject
+void CVacuumMGMenu_ReleaseObject(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214aca0
-void func_ov017_0214aca0(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_Update
+void CVacuumMGMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214b36c
-void func_ov017_0214b36c(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_UpdateMicBlow
+void CVacuumMGMenu_UpdateMicBlow(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214b7dc
-void func_ov017_0214b7dc(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_SpawnObject
+void CVacuumMGMenu_SpawnObject(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov017_0214bea8
-void func_ov017_0214bea8(M2C_UNK);
+#ifndef M2C_SELF_CVacuumMGMenu_Start
+void CVacuumMGMenu_Start(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov018_02149c7c
-void func_ov018_02149c7c(M2C_UNK, M2C_UNK);
+#ifndef M2C_SELF_CWatergunMGMenu_ShowHelp
+void CWatergunMGMenu_ShowHelp(M2C_UNK, M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov018_0214a0ac
-void func_ov018_0214a0ac(M2C_UNK);
+#ifndef M2C_SELF_CWatergunMGMenu_Update
+void CWatergunMGMenu_Update(M2C_UNK);
 #endif
-#ifndef M2C_SELF_func_ov018_0214aec0
-void func_ov018_0214aec0(M2C_UNK);
+#ifndef M2C_SELF_CWatergunMGMenu_Start
+void CWatergunMGMenu_Start(M2C_UNK);
 #endif
 
 #endif

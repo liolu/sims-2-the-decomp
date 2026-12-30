@@ -2,16 +2,24 @@
 #include "m2c.h"
 
 extern u8 data_02135108[];
-extern u8 func_02015980[];
-extern u8 func_020168bc[];
-extern u8 func_02017224[];
-extern u8 func_02017454[];
-extern u8 func_020be5ec[];
-extern u8 func_020be688[];
-extern u8 func_020c0d48[];
-extern u8 func_020c0d98[];
-extern u8 func_020c0dec[];
+extern u8 CActorSprite_DrawOam[];
+extern u8 CActorSprite_Draw[];
+extern u8 IActorStylus_OnClick[];
+extern u8 IActorStylus_Update[];
+extern u8 CBlueprintStylus_Dtor[];
+extern u8 CBlueprintStylus_DeletingDtor[];
+extern u8 CBlueprintStylus_OnTouchEnd[];
+extern u8 CBlueprintStylus_OnTouchMove[];
+extern u8 CBlueprintStylus_OnTouchStart[];
 
-u32 data_021351f0[11] = {(u32) &func_020be5ec, (u32) &func_020be688, (u32) &func_02017454, (u32) &func_020168bc,
-                         (u32) &func_02015980, (u32) &func_020c0dec, (u32) &func_020c0d98, (u32) &func_020c0d48,
-                         (u32) &func_02017224, 0x00000000,           (u32) &data_02135108};
+u32 CBlueprintStylus_vtable[11] = {(u32) &CBlueprintStylus_Dtor,
+                                   (u32) &CBlueprintStylus_DeletingDtor,
+                                   (u32) &IActorStylus_Update,
+                                   (u32) &CActorSprite_Draw,
+                                   (u32) &CActorSprite_DrawOam,
+                                   (u32) &CBlueprintStylus_OnTouchStart,
+                                   (u32) &CBlueprintStylus_OnTouchMove,
+                                   (u32) &CBlueprintStylus_OnTouchEnd,
+                                   (u32) &IActorStylus_OnClick,
+                                   0x00000000,
+                                   (u32) &data_02135108};

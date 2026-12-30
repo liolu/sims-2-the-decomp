@@ -1,0 +1,20 @@
+#include "m2c.h"
+
+/* Library function: checks that the host parameters are valid. */
+s32 WmCheckParentParameter(void *param) {
+    u16 temp_r0;
+    u16 temp_r1;
+
+    if ((u32) M2C_FIELD(param, u16 *, 4) > 0x70U) {
+        return 0;
+    }
+    temp_r1 = M2C_FIELD(param, u16 *, 0x18);
+    if (((u32) temp_r1 < 0xAU) || ((u32) temp_r1 > 0x3E8U)) {
+        return 0;
+    }
+    temp_r0 = M2C_FIELD(param, u16 *, 0x32);
+    if (((u32) temp_r0 < 1U) || ((u32) temp_r0 > 0xEU)) {
+        return 0;
+    }
+    return 1;
+}

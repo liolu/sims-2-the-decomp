@@ -2,6 +2,6 @@
 #include "m2c.h"
 
 extern u8 data_021317b4[];
-extern u8 func_02044d74[];
+extern u8 CCollisionTranslateCube_Parse[];
 
-u32 data_021317e8[3] = {(u32) &func_02044d74, 0x00000000, (u32) &data_021317b4};
+u32 CCollisionTranslateCube_vtable[3] = {(u32) &CCollisionTranslateCube_Parse, 0x00000000, (u32) &data_021317b4};

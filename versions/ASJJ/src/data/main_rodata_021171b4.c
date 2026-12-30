@@ -1,8 +1,9 @@
 /* compiler: 2.0/sp1p5 */
 #include "m2c.h"
 
-extern u8 func_020042ec[];
-extern u8 func_020042f0[];
-extern u8 func_0200430c[];
+extern u8 CPirateCards_DiscardWireless[];
+extern u8 CPirateCards_DiscardHotSeat[];
+extern u8 CPirateCards_DiscardAi[];
 
-const u32 data_021171b4[3] = {(u32) &func_0200430c, (u32) &func_020042f0, (u32) &func_020042ec};
+const u32 gPirateDiscardFuncs[3] = {(u32) &CPirateCards_DiscardAi, (u32) &CPirateCards_DiscardHotSeat,
+                                    (u32) &CPirateCards_DiscardWireless};
